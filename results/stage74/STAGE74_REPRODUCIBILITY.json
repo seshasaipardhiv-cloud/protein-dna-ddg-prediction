@@ -1,0 +1,86 @@
+{
+  "manifest_name": "Stage 74 Reproducibility & Cryptographic Provenance",
+  "timestamp_utc": "2026-10-01T01:30:00Z",
+  "environment": {
+    "python_version": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "platform": "win32",
+    "packages": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pandas": "3.0.6",
+      "scikit_learn": "1.9.1"
+    },
+    "git_commit": "d36d3eb1b3494b89d5c9acd81e85c262f2446119",
+    "random_seeds": [
+      42
+    ]
+  },
+  "cohort_parameters": {
+    "n_dev_mutations": 1180,
+    "n_dev_complexes": 258,
+    "n_bench_mutations": 976,
+    "n_bench_complexes": 93,
+    "sst_frozen": 1444.0118,
+    "target_r2": 0.4,
+    "target_sse": 866.4071,
+    "context_encoder_latent_dim": 8,
+    "pairwise_max_pairs_per_complex": 40
+  },
+  "script_hashes": {
+    "01_freeze_governance.py": "f202d131f9ed9ee5f01a6a19477aa9897115b275469f2d2bef07c52ef3ee2b13",
+    "02_stage66_73_forensic_audit.py": "704a67e6b3f619bccd56074ae1c3f89860fb19824740f40b0d59e63aba152869",
+    "03_complex_context.py": "e667cb319efd1e2f8ffd7f156c7561729c970b2d4244e63782e36e62ea1a24b3",
+    "04_context_encoder.py": "4a0b1d6c72a342f130d8dc31c420d1aa22c92eba234106d1ada7243c4eb36d61",
+    "05_pair_generation.py": "21221e89f823f6ed4890165fc4b8474cb9e4dbeb326a150fa1f175b0bf81cff6",
+    "06_pairwise_residual_field.py": "f48e13ce28fab712cafeebac0ae7f471b88ae5cee55ea317df03082dd5d67a29",
+    "07_pairwise_sign_model.py": "a73d140f2bd7560c38451f8dc8356b27dac0e29443c0fe42fc8585e63af61bc0",
+    "08_cycle_consistency.py": "9635ed21787cbfa1d3918e2f9dd53efde9b46ed4bb6cbd8093345ad598275667",
+    "09_complex_latent_calibration.py": "a2652609dccfaef6e9f93a26274b68aa26f304b177c2eea1bf95671f27a7fe63",
+    "10_relative_absolute_anchor.py": "713317688e7c61f361759cbb0b6a2a115cdcc8773e6a0cf6146103301251c2e6",
+    "11_complex_tail_distribution.py": "dfa5180837910ac228f52120f80a8fca717a34cc68341f248acc2b8b1be5f105",
+    "12_agreement_transport.py": "a6941c0b5255c26cb4ff3dc581766d020ca28d368e0fa89a7602d4f9309e8573",
+    "13_unlabeled_benchmark_context.py": "456d93e2a5b6f14183c45c7789a20c808afdab802167590057cb082bb692ab6d",
+    "14_pseudo_benchmark_batteries.py": "cd8c3cee32ff62cfee2133f39326fc285d409c211e9e74a1252d7559505c91eb",
+    "15_ablation_matrix.py": "9b29faec9f702dcd080635731b531159dd7d85681da90687aa8a6ab8aefd5e30",
+    "16_random_oracle.py": "8c119b8ab8e56efc8c471be545b3a696a7f9cb4e6b9b868e0e157b0b23a8ea62",
+    "17_negative_controls.py": "af300882e2ddb0857450895114e900d0817f36d97dc364f82a32222171654709",
+    "18_freeze_config.py": "ea757f89e06933915db6ff483c3b5f1b817d5dd4775aee4f47349b390807f2f4",
+    "19_final_benchmark.py": "760646fb92a7485e380cbe620c7470c01f03e4169d1e8646b99000332ab7c4e3",
+    "20_statistics.py": "259428131f8a0a7f5c2af9a9775b5366df11fc7e6a5ceb4eaba14dcac26d9290",
+    "21_complex_analysis.py": "b3b98dee2e9fc9b9dce9a260fbbea3628d4527cb9d0e57d2e379cd637b402db4",
+    "22_leakage_audit.py": "ca8940f3045865330586cfe86c75db1af03212aa804cefd0096897c47875170b",
+    "23_reproducibility.py": "5a26d12b4acf879b91f106329b6f4a45a7287c6311cc2de7ef44ace9b167ae2f",
+    "24_generate_report.py": "7941f5676d17b0ef699e46171cdf4e3ca03b9f067dd3762e12b0ca9f469d685e",
+    "run_stage74_pipeline.py": "5b610de1db0bf4ba0f587ca9caf9ee642887b397f6b756510a7e0294df14405a"
+  },
+  "input_hashes": {
+    "results/stage66/STAGE66_PREDICTIONS.csv": "9c74bd3abbc63d946f385a9c474b71b14911a1c42c2f5b6fbbe1c0ed4671714f",
+    "results/stage73/STAGE73_PREDICTIONS.csv": "97885a6566ec564999075238f14d8e9bd9289892e3a8f5134cc4d86cfa0e373c",
+    "results/stage70/stage70_aligned_dev.parquet": "373e74f293a4ca57848c84bd174d354f5058327632a2a9a6a5f562123e1222a6",
+    "results/stage70/STAGE70_EXPERT_PREDICTIONS_OOF.csv": "bfd7a1045aeb2545382e67d4b2e13e143f5ef99fe7066a9cdef48837cbc874b5",
+    "results/stage42/pda_features_bench.parquet": "6b0fb3da9b66de9f598209fdef1fd8d1877ea646ed43a9cf8c917b35e580c5ca",
+    "results/stage70/stage70_expert_predictions_bench.csv": "78a48b43f856e3b3e09d7589c752727324f25b8dea99668fdd92ee068e75474c"
+  },
+  "output_hashes": {
+    "STAGE74_PREDICTIONS.csv": "7c47c12cf7a64a5457408842eb6eb5fd4510d597202f966175fee48638e7ba7a",
+    "STAGE74_RESULT.json": "b47d52fec94c61fd6ef0c4b21611f80fdbffb3e0f08843e02415d3050480706a",
+    "STAGE74_RESULT.txt": "8c78c14592686c56e857b2c5773b24e7535fc4282c5b48553987ec10b0d0415e",
+    "STAGE74_FROZEN_CONFIG.json": "1878ac98209a42809f1cb5417a6666c9b8845990aa325e382ae456832115a0eb",
+    "STAGE74_OOF_PREDICTIONS.csv": "52c7b04168fc0204a321cb9a5fc659e34ba5ee2a2624d2e75ca74e3319ae4365",
+    "STAGE74_COMPLEX_CONTEXT.csv": "b6b46ab38ad9cbed544ce7c098155bd713f326c9b2236d5c8cee7dafc96b0802",
+    "STAGE74_PAIRWISE_PREDICTIONS.csv": "dceef24b75a1c7c60f6541f0c2e8dc607ee71be7b1b3faac131e13bc7006e854",
+    "STAGE74_PAIRWISE_GRAPH.csv": "b038c97213fac025e591d1b12544a861aed4d87f92980bad70d5bdde647edfa6",
+    "STAGE74_CYCLE_CONSISTENCY.csv": "5474ba7a17ff47f7a16f07df41eb293a5aa4d6d86d09c608fb6ae460fb02aa9a",
+    "STAGE74_COMPLEX_LATENT.csv": "c81b4855f34bbbb5e82b4a279427b477ee4fca140f27970ed56ce706030b1e5d",
+    "STAGE74_RESIDUAL_DISTRIBUTION.csv": "76430c4b84c9c3fa189d3a5e2c783e61b13194d4a655c2b99e865cd50f22b25e",
+    "STAGE74_TRANSPORT_DECISIONS.csv": "3477215f6e434eb55053388a73d6959fe20dd35b767345ee3679834eb4d73cea",
+    "STAGE74_TAIL_ANALYSIS.csv": "6d3d11a1ba9c9f510663d0148f71b39f751135a164801facb64e45f4d751d57c",
+    "STAGE74_ABLATION.csv": "65b9b0e9af3f54747118137645b8b23d9ec9b3923b27cbe5368512fc4da8dc87",
+    "STAGE74_HOLDOUT_RESULTS.csv": "b8daa9d9033af478c0e1f7a8d240bccafcd460aef10fb0c05c3f7b00e841aeae",
+    "STAGE74_BOOTSTRAP_RESULTS.csv": "13895e18caee71770de9c3ea1adfad7fd246a2c7bda9950a07dc89eb18bfbf3c",
+    "STAGE74_RANDOM_ORACLE.csv": "01c354fcac84e98e49cde2f44238925723c53f112cf0c1a5eff2ee445f92d117",
+    "STAGE74_NEGATIVE_CONTROLS.csv": "15d6a9469ecb622eda6ee0ad97d7a33e474cffc05481284e77d2f2b8b1d7ba25",
+    "STAGE74_COMPLEX_ANALYSIS.csv": "4da8810c53f19881f6601d8483b7f16d2a0fd0b24136bff76acc1234cba9e7e2",
+    "STAGE74_LEAKAGE_AUDIT.json": "dec6dde70d552cfb6d4f1b3a37e3cc1484a5e7b6e9fc77243868751f82adbfee"
+  }
+}

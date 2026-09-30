@@ -1,0 +1,9 @@
+{
+  "status": "VERIFIED_ZERO_SHOT_TRANSDUCTIVE",
+  "n_samples": 976,
+  "n_complexes": 93,
+  "multi_mutation_complexes_audited": 88,
+  "lomo_invariance_checks_passed": 971,
+  "zero_target_leakage": true,
+  "transductive_features_packaged": true
+}

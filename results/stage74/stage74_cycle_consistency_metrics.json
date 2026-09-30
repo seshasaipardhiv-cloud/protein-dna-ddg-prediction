@@ -1,0 +1,7 @@
+{
+  "n_evaluated_cycles": 1769,
+  "mean_cycle_error": 0.08464509364854936,
+  "p95_cycle_error": 0.2818831575610977,
+  "worst_cycle_error": 1.0328035149994799,
+  "n_complexes_with_cycles": 69
+}

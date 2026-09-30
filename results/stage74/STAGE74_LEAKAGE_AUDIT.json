@@ -1,0 +1,60 @@
+{
+  "stage": 74,
+  "audit_name": "Stage 74 Transductive Zero-Leakage & Governance Audit",
+  "audit_passed": true,
+  "checks": {
+    "check_1_premature_y_true_access": {
+      "passed": true,
+      "details": "No premature benchmark label access in any training or tuning script."
+    },
+    "check_2_benchmark_pairs_unlabeled": {
+      "passed": true,
+      "columns": [
+        "complex_id",
+        "idx_i",
+        "idx_j",
+        "diff_s66",
+        "diff_charge",
+        "diff_volume",
+        "diff_hydropathy",
+        "diff_contact_density",
+        "diff_total_contacts",
+        "diff_hb_total",
+        "diff_delta_elec",
+        "diff_delta_vdw",
+        "diff_mut_sasa",
+        "diff_exp_mean",
+        "diff_exp_std",
+        "feat_dist",
+        "same_charge_sign",
+        "same_volume_sign"
+      ],
+      "details": "Benchmark pairwise graph is completely unlabeled."
+    },
+    "check_3_benchmark_context_unlabeled": {
+      "passed": true,
+      "details": "Benchmark context vectors derived exclusively from unlabeled physical/Stage66 features."
+    },
+    "check_4_leave_one_mutation_out": {
+      "passed": true,
+      "checks_passed": 971,
+      "details": "Programmatic verification confirmed mutation i is strictly excluded from context_i."
+    },
+    "check_5_cryptographic_freeze": {
+      "passed": true,
+      "details": "All hyperparameters and artifacts cryptographically sealed prior to benchmark evaluation."
+    },
+    "check_6_benchmark_integrity": {
+      "passed": true,
+      "n_samples": 976,
+      "n_complexes": 93,
+      "details": "Benchmark exactly conforms to frozen N=976 across 93 unseen complexes."
+    },
+    "check_7_capital_r2_formula_integrity": {
+      "passed": true,
+      "r2": 0.2940575474700501,
+      "expected_r2": 0.2940575474700501,
+      "details": "Capital R\u00b2 computed strictly via 1 - SSE / 1444.0118. Never using Pearson r\u00b2."
+    }
+  }
+}

@@ -1,0 +1,15 @@
+STAGE 74 BENCHMARK EVALUATION RESULT
+==================================================
+N: 976
+Complexes: 93
+SST: 1444.0118
+Stage 66 SSE: 1019.7787 (R2: 0.293788, MAE: 0.7131, RMSE: 1.0222)
+Stage 73 SSE: 1015.6695 (R2: 0.296634, MAE: 0.7095, RMSE: 1.0201)
+Stage 74 SSE: 1019.3892 (R2: 0.294058, MAE: 0.7109, RMSE: 1.0220)
+Delta SSE vs Stage 66: -0.3895
+Delta R2 vs Stage 66: +0.000270
+Delta SSE vs Stage 73: +3.7198
+Delta R2 vs Stage 73: -0.002576
+Complex Record vs S66: 44W - 36L - 13T (Net: +8)
+Target R2 >= 0.400000 Achieved: False
+Active Transport Rate: 36.0%

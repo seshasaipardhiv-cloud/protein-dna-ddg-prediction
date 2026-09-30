@@ -1,0 +1,8 @@
+{
+  "dev_p_pos_accuracy": 0.5822033898305085,
+  "dev_expected_residual_mse": 1.094858473860313,
+  "dev_q10_coverage": 0.10338983050847457,
+  "dev_q90_coverage": 0.9,
+  "bench_mean_expected_residual": 0.1384995235460303,
+  "bench_mean_p_extreme": 0.03722726045240387
+}
