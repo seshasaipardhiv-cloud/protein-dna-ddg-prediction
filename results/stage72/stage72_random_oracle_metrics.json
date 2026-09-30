@@ -1,0 +1,10 @@
+{
+  "n_policies": 20000,
+  "stage72_dsse": -5.304539549577385,
+  "mean_random_dsse": 139.3432463889832,
+  "median_random_dsse": 136.87831642284755,
+  "pct5_random_dsse": 37.43319369964793,
+  "pct95_random_dsse": 252.96956005760447,
+  "pct_random_worse_than_s66": 99.97500000000001,
+  "empirical_p_value": 0.0001
+}

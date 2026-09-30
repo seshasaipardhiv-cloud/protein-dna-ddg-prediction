@@ -1,0 +1,68 @@
+[
+  {
+    "battery": "1000_random_complex_holdouts",
+    "n_episodes": 1000,
+    "mean_dSSE": -0.10907135357610126,
+    "median_dSSE": -0.0756397054246225,
+    "pct10_dSSE": -0.5608269863845232,
+    "worst_case_dSSE": 1.3588831501672018,
+    "best_case_dSSE": -2.397619545248105,
+    "win_rate": 0.622,
+    "catastrophic_rate": 0.0
+  },
+  {
+    "battery": "500_adversarial_complex_holdouts",
+    "n_episodes": 500,
+    "mean_dSSE": -0.21651473373995325,
+    "median_dSSE": -0.14170233744343363,
+    "pct10_dSSE": -1.232882312603915,
+    "worst_case_dSSE": 2.0433790099963574,
+    "best_case_dSSE": -2.5677769544340094,
+    "win_rate": 0.58,
+    "catastrophic_rate": 0.0
+  },
+  {
+    "battery": "500_mutation_family_holdouts",
+    "n_episodes": 499,
+    "mean_dSSE": -0.09175418159781705,
+    "median_dSSE": -0.06615980579568248,
+    "pct10_dSSE": -0.38308218310803743,
+    "worst_case_dSSE": 1.111076422068706,
+    "best_case_dSSE": -1.8113269007547572,
+    "win_rate": 0.6633266533066132,
+    "catastrophic_rate": 0.0
+  },
+  {
+    "battery": "500_transformation_family_holdouts",
+    "n_episodes": 500,
+    "mean_dSSE": -0.07179203394368504,
+    "median_dSSE": -0.06144950754058698,
+    "pct10_dSSE": -0.3642429339384103,
+    "worst_case_dSSE": 1.0014266912106606,
+    "best_case_dSSE": -1.3476299035006214,
+    "win_rate": 0.658,
+    "catastrophic_rate": 0.0
+  },
+  {
+    "battery": "500_high_ood_holdouts",
+    "n_episodes": 478,
+    "mean_dSSE": -0.03842581119177124,
+    "median_dSSE": -0.01809025466172076,
+    "pct10_dSSE": -0.21209332655316243,
+    "worst_case_dSSE": 0.8765085953981462,
+    "best_case_dSSE": -1.0423460896641927,
+    "win_rate": 0.6506276150627615,
+    "catastrophic_rate": 0.0
+  },
+  {
+    "battery": "2000_pseudo_target_episodes",
+    "n_episodes": 2000,
+    "mean_dSSE": -0.1753924360370744,
+    "median_dSSE": -0.14515035005430565,
+    "pct10_dSSE": -0.738383796002522,
+    "worst_case_dSSE": 2.198532699049842,
+    "best_case_dSSE": -2.4303818925812664,
+    "win_rate": 0.6725,
+    "catastrophic_rate": 0.0
+  }
+]

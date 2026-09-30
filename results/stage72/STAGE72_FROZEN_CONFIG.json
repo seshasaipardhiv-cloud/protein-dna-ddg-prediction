@@ -1,0 +1,42 @@
+{
+  "stage": 72,
+  "system_name": "Stage 72 Tail-Event Mutation Law + Hierarchical Residual Field + Thermodynamic Operator Factorization + Adaptive Expert Distillation",
+  "random_seed": 42,
+  "governance": {
+    "immutable_baseline": "Stage 66",
+    "frozen_benchmark_n": 976,
+    "frozen_benchmark_complexes": 93,
+    "frozen_benchmark_sst": 1444.0118,
+    "stage66_benchmark_sse": 1019.7787,
+    "stage66_benchmark_r2": 0.293788,
+    "r2_formula": "1 - SSE / SST"
+  },
+  "tail_thresholds": {
+    "q75": 0.9264151429945251,
+    "q90": 1.4922646025866744,
+    "q97_5": 2.8419067699999983
+  },
+  "bounds": {
+    "small_bound_ordinary": 0.35,
+    "larger_bound_tail": 1.35,
+    "shrinkage_normal": 0.55,
+    "shrinkage_tail_sign_mag": 0.5,
+    "shrinkage_tail_latent_field": 0.5
+  },
+  "tensor_factorization": {
+    "rank": 4,
+    "operator_factors": 6,
+    "environment_factors": 4
+  },
+  "domain_adaptation": {
+    "method": "CORAL + Mahalanobis OOD Gating",
+    "scale_factor": 1.5
+  },
+  "data_hashes": {
+    "stage70_aligned_dev": "373e74f293a4ca57848c84bd174d354f5058327632a2a9a6a5f562123e1222a6",
+    "stage70_oof_experts": "bfd7a1045aeb2545382e67d4b2e13e143f5ef99fe7066a9cdef48837cbc874b5",
+    "pda_features_bench": "6b0fb3da9b66de9f598209fdef1fd8d1877ea646ed43a9cf8c917b35e580c5ca"
+  },
+  "status": "CRYPTOGRAPHICALLY_FROZEN_PRE_BENCHMARK",
+  "config_sha256": "6718d75b6c208e7e14e06bc69e4d05559d875a932ff611ad4c2aaffbf9f78c4c"
+}

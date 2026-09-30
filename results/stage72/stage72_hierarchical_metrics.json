@@ -1,0 +1,8 @@
+{
+  "corr_global_only": 0.05159439630485647,
+  "corr_hierarchical_field": -0.007635604153889037,
+  "sse_baseline": 1295.426299227472,
+  "sse_global": 1288.4647789653077,
+  "sse_hierarchical": 1296.7175811250804,
+  "delta_sse_hierarchical": 1.2912818976083145
+}

@@ -1,0 +1,57 @@
+{
+  "stage": 72,
+  "title": "Stage 66 & 71 Forensic Audit: Tail-Event Concentration",
+  "benchmark_constants": {
+    "n_mutations": 976,
+    "n_complexes": 93,
+    "sst": 1444.0118,
+    "stage66_sse": 1019.7787,
+    "stage66_r2": 0.293788,
+    "stage71_sse": 1021.758,
+    "stage71_r2": 0.292417,
+    "stage71_complex_wins": 54,
+    "stage71_complex_losses": 39
+  },
+  "development_tail_thresholds": {
+    "q75": 0.9264151429945251,
+    "q90": 1.4922646025866744,
+    "q97_5": 2.8419067699999983
+  },
+  "development_tier_breakdown": {
+    "ordinary_lt_q75": {
+      "count": 885,
+      "pct_mutations": 75.0,
+      "sse": 192.2369400737749,
+      "pct_total_sse": 14.839666308180979,
+      "mean_squared_error": 0.21721688143929366
+    },
+    "elevated_q75_q90": {
+      "count": 177,
+      "pct_mutations": 15.0,
+      "sse": 240.1905548096929,
+      "pct_total_sse": 18.541429562834306,
+      "mean_squared_error": 1.3570087842355532
+    },
+    "strong_q90_q97_5": {
+      "count": 88,
+      "pct_mutations": 7.457627118644068,
+      "sse": 353.22043565509614,
+      "pct_total_sse": 27.26673341939555,
+      "mean_squared_error": 4.013868586989729
+    },
+    "extreme_gte_q97_5": {
+      "count": 30,
+      "pct_mutations": 2.5423728813559325,
+      "sse": 509.7783686889084,
+      "pct_total_sse": 39.35217070958919,
+      "mean_squared_error": 16.99261228963028
+    }
+  },
+  "core_findings": [
+    "Ordinary mutations (<q75) make up 75% of development data but only 14.8% of SSE.",
+    "Strong and extreme tail mutations (>=q90) make up only 10.0% of mutations but generate 66.7% of total SSE.",
+    "The top 2.5% extreme mutations (>=q97.5) alone account for 39.4% of total squared error.",
+    "Stage 71 successfully learned the correct error direction and won on 54 out of 93 benchmark complexes (+15 net wins), but its global conservative gate (bound <= 0.4 kcal/mol) was too restrictive to repair the 2.0 to 4.0 kcal/mol tail errors.",
+    "Stage 72 architectural solution: build separate models for ordinary residual versus extreme tail events, allowing stronger bounded corrections when tail probability is high."
+  ]
+}

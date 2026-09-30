@@ -1,0 +1,54 @@
+{
+  "stage": 72,
+  "system": "Tail-Event Mutation Law + Hierarchical Residual Field + Thermodynamic Operator Factorization",
+  "git_commit": "a3ee2bf26f5400e8161419ea56951f6a3cee01d4",
+  "python_version": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "package_versions": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1"
+  },
+  "random_seeds": [
+    42
+  ],
+  "training_complex_count": 82,
+  "benchmark_complex_count": 93,
+  "benchmark_sample_count": 976,
+  "frozen_config_hash": "348756fd4b8f892a557fe711279aa5ad73053cf2e3f39e4efa0af22c460f285b",
+  "data_hashes": {
+    "dev_parquet": "373e74f293a4ca57848c84bd174d354f5058327632a2a9a6a5f562123e1222a6",
+    "dev_experts_oof": "bfd7a1045aeb2545382e67d4b2e13e143f5ef99fe7066a9cdef48837cbc874b5",
+    "bench_features": "6b0fb3da9b66de9f598209fdef1fd8d1877ea646ed43a9cf8c917b35e580c5ca",
+    "bench_stage66": "9c74bd3abbc63d946f385a9c474b71b14911a1c42c2f5b6fbbe1c0ed4671714f",
+    "bench_stage71": "94681cfea07afa840404793800f0e077c65937599d4229e78793694cc1484d79"
+  },
+  "script_hashes": {
+    "01_freeze_governance.py": "0e53d36222e06fb9a5d69017e78c0d221ce6b8dc47a63fe29c9909c827d0041e",
+    "02_stage66_71_forensic_audit.py": "6d2a4f182aeee6616dd00f5ffec430522d8869c03169811071808a3a165438a3",
+    "03_tail_event_discovery.py": "41e93421ef2c678d59e1235db3154f7e062a7f0e9d7201d54f3a040ef668eef5",
+    "04_tail_sign_model.py": "2c4f137a8b95b7e4db722e66679e8ff68de5097bbf277a07546b45d9780b9546",
+    "05_tail_magnitude_model.py": "4eb85dba27cbd17dde9b9e84847b190fcd665ff402f6a70bab55c3c210cfc974",
+    "06_mutation_operator.py": "00053ab6aaa3bc73b7525403e238c034f2836f9476a5f0401bc692e7b9215ce7",
+    "07_operator_environment_tensor.py": "85b1b4b4d6317dba383839f505f2b02372810d184d9eecd92e6c6f2c8167e4b4",
+    "08_hierarchical_residual_field.py": "ad40248c4a91edd18e5f07d9c46dbe9545f4aabfe691609cfa5f00523192ebd6",
+    "09_invariant_representation.py": "8594b0520a2ad153f5796af5e5811ebe93bf3558a3e910c63070cd9d41053744",
+    "10_expert_low_rank_field.py": "4cf203615386afb12360cfd97c995f75afec1e278b413c623b434e24e51addf2",
+    "11_oracle_advantage_distillation.py": "83b85454cc458c40cdbd674f44f5b9ca03c561a3b23cea13860c393e3c8ccb82",
+    "12_adaptive_regime_gate.py": "5023d2bcb60ba239b0565fefb4303f410c70af411b84a2e3c02a5bb7cf2c6b68",
+    "13_domain_adaptation.py": "9a9c6d321149f1891d9b0bbc367c80fe525f7da00e90bb25cc3398198c989ded",
+    "14_pseudo_benchmark_batteries.py": "465e2c0b6f8f290bf250dced75236f5fbe1b0a45a0e5879f0682797282f37919",
+    "15_ablations.py": "460907d4fa0c68bb5e95e6424ede6cf79004a8da78c21817328598e3911137e1",
+    "16_random_oracle.py": "869d22722ce5c7c885455f2e37547786fdc1f2e999a4f1bd3a082015a680584f",
+    "17_negative_controls.py": "644c9e602154ea909a41b1504bfedda00680205e60f6d27630e929c4bacaa87c",
+    "18_freeze_config.py": "970bd65cf894dbe810248edd70138cf55603bb2d71bafab9ca5bbe4bbf274178",
+    "19_final_benchmark.py": "17f8ca5fd30458ecba96f999e9f9de8514d2b359f42adb60f84990b8685c4675",
+    "20_statistics.py": "4d14d3f73116d4fceb6a7a00b205e0ef504da0091caf322c38ecf27ca9b59be9",
+    "21_complex_analysis.py": "9b3703ef081a6b01e4139dcf6b0c486381f57fe623e406cdb655a03f7396bd13",
+    "22_leakage_audit.py": "f34839a777f3c74e3691537a3e15600b05ccf547ecc309cec85f7d99990c6756",
+    "23_reproducibility.py": "95b717d8f581b243991e13a3723fccb7b2bfa32f2c5b33517f7a682637857d77",
+    "24_generate_report.py": "4b52a26b5c4cbe2f55020c498801ca83f10d3f9bc7c382fce1ecaaffd9970c8e",
+    "run_stage72_pipeline.py": "61df7a5929e15e5f45210eac09c9a2f18a996cb56a63251cb24fe144e5e73179"
+  }
+}
