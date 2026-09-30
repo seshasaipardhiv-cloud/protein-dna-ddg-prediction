@@ -1,0 +1,53 @@
+{
+  "stage": 73,
+  "system": "Extreme-Event Energy Field + Conditional Tail Distribution + Expert Copula + Conformal Selective Transport",
+  "git_commit": "f647ff975d3355bbe323e6aae1e1056f9cb35b69",
+  "python_version": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "package_versions": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1"
+  },
+  "random_seeds": [
+    42
+  ],
+  "training_complex_count": 82,
+  "benchmark_complex_count": 93,
+  "benchmark_sample_count": 976,
+  "frozen_config_hash": "243647addaabef08716ff3496be376e7ccd2c4e4e4df5e3f05198ae9a98dc9f8",
+  "data_hashes": {
+    "dev_parquet": "373e74f293a4ca57848c84bd174d354f5058327632a2a9a6a5f562123e1222a6",
+    "dev_experts_oof": "bfd7a1045aeb2545382e67d4b2e13e143f5ef99fe7066a9cdef48837cbc874b5",
+    "bench_features": "6b0fb3da9b66de9f598209fdef1fd8d1877ea646ed43a9cf8c917b35e580c5ca",
+    "bench_stage66": "9c74bd3abbc63d946f385a9c474b71b14911a1c42c2f5b6fbbe1c0ed4671714f",
+    "bench_stage72": "4988c8a09ca5d703040f3c5bf89f2652b9d88d64ecc5bb94ec65d8914b230196"
+  },
+  "script_hashes": {
+    "01_freeze_governance.py": "06c7bd9a943ed224528ad18da5ea722b4ea144af910d1cacc89fce877223de01",
+    "02_stage66_72_forensic_tail_audit.py": "6f39bd297bbeef06d6f81e4c9d413519d56f4c842bc9e22ed6d9f15ffc42d08b",
+    "03_conditional_tail_distribution.py": "c4929b6ab239f3e0f9fdabe811e7d5239681add9984e8f11aae3a964044d3b9c",
+    "04_multi_quantile_residual_field.py": "bb6f5b4f6f38c3be441bcffbae26f94202a8a1775963a964694b48a6df63b7b0",
+    "05_extreme_value_model.py": "242b12f7594826b8eb01a826c04e3319884c821355c6e008d51377c040a75280",
+    "06_energy_field_interactions.py": "4958a3127a8f8f62738f632b14f9cac8dff7a8c7c005a53bcff0cd57cd0553af",
+    "07_mutation_operator_manifold.py": "1426ce6843eb9612d9b1000f1a59341de123e8b4ab305fb92ae5911ee35265c9",
+    "08_expert_copula_latent_field.py": "627a600794c6c2298f8d5a8a76b32238b8be8a6adc7291b7aa329d8963088626",
+    "09_conformal_selective_transport.py": "b9abb132521e752778c8907df87b4d2ae760a77cfb7e309476732a69bc97875f",
+    "10_latent_regime_discovery.py": "5678dabb0ff9076ef9a1ac80c2862ee1f7c301720280a96086c07e9e50cd55c7",
+    "11_tail_recovery_analysis.py": "add0dc674184ed9e48a25537109d0d071b82481584360141932bcb75a687ced3",
+    "12_assemble_stage73_oof.py": "0996b79bbe3045dacc0b72d7048d3e606db5a974ba68a5f669d81de49c97b9dd",
+    "13_pseudo_benchmark_batteries.py": "9cc1e768a39f2a110687957631353eda40abca9e35d9b2fcdc9afaa144ed06c5",
+    "14_ablation_matrix.py": "4a0dfcb0d632d89edc7a3e5bb1b6a823714c5c924153a5387ab7603a3e17c5fc",
+    "15_random_oracle.py": "90e69568f2acfe1a8a38c8dd927364786dc267f5f2564e719d280ddaebdca421",
+    "16_negative_controls.py": "83584d58db8ddfb3d6676f03ec8aa8d1ac3d2bcac50df9c413d0f9cd4486c6e8",
+    "17_cryptographic_freeze.py": "f394f46ba115d00dca61802ab52f0537dfe0250f5a5e145858a4b56a9191fa13",
+    "18_final_benchmark.py": "2046b880a49c7a1d30b24f266612d4245d128a3342ad258db0c41f5d4a3bc6af",
+    "19_statistics.py": "bb2a6e048ed41660e767481d1516341a19347c16ab18873c52b05908e4ce641b",
+    "20_complex_analysis.py": "a6c330dcc8fe1894da8d8ad68608cfae81c96f1f16216a9bac12fae74c51d246",
+    "21_leakage_audit.py": "83c6357e8dfc0c45b4b4a5148c144074b3bb23ddd23f591181ffe310bb398b8f",
+    "22_reproducibility.py": "cce5781f5b243b0c9a29cd40d7e8094ad772084b2aba7ad0225b59fba9b9e272",
+    "23_generate_reports.py": "3be779c3ffef552ab46301337d4a8633c653f0d7278dff2aec7451165146aefa",
+    "run_stage73_pipeline.py": "037ecc6ccd277ae421cc451d50484c79bb59c1481edc79bdfe864c9e91ab59f7"
+  }
+}

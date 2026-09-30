@@ -1,0 +1,26 @@
+{
+  "stage": 73,
+  "system_name": "Stage 73 Extreme-Event Energy Field + Conditional Tail Distribution + Expert Copula + Conformal Selective Transport",
+  "frozen_benchmark": {
+    "n_samples": 976,
+    "n_complexes": 93,
+    "sst": 1444.0118,
+    "stage66_sse": 1019.7787093705695,
+    "stage66_r2": 0.2937878282084887,
+    "stage66_mae": 0.7130733375327332,
+    "stage66_rmse": 1.0221816056899231
+  },
+  "target_requirements": {
+    "target_capital_r2": 0.4,
+    "target_maximum_sse": 866.4071,
+    "target_sse_reduction": 153.3716,
+    "stretch_target_r2": 0.45
+  },
+  "governance_rules": [
+    "Stage 66 is the immutable official champion.",
+    "Never use Pearson r^2 as R^2.",
+    "Zero benchmark label leakage.",
+    "All thresholds, quantiles, and conformal parameters must be calibrated strictly on development data.",
+    "Selective transport must be evaluated under complete-complex GroupKFold."
+  ]
+}

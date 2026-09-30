@@ -1,0 +1,42 @@
+[
+  {
+    "tier_name": "Normal (|e| < 1.0)",
+    "mutation_count": 922,
+    "pct_mutations": 78.13559322033899,
+    "sse_stage66": 226.19751119553973,
+    "sse_stage72": 224.0473147489535,
+    "sse_stage73": 227.78138653307877,
+    "delta_sse_s73_vs_s66": 1.583875337539041,
+    "delta_sse_s73_vs_s72": 3.7340717841252626
+  },
+  {
+    "tier_name": "Moderate Tail (1.0 <= |e| < 2.0)",
+    "mutation_count": 193,
+    "pct_mutations": 16.35593220338983,
+    "sse_stage66": 360.1903834299335,
+    "sse_stage72": 357.2713644142293,
+    "sse_stage73": 360.1718499037279,
+    "delta_sse_s73_vs_s66": -0.018533526205601447,
+    "delta_sse_s73_vs_s72": 2.9004854894985783
+  },
+  {
+    "tier_name": "Strong Tail (2.0 <= |e| < 3.0)",
+    "mutation_count": 43,
+    "pct_mutations": 3.6440677966101696,
+    "sse_stage66": 267.56731211915894,
+    "sse_stage72": 266.9554986237058,
+    "sse_stage73": 263.9566830276178,
+    "delta_sse_s73_vs_s66": -3.6106290915411137,
+    "delta_sse_s73_vs_s72": -2.9988155960879794
+  },
+  {
+    "tier_name": "Extreme Tail (|e| >= 3.0)",
+    "mutation_count": 22,
+    "pct_mutations": 1.864406779661017,
+    "sse_stage66": 441.4710924828401,
+    "sse_stage72": 441.847581891006,
+    "sse_stage73": 439.49772106196855,
+    "delta_sse_s73_vs_s66": -1.9733714208715583,
+    "delta_sse_s73_vs_s72": -2.349860829037425
+  }
+]

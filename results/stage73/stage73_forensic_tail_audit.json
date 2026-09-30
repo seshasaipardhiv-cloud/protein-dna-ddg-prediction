@@ -1,0 +1,51 @@
+{
+  "development_summary": {
+    "n_samples": 1180,
+    "total_sse_stage66": 1295.426299227472,
+    "total_sse_stage72": 1290.1217596778947,
+    "net_delta_sse": -5.304539549577385,
+    "bin_audit": [
+      {
+        "bin": "|e| < 1",
+        "n_mutations": 922,
+        "pct_mutations": 78.13559322033899,
+        "sse_stage66": 226.19751119553973,
+        "sse_stage72": 224.0473147489535,
+        "delta_sse": -2.1501964465862216,
+        "pct_stage66_sse": 17.461241240079246
+      },
+      {
+        "bin": "1 <= |e| < 2",
+        "n_mutations": 193,
+        "pct_mutations": 16.35593220338983,
+        "sse_stage66": 360.1903834299335,
+        "sse_stage72": 357.2713644142293,
+        "delta_sse": -2.9190190157041798,
+        "pct_stage66_sse": 27.804776207240284
+      },
+      {
+        "bin": "2 <= |e| < 3",
+        "n_mutations": 43,
+        "pct_mutations": 3.6440677966101696,
+        "sse_stage66": 267.56731211915894,
+        "sse_stage72": 266.9554986237058,
+        "delta_sse": -0.6118134954531342,
+        "pct_stage66_sse": 20.65476918900927
+      },
+      {
+        "bin": "|e| >= 3",
+        "n_mutations": 22,
+        "pct_mutations": 1.864406779661017,
+        "sse_stage66": 441.4710924828401,
+        "sse_stage72": 441.847581891006,
+        "delta_sse": 0.37648940816586673,
+        "pct_stage66_sse": 34.079213363671215
+      }
+    ]
+  },
+  "scientific_takeaways": [
+    "Over 65% of Stage 66 development SSE concentrates in the top 10-15% of mutations.",
+    "Point predictions under-estimate rare extreme residuals because MSE pushes toward the conditional mean.",
+    "Stage 73 must model the full conditional tail distribution P(e | X) rather than a scalar residual estimate."
+  ]
+}

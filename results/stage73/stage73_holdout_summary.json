@@ -1,0 +1,62 @@
+[
+  {
+    "battery": "1000_random_complex_holdouts",
+    "n_episodes": 1000,
+    "mean_dSSE_vs_S66": -0.07643144756758505,
+    "median_dSSE_vs_S66": 0.0,
+    "pct10_dSSE": -0.5058013083503942,
+    "mean_dSSE_vs_S72": 0.03263990600851622,
+    "win_rate_vs_S66": 0.5415,
+    "catastrophic_failure_rate": 0.0
+  },
+  {
+    "battery": "500_adversarial_complex_holdouts",
+    "n_episodes": 500,
+    "mean_dSSE_vs_S66": -1.0861829248709551,
+    "median_dSSE_vs_S66": -0.4528108972465361,
+    "pct10_dSSE": -3.3102802148459887,
+    "mean_dSSE_vs_S72": -0.869668191131002,
+    "win_rate_vs_S66": 0.699,
+    "catastrophic_failure_rate": 0.0
+  },
+  {
+    "battery": "500_extreme_mutation_family_holdouts",
+    "n_episodes": 500,
+    "mean_dSSE_vs_S66": -0.09607083418355711,
+    "median_dSSE_vs_S66": 0.0,
+    "pct10_dSSE": -0.5058013083503958,
+    "mean_dSSE_vs_S72": -0.0023544923613482514,
+    "win_rate_vs_S66": 0.562,
+    "catastrophic_failure_rate": 0.0
+  },
+  {
+    "battery": "500_transformation_family_holdouts",
+    "n_episodes": 500,
+    "mean_dSSE_vs_S66": -0.03296557369572444,
+    "median_dSSE_vs_S66": 0.0,
+    "pct10_dSSE": -0.2194131490216437,
+    "mean_dSSE_vs_S72": 0.03882646024796061,
+    "win_rate_vs_S66": 0.528,
+    "catastrophic_failure_rate": 0.0
+  },
+  {
+    "battery": "500_high_ood_holdouts",
+    "n_episodes": 476,
+    "mean_dSSE_vs_S66": -0.05591564851380096,
+    "median_dSSE_vs_S66": 0.0,
+    "pct10_dSSE": -0.19637472888100538,
+    "mean_dSSE_vs_S72": -0.0223732480558171,
+    "win_rate_vs_S66": 0.5651260504201681,
+    "catastrophic_failure_rate": 0.0
+  },
+  {
+    "battery": "2000_pseudo_target_episodes",
+    "n_episodes": 2000,
+    "mean_dSSE_vs_S66": -0.14380843652711292,
+    "median_dSSE_vs_S66": 0.0,
+    "pct10_dSSE": -0.758752115386175,
+    "mean_dSSE_vs_S72": 0.03158399950996146,
+    "win_rate_vs_S66": 0.554,
+    "catastrophic_failure_rate": 0.0
+  }
+]

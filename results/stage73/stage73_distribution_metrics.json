@@ -1,0 +1,9 @@
+{
+  "n_samples": 1180,
+  "sign_accuracy": 0.5771186440677966,
+  "expected_residual_correlation": 0.05609790143954661,
+  "extreme_p_ge2_brier_score": 0.05335107056817199,
+  "mean_predicted_prob_ge1": 0.22075163512301246,
+  "mean_predicted_prob_ge2": 0.056255693319025114,
+  "mean_predicted_prob_ge3": 0.01982604484886796
+}
