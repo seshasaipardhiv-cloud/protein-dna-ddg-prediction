@@ -1,0 +1,20 @@
+{
+  "training_observations": 2536,
+  "training_unique_mutations": 1300,
+  "benchmark_leakage_status": "CLEAN (0 benchmark PDBs used in fitting)",
+  "sigma2_mutation": 1.0757,
+  "sigma2_source": 0.6872,
+  "sigma2_assay": 0.7377,
+  "sigma2_condition": 0.0,
+  "sigma2_residual": 0.0015,
+  "total_modeled_variance": 2.5021,
+  "fraction_mutation_pct": 42.99,
+  "fraction_source_pct": 27.46,
+  "fraction_assay_pct": 29.48,
+  "fraction_condition_pct": 0.0,
+  "fraction_residual_pct": 0.06,
+  "reliability_ratio": 0.4299,
+  "rms_mutation_sd": 1.0372,
+  "rms_residual_noise_sd": 0.0383,
+  "key_finding": "Pure within-cell replication noise variance is sigma2_residual = 0.0015 (RMS noise = 0.0383 kcal/mol). Assay technique differences (sigma2_assay = 0.7377) and source effects (sigma2_source = 0.6872) constitute substantial systematic components of cross-study variation."
+}

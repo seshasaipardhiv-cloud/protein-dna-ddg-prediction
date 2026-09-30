@@ -1,0 +1,8 @@
+{
+  "winner_candidate": "J (Full selective)",
+  "winner_cmax": 0.03,
+  "winner_delta_sse": -41.52907928850664,
+  "winner_sse": 1536.4620095786809,
+  "selected_active_frac": 0.01,
+  "selected_n_active": 11
+}

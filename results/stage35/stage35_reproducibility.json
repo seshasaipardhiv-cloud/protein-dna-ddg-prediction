@@ -1,0 +1,15 @@
+{
+  "stage26_checksum": "57f68a3626794a117b157ab950fc7a1655cfc3121cf69f1103e97994353bac3f",
+  "stage34_mcsm_checksum": "37ff516dfc43a33f2971aab08cc205220885ec5d3f149d86b3991cf66206086f",
+  "stage35_predictions_checksum": "fd9414ee845dd84b66693f043b5397b46282f4f623fe7ad4f3730f5a97428ca9",
+  "stage35_ablations_checksum": "3f617a0b29edc952e3f6f3f69866ba23326e5cbb323b796935eb1b810036e756",
+  "random_seeds_evaluated": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "bootstrap_replicates": 2000,
+  "permutation_tests": 10000
+}

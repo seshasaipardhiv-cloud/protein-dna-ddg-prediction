@@ -1,0 +1,9 @@
+component,R2,delta_R2_step,delta_R2_vs_baseline
+1. Static Only,0.2249,0.0,-0.0192
+2. Static + Condition,0.2441,0.0192,0.0
+3. Static + Dynamic (Uniform),0.1824,-0.0617,-0.0617
+4. Static + Dynamic (Selective Routing),0.2212,0.0388,-0.0229
+5. + Explicit Hydration,0.2142,-0.007,-0.0299
+6. + Multi-Scale Electrostatics,0.2189,0.0047,-0.0252
+7. + DNA Helical Groove Breathing,0.211,-0.0079,-0.0331
+8. Full Selective MOE,0.2448,0.0338,0.0007

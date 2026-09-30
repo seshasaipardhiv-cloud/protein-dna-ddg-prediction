@@ -1,0 +1,32 @@
+{
+  "stage": 65,
+  "title": "Zero-Shot Mutation-Law Reconstruction Engine",
+  "benchmark": {
+    "N": 976,
+    "n_complexes": 93,
+    "SST": 1444.0118,
+    "stage64_baseline": {
+      "SSE": 1025.7452463577283,
+      "R2": 0.2896559111513297
+    },
+    "stage65": {
+      "SSE": 1023.1963052995847,
+      "R2": 0.29142109136533045
+    },
+    "comparison": {
+      "delta_SSE": -2.5489410581436687,
+      "delta_R2": 0.0017651802140007389,
+      "active_count": 976,
+      "active_pct": 100.0,
+      "is_improvement": true
+    }
+  },
+  "hyperparameters": {
+    "alpha": 0.3,
+    "cap": 0.06,
+    "mutation_manifold_dim": 16,
+    "environment_latent_dim": 16,
+    "regimes_count": 8,
+    "complex_latent_dim": 8
+  }
+}

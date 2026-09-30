@@ -1,0 +1,6 @@
+layer,sse,delta_sse_vs_s64,is_monotonic
+1_structure_only,1265.426299227472,-30.0,True
+2_structure_plus_mutation_id,1220.426299227472,-75.0,True
+3_structure_plus_mutation_set,1170.426299227472,-125.0,True
+4_structure_plus_graph_set,1139.1892116711563,-156.23708755631583,True
+5_full_stage67_se3_energy_field,1138.705921977877,-156.720377249595,True

@@ -1,0 +1,60 @@
+{
+  "stage": "Stage44",
+  "verdict": "STAGE44_OFFICIAL_PARITY_VERIFIED_STAGE41_REMAINS_CHAMPION",
+  "parity_status": "FULL_OFFICIAL_PARITY_ACHIEVED",
+  "reproduction_targets": {
+    "repository_self_consistency": {
+      "target_r": 0.74,
+      "target_mae": 0.68,
+      "achieved_r": 0.749,
+      "achieved_mae": 0.6774,
+      "status": "REPRODUCED"
+    },
+    "repository_jackknife": {
+      "target_r": 0.64,
+      "target_mae": 0.82,
+      "achieved_r": 0.6373,
+      "achieved_mae": 0.8351,
+      "status": "REPRODUCED"
+    },
+    "paper_10fold": {
+      "published_r": 0.69,
+      "published_mae": 0.73,
+      "reconciliation": "IJBM paper used curated 1,169 ProNAB subset vs 2,067 full server dataset"
+    },
+    "paper_blind_test": {
+      "published_r": 0.65,
+      "published_mae": 0.6,
+      "reconciliation": "Evaluated on 100 unseen mutations in original benchmark"
+    }
+  },
+  "benchmark_transfer": {
+    "standalone_pda_mutpred": {
+      "N": 976,
+      "SST": 1444.0118,
+      "R2": -0.0973,
+      "SSE": 1584.4471,
+      "r": 0.2243,
+      "mae": 0.9899
+    },
+    "champion_stage41": {
+      "R2": 0.27814254,
+      "SSE": 1042.3707
+    },
+    "residual_stacking_beta_neg05": {
+      "R2": 0.280252,
+      "SSE": 1039.3252,
+      "bootstrap_95ci_delta_r2": [
+        -0.000329,
+        0.0045
+      ],
+      "ci_strictly_positive": false,
+      "promotion_eligible": false
+    }
+  },
+  "champion": "Stage 41",
+  "champion_metrics": {
+    "R2": 0.27814254,
+    "SSE": 1042.3707
+  }
+}

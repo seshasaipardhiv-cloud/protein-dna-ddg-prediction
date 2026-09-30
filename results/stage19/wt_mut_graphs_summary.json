@@ -1,0 +1,8 @@
+{
+  "train_samples": 850,
+  "bench_samples": 976,
+  "filtered_samples": 2263,
+  "node_feature_dim": 16,
+  "relation_edge_dim": 7,
+  "status": "GRAPHS_CONSTRUCTED"
+}

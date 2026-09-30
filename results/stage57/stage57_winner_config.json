@@ -1,0 +1,8 @@
+{
+  "selected_active_frac": 0.005,
+  "selected_n_active": 5,
+  "winner_cmax": 0.03,
+  "winner_alpha": 1.0,
+  "winner_kappa": 0.5,
+  "delta_sse_dev": -0.3704833984375
+}

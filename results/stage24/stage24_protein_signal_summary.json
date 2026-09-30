@@ -1,0 +1,8 @@
+{
+  "partner": "protein",
+  "n_oof": 850,
+  "n_bench": 976,
+  "corr_p_residual_oof": 0.09377066496948654,
+  "p_oof_std": 0.5997229218482971,
+  "p_bm_std": 0.5819210410118103
+}

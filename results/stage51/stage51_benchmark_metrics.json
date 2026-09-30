@@ -1,0 +1,46 @@
+{
+  "stage": 51,
+  "decision": "PROCEED",
+  "winner_candidate_id": "G",
+  "n_samples": 976,
+  "n_complexes": 93,
+  "benchmark_sst": 1444.0118,
+  "metrics_stage51": {
+    "sse": 1058.8482970811765,
+    "r2": 0.2667315481208834,
+    "mae": 0.7324284418002085,
+    "rmse": 1.0415783937314036,
+    "pearson_r": 0.5240803082976737,
+    "n_samples": 976
+  },
+  "metrics_stage41": {
+    "sse": 1042.3706863874725,
+    "r2": 0.27814254261116667,
+    "mae": 0.7203656711354841,
+    "rmse": 1.0334421863104781,
+    "pearson_r": 0.5365759566481791,
+    "n_samples": 976
+  },
+  "metrics_stage47": {
+    "sse": 1038.6539422817368,
+    "r2": 0.28071644408879703,
+    "mae": 0.7201196854634372,
+    "rmse": 1.031598086947423,
+    "pearson_r": 0.5379270858576283,
+    "n_samples": 976
+  },
+  "deltas_vs_stage41": {
+    "delta_r2": -0.011410994490283266,
+    "delta_sse": 16.477610693704037,
+    "delta_mae": 0.012062770664724387,
+    "delta_pearson_r": -0.012495648350505428
+  },
+  "deltas_vs_stage47": {
+    "delta_r2": -0.013984895967913635,
+    "delta_sse": 20.19435479943968
+  },
+  "success_status": {
+    "beats_stage41": false,
+    "beats_stage47": false
+  }
+}

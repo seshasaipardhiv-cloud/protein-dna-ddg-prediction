@@ -1,0 +1,90 @@
+{
+  "stage": "Stage 53",
+  "title": "Cross-Complex Counterfactual Residual Manifold + Trust-Region Transport",
+  "timestamp_utc": "2026-09-29T16:03:57.719718Z",
+  "governance": {
+    "permanent_validated_champion": "Stage 41 (R2=0.278143, SSE=1042.3707)",
+    "working_provisional_champion": "Stage 47 (R2=0.280716, SSE=1038.6539)",
+    "target_to_beat": "R2 > 0.280716 and SSE < 1038.6539",
+    "benchmark_n": 976,
+    "benchmark_complexes": 93,
+    "benchmark_sst": 1444.0118,
+    "benchmark_frozen": true
+  },
+  "critical_development_tests": {
+    "test_a_outer_cv_dsse_negative": true,
+    "test_b_pseudoblind_median_dsse_negative": true,
+    "test_c_correction_stability": true,
+    "all_tests_passed": true
+  },
+  "winning_candidate": {
+    "name": "Candidate J (Full Trust Gate + Family Conditioning)",
+    "best_cmax": 0.05,
+    "best_lambda": 0.4,
+    "anchor_model": "Stage 47 (frozen)",
+    "cross_complex_restriction": "cids_train != target_cid (MANDATORY)",
+    "neighbour_metric": "Standardized Euclidean distance with inverse distance weighting (w_j = 1 / (d_j + 1e-4))",
+    "k_neighbours": 5,
+    "consensus_rule": "median(C_chem, C_geom, C_mech, C_pca)",
+    "trust_gate_formulation": "G(x) = (A_mean^2) * (N_agree >= 3) * G_fold * exp(-min_dist / 5.0) * G_ood",
+    "ood_support_quantile": 0.95
+  },
+  "feature_signatures": {
+    "chemistry_features": [
+      "delta_charge",
+      "delta_volume",
+      "delta_hydropathy",
+      "delta_polarity",
+      "delta_aromatic",
+      "delta_donors",
+      "delta_acceptors",
+      "delta_pI",
+      "delta_mw"
+    ],
+    "geometry_features": [
+      "graph_norm_5A",
+      "graph_norm_10A",
+      "graph_norm_15A",
+      "graph_norm_20A",
+      "graph_grad_5_10",
+      "graph_grad_10_15",
+      "graph_grad_15_20",
+      "graph_z5_0",
+      "graph_z5_1",
+      "graph_z5_2",
+      "graph_z5_3",
+      "graph_z10_0",
+      "graph_z10_1",
+      "graph_z10_2",
+      "graph_z10_3",
+      "contact_density",
+      "min_dna_distance",
+      "delta_sasa",
+      "delta_asa_binding",
+      "contact_CN",
+      "contact_ON",
+      "contact_NP",
+      "contact_SC"
+    ],
+    "mechanism_features": [
+      "delta_hb_sidechain",
+      "is_hb_disrupted",
+      "hb_lost",
+      "hb_gained",
+      "polar_contacts",
+      "nonpolar_contacts",
+      "delta_elec_energy",
+      "delta_vdw_energy",
+      "delta_severe_clashes",
+      "delta_interface_contacts"
+    ],
+    "pca_components": 6,
+    "pca_scope": "strictly fitted within training fold"
+  },
+  "random_seeds": {
+    "pseudoblind_seed": 53017,
+    "negative_control_seed": 53019,
+    "bootstrap_seed": 53022
+  },
+  "config_sha256": "088f3bd916f21ab77d4d638c9c298c86dd5c6b219e5e9fd55f68ac30891875bb"
+}

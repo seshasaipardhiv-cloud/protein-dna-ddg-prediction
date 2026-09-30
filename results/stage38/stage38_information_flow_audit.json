@@ -1,0 +1,17 @@
+{
+  "step01_benchmark_labels_seen": true,
+  "step01_purpose": "verify stored Stage36 predictions match formula \u2014 no new model fitting",
+  "step02_benchmark_labels_seen": false,
+  "step03_benchmark_labels_seen": false,
+  "step04_alpha_selected_on": "training OOF GroupKFold only",
+  "step05_benchmark_labels_seen": false,
+  "step06_benchmark_labels_seen": false,
+  "step07_benchmark_labels_seen": false,
+  "step08_benchmark_labels_seen": false,
+  "step09_benchmark_labels_seen": false,
+  "step10_benchmark_labels_seen": false,
+  "step11_benchmark_labels_seen": false,
+  "step12_config_frozen": true,
+  "step13_benchmark_evaluated_once": true,
+  "no_post_hoc_tuning": true
+}

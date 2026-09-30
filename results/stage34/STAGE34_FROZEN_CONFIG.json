@@ -1,0 +1,26 @@
+{
+  "stage_name": "Stage 34 \u2014 Literature Interface Physics",
+  "literature_inspirations": [
+    "PDA-MutPred (Harini et al., 2026)",
+    "mmCSM-NA (Nguyen et al., 2021)",
+    "SAMPDI-3D"
+  ],
+  "models": [
+    "PDAMutPredModel",
+    "MCSMNAModel",
+    "ProteinSpecialistModel",
+    "DNASpecialistModel",
+    "HybridStackingEnsemble"
+  ],
+  "benchmark_sst": 1444.0118,
+  "baseline_champion": "Stage 26",
+  "baseline_r2": 0.257947,
+  "baseline_sse": 1071.532825,
+  "primary_metric": "Capital R2 = 1 - SSE / SST",
+  "n_splits_group_cv": 5,
+  "evaluation_regimes": [
+    "Regime A: Full Pool",
+    "Regime B: ~1,000 Obs",
+    "Regime C: ~1,169 Obs"
+  ]
+}

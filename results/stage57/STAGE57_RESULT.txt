@@ -1,0 +1,4 @@
+Stage 57 Result: NEW_BEST_OBSERVED
+Capital R2_57: 0.281882 (vs S56 0.281778, delta: +0.000105)
+SSE_57: 1036.9702 (vs S56 1037.1217, delta: -0.1515)
+Active Mutations: 4/976 (0.41%)

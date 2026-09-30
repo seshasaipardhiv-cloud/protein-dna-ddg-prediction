@@ -1,0 +1,19 @@
+{
+  "n_complexes": 93,
+  "improved_complexes": 0,
+  "worsened_complexes": 0,
+  "unchanged_complexes": 93,
+  "pct_improved": 0.0,
+  "median_complex_delta_sse": -2.718081634212055e-07,
+  "mean_complex_delta_sse": -8.709966749071814e-07,
+  "worst_complex": {
+    "pdb_id": "1EFA",
+    "delta_sse": 3.2701467105766824e-05,
+    "n_mutations": 71
+  },
+  "best_complex": {
+    "pdb_id": "1LMB",
+    "delta_sse": -5.5544680861885354e-05,
+    "n_mutations": 12
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "stage": "11.0",
+  "baseline_model": "Stage 10 Full Controlled Residual System",
+  "baseline_R2": 0.2454,
+  "baseline_pearson_r": 0.5113,
+  "baseline_MAE": 0.7386,
+  "baseline_RMSE": 1.0566,
+  "baseline_SSE": 1089.6971,
+  "benchmark_N": 976,
+  "benchmark_SST": 1444.0118,
+  "file_hashes": {
+    "stage10_predictions": "c4144ea0b2da54b8c16372ab3a90176ad79fce12c5d3cc82003d47d7dd21ae84",
+    "stage10_oof_predictions": "1271d829d41dd73317daa1ff92b4e16b026f047862abb43e1bb1f1db75cb4300",
+    "stage10_benchmark_metrics": "e3ee57d1fc897ccd858bb7551fceef2f059b15b4d2092119f0ac630dea991843",
+    "stage4_benchmark_manifest": "2fc0fd74bf851c017f69b3de687a2b4615f0a4029cb6cf88eccac4043a4e86f3",
+    "stage4_train_manifest": "f8c0c9ab1ea67d6743066be8c9abd2798d951658e7b2094ef7d7c379e87379ee"
+  },
+  "status": "FROZEN_AND_VERIFIED"
+}

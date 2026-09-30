@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Primary Stage 22 (Real Alpha + Orthogonal)",
+    "capital_r2": 0.23483479137392715,
+    "pearson_r": 0.4943553821762833,
+    "sse": 1104.90771484375,
+    "delta_sse": 32.0203857421875,
+    "delta_r2": -0.022174598663358136
+  },
+  {
+    "name": "Control 1: Random Alpha (Matched Stats)",
+    "capital_r2": 0.24872296405904437,
+    "pearson_r": 0.5120606782536883,
+    "sse": 1084.85302734375,
+    "delta_sse": 11.9656982421875,
+    "delta_r2": -0.008286425978240919
+  },
+  {
+    "name": "Control 2: Shuffled Alpha",
+    "capital_r2": 0.24675218731449733,
+    "pearson_r": 0.5082488277220506,
+    "sse": 1087.6988525390625,
+    "delta_sse": 14.8115234375,
+    "delta_r2": -0.010257202722787961
+  },
+  {
+    "name": "Control 3: Random Pairwise Correction",
+    "capital_r2": 0.22911968252513704,
+    "pearson_r": 0.489782988543794,
+    "sse": 1113.160400390625,
+    "delta_sse": 40.2730712890625,
+    "delta_r2": -0.027889707512148254
+  },
+  {
+    "name": "Control 4: Wrong-Neighbor Correction",
+    "capital_r2": 0.24384517960671703,
+    "pearson_r": 0.5080014865952873,
+    "sse": 1091.8966064453125,
+    "delta_sse": 19.00927734375,
+    "delta_r2": -0.013164210430568257
+  }
+]

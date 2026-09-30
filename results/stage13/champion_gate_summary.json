@@ -1,0 +1,25 @@
+{
+  "alpha_opt": 0.4,
+  "mean_gate_score_bench": 0.2205,
+  "stage10_metrics": {
+    "R2": 0.2454,
+    "r": 0.5113,
+    "mae": 0.7386,
+    "rmse": 1.0566,
+    "sse": 1089.6971
+  },
+  "stage13_metrics": {
+    "R2": 0.2487,
+    "r": 0.52,
+    "mae": 0.736,
+    "rmse": 1.0543,
+    "sse": 1084.8805
+  },
+  "delta_metrics": {
+    "delta_R2": 0.0033,
+    "delta_r": 0.0087,
+    "delta_sse": -4.8166
+  },
+  "stage13_trusted": true,
+  "decision": "PROMOTE_STAGE_13"
+}

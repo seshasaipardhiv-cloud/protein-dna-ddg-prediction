@@ -1,0 +1,89 @@
+{
+  "stage": 57,
+  "freeze_timestamp_utc": "2026-09-29T17:26:17.981073+00:00",
+  "baseline_stage": 56,
+  "baseline_r2": 0.2817775421907477,
+  "baseline_sse": 1037.1217041015625,
+  "sst": 1444.0118,
+  "model_architecture": "Counterfactual Mutation Vector Field + Path-Integrated Residual Transport",
+  "transformation_space": {
+    "n_dimensions": 17,
+    "biochemical_dimensions": 9,
+    "structural_dimensions": 8,
+    "coordinates": [
+      "delta_charge",
+      "delta_volume",
+      "delta_hydropathy",
+      "delta_polarity",
+      "delta_aromatic",
+      "delta_donors",
+      "delta_acceptors",
+      "delta_pI",
+      "delta_mw",
+      "delta_interface_contacts",
+      "contact_density",
+      "delta_hb_sidechain",
+      "polar_contacts",
+      "nonpolar_contacts",
+      "delta_elec_energy",
+      "delta_vdw_energy",
+      "delta_sasa"
+    ]
+  },
+  "neighbour_metrics": {
+    "k_neighbours": 20,
+    "distance_components": [
+      "D_transform",
+      "D_environment",
+      "D_mechanism",
+      "D_structure"
+    ],
+    "same_pdb_allowed": false
+  },
+  "jacobian_model": {
+    "primary_model": "huber",
+    "l2_reg": 2.0
+  },
+  "path_integration": {
+    "rule": "Simpson_1_3_rule",
+    "t_points": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "quadrature_weights": [
+      0.08333333333333333,
+      0.3333333333333333,
+      0.16666666666666666,
+      0.3333333333333333,
+      0.08333333333333333
+    ]
+  },
+  "gates": {
+    "direction_consistency_threshold": 0.8,
+    "curvature_discount": "exp(-0.5 * C_path / med_C)",
+    "curl_discount": "exp(-0.5 * curl_total / med_curl)",
+    "composite_gate": "G_support * G_direction * G_curvature * G_curl * G_OOD"
+  },
+  "decision_policy": {
+    "winner_candidate": "J (Stage57 Full Safe Policy)",
+    "winner_cmax": 0.03,
+    "winner_alpha": 1.0,
+    "winner_kappa": 0.5,
+    "selected_active_frac": 0.005,
+    "selected_n_active": 5,
+    "delta_sse_dev": -0.3704833984375
+  },
+  "validation_results_summary": {
+    "pseudoblind_300_splits_median_delta_sse": -0.0462,
+    "pseudoblind_fraction_improving": 1.0,
+    "random_oracle_trials_beating": "1 / 5000 (p = 0.00020)",
+    "vector_reversal_passed": true,
+    "curvature_stress_passed": true
+  },
+  "benchmark_access_allowed": true,
+  "benchmark_evaluation_done": true,
+  "config_sha256": "d41c073998f9aa2309d1935da72fc9c1692df4488ddb65d35a75021e4d9952a0"
+}

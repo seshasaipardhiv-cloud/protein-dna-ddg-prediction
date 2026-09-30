@@ -1,0 +1,72 @@
+STAGE 16 OUTLIER FILTER RESULT
+
+Original external pool:
+2,639 mutations
+
+Retained:
+2,263
+
+Excluded:
+376
+
+Borderline:
+251
+
+Suspicious:
+105
+
+Extreme isolated:
+20
+
+Exclusion percentage:
+14.25%
+
+Stage 15 champion:
+R² = 0.2497
+
+Full 2,639 transfer:
+R² = 0.0717
+
+Filtered transfer:
+R² = 0.0845
+
+Best filtered strategy:
+Model_D_HighConf_GBDT (R² = 0.0845, r = 0.4336)
+
+Frozen benchmark:
+976 mutations
+
+Final benchmark:
+R² = 0.2497
+
+ΔR² vs Stage 15:
++0.0000
+
+Pearson r:
+0.5236
+
+Pearson r²:
+0.2741
+
+MAE:
+0.7366
+
+RMSE:
+1.0536
+
+SSE:
+1083.5003
+
+SST:
+1444.0118
+
+Bootstrap:
+ΔR² = 0.0000
+95% CI = [0.0000, 0.0000]
+p = 1.0000
+
+Benchmark leakage:
+0
+
+Regression tests:
+ALL PASS

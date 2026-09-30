@@ -1,0 +1,8 @@
+metric,value
+"Pearson_r(beta_pred, beta_obs)",0.6168048782695115
+"Spearman_rho(beta_pred, beta_obs)",0.5963250761911517
+MAE_beta,0.4950567220765761
+RMSE_beta,0.6040773457977829
+Calibration_Slope,1.0143128334580978
+Calibration_Intercept,-0.32734504970053213
+Mean_Fold_Weight_Correlation,0.9901545383004153

@@ -1,0 +1,31 @@
+{
+  "stage": 58,
+  "governance_classification": "NO_IMPROVEMENT",
+  "timestamp_utc": "2026-09-29T17:43:54.807586+00:00",
+  "config_sha256": "8259b0dea07651a1ba3dc4ca14d8a67c78b91728c0072539ec34a0d77279653a",
+  "baseline_stage57": {
+    "r2": 0.2818824507917802,
+    "sse": 1036.97021484375
+  },
+  "benchmark_metrics": {
+    "r2_stage57": 0.2818824507917802,
+    "sse_stage57": 1036.97021484375,
+    "r2_stage58": 0.2818824507917802,
+    "sse_stage58": 1036.97021484375,
+    "delta_r2": 0.0,
+    "delta_sse": 0.0,
+    "pearson_r": 0.5373241840752448,
+    "mae": 0.7216721773147583,
+    "rmse": 1.0307615995407104,
+    "n_benchmark": 976,
+    "n_complexes": 93
+  },
+  "selective_intervention_audit": {
+    "stage57_active_preserved": 4,
+    "stage58_extra_active_count": 0,
+    "stage58_extra_active_fraction": 0.0,
+    "total_active_count": 4,
+    "total_active_fraction": 0.004098360655737705,
+    "abstained_count": 972
+  }
+}

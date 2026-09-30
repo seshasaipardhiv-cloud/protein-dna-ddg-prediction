@@ -1,0 +1,17 @@
+{
+  "stage": 62,
+  "baseline_model": "Stage 59",
+  "benchmark_mutations": 976,
+  "benchmark_complexes": 93,
+  "SST": 1444.0118,
+  "stage59_SSE": 1036.9541779679964,
+  "stage59_R2": 0.28189355657066206,
+  "stage59_MAE": 0.7216845688428278,
+  "stage59_RMSE": 1.0307536326381381,
+  "primary_target_R2": 0.29,
+  "stretch_target_R2": 0.3,
+  "primary_target_SSE": 1025.928,
+  "stretch_target_SSE": 1011.0,
+  "BENCHMARK_ACCESS_ALLOWED": false,
+  "status": "FROZEN_LOCKED"
+}

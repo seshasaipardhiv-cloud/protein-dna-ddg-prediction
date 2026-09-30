@@ -1,0 +1,6 @@
+dataset_name,mutation_type,observation_count,original_sign_definition,original_units,destabilizing_sign,stabilizing_sign,conversion_needed,conversion_formula,mean_ddg,std_ddg
+Project Frozen Benchmark,protein_and_dna,976,ΔG_WT - ΔG_MUT,kcal/mol,negative (< 0),positive (> 0),False,y_proj = y_raw,-0.6172,1.2185
+"PDA-MutPred (Harini et al., 2026)",protein_single_point,1169,ΔG_MUT - ΔG_WT,kcal/mol,positive (> 0),negative (< 0),True,y_proj = -y_paper,0.6221,1.1291
+"mmCSM-NA (Nguyen et al., 2021)",protein_single_point,856,ΔG_MUT - ΔG_WT,kcal/mol,positive (> 0),negative (< 0),True,y_proj = -y_paper,0.584,1.152
+ProNAB Database Raw,protein_single_point,1180,ΔG_MUT - ΔG_WT,kcal/mol,positive (> 0),negative (< 0),True,y_proj = -y_raw,0.6221,1.1291
+Stage 34 Training Pool (Normalized),protein_and_dna,1630,ΔG_WT - ΔG_MUT,kcal/mol,negative (< 0),positive (> 0),False,y_proj = y_norm,-0.4895,1.1874

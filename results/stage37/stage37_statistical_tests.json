@@ -1,0 +1,57 @@
+{
+  "bootstrap": {
+    "obs_delta_r2": 0.0022446685470763894,
+    "obs_delta_sse": -3.241327869067163,
+    "ci95_r2": [
+      0.0016162841555369344,
+      0.0029065469999406566
+    ],
+    "ci95_sse": [
+      -4.272973914232625,
+      -2.2756539697087566
+    ],
+    "improved_frac": 1.0,
+    "n_boot": 2000,
+    "significant_95": true
+  },
+  "permutation": {
+    "obs_mean_diff": -0.00332103265273262,
+    "p_value": 0.0,
+    "n_perm": 10000,
+    "significant": true
+  },
+  "label_shuffle_p": 0.0,
+  "cross_complex": {
+    "n_total_complexes": 88,
+    "n_complexes_improved": 49,
+    "fraction_improved": 0.5568181818181818,
+    "mean_delta_r2": -0.08222939772727272,
+    "weighted_delta_r2": -0.017313194644696186
+  },
+  "fdr_corrections": {
+    "Stage36 True": {
+      "q": 0.0,
+      "sig": true
+    },
+    "Gaussian Placebo A+B": {
+      "q": 0.679,
+      "sig": false
+    },
+    "Shuffled-Rows A+B": {
+      "q": 0.044,
+      "sig": true
+    },
+    "Within-Complex Shuffled A+B": {
+      "q": 0.2418,
+      "sig": false
+    },
+    "Cross-Complex Shuffled A+B": {
+      "q": 0.16875,
+      "sig": false
+    },
+    "Sign-Preserving Shuffle A+B": {
+      "q": 0.0,
+      "sig": true
+    }
+  }
+}

@@ -1,0 +1,4 @@
+Stage 58 Result: NO_IMPROVEMENT
+Capital R2_58: 0.281882 (vs S57 0.281882, delta: +0.000000)
+SSE_58: 1036.9702 (vs S57 1036.9702, delta: +0.0000)
+Active Mutations: S57 preserved 4, S58 extra 0, total 4/976 (0.41%)

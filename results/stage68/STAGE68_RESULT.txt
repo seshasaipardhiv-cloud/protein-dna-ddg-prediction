@@ -1,0 +1,12 @@
+Stage 68 Official Benchmark Result
+N = 976, Complexes = 93, SST = 1444.0118
+Stage 64: SSE = 1025.7452, R2 = 0.289656
+Stage 66: SSE = 1019.7787, R2 = 0.293788
+Stage 67: SSE = 1019.7787, R2 = 0.293788
+Stage 68: SSE = 1070.6016, R2 = 0.258592
+Delta SSE vs Stage 66: +50.8229
+Delta R2 vs Stage 66:  -0.035196
+Delta SSE vs Stage 64: +44.8564
+Delta R2 vs Stage 64:  -0.031064
+Pearson r: 0.516699
+MAE: 0.7279, RMSE: 1.0473

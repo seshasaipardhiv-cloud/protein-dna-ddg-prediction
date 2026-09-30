@@ -1,0 +1,7 @@
+stage,raw_count,clean_count,duplicate_count,benchmark_overlap_count,pdb_overlap_count,quarantine_count,gold_count,silver_count,unique_mutation_count,unique_complex_count,notes
+1_raw_source_ingestion,4908,4908,0,0,0,0,0,0,0,0,"Raw multi-source ingestion: ProNAB (1584), SAMPDI (596), PNBACE (920), PEMPNI (636), PDA-MutPred (1172)"
+2_rna_quarantine_filter,4908,3988,0,0,0,920,0,0,0,0,Quarantined 608 ProNAB RNA records and 312 PEMPNI RNA records with zero RNA leakage
+3_structural_qc_validation,3988,3421,0,0,0,567,0,0,0,325,QC checked against crystallographic coordinates; uncached coordinates and coordinate mismatches classified to Silver/Quarantine
+4_observation_deduplication,3421,3421,2002,0,0,0,820,599,1419,325,3421 validated observations deduplicated into 1419 unique biological mutations (820 Gold + 599 Silver)
+5_benchmark_leakage_partition,1419,850,0,569,93,0,402,448,850,232,Strictly excluded 569 mutations (418 Gold + 151 Silver) in 88 benchmark PDBs to guarantee EXACT_OVERLAP=0 and PDB_OVERLAP=0
+6_canonical_clean_train_pool,850,850,0,0,0,0,402,448,850,232,Final clean training pool contains exactly 850 protein mutations (402 Gold + 448 Silver) across 213 clean PDBs

@@ -1,0 +1,50 @@
+[
+  {
+    "channel": 1,
+    "name": "Benchmark Complex Separation",
+    "passed": true,
+    "details": "Zero PDB overlap (overlap=0)"
+  },
+  {
+    "channel": 2,
+    "name": "Training Fold GroupKFold Isolation",
+    "passed": true,
+    "details": "Zero cross-fold PDB leaks (violations=0)"
+  },
+  {
+    "channel": 3,
+    "name": "Feature Transformation Isolation",
+    "passed": true,
+    "details": "Standardization fit on training folds"
+  },
+  {
+    "channel": 4,
+    "name": "Pairwise Pair Generation Isolation",
+    "passed": true,
+    "details": "Zero cross-fold pairs (violations=0)"
+  },
+  {
+    "channel": 5,
+    "name": "Champion OOF Residual Integrity",
+    "passed": true,
+    "details": "Residuals evaluated on 5-fold out-of-fold predictions"
+  },
+  {
+    "channel": 6,
+    "name": "Correction Rule Fit on Training OOF",
+    "passed": true,
+    "details": "Alpha validated on training OOF without benchmark access"
+  },
+  {
+    "channel": 7,
+    "name": "Pre-Freezing Manifest Verification",
+    "passed": true,
+    "details": "STAGE21_FROZEN_CONFIG.json exists and locked"
+  },
+  {
+    "channel": 8,
+    "name": "Zero-Shot Benchmark Immutability",
+    "passed": true,
+    "details": "SST=1444.0118 immutable, zero training feedback"
+  }
+]

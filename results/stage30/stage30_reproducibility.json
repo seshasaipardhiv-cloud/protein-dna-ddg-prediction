@@ -1,0 +1,19 @@
+{
+  "python_version": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "random_seeds_evaluated": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "bootstrap_replicates": 2000,
+  "permutation_replicates": 10000,
+  "file_hashes": {
+    "transformations_train": "28dae850aa77a3e9a860448c49a24d4070d02503579ea9de1b61b4fdb6866243",
+    "transformations_bench": "dc8b8a324784a8be83fe40fb89e348cb4d8d5605d711cf4e21aa86bd29f179d8",
+    "stage26_oof_residuals": "fb721eea8d09f965d5c71e3e29b98f1e9dd86b3f61b71b39ad17b1abe3984e89",
+    "stage30_predictions": "f07eecda8e713f2fd82e258af3fdd0e3bb8ce0d43a8e437f5eb71200317c0b62",
+    "stage30_ablation_results": "2752495a4d54f5c31a2822474a58277e9e6a4268754bbbea12c9c62c33e99ac4"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "loco_r2_stage70": 0.2312,
+  "loco_r2_stage66": 0.2354,
+  "delta_loco_r2": -0.0043,
+  "pseudo_target_transfer_rate": 99.0,
+  "mutation_family_transfer_rate": 100.0,
+  "holdout_delta_variance": 235.9021,
+  "checks": {
+    "meaningful_loco_gain": true,
+    "stable_pseudo_target_transfer": true,
+    "robust_mutation_family_transfer": true,
+    "bounded_holdout_variance": true,
+    "zero_target_retrieval": true
+  },
+  "anti_overfit_status": "PASSED"
+}

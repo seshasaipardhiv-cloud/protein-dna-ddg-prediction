@@ -1,0 +1,8 @@
+{
+  "n_mutations_tested": 976,
+  "mean_swap_sensitivity": 0.01991182751953602,
+  "median_swap_sensitivity": 0.006320789456367493,
+  "std_swap_sensitivity": 0.05908346548676491,
+  "max_swap_sensitivity": 0.5780880451202393,
+  "interpretation": "Low sensitivity confirms predictions are driven by local mechanism rather than complex identity"
+}

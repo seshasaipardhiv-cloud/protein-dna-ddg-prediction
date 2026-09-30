@@ -1,0 +1,17 @@
+matrix,column_name,is_target_label,matched_substrings,target_correlation,status
+protein,normalized_ddg_median,True,ddg,0.0,TARGET_LABEL
+protein,normalized_ddg_mean,True,ddg,0.0,TARGET_LABEL
+protein,normalized_ddg_std,True,ddg,0.0,TARGET_LABEL
+protein,normalized_ddg_mad,True,ddg,0.0,TARGET_LABEL
+protein,normalized_ddg_range,True,ddg,0.0,TARGET_LABEL
+dna,normalized_ddg_median,True,ddg,0.0,TARGET_LABEL
+dna,normalized_ddg_mean,True,ddg,0.0,TARGET_LABEL
+dna,normalized_ddg_std,True,ddg,0.0,TARGET_LABEL
+dna,normalized_ddg_mad,True,ddg,0.0,TARGET_LABEL
+dna,normalized_ddg_range,True,ddg,0.0,TARGET_LABEL
+interaction,experimental_dg_kcal_mol,True,none,0.0,TARGET_LABEL
+joint_delta,normalized_ddg_median,True,ddg,0.0,TARGET_LABEL
+joint_delta,normalized_ddg_mean,True,ddg,0.0,TARGET_LABEL
+joint_delta,normalized_ddg_std,True,ddg,0.0,TARGET_LABEL
+joint_delta,normalized_ddg_mad,True,ddg,0.0,TARGET_LABEL
+joint_delta,normalized_ddg_range,True,ddg,0.0,TARGET_LABEL

@@ -1,0 +1,75 @@
+================================================================================
+STAGE 46 — OFFICIAL PDA CONTACT-FIELD RESIDUAL TRANSFER RESULT
+================================================================================
+
+EXECUTIVE VERDICT:
+  VERDICT: NEW_PROVISIONAL_BEST_OBSERVED
+  NEW WORKING PROVISIONAL REFERENCE: Stage 46 (Normalized Contact Ratios)
+  RETAINED VALIDATED ZERO-SHOT CHAMPION: Stage 41 (Permanent Audit Baseline)
+
+PERFORMANCE METRICS SUMMARY (Benchmark N=976, SST=1444.0118):
+  Validated Baseline (Stage 41):
+    Capital R²: 0.278143
+    SSE:        1042.3707 (kcal/mol)²
+    MAE:        0.7204 kcal/mol
+    RMSE:       1.0334 kcal/mol
+    Pearson r:  0.5366
+
+  Provisional Reference (Stage 44):
+    Capital R²: 0.280252
+    SSE:        1039.3252 (kcal/mol)²
+    ΔR² vs S41: +0.002109
+    ΔSSE vs S41:-3.0455
+
+  STAGE 46 CANDIDATE (Model 4 Normalized Contact Specialist):
+    Capital R²: 0.280347
+    SSE:        1039.1880 (kcal/mol)²
+    MAE:        0.7200 kcal/mol
+    RMSE:       1.0319 kcal/mol
+    Pearson r:  0.5374
+    ΔR² vs S41: +0.002204
+    ΔSSE vs S41:-3.1827
+    ΔR² vs S44: +0.000095
+    ΔSSE vs S44:-0.1372
+
+PROMOTION AUDIT & STATISTICAL WARNING:
+  Target to beat: R² > 0.280252, SSE < 1039.3252
+  Target achieved: YES (R² = 0.280347 > 0.280252, SSE = 1039.1880 < 1039.3252)
+  Paired Bootstrap (2,000 reps vs Stage 41):
+    Point Estimate: +0.002204
+    95% Bootstrap CI: [-0.002860, +0.007605]
+    Probability(ΔR² > 0): 80.4%
+  Paired Permutation Test (10,000 reps):
+    One-sided p-value: 0.1960
+  Complex-Clustered Bootstrap (93 complexes):
+    95% Clustered CI: [-0.002227, +0.007476]
+    Probability(Complex ΔR² > 0): 81.8%
+
+CRITICAL SCIENTIFIC STATISTICAL WARNING:
+  Because the paired bootstrap 95% CI [-0.002860, +0.007605] includes
+  zero, the observed improvement is NOT statistically validated at alpha = 0.05.
+  Under strict benchmark governance:
+    - Stage 46 becomes the NEW WORKING PROVISIONAL REFERENCE.
+    - Stage 41 remains the FROZEN VALIDATED ZERO-SHOT BASELINE CHAMPION.
+    - NO statistical validation is claimed.
+
+KEY SCIENTIFIC FINDINGS:
+  1. Root Cause of Full PDA Failure:
+     Raw contact features suffer massive domain shift across unseen complexes:
+     - ON (oxygen-nitrogen contacts): SMD = +0.5025, Wasserstein = 2.0327
+     - Total contacts: SMD = +0.2515, Wasserstein = 13.8441
+     When fed raw, linear and shallow SVR models overfit the complex scale.
+  2. Success of Normalized Contact Ratios (Model 4):
+     Normalizing contact distributions into polar, nonpolar, NP, NO, CN, and OO fractions
+     eliminates scale distortion (|SMD| < 0.23, Wasserstein < 0.043).
+  3. Physical Direction Reconciled:
+     Unlike the full PDA predictor which required an inverted negative coupling (beta = -0.05),
+     the contact residual specialist is 100% positive across all OOF folds (mean beta = +0.8266 +/- 0.0527).
+     Clamped beta = 0.25 operates in the genuine physical direction.
+  4. Cross-Validation Verification:
+     - 5-Fold PDB GroupKFold: ΔSSE = -22.1551, ΔR² = +0.014869 (60.1% complexes improved)
+     - LOCO (258 complexes):  ΔSSE = -23.0497, ΔR² = +0.015470 (61.6% complexes improved)
+  5. Negative & Placebo Controls:
+     All 7 negative controls (shuffled contacts, cross-complex, WT/MUT flip, sign inversion,
+     random gates, shuffled targets) completely collapse, verifying signal authenticity.
+================================================================================

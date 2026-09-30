@@ -1,0 +1,7 @@
+{
+  "pairwise_transitivity_rate": 1.0,
+  "transitivity_checks": 151,
+  "calibration_monotonicity_corr": 0.7768597111807348,
+  "lipschitz_constant_p95": 0.06685211509466171,
+  "sign_consistency": 0.7267002518891688
+}

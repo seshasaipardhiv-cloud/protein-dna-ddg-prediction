@@ -1,0 +1,2 @@
+encoder,train_samples,benchmark_samples,embedding_dim,rotation_invariant,translation_invariant
+LightweightAtomicMPNN,850,976,64,True,True

@@ -1,0 +1,63 @@
+STAGE 14 FINAL RESULT
+
+Frozen benchmark:
+976 mutations
+
+Stage 13 champion:
+R² = 0.2487
+
+Literature-adapted Stage 14:
+R² = 0.2497
+
+ΔR²:
++0.0010
+
+Pearson r:
+0.5236
+
+Pearson r²:
+0.2741
+
+MAE:
+0.7366
+
+RMSE:
+1.0536
+
+SSE:
+1083.5003
+
+SST:
+1444.0118
+
+Best paper-derived component:
+SAMPDI-3Dv2 Protein Branch (Model B: R² = 0.2356, r = 0.4865)
+
+Best protein component:
+Protein Mutation Expert (Model C: R² = 0.2175, r = 0.4783)
+
+Best DNA component:
+3DNA-DSSR Groove & Deformation Descriptors (Expert 12: R² = 0.0044, r = 0.0841)
+
+Best energy component:
+Local Hydrophobic Burial & Packing (Expert 14: R² = 0.1627, r = 0.4282)
+
+Best topology component:
+TopoML Persistent Betti & Laplacian Spectrum (Model G: R² = 0.1661, r = 0.4383)
+
+Best ensemble:
+Literature Hybrid + Stage 13 Gate (Model J: R² = 0.2497, r = 0.5236, SSE = 1083.5003)
+
+Bootstrap:
+ΔR² = +0.0009
+95% CI = [-0.0030, +0.0048]
+p = 0.3240
+
+Benchmark leakage:
+0
+
+Tests:
+14/14 PASS
+
+Decision:
+PROMOTE STAGE 14

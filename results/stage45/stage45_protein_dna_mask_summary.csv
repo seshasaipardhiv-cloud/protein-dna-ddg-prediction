@@ -1,0 +1,3 @@
+dataset,total_samples,protein_samples,dna_samples,pct_protein,pda_residual_eligible
+Training_OOF,1630,1180,450,72.39263803680981,True
+Frozen_Benchmark,976,976,0,100.0,True

@@ -1,0 +1,771 @@
+pdb_id,structure_id,complex_id,is_available_locally,local_path,file_size_bytes,protein_chains,dna_chains,atom_count,resolution_A,experimental_method,in_clean_training_pool,in_interaction_dataset
+10MH,STRUCT_10MH_1,COMPLEX_10MH_A_BC,True,A:\project\data\raw\expanded_pdbs\10mh.pdb,316629,A,"B,C",3254,2.55,x-ray diffraction,False,True
+1A02,STRUCT_1A02_1,COMPLEX_1A02_NFJ_AB,True,A:\project\data\raw\pdb\1a02.pdb,361746,"N,F,J","A,B",3974,2.7,x-ray diffraction,False,False
+1A73,STRUCT_1A73_1,COMPLEX_1A73_AB_CDEF,True,A:\project\data\raw\pdb\1a73.pdb,352350,"A,B","C,D,E,F",3743,1.8,x-ray diffraction,False,False
+1AAY,STRUCT_1AAY_1,COMPLEX_1AAY_A_BC,True,A:\project\data\raw\pdb\1aay.pdb,143775,A,"B,C",1308,1.6,x-ray diffraction,False,True
+1AIS,STRUCT_1AIS_1,COMPLEX_1AIS_AB_CE,True,A:\project\data\raw\pdb\1ais.pdb,357696,"A,B","C,E",3929,2.1,x-ray diffraction,False,True
+1ASY,STRUCT_1ASY_1,COMPLEX_1ASY__,True,A:\project\data\temp\PEMPNI\MT_PDB\1ASY_A.mut.D210A.pdb,435857,"A,B","R,S",0,2.9,x-ray diffraction,False,True
+1AUD,STRUCT_1AUD_1,COMPLEX_1AUD__B,True,A:\project\data\temp\PEMPNI\MT_PDB\1AUD_A.mut.F55H.pdb,117380,A,B,1,,solution nmr,False,True
+1AZ0,STRUCT_1AZ0_1,COMPLEX_1AZ0_AB_CD,True,A:\project\data\raw\pdb\1az0.pdb,403542,"A,B","C,D",4296,2.0,x-ray diffraction,False,True
+1AZP,STRUCT_1AZP_1,COMPLEX_1AZP_A_BC,True,A:\project\data\raw\pdb\1azp.pdb,120528,A,"B,C",1167,,PENDING_DOWNLOAD,False,True
+1AZQ,STRUCT_1AZQ_1,COMPLEX_1AZQ_A_BC,True,A:\project\data\raw\expanded_pdbs\1azq.pdb,114696,A,"B,C",1095,1.94,x-ray diffraction,True,True
+1B3T,STRUCT_1B3T_1,COMPLEX_1B3T_AB_CD,True,A:\project\data\raw\pdb\1b3t.pdb,287388,"A,B","C,D",3164,2.2,x-ray diffraction,False,True
+1B69,STRUCT_1B69_1,COMPLEX_1B69_A_BC,True,A:\project\data\raw\pdb\1b69.pdb,180711,A,"B,C",1991,,PENDING_DOWNLOAD,True,False
+1B72,STRUCT_1B72_1,COMPLEX_1B72_AB_DE,True,A:\project\data\raw\pdb\1b72.pdb,196425,"A,B","D,E",2010,2.35,x-ray diffraction,False,True
+1B94,STRUCT_1B94_1,COMPLEX_1B94_AB_CD,True,A:\project\data\raw\expanded_pdbs\1b94.pdb,439425,"A,B","C,D",4844,1.9,x-ray diffraction,True,True
+1BDH,STRUCT_1BDH_1,COMPLEX_1BDH_A_B,True,A:\project\data\raw\pdb\1bdh.pdb,280908,A,B,3056,,PENDING_DOWNLOAD,True,False
+1BDI,STRUCT_1BDI_1,COMPLEX_1BDI_A_B,True,A:\project\data\raw\pdb\1bdi.pdb,276210,A,B,3009,,PENDING_DOWNLOAD,True,True
+1BDT,STRUCT_1BDT_1,COMPLEX_1BDT_ABCD_EF,True,A:\project\data\raw\expanded_pdbs\1bdt.pdb,243810,"A,B,C,D","E,F",2676,2.5,x-ray diffraction,True,True
+1BDV,STRUCT_1BDV_1,COMPLEX_1BDV_ABCD_EF,True,A:\project\data\raw\pdb\1bdv.pdb,229392,"A,B,C,D","E,F",2452,,PENDING_DOWNLOAD,True,False
+1BF5,STRUCT_1BF5_1,COMPLEX_1BF5_A_BC,True,A:\project\data\raw\expanded_pdbs\1bf5.pdb,470610,A,"B,C",5117,2.9,x-ray diffraction,True,True
+1BHM,STRUCT_1BHM_1,COMPLEX_1BHM_AB_CD,True,A:\project\data\raw\pdb\1bhm.pdb,356886,"A,B","C,D",3886,2.2,x-ray diffraction,False,True
+1BNZ,STRUCT_1BNZ_1,COMPLEX_1BNZ_A_BC,True,A:\project\data\raw\pdb\1bnz.pdb,112266,A,"B,C",1093,,PENDING_DOWNLOAD,False,True
+1BP7,STRUCT_1BP7_1,COMPLEX_1BP7_ABCD_1234,True,A:\project\data\raw\expanded_pdbs\1bp7.pdb,620084,"A,B,C,D","1,2,3,4",6915,3.0,x-ray diffraction,True,True
+1BPX,STRUCT_1BPX_1,COMPLEX_1BPX_A_TPD,True,A:\project\data\raw\expanded_pdbs\1bpx.pdb,321894,A,"T,P,D",3368,2.4,x-ray diffraction,False,True
+1BPY,STRUCT_1BPY_1,COMPLEX_1BPY_A_TPD,True,A:\project\data\raw\expanded_pdbs\1bpy.pdb,348057,A,"T,P,D",3597,2.2,x-ray diffraction,False,True
+1BUA,STRUCT_1BUA_1,COMPLEX_1BUA_CDAB_CD,True,A:\project\data\raw\pdb\1bua.pdb,386775,"C,D,A,B","C,D",4307,,PENDING_DOWNLOAD,False,True
+1BY4,STRUCT_1BY4_1,COMPLEX_1BY4_ABCD_EFGH,True,A:\project\data\raw\pdb\1by4.pdb,384750,"A,B,C,D","E,F,G,H",4062,,PENDING_DOWNLOAD,False,True
+1C9S,STRUCT_1C9S_1,COMPLEX_1C9S__,True,A:\project\data\temp\PEMPNI\MT_PDB\1C9S_L.mut.D39A.pdb,141989,"A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V",W,0,1.9,x-ray diffraction,False,True
+1CKQ,STRUCT_1CKQ_1,COMPLEX_1CKQ_A_B,True,A:\project\data\raw\pdb\1ckq.pdb,231336,A,B,2465,1.85,x-ray diffraction,False,True
+1CKT,STRUCT_1CKT_1,COMPLEX_1CKT_A_BC,True,A:\project\data\raw\expanded_pdbs\1ckt.pdb,139974,A,"B,C",1289,2.5,x-ray diffraction,True,True
+1CLQ,STRUCT_1CLQ_1,COMPLEX_1CLQ_A_ED,True,A:\project\data\raw\expanded_pdbs\1clq.pdb,719523,A,"E,D",8106,2.7,x-ray diffraction,True,True
+1CMA,STRUCT_1CMA_1,COMPLEX_1CMA_AB_CD,True,A:\project\data\raw\expanded_pdbs\1cma.pdb,215703,"A,B","C,D",2166,2.8,x-ray diffraction,False,True
+1CRX,STRUCT_1CRX_1,COMPLEX_1CRX_AB_CDEF,True,A:\project\data\raw\expanded_pdbs\1crx.pdb,610011,"A,B","C,D,E,F",6977,2.4,x-ray diffraction,False,True
+1DU0,STRUCT_1DU0_1,COMPLEX_1DU0_AB_CD,True,A:\project\data\raw\pdb\1du0.pdb,184032,"A,B","C,D",1888,,PENDING_DOWNLOAD,True,False
+1E7J,STRUCT_1E7J_1,COMPLEX_1E7J_A_BC,True,A:\project\data\raw\pdb\1e7j.pdb,1672731,A,"B,C",2021,,PENDING_DOWNLOAD,False,True
+1EBM,STRUCT_1EBM_1,COMPLEX_1EBM_A_CD,True,A:\project\data\raw\expanded_pdbs\1ebm.pdb,299376,A,"C,D",3183,2.1,x-ray diffraction,False,True
+1ECR,STRUCT_1ECR_1,COMPLEX_1ECR_A_BC,True,A:\project\data\raw\pdb\1ecr.pdb,296055,A,"B,C",3152,2.7,x-ray diffraction,True,True
+1EFA,STRUCT_1EFA_1,COMPLEX_1EFA_ABC_DE,True,A:\project\data\raw\pdb\1efa.pdb,699840,"A,B,C","D,E",7838,2.6,x-ray diffraction,False,False
+1EMH,STRUCT_1EMH_1,COMPLEX_1EMH_A_BC,True,A:\project\data\raw\pdb\1emh.pdb,223641,A,"B,C",2362,1.8,x-ray diffraction,False,True
+1EWQ,STRUCT_1EWQ_1,COMPLEX_1EWQ_AB_CD,True,A:\project\data\raw\pdb\1ewq.pdb,1202283,"A,B","C,D",13724,2.2,x-ray diffraction,False,True
+1EYG,STRUCT_1EYG_1,COMPLEX_1EYG_ABCD_QR,True,A:\project\data\raw\pdb\1eyg.pdb,401112,"A,B,C,D","Q,R",4244,,PENDING_DOWNLOAD,False,True
+1FEU,STRUCT_1FEU_1,COMPLEX_1FEU_BCEFAD_BCEF,True,A:\project\data\raw\pdb\1feu.pdb,504144,"B,C,E,F,A,D","B,C,E,F",5023,2.3,x-ray diffraction,False,True
+1FOS,STRUCT_1FOS_1,COMPLEX_1FOS_EFGH_ABCD,True,A:\project\data\raw\expanded_pdbs\1fos.pdb,327836,"E,F,G,H","A,B,C,D",3480,3.05,x-ray diffraction,True,True
+1G9Z,STRUCT_1G9Z_1,COMPLEX_1G9Z_AB_CDEF,True,A:\project\data\raw\expanded_pdbs\1g9z.pdb,390987,"A,B","C,D,E,F",4314,1.8,x-ray diffraction,True,True
+1GCC,STRUCT_1GCC_1,COMPLEX_1GCC_A_BC,True,A:\project\data\raw\pdb\1gcc.pdb,158274,A,"B,C",1719,,PENDING_DOWNLOAD,True,True
+1GLU,STRUCT_1GLU_1,COMPLEX_1GLU_AB_CD,True,A:\project\data\raw\pdb\1glu.pdb,220806,"A,B","C,D",2071,,PENDING_DOWNLOAD,False,True
+1GU4,STRUCT_1GU4_1,COMPLEX_1GU4_AB_CD,True,A:\project\data\raw\pdb\1gu4.pdb,207360,"A,B","C,D",2090,,PENDING_DOWNLOAD,True,False
+1GXP,STRUCT_1GXP_1,COMPLEX_1GXP_ABEF_CDGH,True,A:\project\data\raw\expanded_pdbs\1gxp.pdb,482598,"A,B,E,F","C,D,G,H",5416,2.5,x-ray diffraction,False,True
+1H88,STRUCT_1H88_1,COMPLEX_1H88_ABC_DE,True,A:\project\data\raw\expanded_pdbs\1h88.pdb,329751,"A,B,C","D,E",3576,2.8,x-ray diffraction,False,True
+1H89,STRUCT_1H89_1,COMPLEX_1H89_ABC_DE,True,A:\project\data\raw\pdb\1h89.pdb,311526,"A,B,C","D,E",3265,2.45,x-ray diffraction,False,False
+1H8A,STRUCT_1H8A_1,COMPLEX_1H8A_ABC_DE,True,A:\project\data\raw\pdb\1h8a.pdb,308205,"A,B,C","D,E",3276,,PENDING_DOWNLOAD,False,True
+1H9T,STRUCT_1H9T_1,COMPLEX_1H9T_AB_XY,True,A:\project\data\raw\pdb\1h9t.pdb,413100,"A,B","X,Y",4434,,PENDING_DOWNLOAD,False,True
+1HCQ,STRUCT_1HCQ_1,COMPLEX_1HCQ_ABEF_CDGH,True,A:\project\data\raw\pdb\1hcq.pdb,377865,"A,B,E,F","C,D,G,H",3864,2.4,x-ray diffraction,False,True
+1HCR,STRUCT_1HCR_1,COMPLEX_1HCR_A_BC,True,A:\project\data\raw\pdb\1hcr.pdb,116154,A,"B,C",989,,PENDING_DOWNLOAD,False,True
+1HJB,STRUCT_1HJB_1,COMPLEX_1HJB_ABCDEF_GHIJ,True,A:\project\data\raw\expanded_pdbs\1hjb.pdb,561006,"A,B,C,D,E,F","G,H,I,J",6270,3.0,x-ray diffraction,True,True
+1HJC,STRUCT_1HJC_1,COMPLEX_1HJC_AD_BCEF,True,A:\project\data\raw\expanded_pdbs\1hjc.pdb,295164,"A,D","B,C,E,F",3184,2.65,x-ray diffraction,True,True
+1HRY,STRUCT_1HRY_1,COMPLEX_1HRY_A_BC,True,A:\project\data\raw\pdb\1hry.pdb,170910,A,"B,C",1794,,PENDING_DOWNLOAD,False,True
+1HVN,STRUCT_1HVN_1,COMPLEX_1HVN_E_D,True,A:\project\data\raw\pdb\1hvn.pdb,557361,E,D,431,,PENDING_DOWNLOAD,False,True
+1I8M,STRUCT_1I8M_1,COMPLEX_1I8M_LHAB_TD,True,A:\project\data\raw\pdb\1i8m.pdb,615924,"L,H,A,B","T,D",6879,,PENDING_DOWNLOAD,True,True
+1IG4,STRUCT_1IG4_1,COMPLEX_1IG4_A_BC,True,A:\project\data\raw\pdb\1ig4.pdb,3202335,A,"B,C",1949,,PENDING_DOWNLOAD,False,True
+1IG9,STRUCT_1IG9_1,COMPLEX_1IG9_A_TP,True,A:\project\data\raw\expanded_pdbs\1ig9.pdb,738315,A,"T,P",8394,2.6,x-ray diffraction,False,True
+1IGN,STRUCT_1IGN_1,COMPLEX_1IGN_AB_CDEF,True,A:\project\data\raw\pdb\1ign.pdb,450360,"A,B","C,D,E,F",4908,,PENDING_DOWNLOAD,False,True
+1IHF,STRUCT_1IHF_1,COMPLEX_1IHF_AB_CDE,True,A:\project\data\raw\pdb\1ihf.pdb,370980,"A,B","C,D,E",3855,,PENDING_DOWNLOAD,False,True
+1IJW,STRUCT_1IJW_1,COMPLEX_1IJW_C_AB,True,A:\project\data\raw\pdb\1ijw.pdb,117774,C,"A,B",950,,PENDING_DOWNLOAD,True,True
+1IMH,STRUCT_1IMH_1,COMPLEX_1IMH_CD_AB,True,A:\project\data\raw\pdb\1imh.pdb,441612,"C,D","A,B",4977,,PENDING_DOWNLOAD,False,True
+1IO4,STRUCT_1IO4_1,COMPLEX_1IO4_ABCD_EF,True,A:\project\data\raw\expanded_pdbs\1io4.pdb,385479,"A,B,C,D","E,F",4197,3.0,x-ray diffraction,True,True
+1J5N,STRUCT_1J5N_1,COMPLEX_1J5N_A_BC,True,A:\project\data\raw\pdb\1j5n.pdb,4065795,A,"B,C",2489,,solution nmr,False,True
+1JBS,STRUCT_1JBS_1,COMPLEX_1JBS__,True,A:\project\data\temp\PEMPNI\MT_PDB\1JBS_A.mut.D143A.pdb,125951,"A,B","C,D",0,1.97,x-ray diffraction,False,True
+1JEY,STRUCT_1JEY_1,COMPLEX_1JEY_AB_CD,True,A:\project\data\raw\pdb\1jey.pdb,825633,"A,B","C,D",9472,,PENDING_DOWNLOAD,False,True
+1JFS,STRUCT_1JFS_1,COMPLEX_1JFS_A_B,True,A:\project\data\raw\pdb\1jfs.pdb,284715,A,B,3040,,PENDING_DOWNLOAD,True,False
+1JFT,STRUCT_1JFT_1,COMPLEX_1JFT_A_B,True,A:\project\data\raw\pdb\1jft.pdb,290304,A,B,3085,,PENDING_DOWNLOAD,True,False
+1JH9,STRUCT_1JH9_1,COMPLEX_1JH9_A_B,True,A:\project\data\raw\pdb\1jh9.pdb,290142,A,B,3136,,PENDING_DOWNLOAD,True,False
+1JJ4,STRUCT_1JJ4_1,COMPLEX_1JJ4_AB_CD,True,A:\project\data\raw\pdb\1jj4.pdb,198450,"A,B","C,D",2035,,PENDING_DOWNLOAD,False,True
+1JK1,STRUCT_1JK1_1,COMPLEX_1JK1_A_BC,True,A:\project\data\raw\expanded_pdbs\1jk1.pdb,141750,A,"B,C",1293,1.9,x-ray diffraction,True,True
+1JMC,STRUCT_1JMC_1,COMPLEX_1JMC_A_B,True,A:\project\data\raw\pdb\1jmc.pdb,259767,A,B,2751,2.4,x-ray diffraction,False,True
+1K82,STRUCT_1K82_1,COMPLEX_1K82_ABCD_EIFJGKHL,True,A:\project\data\raw\expanded_pdbs\1k82.pdb,941625,"A,B,C,D","E,I,F,J,G,K,H,L",10716,2.1,x-ray diffraction,True,True
+1KBU,STRUCT_1KBU_1,COMPLEX_1KBU_AB_CD,True,A:\project\data\raw\expanded_pdbs\1kbu.pdb,606285,"A,B","C,D",6714,2.2,x-ray diffraction,False,True
+1KFS,STRUCT_1KFS_1,COMPLEX_1KFS_A_B,True,A:\project\data\raw\expanded_pdbs\1kfs.pdb,463887,A,B,5136,2.1,x-ray diffraction,False,True
+1L5U,STRUCT_1L5U_1,COMPLEX_1L5U_A_BC,True,A:\project\data\raw\expanded_pdbs\1l5u.pdb,512325,A,"B,C",5728,1.95,x-ray diffraction,False,True
+1LAU,STRUCT_1LAU_1,COMPLEX_1LAU_E_D,True,A:\project\data\raw\pdb\1lau.pdb,198855,E,D,2048,1.8,x-ray diffraction,False,True
+1LBG,STRUCT_1LBG_1,COMPLEX_1LBG_ABCD_EFGH,True,A:\project\data\raw\expanded_pdbs\1lbg.pdb,297027,"A,B,C,D","E,F,G,H",3144,4.8,x-ray diffraction,False,True
+1LEI,STRUCT_1LEI_1,COMPLEX_1LEI_AB_CD,True,A:\project\data\raw\pdb\1lei.pdb,485109,"A,B","C,D",5344,,PENDING_DOWNLOAD,False,True
+1LMB,STRUCT_1LMB_1,COMPLEX_1LMB_34_12,True,A:\project\data\raw\pdb\1lmb.pdb,225261,"3,4","1,2",2334,1.8,x-ray diffraction,False,True
+1LO1,STRUCT_1LO1_1,COMPLEX_1LO1_A_BC,True,A:\project\data\raw\pdb\1lo1.pdb,3694815,A,"B,C",2254,,PENDING_DOWNLOAD,True,False
+1MDM,STRUCT_1MDM_1,COMPLEX_1MDM_AB_CD,True,A:\project\data\raw\pdb\1mdm.pdb,291924,"A,B","C,D",3054,,PENDING_DOWNLOAD,True,True
+1MHD,STRUCT_1MHD_1,COMPLEX_1MHD_AB_CD,True,A:\project\data\raw\pdb\1mhd.pdb,248751,"A,B","C,D",2614,,PENDING_DOWNLOAD,False,True
+1MHT,STRUCT_1MHT_1,COMPLEX_1MHT_A_BC,True,A:\project\data\raw\pdb\1mht.pdb,304803,A,"B,C",3144,2.6,x-ray diffraction,False,True
+1MNN,STRUCT_1MNN_1,COMPLEX_1MNN_A_BC,True,A:\project\data\raw\pdb\1mnn.pdb,311526,A,"B,C",3240,,PENDING_DOWNLOAD,True,False
+1MSE,STRUCT_1MSE_1,COMPLEX_1MSE_C_AB,True,A:\project\data\raw\expanded_pdbs\1mse.pdb,228862,C,"A,B",2513,,solution nmr,True,True
+1MWJ,STRUCT_1MWJ_1,COMPLEX_1MWJ_DA_D,True,A:\project\data\raw\expanded_pdbs\1mwj.pdb,161757,"D,A",D,1576,2.85,x-ray diffraction,False,True
+1N6Q,STRUCT_1N6Q_1,COMPLEX_1N6Q_ABLH_TP,True,A:\project\data\raw\expanded_pdbs\1n6q.pdb,1064340,"A,B,L,H","T,P",12250,3.0,x-ray diffraction,True,True
+1NG9,STRUCT_1NG9_1,COMPLEX_1NG9_AB_EF,True,A:\project\data\raw\pdb\1ng9.pdb,1187622,"A,B","E,F",13420,,PENDING_DOWNLOAD,True,False
+1NH2,STRUCT_1NH2_1,COMPLEX_1NH2_ABCD_EF,True,A:\project\data\raw\pdb\1nh2.pdb,386289,"A,B,C,D","E,F",4146,,PENDING_DOWNLOAD,False,True
+1NJZ,STRUCT_1NJZ_1,COMPLEX_1NJZ_A_BC,True,A:\project\data\raw\expanded_pdbs\1njz.pdb,496206,A,"B,C",5493,2.0,x-ray diffraction,False,True
+1NK0,STRUCT_1NK0_1,COMPLEX_1NK0_A_BC,True,A:\project\data\raw\expanded_pdbs\1nk0.pdb,518400,A,"B,C",5829,1.7,x-ray diffraction,False,True
+1NK2,STRUCT_1NK2_1,COMPLEX_1NK2_P_AB,True,A:\project\data\raw\pdb\1nk2.pdb,3865968,P,"A,B",2358,,PENDING_DOWNLOAD,True,False
+1NNE,STRUCT_1NNE_1,COMPLEX_1NNE_AB_CD,True,A:\project\data\raw\expanded_pdbs\1nne.pdb,1133190,"A,B","C,D",13089,3.11,x-ray diffraction,False,True
+1NOY,STRUCT_1NOY_1,COMPLEX_1NOY_AB_S,True,A:\project\data\raw\expanded_pdbs\1noy.pdb,549828,"A,B",S,6130,2.2,x-ray diffraction,False,True
+1NWQ,STRUCT_1NWQ_1,COMPLEX_1NWQ_AC_BD,True,A:\project\data\raw\expanded_pdbs\1nwq.pdb,185247,"A,C","B,D",1909,2.8,x-ray diffraction,True,True
+1OH6,STRUCT_1OH6_1,COMPLEX_1OH6_AB_EF,True,A:\project\data\raw\expanded_pdbs\1oh6.pdb,1173366,"A,B","E,F",13233,2.4,x-ray diffraction,False,True
+1OTC,STRUCT_1OTC_1,COMPLEX_1OTC_AB_D,True,A:\project\data\raw\pdb\1otc.pdb,505926,"A,B",D,5680,,PENDING_DOWNLOAD,False,True
+1OUQ,STRUCT_1OUQ_1,COMPLEX_1OUQ_ABEF_CXDGYH,True,A:\project\data\raw\expanded_pdbs\1ouq.pdb,1152954,"A,B,E,F","C,X,D,G,Y,H",13296,3.2,x-ray diffraction,False,True
+1OUZ,STRUCT_1OUZ_1,COMPLEX_1OUZ_AB_CDE,True,A:\project\data\raw\pdb\1ouz.pdb,281799,"A,B","C,D,E",3101,,PENDING_DOWNLOAD,True,False
+1OWF,STRUCT_1OWF_1,COMPLEX_1OWF_AB_CDE,True,A:\project\data\raw\pdb\1owf.pdb,283014,"A,B","C,D,E",3097,,PENDING_DOWNLOAD,True,False
+1OWG,STRUCT_1OWG_1,COMPLEX_1OWG_AB_CDE,True,A:\project\data\raw\pdb\1owg.pdb,275319,"A,B","C,D,E",3031,,PENDING_DOWNLOAD,False,True
+1OWR,STRUCT_1OWR_1,COMPLEX_1OWR_MNPQ_ABCDEFGH,True,A:\project\data\raw\pdb\1owr.pdb,983421,"M,N,P,Q","A,B,C,D,E,F,G,H",11436,,PENDING_DOWNLOAD,False,True
+1P47,STRUCT_1P47_1,COMPLEX_1P47_AB_CD,True,A:\project\data\raw\pdb\1p47.pdb,256851,"A,B","C,D",2433,,PENDING_DOWNLOAD,False,True
+1P51,STRUCT_1P51_1,COMPLEX_1P51_ABCD_EFIH,True,A:\project\data\raw\pdb\1p51.pdb,413262,"A,B,C,D","E,F,I,H",4395,,PENDING_DOWNLOAD,False,True
+1P8K,STRUCT_1P8K_1,COMPLEX_1P8K_Z_ABCD,True,A:\project\data\raw\pdb\1p8k.pdb,316224,Z,"A,B,C,D",3362,,PENDING_DOWNLOAD,True,False
+1PAR,STRUCT_1PAR_1,COMPLEX_1PAR_ABCD_EF,True,A:\project\data\raw\pdb\1par.pdb,250614,"A,B,C,D","E,F",2653,2.6,x-ray diffraction,False,False
+1PNR,STRUCT_1PNR_1,COMPLEX_1PNR_A_B,True,A:\project\data\raw\pdb\1pnr.pdb,285039,A,B,3054,2.7,x-ray diffraction,False,True
+1PO6,STRUCT_1PO6_1,COMPLEX_1PO6_A_B,True,A:\project\data\raw\pdb\1po6.pdb,183870,A,B,1855,,PENDING_DOWNLOAD,False,True
+1PP8,STRUCT_1PP8_1,COMPLEX_1PP8_UPFVMO_EIYKTRJG,True,A:\project\data\raw\pdb\1pp8.pdb,672462,"U,P,F,V,M,O","E,I,Y,K,T,R,J,G",7268,,PENDING_DOWNLOAD,True,True
+1PUE,STRUCT_1PUE_1,COMPLEX_1PUE_EF_ABCD,True,A:\project\data\raw\pdb\1pue.pdb,271512,"E,F","A,B,C,D",2928,,PENDING_DOWNLOAD,True,True
+1PUF,STRUCT_1PUF_1,COMPLEX_1PUF_AB_DE,True,A:\project\data\raw\pdb\1puf.pdb,224775,"A,B","D,E",2302,1.9,x-ray diffraction,False,True
+1PVI,STRUCT_1PVI_1,COMPLEX_1PVI_AB_CD,True,A:\project\data\raw\expanded_pdbs\1pvi.pdb,301401,"A,B","C,D",3196,2.6,x-ray diffraction,True,True
+1QBJ,STRUCT_1QBJ_1,COMPLEX_1QBJ_ABC_DEF,True,A:\project\data\raw\expanded_pdbs\1qbj.pdb,208980,"A,B,C","D,E,F",2142,2.1,x-ray diffraction,True,True
+1QFQ,STRUCT_1QFQ_1,COMPLEX_1QFQ__A,True,A:\project\data\temp\PEMPNI\MT_PDB\1QFQ_B.mut.D2N.pdb,48935,B,A,1,,solution nmr,False,True
+1QNE,STRUCT_1QNE_1,COMPLEX_1QNE_AB_CDEF,True,A:\project\data\raw\pdb\1qne.pdb,424602,"A,B","C,D,E,F",4610,,PENDING_DOWNLOAD,True,False
+1QP0,STRUCT_1QP0_1,COMPLEX_1QP0_A_M,True,A:\project\data\raw\pdb\1qp0.pdb,278802,A,M,3009,,PENDING_DOWNLOAD,False,True
+1QP4,STRUCT_1QP4_1,COMPLEX_1QP4_A_M,True,A:\project\data\raw\pdb\1qp4.pdb,276777,A,M,3009,,PENDING_DOWNLOAD,False,True
+1QP7,STRUCT_1QP7_1,COMPLEX_1QP7_A_M,True,A:\project\data\raw\pdb\1qp7.pdb,278721,A,M,3005,,PENDING_DOWNLOAD,True,False
+1QP9,STRUCT_1QP9_1,COMPLEX_1QP9_ABCD_EFGH,True,A:\project\data\raw\expanded_pdbs\1qp9.pdb,389124,"A,B,C,D","E,F,G,H",4114,2.8,x-ray diffraction,True,True
+1QPZ,STRUCT_1QPZ_1,COMPLEX_1QPZ_A_M,True,A:\project\data\raw\expanded_pdbs\1qpz.pdb,283824,A,M,3104,2.5,x-ray diffraction,False,True
+1QQA,STRUCT_1QQA_1,COMPLEX_1QQA_A_M,True,A:\project\data\raw\pdb\1qqa.pdb,276858,A,M,3006,,PENDING_DOWNLOAD,True,False
+1QQB,STRUCT_1QQB_1,COMPLEX_1QQB_A_M,True,A:\project\data\raw\pdb\1qqb.pdb,281313,A,M,3060,,PENDING_DOWNLOAD,True,False
+1QRV,STRUCT_1QRV_1,COMPLEX_1QRV_AB_CD,True,A:\project\data\raw\pdb\1qrv.pdb,165321,"A,B","C,D",1681,2.2,x-ray diffraction,False,True
+1QSS,STRUCT_1QSS_1,COMPLEX_1QSS_A_BC,True,A:\project\data\raw\expanded_pdbs\1qss.pdb,447039,A,"B,C",4887,2.3,x-ray diffraction,False,True
+1QSY,STRUCT_1QSY_1,COMPLEX_1QSY_A_BC,True,A:\project\data\raw\expanded_pdbs\1qsy.pdb,443718,A,"B,C",4893,2.3,x-ray diffraction,False,True
+1QTM,STRUCT_1QTM_1,COMPLEX_1QTM_A_BC,True,A:\project\data\raw\expanded_pdbs\1qtm.pdb,445662,A,"B,C",4908,2.3,x-ray diffraction,False,True
+1QZG,STRUCT_1QZG_1,COMPLEX_1QZG_AB_CD,True,A:\project\data\raw\pdb\1qzg.pdb,296136,"A,B","C,D",3184,1.9,x-ray diffraction,False,True
+1R0A,STRUCT_1R0A_1,COMPLEX_1R0A_ABLH_TP,True,A:\project\data\raw\expanded_pdbs\1r0a.pdb,1068876,"A,B,L,H","T,P",12292,2.8,x-ray diffraction,False,True
+1R7M,STRUCT_1R7M_1,COMPLEX_1R7M_AB_CDEF,True,A:\project\data\raw\expanded_pdbs\1r7m.pdb,530712,"A,B","C,D,E,F",5883,2.25,x-ray diffraction,False,True
+1R8D,STRUCT_1R8D_1,COMPLEX_1R8D_AB_CD,True,A:\project\data\raw\pdb\1r8d.pdb,266571,"A,B","C,D",2858,,PENDING_DOWNLOAD,False,True
+1R8E,STRUCT_1R8E_1,COMPLEX_1R8E_A_B,True,A:\project\data\raw\pdb\1r8e.pdb,292653,A,B,2963,,PENDING_DOWNLOAD,False,True
+1RPE,STRUCT_1RPE_1,COMPLEX_1RPE_LR_BA,True,A:\project\data\raw\pdb\1rpe.pdb,181278,"L,R","B,A",1818,2.5,x-ray diffraction,False,True
+1RTD,STRUCT_1RTD_1,COMPLEX_1RTD_ABCD_EFGH,True,A:\project\data\raw\expanded_pdbs\1rtd.pdb,1529361,"A,B,C,D","E,F,G,H",17784,3.2,x-ray diffraction,False,True
+1RUN,STRUCT_1RUN_1,COMPLEX_1RUN_AB_CDEF,True,A:\project\data\raw\pdb\1run.pdb,430758,"A,B","C,D,E,F",4654,2.7,x-ray diffraction,False,True
+1S40,STRUCT_1S40_1,COMPLEX_1S40_A_B,True,A:\project\data\raw\expanded_pdbs\1s40.pdb,2831274,A,B,3457,,solution nmr,True,True
+1SFU,STRUCT_1SFU_1,COMPLEX_1SFU_AB_CD,True,A:\project\data\raw\pdb\1sfu.pdb,152685,"A,B","C,D",1542,,PENDING_DOWNLOAD,False,True
+1SKM,STRUCT_1SKM_1,COMPLEX_1SKM_A_CD,True,A:\project\data\raw\expanded_pdbs\1skm.pdb,317439,A,"C,D",3373,2.2,x-ray diffraction,False,True
+1SKR,STRUCT_1SKR_1,COMPLEX_1SKR_AB_PT,True,A:\project\data\raw\pdb\1skr.pdb,626940,"A,B","P,T",7012,,PENDING_DOWNLOAD,False,True
+1T05,STRUCT_1T05_1,COMPLEX_1T05_AB_TP,True,A:\project\data\raw\expanded_pdbs\1t05.pdb,792504,"A,B","T,P",8898,3.0,x-ray diffraction,False,True
+1T2T,STRUCT_1T2T_1,COMPLEX_1T2T_A_BC,True,A:\project\data\raw\pdb\1t2t.pdb,171315,A,"B,C",1697,,PENDING_DOWNLOAD,False,True
+1T8E,STRUCT_1T8E_1,COMPLEX_1T8E_AB_CD,True,A:\project\data\raw\expanded_pdbs\1t8e.pdb,688338,"A,B","C,D",7741,2.54,x-ray diffraction,False,True
+1T9I,STRUCT_1T9I_1,COMPLEX_1T9I_AB_CD,True,A:\project\data\raw\pdb\1t9i.pdb,388152,"A,B","C,D",4132,1.6,x-ray diffraction,False,False
+1T9J,STRUCT_1T9J_1,COMPLEX_1T9J_AB_CD,True,A:\project\data\raw\pdb\1t9j.pdb,327969,"A,B","C,D",3623,,PENDING_DOWNLOAD,True,False
+1TAU,STRUCT_1TAU_1,COMPLEX_1TAU_A_TP,True,A:\project\data\raw\pdb\1tau.pdb,706563,A,"T,P",8122,,PENDING_DOWNLOAD,False,True
+1TC3,STRUCT_1TC3_1,COMPLEX_1TC3_C_AB,True,A:\project\data\raw\pdb\1tc3.pdb,135189,C,"A,B",1287,,PENDING_DOWNLOAD,False,True
+1TDZ,STRUCT_1TDZ_1,COMPLEX_1TDZ_A_BC,True,A:\project\data\raw\pdb\1tdz.pdb,298404,A,"B,C",3117,,PENDING_DOWNLOAD,False,True
+1TK5,STRUCT_1TK5_1,COMPLEX_1TK5_AB_PT,True,A:\project\data\raw\expanded_pdbs\1tk5.pdb,660231,"A,B","P,T",7441,2.2,x-ray diffraction,False,True
+1TN9,STRUCT_1TN9_1,COMPLEX_1TN9_A_BC,True,A:\project\data\raw\pdb\1tn9.pdb,3261870,A,"B,C",1991,,solution nmr,False,True
+1TRO,STRUCT_1TRO_1,COMPLEX_1TRO_ACEG_IJKL,True,A:\project\data\raw\pdb\1tro.pdb,472554,"A,C,E,G","I,J,K,L",5373,1.9,x-ray diffraction,False,True
+1TSR,STRUCT_1TSR_1,COMPLEX_1TSR_ABC_EF,True,A:\project\data\raw\pdb\1tsr.pdb,526419,"A,B,C","E,F",5828,,PENDING_DOWNLOAD,False,True
+1TW8,STRUCT_1TW8_1,COMPLEX_1TW8_ABCD_EFGH,True,A:\project\data\raw\expanded_pdbs\1tw8.pdb,893916,"A,B,C,D","E,F,G,H",10076,2.8,x-ray diffraction,False,True
+1U0B,STRUCT_1U0B_1,COMPLEX_1U0B__,True,A:\project\data\temp\PEMPNI\MT_PDB\1U0B_B.mut.N351A.pdb,424517,B,A,0,2.3,x-ray diffraction,False,True
+1U0C,STRUCT_1U0C_1,COMPLEX_1U0C_AB_CD,True,A:\project\data\raw\pdb\1u0c.pdb,617058,"A,B","C,D",3531,,PENDING_DOWNLOAD,True,False
+1U0D,STRUCT_1U0D_1,COMPLEX_1U0D_AB_CD,True,A:\project\data\raw\pdb\1u0d.pdb,597861,"A,B","C,D",3446,,PENDING_DOWNLOAD,True,False
+1U1K,STRUCT_1U1K_1,COMPLEX_1U1K_A_B,True,A:\project\data\raw\pdb\1u1k.pdb,187677,A,B,1906,,PENDING_DOWNLOAD,False,True
+1U1N,STRUCT_1U1N_1,COMPLEX_1U1N_A_B,True,A:\project\data\raw\pdb\1u1n.pdb,180144,A,B,1832,,PENDING_DOWNLOAD,False,True
+1U1O,STRUCT_1U1O_1,COMPLEX_1U1O_BA_B,True,A:\project\data\raw\pdb\1u1o.pdb,173988,"B,A",B,1783,,PENDING_DOWNLOAD,False,True
+1U1P,STRUCT_1U1P_1,COMPLEX_1U1P_A_B,True,A:\project\data\raw\pdb\1u1p.pdb,187515,A,B,1891,,PENDING_DOWNLOAD,False,True
+1U1Q,STRUCT_1U1Q_1,COMPLEX_1U1Q_BA_B,True,A:\project\data\raw\pdb\1u1q.pdb,187758,"B,A",B,1861,,PENDING_DOWNLOAD,False,True
+1URN,STRUCT_1URN_1,COMPLEX_1URN__,True,A:\project\data\temp\PEMPNI\MT_PDB\1URN_A.mut.E19A.pdb,96872,"A,B,C","P,Q,R",0,1.92,x-ray diffraction,False,True
+1VFC,STRUCT_1VFC_1,COMPLEX_1VFC_A_BC,True,A:\project\data\raw\expanded_pdbs\1vfc.pdb,2956824,A,"B,C",1809,,solution nmr,True,True
+1W36,STRUCT_1W36_1,COMPLEX_1W36_BCDEFG_YZ,True,A:\project\data\raw\pdb\1w36.pdb,3877794,"B,C,D,E,F,G","Y,Z",46145,,PENDING_DOWNLOAD,False,True
+1W7A,STRUCT_1W7A_1,COMPLEX_1W7A_AB_EF,True,A:\project\data\raw\expanded_pdbs\1w7a.pdb,1179279,"A,B","E,F",13285,2.27,x-ray diffraction,True,True
+1WNE,STRUCT_1WNE_1,COMPLEX_1WNE__,True,A:\project\data\temp\PEMPNI\MT_PDB\1WNE_A.mut.K18A.pdb,327103,A,"B,C",0,3.0,x-ray diffraction,False,True
+1XJV,STRUCT_1XJV_1,COMPLEX_1XJV_A_B,True,A:\project\data\raw\pdb\1xjv.pdb,255636,A,B,2766,,PENDING_DOWNLOAD,False,True
+1XNS,STRUCT_1XNS_1,COMPLEX_1XNS_AB_CD,True,A:\project\data\raw\expanded_pdbs\1xns.pdb,602721,"A,B","C,D",6807,2.8,x-ray diffraction,False,True
+1XO0,STRUCT_1XO0_1,COMPLEX_1XO0_AB_CD,True,A:\project\data\raw\expanded_pdbs\1xo0.pdb,616734,"A,B","C,D",7017,2.0,x-ray diffraction,False,True
+1XSL,STRUCT_1XSL_1,COMPLEX_1XSL_AEIM_BCDFGHJKLNOP,True,A:\project\data\raw\expanded_pdbs\1xsl.pdb,1123632,"A,E,I,M","B,C,D,F,G,H,J,K,L,N,O,P",12742,2.3,x-ray diffraction,False,True
+1XSN,STRUCT_1XSN_1,COMPLEX_1XSN_A_TPD,True,A:\project\data\raw\expanded_pdbs\1xsn.pdb,323514,A,"T,P,D",3278,1.95,x-ray diffraction,False,True
+1YQR,STRUCT_1YQR_1,COMPLEX_1YQR_A_BC,True,A:\project\data\raw\pdb\1yqr.pdb,302535,A,"B,C",3169,2.43,x-ray diffraction,False,False
+1YSA,STRUCT_1YSA_1,COMPLEX_1YSA_CD_AB,True,A:\project\data\raw\pdb\1ysa.pdb,178686,"C,D","A,B",1772,,PENDING_DOWNLOAD,False,True
+1YTB,STRUCT_1YTB_1,COMPLEX_1YTB_AB_CD,True,A:\project\data\raw\pdb\1ytb.pdb,404271,"A,B","C,D",4539,,PENDING_DOWNLOAD,False,True
+1YVP,STRUCT_1YVP_1,COMPLEX_1YVP__,True,A:\project\data\temp\PEMPNI\MT_PDB\1YVP_A.mut.K136A.pdb,414942,"A,B","C,D,E,F,G,H",0,2.2,x-ray diffraction,False,True
+1Z63,STRUCT_1Z63_1,COMPLEX_1Z63_AB_CDEF,True,A:\project\data\raw\pdb\1z63.pdb,822150,"A,B","C,D,E,F",9154,,PENDING_DOWNLOAD,False,True
+1ZDI,STRUCT_1ZDI_1,COMPLEX_1ZDI__,True,A:\project\data\temp\PEMPNI\MT_PDB\1ZDI_A.mut.K43A.pdb,105782,"A,B,C","R,S",0,2.7,x-ray diffraction,False,True
+1ZJM,STRUCT_1ZJM_1,COMPLEX_1ZJM_A_TPD,True,A:\project\data\raw\pdb\1zjm.pdb,328941,A,"T,P,D",3554,,PENDING_DOWNLOAD,False,True
+1ZQ3,STRUCT_1ZQ3_1,COMPLEX_1ZQ3_P_AB,True,A:\project\data\raw\pdb\1zq3.pdb,3222018,P,"A,B",1960,,PENDING_DOWNLOAD,False,True
+1ZZI,STRUCT_1ZZI_1,COMPLEX_1ZZI_AB_CD,True,A:\project\data\raw\pdb\1zzi.pdb,164835,"A,B","C,D",1580,,PENDING_DOWNLOAD,False,True
+2A0I,STRUCT_2A0I_1,COMPLEX_2A0I_A_B,True,A:\project\data\raw\pdb\2a0i.pdb,250209,A,B,2524,2.72,x-ray diffraction,False,True
+2A66,STRUCT_2A66_1,COMPLEX_2A66_A_BC,True,A:\project\data\raw\pdb\2a66.pdb,144261,A,"B,C",1328,,PENDING_DOWNLOAD,False,True
+2ASD,STRUCT_2ASD_1,COMPLEX_2ASD_AB_DEHJ,True,A:\project\data\raw\expanded_pdbs\2asd.pdb,679671,"A,B","D,E,H,J",7301,1.95,x-ray diffraction,False,True
+2B0D,STRUCT_2B0D_1,COMPLEX_2B0D_AB_CD,True,A:\project\data\raw\pdb\2b0d.pdb,414801,"A,B","C,D",4488,,PENDING_DOWNLOAD,False,True
+2BOP,STRUCT_2BOP_1,COMPLEX_2BOP_A_B,True,A:\project\data\raw\pdb\2bop.pdb,135999,A,B,1144,,PENDING_DOWNLOAD,False,True
+2BPF,STRUCT_2BPF_1,COMPLEX_2BPF_A_TP,True,A:\project\data\raw\pdb\2bpf.pdb,289008,A,"T,P",2908,2.9,x-ray diffraction,False,True
+2BX2,STRUCT_2BX2_1,COMPLEX_2BX2__,True,A:\project\data\temp\PEMPNI\MT_PDB\2BX2_L.mut.F57A.pdb,344732,L,NONE,0,2.85,x-ray diffraction,False,True
+2C7A,STRUCT_2C7A_1,COMPLEX_2C7A_AB_CD,True,A:\project\data\raw\expanded_pdbs\2c7a.pdb,207522,"A,B","C,D",2045,2.5,x-ray diffraction,True,True
+2CCZ,STRUCT_2CCZ_1,COMPLEX_2CCZ_AB_C,True,A:\project\data\raw\expanded_pdbs\2ccz.pdb,215055,"A,B",C,2179,2.7,x-ray diffraction,True,True
+2EFW,STRUCT_2EFW_1,COMPLEX_2EFW_ABFG_DEIJ,True,A:\project\data\raw\pdb\2efw.pdb,490050,"A,B,F,G","D,E,I,J",5357,,PENDING_DOWNLOAD,True,False
+2ER8,STRUCT_2ER8_1,COMPLEX_2ER8_ABCD_EFGH,True,A:\project\data\raw\expanded_pdbs\2er8.pdb,307395,"A,B,C,D","E,F,G,H",3032,2.85,x-ray diffraction,True,True
+2ERE,STRUCT_2ERE_1,COMPLEX_2ERE_AB_CD,True,A:\project\data\raw\expanded_pdbs\2ere.pdb,163944,"A,B","C,D",1506,3.0,x-ray diffraction,True,True
+2ERG,STRUCT_2ERG_1,COMPLEX_2ERG_AB_CD,True,A:\project\data\raw\pdb\2erg.pdb,169695,"A,B","C,D",1543,,PENDING_DOWNLOAD,True,False
+2EZD,STRUCT_2EZD_1,COMPLEX_2EZD_A_BC,True,A:\project\data\raw\pdb\2ezd.pdb,104571,A,"B,C",1088,,PENDING_DOWNLOAD,False,True
+2FD8,STRUCT_2FD8_1,COMPLEX_2FD8_A_B,True,A:\project\data\raw\expanded_pdbs\2fd8.pdb,187839,A,B,1844,2.3,x-ray diffraction,False,True
+2FMP,STRUCT_2FMP_1,COMPLEX_2FMP_A_TPD,True,A:\project\data\raw\expanded_pdbs\2fmp.pdb,383940,A,"T,P,D",3920,1.65,x-ray diffraction,False,True
+2FMS,STRUCT_2FMS_1,COMPLEX_2FMS_A_TPD,True,A:\project\data\raw\expanded_pdbs\2fms.pdb,346194,A,"T,P,D",3606,2.0,x-ray diffraction,False,True
+2FQZ,STRUCT_2FQZ_1,COMPLEX_2FQZ_ABCD_EFGH,True,A:\project\data\raw\expanded_pdbs\2fqz.pdb,1015173,"A,B,C,D","E,F,G,H",10919,2.0,x-ray diffraction,False,True
+2FR4,STRUCT_2FR4_1,COMPLEX_2FR4_LHAB_MN,True,A:\project\data\raw\pdb\2fr4.pdb,663552,"L,H,A,B","M,N",7283,,PENDING_DOWNLOAD,False,True
+2G1P,STRUCT_2G1P_1,COMPLEX_2G1P_AB_FG,True,A:\project\data\raw\pdb\2g1p.pdb,440154,"A,B","F,G",4859,1.89,x-ray diffraction,False,True
+2GAT,STRUCT_2GAT_1,COMPLEX_2GAT_A_BC,True,A:\project\data\raw\pdb\2gat.pdb,198693,A,"B,C",2088,,PENDING_DOWNLOAD,False,True
+2GE5,STRUCT_2GE5_1,COMPLEX_2GE5_AB_CD,True,A:\project\data\raw\pdb\2ge5.pdb,363771,"A,B","C,D",3967,,PENDING_DOWNLOAD,False,True
+2GIE,STRUCT_2GIE_1,COMPLEX_2GIE_ABCD_EFGH,True,A:\project\data\raw\expanded_pdbs\2gie.pdb,852201,"A,B,C,D","E,F,G,H",9798,2.6,x-ray diffraction,True,True
+2GIG,STRUCT_2GIG_1,COMPLEX_2GIG_AB_EF,True,A:\project\data\raw\expanded_pdbs\2gig.pdb,450117,"A,B","E,F",4987,1.83,x-ray diffraction,True,True
+2GIH,STRUCT_2GIH_1,COMPLEX_2GIH_AB_EF,True,A:\project\data\raw\pdb\2gih.pdb,454734,"A,B","E,F",5035,,PENDING_DOWNLOAD,True,False
+2GZK,STRUCT_2GZK_1,COMPLEX_2GZK_A_BC,True,A:\project\data\raw\pdb\2gzk.pdb,316872,A,"B,C",3709,,PENDING_DOWNLOAD,False,True
+2H1K,STRUCT_2H1K_1,COMPLEX_2H1K_AB_CDEF,True,A:\project\data\raw\pdb\2h1k.pdb,214731,"A,B","C,D,E,F",2247,,PENDING_DOWNLOAD,False,True
+2HAX,STRUCT_2HAX_1,COMPLEX_2HAX_AB_CD,True,A:\project\data\raw\expanded_pdbs\2hax.pdb,299133,"A,B","C,D",1523,1.29,x-ray diffraction,False,True
+2HDD,STRUCT_2HDD_1,COMPLEX_2HDD_AB_CD,True,A:\project\data\raw\expanded_pdbs\2hdd.pdb,191808,"A,B","C,D",1986,1.9,x-ray diffraction,True,True
+2HHU,STRUCT_2HHU_1,COMPLEX_2HHU_A_BC,True,A:\project\data\raw\pdb\2hhu.pdb,507870,A,"B,C",5650,,PENDING_DOWNLOAD,False,True
+2HMI,STRUCT_2HMI_1,COMPLEX_2HMI_ABCD_EF,True,A:\project\data\raw\expanded_pdbs\2hmi.pdb,1014687,"A,B,C,D","E,F",11647,2.8,x-ray diffraction,False,True
+2HOF,STRUCT_2HOF_1,COMPLEX_2HOF_AB_CD,True,A:\project\data\raw\pdb\2hof.pdb,606933,"A,B","C,D",6858,,PENDING_DOWNLOAD,True,False
+2HOS,STRUCT_2HOS_1,COMPLEX_2HOS_AB_CD,True,A:\project\data\raw\pdb\2hos.pdb,206793,"A,B","C,D",1965,,PENDING_DOWNLOAD,True,False
+2HOT,STRUCT_2HOT_1,COMPLEX_2HOT_AB_CD,True,A:\project\data\raw\pdb\2hot.pdb,195858,"A,B","C,D",1893,,PENDING_DOWNLOAD,True,False
+2HR1,STRUCT_2HR1_1,COMPLEX_2HR1_A_CD,True,A:\project\data\raw\expanded_pdbs\2hr1.pdb,304398,A,"C,D",3302,1.96,x-ray diffraction,True,True
+2HVH,STRUCT_2HVH_1,COMPLEX_2HVH_AD_BCEF,True,A:\project\data\raw\pdb\2hvh.pdb,934416,"A,D","B,C,E,F",10542,,PENDING_DOWNLOAD,False,True
+2HVI,STRUCT_2HVI_1,COMPLEX_2HVI_AD_BCEF,True,A:\project\data\raw\expanded_pdbs\2hvi.pdb,953613,"A,D","B,C,E,F",10940,1.98,x-ray diffraction,False,True
+2I05,STRUCT_2I05_1,COMPLEX_2I05_A_BC,True,A:\project\data\raw\pdb\2i05.pdb,296784,A,"B,C",3115,2.6,x-ray diffraction,False,True
+2I9K,STRUCT_2I9K_1,COMPLEX_2I9K_A_CD,True,A:\project\data\raw\pdb\2i9k.pdb,293949,A,"C,D",3119,,PENDING_DOWNLOAD,True,False
+2ISO,STRUCT_2ISO_1,COMPLEX_2ISO_A_TPD,True,A:\project\data\raw\expanded_pdbs\2iso.pdb,348300,A,"T,P,D",3644,2.1,x-ray diffraction,False,True
+2ISP,STRUCT_2ISP_1,COMPLEX_2ISP_A_TPD,True,A:\project\data\raw\expanded_pdbs\2isp.pdb,342711,A,"T,P,D",3578,2.2,x-ray diffraction,False,True
+2ISZ,STRUCT_2ISZ_1,COMPLEX_2ISZ_ABCD_EF,True,A:\project\data\raw\pdb\2isz.pdb,563841,"A,B,C,D","E,F",5944,,PENDING_DOWNLOAD,False,True
+2IX1,STRUCT_2IX1_1,COMPLEX_2IX1__,True,A:\project\data\temp\PEMPNI\MT_PDB\2IX1_A.mut.E390A.pdb,435614,A,B,0,2.74,x-ray diffraction,False,True
+2JXI,STRUCT_2JXI_1,COMPLEX_2JXI_AB_CD,True,A:\project\data\raw\pdb\2jxi.pdb,158598,"A,B","C,D",1792,,PENDING_DOWNLOAD,False,True
+2KAE,STRUCT_2KAE_1,COMPLEX_2KAE_A_CB,True,A:\project\data\raw\pdb\2kae.pdb,1826388,A,"C,B",2221,,PENDING_DOWNLOAD,False,True
+2KDZ,STRUCT_2KDZ_1,COMPLEX_2KDZ_A_BC,True,A:\project\data\raw\pdb\2kdz.pdb,2356533,A,"B,C",2881,,PENDING_DOWNLOAD,False,True
+2KEI,STRUCT_2KEI_1,COMPLEX_2KEI_AB_CD,True,A:\project\data\raw\pdb\2kei.pdb,5510511,"A,B","C,D",3383,,PENDING_DOWNLOAD,True,False
+2KKF,STRUCT_2KKF_1,COMPLEX_2KKF_A_BC,True,A:\project\data\raw\expanded_pdbs\2kkf.pdb,1371087,A,"B,C",1658,,solution nmr,False,True
+2KMK,STRUCT_2KMK_1,COMPLEX_2KMK_A_BC,True,A:\project\data\raw\pdb\2kmk.pdb,2292219,A,"B,C",2320,,PENDING_DOWNLOAD,True,True
+2KO0,STRUCT_2KO0_1,COMPLEX_2KO0_A_BC,True,A:\project\data\raw\expanded_pdbs\2ko0.pdb,3010365,A,"B,C",2447,,solution nmr,True,True
+2KTQ,STRUCT_2KTQ_1,COMPLEX_2KTQ_A_BD,True,A:\project\data\raw\expanded_pdbs\2ktq.pdb,423549,A,"B,D",4631,2.3,x-ray diffraction,False,True
+2KXN,STRUCT_2KXN_1,COMPLEX_2KXN__,True,A:\project\data\temp\PEMPNI\MT_PDB\2KXN_B.mut.I195A.pdb,72977,B,A,0,,solution nmr,False,True
+2KY8,STRUCT_2KY8_1,COMPLEX_2KY8_A_BC,True,A:\project\data\raw\pdb\2ky8.pdb,3457323,A,"B,C",1893,,PENDING_DOWNLOAD,True,True
+2L4L,STRUCT_2L4L_1,COMPLEX_2L4L_A_B,True,A:\project\data\raw\pdb\2l4l.pdb,694494,A,B,827,,PENDING_DOWNLOAD,False,True
+2LD5,STRUCT_2LD5_1,COMPLEX_2LD5_A_BC,True,A:\project\data\raw\expanded_pdbs\2ld5.pdb,1197504,A,"B,C",1450,,solution nmr,True,True
+2LEV,STRUCT_2LEV_1,COMPLEX_2LEV_A_BC,True,A:\project\data\raw\pdb\2lev.pdb,3057264,A,"B,C",1867,,PENDING_DOWNLOAD,False,True
+2LKX,STRUCT_2LKX_1,COMPLEX_2LKX_A_BC,True,A:\project\data\raw\expanded_pdbs\2lkx.pdb,2806407,A,"B,C",2010,,solution nmr,True,True
+2LTT,STRUCT_2LTT_1,COMPLEX_2LTT_AB_C,True,A:\project\data\raw\pdb\2ltt.pdb,4704561,"A,B",C,2885,,PENDING_DOWNLOAD,False,True
+2M2W,STRUCT_2M2W_1,COMPLEX_2M2W_A_B,True,A:\project\data\raw\expanded_pdbs\2m2w.pdb,3108861,A,B,3774,,solution nmr,False,True
+2M8D,STRUCT_2M8D_1,COMPLEX_2M8D__,True,A:\project\data\temp\PEMPNI\MT_PDB\2M8D_B.mut.D136A.pdb,72896,B,A,0,,solution nmr,False,True
+2MNA,STRUCT_2MNA_1,COMPLEX_2MNA_A_B,True,A:\project\data\raw\expanded_pdbs\2mna.pdb,1639926,A,B,1997,,solution nmr,False,True
+2MOE,STRUCT_2MOE_1,COMPLEX_2MOE_A_BC,True,A:\project\data\raw\expanded_pdbs\2moe.pdb,2917944,A,"B,C",1779,,solution nmr,True,True
+2MRU,STRUCT_2MRU_1,COMPLEX_2MRU_AB_XY,True,A:\project\data\raw\pdb\2mru.pdb,1109700,"A,B","X,Y",1909,,PENDING_DOWNLOAD,False,True
+2MXF,STRUCT_2MXF_1,COMPLEX_2MXF_A_BC,True,A:\project\data\raw\pdb\2mxf.pdb,2499255,A,"B,C",1521,,solution nmr,False,True
+2N8A,STRUCT_2N8A_1,COMPLEX_2N8A__,True,A:\project\data\raw\pdb\2n8a.pdb,16433152,A,B,0,,PENDING_DOWNLOAD,False,True
+2NNY,STRUCT_2NNY_1,COMPLEX_2NNY_AB_CD,True,A:\project\data\raw\expanded_pdbs\2nny.pdb,287550,"A,B","C,D",3060,2.58,x-ray diffraction,False,True
+2NOE,STRUCT_2NOE_1,COMPLEX_2NOE_A_BC,True,A:\project\data\raw\expanded_pdbs\2noe.pdb,304074,A,"B,C",3189,2.2,x-ray diffraction,True,True
+2NOF,STRUCT_2NOF_1,COMPLEX_2NOF_A_BC,True,A:\project\data\raw\expanded_pdbs\2nof.pdb,283581,A,"B,C",2952,2.35,x-ray diffraction,False,True
+2NOZ,STRUCT_2NOZ_1,COMPLEX_2NOZ_A_BC,True,A:\project\data\raw\expanded_pdbs\2noz.pdb,287307,A,"B,C",3003,2.43,x-ray diffraction,False,True
+2NQ9,STRUCT_2NQ9_1,COMPLEX_2NQ9_A_BCD,True,A:\project\data\raw\pdb\2nq9.pdb,276939,A,"B,C,D",2953,,PENDING_DOWNLOAD,True,False
+2NTC,STRUCT_2NTC_1,COMPLEX_2NTC_AB_WC,True,A:\project\data\raw\pdb\2ntc.pdb,291600,"A,B","W,C",2995,,PENDING_DOWNLOAD,False,True
+2NTZ,STRUCT_2NTZ_1,COMPLEX_2NTZ_AB_YWEU,True,A:\project\data\raw\expanded_pdbs\2ntz.pdb,394713,"A,B","Y,W,E,U",4144,3.35,x-ray diffraction,True,True
+2O6M,STRUCT_2O6M_1,COMPLEX_2O6M_AB_CD,True,A:\project\data\raw\pdb\2o6m.pdb,341334,"A,B","C,D",3634,,PENDING_DOWNLOAD,True,False
+2O8K,STRUCT_2O8K_1,COMPLEX_2O8K_A_BC,True,A:\project\data\raw\pdb\2o8k.pdb,3219507,A,"B,C",1969,,PENDING_DOWNLOAD,False,True
+2OXV,STRUCT_2OXV_1,COMPLEX_2OXV_A_C,True,A:\project\data\raw\pdb\2oxv.pdb,229473,A,C,2452,,PENDING_DOWNLOAD,True,True
+2P7C,STRUCT_2P7C_1,COMPLEX_2P7C_B_AC,True,A:\project\data\raw\pdb\2p7c.pdb,1762722,B,"A,C",2131,,PENDING_DOWNLOAD,False,True
+2PI5,STRUCT_2PI5_1,COMPLEX_2PI5_A_TP,True,A:\project\data\raw\pdb\2pi5.pdb,648810,A,"T,P",7451,,PENDING_DOWNLOAD,False,True
+2PJP,STRUCT_2PJP_1,COMPLEX_2PJP__,True,A:\project\data\temp\PEMPNI\MT_PDB\2PJP_A.mut.D511A.pdb,120848,A,B,0,2.3,x-ray diffraction,False,True
+2PUE,STRUCT_2PUE_1,COMPLEX_2PUE_A_B,True,A:\project\data\raw\pdb\2pue.pdb,281394,A,B,3059,,PENDING_DOWNLOAD,True,False
+2PUF,STRUCT_2PUF_1,COMPLEX_2PUF_A_B,True,A:\project\data\raw\pdb\2puf.pdb,280017,A,B,3041,,PENDING_DOWNLOAD,True,False
+2PUG,STRUCT_2PUG_1,COMPLEX_2PUG_A_B,True,A:\project\data\raw\pdb\2pug.pdb,281232,A,B,3067,,PENDING_DOWNLOAD,True,False
+2PXI,STRUCT_2PXI_1,COMPLEX_2PXI_A_TPD,True,A:\project\data\raw\expanded_pdbs\2pxi.pdb,338742,A,"T,P,D",3594,2.1,x-ray diffraction,False,True
+2Q2K,STRUCT_2Q2K_1,COMPLEX_2Q2K_AB_F,True,A:\project\data\raw\pdb\2q2k.pdb,141021,"A,B",F,1184,,PENDING_DOWNLOAD,False,True
+2QBY,STRUCT_2QBY_1,COMPLEX_2QBY_AB_CD,True,A:\project\data\raw\expanded_pdbs\2qby.pdb,1236222,"A,B","C,D",7309,3.35,x-ray diffraction,True,True
+2QFJ,STRUCT_2QFJ_1,COMPLEX_2QFJ_AB_C,True,A:\project\data\raw\expanded_pdbs\2qfj.pdb,291843,"A,B",C,3010,2.1,x-ray diffraction,True,True
+2QOJ,STRUCT_2QOJ_1,COMPLEX_2QOJ_Z_XY,True,A:\project\data\raw\pdb\2qoj.pdb,319302,Z,"X,Y",3344,,PENDING_DOWNLOAD,True,False
+2R5Z,STRUCT_2R5Z_1,COMPLEX_2R5Z_AB_CD,True,A:\project\data\raw\pdb\2r5z.pdb,205011,"A,B","C,D",2086,,PENDING_DOWNLOAD,False,True
+2RBF,STRUCT_2RBF_1,COMPLEX_2RBF_AB_CD,True,A:\project\data\raw\pdb\2rbf.pdb,162000,"A,B","C,D",1493,,PENDING_DOWNLOAD,False,True
+2SSP,STRUCT_2SSP_1,COMPLEX_2SSP_E_AB,True,A:\project\data\raw\pdb\2ssp.pdb,228177,E,"A,B",2460,,PENDING_DOWNLOAD,True,False
+2UZK,STRUCT_2UZK_1,COMPLEX_2UZK_AC_BDEF,True,A:\project\data\raw\expanded_pdbs\2uzk.pdb,264789,"A,C","B,D,E,F",2741,2.7,x-ray diffraction,True,True
+2VLA,STRUCT_2VLA_1,COMPLEX_2VLA_A_LM,True,A:\project\data\raw\expanded_pdbs\2vla.pdb,591624,A,"L,M",3255,1.3,x-ray diffraction,True,True
+2VS7,STRUCT_2VS7_1,COMPLEX_2VS7_ADG_BCEFHI,True,A:\project\data\raw\pdb\2vs7.pdb,1368738,"A,D,G","B,C,E,F,H,I",8164,2.05,x-ray diffraction,False,True
+2VS8,STRUCT_2VS8_1,COMPLEX_2VS8_AFK_BCDEGHIJLMNO,True,A:\project\data\raw\expanded_pdbs\2vs8.pdb,1345005,"A,F,K","B,C,D,E,G,H,I,J,L,M,N,O",8007,2.1,x-ray diffraction,False,True
+2VWJ,STRUCT_2VWJ_1,COMPLEX_2VWJ_AB_B,True,A:\project\data\raw\expanded_pdbs\2vwj.pdb,591138,"A,B",B,6559,2.78,x-ray diffraction,True,True
+2VY1,STRUCT_2VY1_1,COMPLEX_2VY1_A_W,True,A:\project\data\raw\expanded_pdbs\2vy1.pdb,194481,A,W,1795,2.1,x-ray diffraction,True,True
+2VYE,STRUCT_2VYE_1,COMPLEX_2VYE_AB_C,True,A:\project\data\raw\pdb\2vye.pdb,578340,"A,B",C,6439,4.1,x-ray diffraction,False,True
+2W42,STRUCT_2W42_1,COMPLEX_2W42_AB_PQRS,True,A:\project\data\raw\pdb\2w42.pdb,644193,"A,B","P,Q,R,S",7235,,PENDING_DOWNLOAD,False,True
+2W8K,STRUCT_2W8K_1,COMPLEX_2W8K_A_PT,True,A:\project\data\raw\pdb\2w8k.pdb,349596,A,"P,T",3481,,PENDING_DOWNLOAD,False,True
+2WTU,STRUCT_2WTU_1,COMPLEX_2WTU_AB_EF,True,A:\project\data\raw\expanded_pdbs\2wtu.pdb,1099656,"A,B","E,F",12753,3.4,x-ray diffraction,False,True
+2WWY,STRUCT_2WWY_1,COMPLEX_2WWY_AB_OPQRST,True,A:\project\data\raw\expanded_pdbs\2wwy.pdb,1659933,"A,B","O,P,Q,R,S,T",9727,2.9,x-ray diffraction,False,True
+2X6V,STRUCT_2X6V_1,COMPLEX_2X6V_AB_CD,True,A:\project\data\raw\pdb\2x6v.pdb,354213,"A,B","C,D",3671,,PENDING_DOWNLOAD,True,True
+2XHB,STRUCT_2XHB_1,COMPLEX_2XHB_AD_DE,True,A:\project\data\raw\expanded_pdbs\2xhb.pdb,580203,"A,D","D,E",6485,2.72,x-ray diffraction,False,True
+2XRO,STRUCT_2XRO_1,COMPLEX_2XRO_ABEF_XY,True,A:\project\data\raw\pdb\2xro.pdb,1488132,"A,B,E,F","X,Y",8840,3.4,x-ray diffraction,False,True
+2XS2,STRUCT_2XS2_1,COMPLEX_2XS2__,True,A:\project\data\temp\PEMPNI\MT_PDB\2XS2_A.mut.P39A.pdb,68441,A,NONE,0,1.35,x-ray diffraction,False,True
+2Y8W,STRUCT_2Y8W_1,COMPLEX_2Y8W__,True,A:\project\data\temp\PEMPNI\MT_PDB\2Y8W_A.mut.E24A.pdb,170177,A,B,0,1.8,x-ray diffraction,False,True
+2YPF,STRUCT_2YPF_1,COMPLEX_2YPF_A_BC,True,A:\project\data\raw\pdb\2ypf.pdb,525447,A,"B,C",5822,,PENDING_DOWNLOAD,False,True
+2ZI0,STRUCT_2ZI0_1,COMPLEX_2ZI0__,True,A:\project\data\temp\PEMPNI\MT_PDB\2ZI0_A.mut.P41A.pdb,109537,"A,B","C,D",0,2.82,x-ray diffraction,False,True
+2ZKO,STRUCT_2ZKO_1,COMPLEX_2ZKO__,True,A:\project\data\temp\PEMPNI\MT_PDB\2ZKO_A.mut.R37A.pdb,116989,"A,B","C,D",0,1.7,x-ray diffraction,False,True
+2ZZM,STRUCT_2ZZM_1,COMPLEX_2ZZM__,True,A:\project\data\temp\PEMPNI\MT_PDB\2ZZM_A.mut.D223A.pdb,362633,A,B,0,2.65,x-ray diffraction,False,True
+2ZZN,STRUCT_2ZZN_1,COMPLEX_2ZZN__,True,A:\project\data\temp\PEMPNI\MT_PDB\2ZZN_A.mut.D223A.pdb,345299,"A,B","C,D",0,2.95,x-ray diffraction,False,True
+3AAF,STRUCT_3AAF_1,COMPLEX_3AAF_AB_CD,True,A:\project\data\raw\pdb\3aaf.pdb,266814,"A,B","C,D",2690,,PENDING_DOWNLOAD,False,True
+3AM1,STRUCT_3AM1_1,COMPLEX_3AM1__,True,A:\project\data\temp\PEMPNI\MT_PDB\3AM1_A.mut.K123A.pdb,300263,A,B,0,2.4,x-ray diffraction,False,True
+3AU6,STRUCT_3AU6_1,COMPLEX_3AU6_A_PT,True,A:\project\data\raw\expanded_pdbs\3au6.pdb,452142,A,"P,T",4839,3.3,x-ray diffraction,False,True
+3BDN,STRUCT_3BDN_1,COMPLEX_3BDN_AB_CD,True,A:\project\data\raw\expanded_pdbs\3bdn.pdb,405081,"A,B","C,D",4405,3.91,x-ray diffraction,True,True
+3BEP,STRUCT_3BEP_1,COMPLEX_3BEP_AB_CD,True,A:\project\data\raw\pdb\3bep.pdb,588870,"A,B","C,D",6797,,PENDING_DOWNLOAD,False,True
+3BRD,STRUCT_3BRD_1,COMPLEX_3BRD_AD_BC,True,A:\project\data\raw\pdb\3brd.pdb,406620,"A,D","B,C",4307,,PENDING_DOWNLOAD,False,True
+3BRF,STRUCT_3BRF_1,COMPLEX_3BRF_AD_BC,True,A:\project\data\raw\pdb\3brf.pdb,392283,"A,D","B,C",4168,,PENDING_DOWNLOAD,False,True
+3BRG,STRUCT_3BRG_1,COMPLEX_3BRG_C_AB,True,A:\project\data\raw\pdb\3brg.pdb,385317,C,"A,B",4081,,PENDING_DOWNLOAD,False,True
+3BS1,STRUCT_3BS1_1,COMPLEX_3BS1_A_BC,True,A:\project\data\raw\expanded_pdbs\3bs1.pdb,182979,A,"B,C",1744,1.6,x-ray diffraction,True,True
+3C2I,STRUCT_3C2I_1,COMPLEX_3C2I_A_BC,True,A:\project\data\raw\expanded_pdbs\3c2i.pdb,272322,A,"B,C",1447,2.5,x-ray diffraction,True,True
+3C2M,STRUCT_3C2M_1,COMPLEX_3C2M_A_TPD,True,A:\project\data\raw\expanded_pdbs\3c2m.pdb,357129,A,"T,P,D",3602,2.15,x-ray diffraction,False,True
+3CLC,STRUCT_3CLC_1,COMPLEX_3CLC_ABCD_EF,True,A:\project\data\raw\expanded_pdbs\3clc.pdb,371628,"A,B,C,D","E,F",3931,2.8,x-ray diffraction,False,True
+3COQ,STRUCT_3COQ_1,COMPLEX_3COQ_AB_DE,True,A:\project\data\raw\pdb\3coq.pdb,245916,"A,B","D,E",2313,,PENDING_DOWNLOAD,False,True
+3CRO,STRUCT_3CRO_1,COMPLEX_3CRO_LR_AB,True,A:\project\data\raw\pdb\3cro.pdb,187596,"L,R","A,B",1881,,PENDING_DOWNLOAD,False,True
+3CVV,STRUCT_3CVV_1,COMPLEX_3CVV_A_CD,True,A:\project\data\raw\pdb\3cvv.pdb,498879,A,"C,D",5414,,PENDING_DOWNLOAD,False,True
+3D2W,STRUCT_3D2W_1,COMPLEX_3D2W_A_B,True,A:\project\data\raw\pdb\3d2w.pdb,107568,A,B,868,,PENDING_DOWNLOAD,False,True
+3D6Y,STRUCT_3D6Y_1,COMPLEX_3D6Y_A_B,True,A:\project\data\raw\pdb\3d6y.pdb,268920,A,B,2847,,PENDING_DOWNLOAD,True,False
+3D6Z,STRUCT_3D6Z_1,COMPLEX_3D6Z_A_B,True,A:\project\data\raw\pdb\3d6z.pdb,280260,A,B,2919,,PENDING_DOWNLOAD,True,False
+3DVO,STRUCT_3DVO_1,COMPLEX_3DVO_ABCD_EFGH,True,A:\project\data\raw\expanded_pdbs\3dvo.pdb,1110510,"A,B,C,D","E,F,G,H",12804,1.89,x-ray diffraction,False,True
+3EQT,STRUCT_3EQT_1,COMPLEX_3EQT__,True,A:\project\data\temp\PEMPNI\MT_PDB\3EQT_A.mut.E573A.pdb,110266,"A,B","C,D",0,2.0,x-ray diffraction,False,True
+3EYI,STRUCT_3EYI_1,COMPLEX_3EYI_AB_CD,True,A:\project\data\raw\pdb\3eyi.pdb,176985,"A,B","C,D",1707,,PENDING_DOWNLOAD,False,True
+3FD2,STRUCT_3FD2_1,COMPLEX_3FD2_A_BC,True,A:\project\data\raw\pdb\3fd2.pdb,351864,A,"B,C",3735,,PENDING_DOWNLOAD,False,True
+3FYL,STRUCT_3FYL_1,COMPLEX_3FYL_AB_CD,True,A:\project\data\raw\pdb\3fyl.pdb,359154,"A,B","C,D",1969,,PENDING_DOWNLOAD,False,True
+3G6P,STRUCT_3G6P_1,COMPLEX_3G6P_AB_CD,True,A:\project\data\raw\pdb\3g6p.pdb,371304,"A,B","C,D",2042,,PENDING_DOWNLOAD,False,True
+3G8U,STRUCT_3G8U_1,COMPLEX_3G8U_AB_DC,True,A:\project\data\raw\pdb\3g8u.pdb,356319,"A,B","D,C",1889,,PENDING_DOWNLOAD,False,True
+3G99,STRUCT_3G99_1,COMPLEX_3G99_AB_DC,True,A:\project\data\raw\pdb\3g99.pdb,358587,"A,B","D,C",1916,,PENDING_DOWNLOAD,False,True
+3G9M,STRUCT_3G9M_1,COMPLEX_3G9M_AB_DC,True,A:\project\data\raw\pdb\3g9m.pdb,382968,"A,B","D,C",2121,,PENDING_DOWNLOAD,False,True
+3GFI,STRUCT_3GFI_1,COMPLEX_3GFI_AC_DE,True,A:\project\data\raw\pdb\3gfi.pdb,272160,"A,C","D,E",2925,,PENDING_DOWNLOAD,False,True
+3GLF,STRUCT_3GLF_1,COMPLEX_3GLF_ABCDEFGHIJ_KLMN,True,A:\project\data\raw\pdb\3glf.pdb,4850847,"A,B,C,D,E,F,G,H,I,J","K,L,M,N",28758,,PENDING_DOWNLOAD,False,True
+3GLI,STRUCT_3GLI_1,COMPLEX_3GLI_ABCDEFGHIJOP_KLMN,True,A:\project\data\raw\pdb\3gli.pdb,4921479,"A,B,C,D,E,F,G,H,I,J,O,P","K,L,M,N",29139,,PENDING_DOWNLOAD,False,True
+3GPX,STRUCT_3GPX_1,COMPLEX_3GPX_A_BC,True,A:\project\data\raw\pdb\3gpx.pdb,275238,A,"B,C",2704,1.78,x-ray diffraction,False,False
+3GQC,STRUCT_3GQC_1,COMPLEX_3GQC_ABCD_EFGHIJKL,True,A:\project\data\raw\expanded_pdbs\3gqc.pdb,1415556,"A,B,C,D","E,F,G,H,I,J,K,L",15522,2.5,x-ray diffraction,True,True
+3GUT,STRUCT_3GUT_1,COMPLEX_3GUT_ABCDEFGH_XYIJ,True,A:\project\data\raw\pdb\3gut.pdb,1753407,"A,B,C,D,E,F,G,H","X,Y,I,J",20640,,PENDING_DOWNLOAD,False,True
+3GX4,STRUCT_3GX4_1,COMPLEX_3GX4_X_YZ,True,A:\project\data\raw\pdb\3gx4.pdb,172206,X,"Y,Z",1455,,PENDING_DOWNLOAD,False,True
+3GXQ,STRUCT_3GXQ_1,COMPLEX_3GXQ_AB_CD,True,A:\project\data\raw\pdb\3gxq.pdb,136161,"A,B","C,D",1324,,PENDING_DOWNLOAD,False,True
+3H0D,STRUCT_3H0D_1,COMPLEX_3H0D_AB_CD,True,A:\project\data\raw\pdb\3h0d.pdb,356967,"A,B","C,D",3746,,PENDING_DOWNLOAD,False,True
+3H15,STRUCT_3H15_1,COMPLEX_3H15_A_B,True,A:\project\data\raw\pdb\3h15.pdb,278964,A,B,1450,,PENDING_DOWNLOAD,False,True
+3HDD,STRUCT_3HDD_1,COMPLEX_3HDD_AB_CD,True,A:\project\data\raw\expanded_pdbs\3hdd.pdb,178686,"A,B","C,D",1864,2.2,x-ray diffraction,True,True
+3HT3,STRUCT_3HT3_1,COMPLEX_3HT3_AD_BCEF,True,A:\project\data\raw\pdb\3ht3.pdb,993546,"A,D","B,C,E,F",11306,,PENDING_DOWNLOAD,True,False
+3IMB,STRUCT_3IMB_1,COMPLEX_3IMB_ABCD_EFGHIJKL,True,A:\project\data\raw\expanded_pdbs\3imb.pdb,1633932,"A,B,C,D","E,F,G,H,I,J,K,L",9869,1.89,x-ray diffraction,True,True
+3ISB,STRUCT_3ISB_1,COMPLEX_3ISB_A_TPD,True,A:\project\data\raw\expanded_pdbs\3isb.pdb,352998,A,"T,P,D",3788,2.0,x-ray diffraction,False,True
+3IV5,STRUCT_3IV5_1,COMPLEX_3IV5_AB_CD,True,A:\project\data\raw\expanded_pdbs\3iv5.pdb,253935,"A,B","C,D",2618,2.9,x-ray diffraction,True,True
+3K4X,STRUCT_3K4X_1,COMPLEX_3K4X_A_BC,True,A:\project\data\raw\expanded_pdbs\3k4x.pdb,590409,A,"B,C",6354,2.98,x-ray diffraction,False,True
+3K5Q,STRUCT_3K5Q_1,COMPLEX_3K5Q__,True,A:\project\data\temp\PEMPNI\MT_PDB\3K5Q_A.mut.H454A.pdb,272966,A,B,0,2.2,x-ray diffraction,False,True
+3KDE,STRUCT_3KDE_1,COMPLEX_3KDE_C_AB,True,A:\project\data\raw\expanded_pdbs\3kde.pdb,127332,C,"A,B",1079,1.74,x-ray diffraction,False,True
+3KHC,STRUCT_3KHC_1,COMPLEX_3KHC_AB_CD,True,A:\project\data\raw\pdb\3khc.pdb,418446,"A,B","C,D",3780,,PENDING_DOWNLOAD,True,False
+3KK1,STRUCT_3KK1_1,COMPLEX_3KK1_AB_PT,True,A:\project\data\raw\expanded_pdbs\3kk1.pdb,797283,"A,B","P,T",8968,2.7,x-ray diffraction,False,True
+3KLF,STRUCT_3KLF_1,COMPLEX_3KLF_ABEFIJMN_CDGHKLOP,True,A:\project\data\raw\expanded_pdbs\3klf.pdb,3041793,"A,B,E,F,I,J,M,N","C,D,G,H,K,L,O,P",35440,3.15,x-ray diffraction,False,True
+3KMD,STRUCT_3KMD_1,COMPLEX_3KMD_ABDC_EF,True,A:\project\data\raw\expanded_pdbs\3kmd.pdb,1233792,"A,B,D,C","E,F",7587,2.15,x-ray diffraction,True,True
+3KTQ,STRUCT_3KTQ_1,COMPLEX_3KTQ_A_BC,True,A:\project\data\raw\expanded_pdbs\3ktq.pdb,444204,A,"B,C",4874,2.3,x-ray diffraction,False,True
+3KXT,STRUCT_3KXT_1,COMPLEX_3KXT_A_BC,True,A:\project\data\raw\pdb\3kxt.pdb,276777,A,"B,C",1559,,PENDING_DOWNLOAD,False,True
+3KZ8,STRUCT_3KZ8_1,COMPLEX_3KZ8_AB_C,True,A:\project\data\raw\pdb\3kz8.pdb,362637,"A,B",C,3697,,PENDING_DOWNLOAD,True,False
+3L25,STRUCT_3L25_1,COMPLEX_3L25__,True,A:\project\data\temp\PEMPNI\MT_PDB\3L25_A.mut.K309A.pdb,105001,"A,B,D,E","C,F",0,2.0,x-ray diffraction,False,True
+3L2C,STRUCT_3L2C_1,COMPLEX_3L2C_A_BC,True,A:\project\data\raw\pdb\3l2c.pdb,153495,A,"B,C",1389,,PENDING_DOWNLOAD,False,True
+3LSP,STRUCT_3LSP_1,COMPLEX_3LSP_A_BD,True,A:\project\data\raw\expanded_pdbs\3lsp.pdb,246564,A,"B,D",2482,2.66,x-ray diffraction,True,True
+3LSR,STRUCT_3LSR_1,COMPLEX_3LSR_A_B,True,A:\project\data\raw\expanded_pdbs\3lsr.pdb,205578,A,B,2043,2.55,x-ray diffraction,False,True
+3LWH,STRUCT_3LWH_1,COMPLEX_3LWH_A_BC,True,A:\project\data\raw\expanded_pdbs\3lwh.pdb,104328,A,"B,C",863,1.9,x-ray diffraction,True,True
+3LWI,STRUCT_3LWI_1,COMPLEX_3LWI_AB_CDEF,True,A:\project\data\raw\expanded_pdbs\3lwi.pdb,180306,"A,B","C,D,E,F",1673,2.3,x-ray diffraction,True,True
+3LWL,STRUCT_3LWL_1,COMPLEX_3LWL_A_BC,True,A:\project\data\raw\expanded_pdbs\3lwl.pdb,859734,A,"B,C",5013,2.25,x-ray diffraction,True,True
+3LZI,STRUCT_3LZI_1,COMPLEX_3LZI_A_TP,True,A:\project\data\raw\pdb\3lzi.pdb,739854,A,"T,P",8212,,PENDING_DOWNLOAD,True,False
+3LZJ,STRUCT_3LZJ_1,COMPLEX_3LZJ_A_TP,True,A:\project\data\raw\pdb\3lzj.pdb,775656,A,"T,P",8601,,PENDING_DOWNLOAD,True,False
+3M8R,STRUCT_3M8R_1,COMPLEX_3M8R_A_BC,True,A:\project\data\raw\pdb\3m8r.pdb,883710,A,"B,C",5224,,PENDING_DOWNLOAD,True,False
+3M8S,STRUCT_3M8S_1,COMPLEX_3M8S_A_BC,True,A:\project\data\raw\pdb\3m8s.pdb,870102,A,"B,C",5057,,PENDING_DOWNLOAD,True,False
+3M9E,STRUCT_3M9E_1,COMPLEX_3M9E_ABEF_CDGH,True,A:\project\data\raw\pdb\3m9e.pdb,891729,"A,B,E,F","C,D,G,H",5293,,PENDING_DOWNLOAD,True,False
+3MFK,STRUCT_3MFK_1,COMPLEX_3MFK_AB_CD,True,A:\project\data\raw\pdb\3mfk.pdb,275886,"A,B","C,D",2924,,PENDING_DOWNLOAD,True,True
+3MHT,STRUCT_3MHT_1,COMPLEX_3MHT_A_CD,True,A:\project\data\raw\expanded_pdbs\3mht.pdb,309177,A,"C,D",3211,2.7,x-ray diffraction,False,True
+3MKW,STRUCT_3MKW_1,COMPLEX_3MKW_BP_UT,True,A:\project\data\raw\pdb\3mkw.pdb,259848,"B,P","U,T",2530,,PENDING_DOWNLOAD,False,True
+3MOJ,STRUCT_3MOJ_1,COMPLEX_3MOJ__,True,A:\project\data\temp\PEMPNI\MT_PDB\3MOJ_B.mut.G423A.pdb,165884,B,A,0,2.9,x-ray diffraction,False,True
+3MQ6,STRUCT_3MQ6_1,COMPLEX_3MQ6_ABCDEFGH_LKNMPORQ,True,A:\project\data\raw\expanded_pdbs\3mq6.pdb,2185947,"A,B,C,D,E,F,G,H","L,K,N,M,P,O,R,Q",25193,2.0,x-ray diffraction,False,True
+3MQY,STRUCT_3MQY_1,COMPLEX_3MQY_AB_CDEF,True,A:\project\data\raw\expanded_pdbs\3mqy.pdb,584172,"A,B","C,D,E,F",6385,2.0,x-ray diffraction,False,True
+3MVA,STRUCT_3MVA_1,COMPLEX_3MVA_O_DE,True,A:\project\data\raw\expanded_pdbs\3mva.pdb,623619,O,"D,E",3617,2.2,x-ray diffraction,True,True
+3MX9,STRUCT_3MX9_1,COMPLEX_3MX9_A_CD,True,A:\project\data\raw\expanded_pdbs\3mx9.pdb,598428,A,"C,D",3374,2.6,x-ray diffraction,True,True
+3NCI,STRUCT_3NCI_1,COMPLEX_3NCI_A_TP,True,A:\project\data\raw\pdb\3nci.pdb,1506681,A,"T,P",9408,1.79,x-ray diffraction,False,False
+3NDK,STRUCT_3NDK_1,COMPLEX_3NDK_A_TP,True,A:\project\data\raw\pdb\3ndk.pdb,803115,A,"T,P",8907,,PENDING_DOWNLOAD,True,False
+3NGI,STRUCT_3NGI_1,COMPLEX_3NGI_A_TP,True,A:\project\data\raw\expanded_pdbs\3ngi.pdb,822624,A,"T,P",8990,1.89,x-ray diffraction,True,True
+3NGZ,STRUCT_3NGZ_1,COMPLEX_3NGZ_AB_CD,True,A:\project\data\raw\expanded_pdbs\3ngz.pdb,358911,"A,B","C,D",3845,2.1,x-ray diffraction,False,True
+3NH0,STRUCT_3NH0_1,COMPLEX_3NH0_AB_CD,True,A:\project\data\raw\pdb\3nh0.pdb,330885,"A,B","C,D",3576,2.3,x-ray diffraction,False,False
+3NHG,STRUCT_3NHG_1,COMPLEX_3NHG_A_TP,True,A:\project\data\raw\pdb\3nhg.pdb,1448361,A,"T,P",8343,,PENDING_DOWNLOAD,True,False
+3O9X,STRUCT_3O9X_1,COMPLEX_3O9X_AB_FE,True,A:\project\data\raw\pdb\3o9x.pdb,317115,"A,B","F,E",3396,,PENDING_DOWNLOAD,True,True
+3OD8,STRUCT_3OD8_1,COMPLEX_3OD8_ABCDEFGH_IJKLMNOP,True,A:\project\data\raw\expanded_pdbs\3od8.pdb,895850,"A,B,C,D,E,F,G,H","I,J,K,L,M,N,O,P",7663,2.4,x-ray diffraction,True,True
+3ODA,STRUCT_3ODA_1,COMPLEX_3ODA_ABCDEFGH_IJKLMNOP,True,A:\project\data\raw\pdb\3oda.pdb,723816,"A,B,C,D,E,F,G,H","I,J,K,L,M,N,O,P",7552,2.64,x-ray diffraction,False,False
+3ODC,STRUCT_3ODC_1,COMPLEX_3ODC_AB_CDEF,True,A:\project\data\raw\pdb\3odc.pdb,220320,"A,B","C,D,E,F",2199,2.8,x-ray diffraction,False,True
+3ODE,STRUCT_3ODE_1,COMPLEX_3ODE_AB_CDEF,True,A:\project\data\raw\expanded_pdbs\3ode.pdb,218619,"A,B","C,D,E,F",2129,2.95,x-ray diffraction,True,True
+3ODH,STRUCT_3ODH_1,COMPLEX_3ODH_ABEF_CDGH,True,A:\project\data\raw\pdb\3odh.pdb,1271538,"A,B,E,F","C,D,G,H",7695,,PENDING_DOWNLOAD,False,True
+3OL6,STRUCT_3OL6_1,COMPLEX_3OL6__,True,A:\project\data\temp\PEMPNI\MT_PDB\3OL6_A.mut.K125A.pdb,421584,"A,E,I,M","B,C,D,F,G,H,J,K,L,N,O,P",0,2.5,x-ray diffraction,False,True
+3ON0,STRUCT_3ON0_1,COMPLEX_3ON0_ABCD_P,True,A:\project\data\raw\pdb\3on0.pdb,718632,"A,B,C,D",P,4226,,PENDING_DOWNLOAD,False,True
+3OOL,STRUCT_3OOL_1,COMPLEX_3OOL_A_CD,True,A:\project\data\raw\expanded_pdbs\3ool.pdb,509247,A,"C,D",2877,2.3,x-ray diffraction,True,True
+3OQM,STRUCT_3OQM_1,COMPLEX_3OQM_ASCD_EB,True,A:\project\data\raw\pdb\3oqm.pdb,631395,"A,S,C,D","E,B",7152,,PENDING_DOWNLOAD,False,True
+3OQN,STRUCT_3OQN_1,COMPLEX_3OQN_ASCD_EB,True,A:\project\data\raw\pdb\3oqn.pdb,623457,"A,S,C,D","E,B",7082,,PENDING_DOWNLOAD,False,True
+3OSF,STRUCT_3OSF_1,COMPLEX_3OSF_AD_BCEF,True,A:\project\data\raw\expanded_pdbs\3osf.pdb,295938,"A,D","B,C,E,F",3130,2.03,x-ray diffraction,True,True
+3OSG,STRUCT_3OSG_1,COMPLEX_3OSG_AD_BCEF,True,A:\project\data\raw\pdb\3osg.pdb,282609,"A,D","B,C,E,F",3034,2.0,x-ray diffraction,False,True
+3PIH,STRUCT_3PIH_1,COMPLEX_3PIH_A_D,True,A:\project\data\raw\pdb\3pih.pdb,635364,A,D,7093,,PENDING_DOWNLOAD,True,True
+3POV,STRUCT_3POV_1,COMPLEX_3POV_A_CD,True,A:\project\data\raw\pdb\3pov.pdb,759942,A,"C,D",4373,,PENDING_DOWNLOAD,False,True
+3PVP,STRUCT_3PVP_1,COMPLEX_3PVP_AB_CDEF,True,A:\project\data\raw\pdb\3pvp.pdb,474255,"A,B","C,D,E,F",2654,,PENDING_DOWNLOAD,False,True
+3PVV,STRUCT_3PVV_1,COMPLEX_3PVV_AB_CDEF,True,A:\project\data\raw\pdb\3pvv.pdb,489726,"A,B","C,D,E,F",2744,2.0,x-ray diffraction,False,True
+3Q05,STRUCT_3Q05_1,COMPLEX_3Q05_ACDB_KL,True,A:\project\data\raw\pdb\3q05.pdb,757350,"A,C,D,B","K,L",8677,,PENDING_DOWNLOAD,True,False
+3Q0B,STRUCT_3Q0B_1,COMPLEX_3Q0B_X_A,True,A:\project\data\raw\pdb\3q0b.pdb,152685,X,A,1402,,PENDING_DOWNLOAD,False,True
+3Q0D,STRUCT_3Q0D_1,COMPLEX_3Q0D_XA_BC,True,A:\project\data\raw\pdb\3q0d.pdb,292329,"X,A","B,C",2630,,PENDING_DOWNLOAD,False,True
+3Q0F,STRUCT_3Q0F_1,COMPLEX_3Q0F_XA_BC,True,A:\project\data\raw\pdb\3q0f.pdb,261144,"X,A","B,C",2682,,PENDING_DOWNLOAD,False,True
+3Q8L,STRUCT_3Q8L_1,COMPLEX_3Q8L_A_DEF,True,A:\project\data\raw\expanded_pdbs\3q8l.pdb,665253,A,"D,E,F",3864,2.32,x-ray diffraction,False,True
+3QFQ,STRUCT_3QFQ_1,COMPLEX_3QFQ_ABE_WC,True,A:\project\data\raw\expanded_pdbs\3qfq.pdb,663876,"A,B,E","W,C",3783,2.9,x-ray diffraction,True,True
+3QI5,STRUCT_3QI5_1,COMPLEX_3QI5_AB_CDEF,True,A:\project\data\raw\expanded_pdbs\3qi5.pdb,428733,"A,B","C,D,E,F",4507,2.2,x-ray diffraction,True,True
+3QMG,STRUCT_3QMG_1,COMPLEX_3QMG_A_BC,True,A:\project\data\raw\pdb\3qmg.pdb,120609,A,"B,C",911,2.3,x-ray diffraction,False,True
+3QNN,STRUCT_3QNN_1,COMPLEX_3QNN_A_TP,True,A:\project\data\raw\pdb\3qnn.pdb,1445040,A,"T,P",8806,,PENDING_DOWNLOAD,True,False
+3QNO,STRUCT_3QNO_1,COMPLEX_3QNO_A_TP,True,A:\project\data\raw\pdb\3qno.pdb,1471041,A,"T,P",9000,,PENDING_DOWNLOAD,True,False
+3QSU,STRUCT_3QSU_1,COMPLEX_3QSU__,True,A:\project\data\temp\PEMPNI\MT_PDB\3QSU_A.mut.K33A.pdb,46814,"A,B,H,I,K,M,C,D,E,F,G,J,N,S","R,P",0,2.2,x-ray diffraction,False,True
+3QYM,STRUCT_3QYM_1,COMPLEX_3QYM_ABCDEFGH_IJKLMNOP,True,A:\project\data\raw\pdb\3qym.pdb,2318625,"A,B,C,D,E,F,G,H","I,J,K,L,M,N,O,P",13681,,PENDING_DOWNLOAD,False,True
+3R8F,STRUCT_3R8F_1,COMPLEX_3R8F_ABCD_E,True,A:\project\data\raw\pdb\3r8f.pdb,1820394,"A,B,C,D",E,10874,,PENDING_DOWNLOAD,True,True
+3RN2,STRUCT_3RN2_1,COMPLEX_3RN2_AB_KL,True,A:\project\data\raw\expanded_pdbs\3rn2.pdb,712416,"A,B","K,L",3978,2.55,x-ray diffraction,True,True
+3RN5,STRUCT_3RN5_1,COMPLEX_3RN5_ABCD_KLMN,True,A:\project\data\raw\pdb\3rn5.pdb,1352862,"A,B,C,D","K,L,M,N",7944,2.5,x-ray diffraction,False,True
+3RNU,STRUCT_3RNU_1,COMPLEX_3RNU_ABCD_KL,True,A:\project\data\raw\pdb\3rnu.pdb,1160568,"A,B,C,D","K,L",7082,2.5,x-ray diffraction,False,True
+3RW6,STRUCT_3RW6_1,COMPLEX_3RW6__,True,A:\project\data\temp\PEMPNI\MT_PDB\3RW6_A.mut.E151A.pdb,265028,"A,B","H,F",0,2.3,x-ray diffraction,False,True
+3S6I,STRUCT_3S6I_1,COMPLEX_3S6I_AD_BCEF,True,A:\project\data\raw\expanded_pdbs\3s6i.pdb,720657,"A,D","B,C,E,F",4143,2.28,x-ray diffraction,False,True
+3SLP,STRUCT_3SLP_1,COMPLEX_3SLP_ABC_DE,True,A:\project\data\raw\expanded_pdbs\3slp.pdb,582309,"A,B,C","D,E",6460,2.3,x-ray diffraction,False,True
+3SM4,STRUCT_3SM4_1,COMPLEX_3SM4_ABC_DE,True,A:\project\data\raw\expanded_pdbs\3sm4.pdb,1113021,"A,B,C","D,E",6607,1.88,x-ray diffraction,True,True
+3SPD,STRUCT_3SPD_1,COMPLEX_3SPD_ABCD_EFGH,True,A:\project\data\raw\expanded_pdbs\3spd.pdb,792666,"A,B,C,D","E,F,G,H",8843,1.91,x-ray diffraction,True,True
+3SQ2,STRUCT_3SQ2_1,COMPLEX_3SQ2_A_TP,True,A:\project\data\raw\expanded_pdbs\3sq2.pdb,1412696,A,"T,P",8336,2.1,x-ray diffraction,True,True
+3SUN,STRUCT_3SUN_1,COMPLEX_3SUN_A_TP,True,A:\project\data\raw\pdb\3sun.pdb,1368981,A,"T,P",8083,,PENDING_DOWNLOAD,True,False
+3SUO,STRUCT_3SUO_1,COMPLEX_3SUO_A_TP,True,A:\project\data\raw\pdb\3suo.pdb,1382589,A,"T,P",8216,,PENDING_DOWNLOAD,True,False
+3SUP,STRUCT_3SUP_1,COMPLEX_3SUP_A_TP,True,A:\project\data\raw\pdb\3sup.pdb,1387287,A,"T,P",8254,,PENDING_DOWNLOAD,True,False
+3SUQ,STRUCT_3SUQ_1,COMPLEX_3SUQ_A_TP,True,A:\project\data\raw\pdb\3suq.pdb,1355697,A,"T,P",7934,,PENDING_DOWNLOAD,True,False
+3SZQ,STRUCT_3SZQ_1,COMPLEX_3SZQ_A_BC,True,A:\project\data\raw\pdb\3szq.pdb,226800,A,"B,C",2122,2.35,x-ray diffraction,False,True
+3THW,STRUCT_3THW_1,COMPLEX_3THW_AB_D,True,A:\project\data\raw\pdb\3thw.pdb,2468475,"A,B",D,14870,,PENDING_DOWNLOAD,False,True
+3THX,STRUCT_3THX_1,COMPLEX_3THX_AB_DE,True,A:\project\data\raw\pdb\3thx.pdb,2465802,"A,B","D,E",14514,,PENDING_DOWNLOAD,False,True
+3THZ,STRUCT_3THZ_1,COMPLEX_3THZ_AB_DE,True,A:\project\data\raw\pdb\3thz.pdb,2501685,"A,B","D,E",14625,,PENDING_DOWNLOAD,False,True
+3TMM,STRUCT_3TMM_1,COMPLEX_3TMM_A_BC,True,A:\project\data\raw\pdb\3tmm.pdb,537840,A,"B,C",2869,2.5,x-ray diffraction,False,True
+3U3W,STRUCT_3U3W_1,COMPLEX_3U3W_ABPQ_YZ,True,A:\project\data\raw\expanded_pdbs\3u3w.pdb,523827,"A,B,P,Q","Y,Z",5817,2.4,x-ray diffraction,False,True
+3UFD,STRUCT_3UFD_1,COMPLEX_3UFD_ABEF_CDGH,True,A:\project\data\raw\pdb\3ufd.pdb,709884,"A,B,E,F","C,D,G,H",4039,2.8,x-ray diffraction,False,True
+3UIQ,STRUCT_3UIQ_1,COMPLEX_3UIQ_A_TP,True,A:\project\data\raw\expanded_pdbs\3uiq.pdb,1418877,A,"T,P",8572,1.88,x-ray diffraction,False,True
+3UPU,STRUCT_3UPU_1,COMPLEX_3UPU_ABC_DEF,True,A:\project\data\raw\expanded_pdbs\3upu.pdb,1882278,"A,B,C","D,E,F",11047,3.3,x-ray diffraction,True,True
+3UZS,STRUCT_3UZS_1,COMPLEX_3UZS__,True,A:\project\data\temp\PEMPNI\MT_PDB\3UZS_A.mut.H280A.pdb,438368,"A,B,G",C,0,4.52,x-ray diffraction,False,True
+3VAK,STRUCT_3VAK_1,COMPLEX_3VAK_ABPE_,True,A:\project\data\raw\expanded_pdbs\3vak.pdb,556794,"A,B,P,E",NONE,3336,2.17,x-ray diffraction,False,True
+3VOK,STRUCT_3VOK_1,COMPLEX_3VOK_A_U,True,A:\project\data\raw\pdb\3vok.pdb,347328,A,U,1907,2.0,x-ray diffraction,False,True
+3VXV,STRUCT_3VXV_1,COMPLEX_3VXV_A_BC,True,A:\project\data\raw\pdb\3vxv.pdb,239112,A,"B,C",1285,,PENDING_DOWNLOAD,False,True
+3VXX,STRUCT_3VXX_1,COMPLEX_3VXX_A_BC,True,A:\project\data\raw\pdb\3vxx.pdb,146286,A,"B,C",1240,,PENDING_DOWNLOAD,False,True
+3VYB,STRUCT_3VYB_1,COMPLEX_3VYB_A_BC,True,A:\project\data\raw\pdb\3vyb.pdb,219753,A,"B,C",1161,,PENDING_DOWNLOAD,False,True
+3VYX,STRUCT_3VYX_1,COMPLEX_3VYX__,True,A:\project\data\temp\PEMPNI\MT_PDB\3VYX_A.mut.H207A.pdb,96739,A,"B,C",0,2.29,x-ray diffraction,False,True
+3VYY,STRUCT_3VYY_1,COMPLEX_3VYY__,True,A:\project\data\temp\PEMPNI\MT_PDB\3VYY_A.mut.N30A.pdb,142672,"A,B","C,D,E,F,G",0,2.9,x-ray diffraction,False,True
+3W1S,STRUCT_3W1S_1,COMPLEX_3W1S_ABC_,True,A:\project\data\raw\pdb\3w1s.pdb,278802,"A,B,C",B,2895,,PENDING_DOWNLOAD,True,False
+3W1T,STRUCT_3W1T_1,COMPLEX_3W1T_AB_,True,A:\project\data\raw\pdb\3w1t.pdb,518967,"A,B",B,5595,,PENDING_DOWNLOAD,True,False
+3W6V,STRUCT_3W6V_1,COMPLEX_3W6V_A_BC,True,A:\project\data\raw\pdb\3w6v.pdb,161190,A,"B,C",1555,,PENDING_DOWNLOAD,True,False
+3WPC,STRUCT_3WPC_1,COMPLEX_3WPC_AB_FE,True,A:\project\data\raw\pdb\3wpc.pdb,2299023,"A,B","F,E",14082,1.6,x-ray diffraction,False,True
+3WPD,STRUCT_3WPD_1,COMPLEX_3WPD_A_C,True,A:\project\data\raw\expanded_pdbs\3wpd.pdb,572278,A,C,6196,2.75,x-ray diffraction,True,True
+3WTS,STRUCT_3WTS_1,COMPLEX_3WTS_ABCFGH_DEIJ,True,A:\project\data\raw\pdb\3wts.pdb,649701,"A,B,C,F,G,H","D,E,I,J",7094,2.35,x-ray diffraction,False,True
+3WTT,STRUCT_3WTT_1,COMPLEX_3WTT_ABCFGH_DEIJ,True,A:\project\data\raw\pdb\3wtt.pdb,653022,"A,B,C,F,G,H","D,E,I,J",7083,,PENDING_DOWNLOAD,True,False
+3ZDA,STRUCT_3ZDA_1,COMPLEX_3ZDA_A_BC,True,A:\project\data\raw\pdb\3zda.pdb,241461,A,"B,C",2378,,PENDING_DOWNLOAD,False,True
+3ZH2,STRUCT_3ZH2_1,COMPLEX_3ZH2_ABCD_EG,True,A:\project\data\raw\pdb\3zh2.pdb,1834812,"A,B,C,D","E,G",11217,,PENDING_DOWNLOAD,False,True
+3ZI5,STRUCT_3ZI5_1,COMPLEX_3ZI5_AD_BCEF,True,A:\project\data\raw\pdb\3zi5.pdb,653022,"A,D","B,C,E,F",3642,,PENDING_DOWNLOAD,True,True
+3ZKC,STRUCT_3ZKC_1,COMPLEX_3ZKC_AB_CD,True,A:\project\data\raw\pdb\3zkc.pdb,184437,"A,B","C,D",1834,,PENDING_DOWNLOAD,False,True
+3ZLJ,STRUCT_3ZLJ_1,COMPLEX_3ZLJ_ABCD_EF,True,A:\project\data\raw\pdb\3zlj.pdb,2236734,"A,B,C,D","E,F",13233,,PENDING_DOWNLOAD,True,False
+3ZPL,STRUCT_3ZPL_1,COMPLEX_3ZPL_ABEF_CDGH,True,A:\project\data\raw\pdb\3zpl.pdb,1209249,"A,B,E,F","C,D,G,H",6759,,PENDING_DOWNLOAD,False,True
+4A15,STRUCT_4A15_1,COMPLEX_4A15_A_E,True,A:\project\data\raw\pdb\4a15.pdb,862326,A,E,5062,2.2,x-ray diffraction,False,True
+4A75,STRUCT_4A75_1,COMPLEX_4A75_ACEG_BDFH,True,A:\project\data\raw\pdb\4a75.pdb,600858,"A,C,E,G","B,D,F,H",3646,,PENDING_DOWNLOAD,True,True
+4A76,STRUCT_4A76_1,COMPLEX_4A76_ACEG_BDFH,True,A:\project\data\raw\pdb\4a76.pdb,597375,"A,C,E,G","B,D,F,H",3475,,PENDING_DOWNLOAD,True,True
+4AQU,STRUCT_4AQU_1,COMPLEX_4AQU_AB_CD,True,A:\project\data\raw\pdb\4aqu.pdb,627345,"A,B","C,D",3567,,PENDING_DOWNLOAD,False,True
+4ATI,STRUCT_4ATI_1,COMPLEX_4ATI_AB_CD,True,A:\project\data\raw\expanded_pdbs\4ati.pdb,326754,"A,B","C,D",1728,2.6,x-ray diffraction,True,True
+4ATK,STRUCT_4ATK_1,COMPLEX_4ATK_AB_CD,True,A:\project\data\raw\pdb\4atk.pdb,313794,"A,B","C,D",1653,2.95,x-ray diffraction,False,True
+4B20,STRUCT_4B20_1,COMPLEX_4B20_AB_CDFG,True,A:\project\data\raw\pdb\4b20.pdb,392040,"A,B","C,D,F,G",4290,,PENDING_DOWNLOAD,False,True
+4B5F,STRUCT_4B5F_1,COMPLEX_4B5F_A_UV,True,A:\project\data\raw\expanded_pdbs\4b5f.pdb,273962,A,"U,V",2835,2.01,x-ray diffraction,True,True
+4BNC,STRUCT_4BNC_1,COMPLEX_4BNC_A_BC,True,A:\project\data\raw\pdb\4bnc.pdb,220482,A,"B,C",1138,2.9,x-ray diffraction,False,True
+4BQA,STRUCT_4BQA_1,COMPLEX_4BQA_ADG_BCEFHI,True,A:\project\data\raw\pdb\4bqa.pdb,350325,"A,D,G","B,C,E,F,H,I",3704,,PENDING_DOWNLOAD,False,True
+4BXO,STRUCT_4BXO_1,COMPLEX_4BXO_AB_HI,True,A:\project\data\raw\pdb\4bxo.pdb,361422,"A,B","H,I",3611,2.15,x-ray diffraction,False,True
+4C2T,STRUCT_4C2T_1,COMPLEX_4C2T_ABCD_MNOP,True,A:\project\data\raw\pdb\4c2t.pdb,3623616,"A,B,C,D","M,N,O,P",22545,,PENDING_DOWNLOAD,False,True
+4CH1,STRUCT_4CH1_1,COMPLEX_4CH1_A_B,True,A:\project\data\raw\expanded_pdbs\4ch1.pdb,2130138,A,B,1734,,solution nmr,True,True
+4CIO,STRUCT_4CIO_1,COMPLEX_4CIO__,True,A:\project\data\temp\PEMPNI\MT_PDB\4CIO_A.mut.A110T.pdb,74273,A,B,0,,solution nmr,False,True
+4CJA,STRUCT_4CJA_1,COMPLEX_4CJA_A_BC,True,A:\project\data\raw\pdb\4cja.pdb,1106379,A,"B,C",6553,,PENDING_DOWNLOAD,False,True
+4CN2,STRUCT_4CN2_1,COMPLEX_4CN2_CD_AB,True,A:\project\data\raw\pdb\4cn2.pdb,405972,"C,D","A,B",2206,,PENDING_DOWNLOAD,False,True
+4CN3,STRUCT_4CN3_1,COMPLEX_4CN3_ABCD_EFGH,True,A:\project\data\raw\pdb\4cn3.pdb,741960,"A,B,C,D","E,F,G,H",4287,,PENDING_DOWNLOAD,False,True
+4CN5,STRUCT_4CN5_1,COMPLEX_4CN5_AB_CD,True,A:\project\data\raw\pdb\4cn5.pdb,407511,"A,B","C,D",2298,,PENDING_DOWNLOAD,False,True
+4CN7,STRUCT_4CN7_1,COMPLEX_4CN7_ABEF_CDGH,True,A:\project\data\raw\pdb\4cn7.pdb,694494,"A,B,E,F","C,D,G,H",3925,,PENDING_DOWNLOAD,False,True
+4DQI,STRUCT_4DQI_1,COMPLEX_4DQI_AD_BCEF,True,A:\project\data\raw\pdb\4dqi.pdb,2759751,"A,D","B,C,E,F",21812,1.69,x-ray diffraction,False,False
+4DQP,STRUCT_4DQP_1,COMPLEX_4DQP_AD_BCEF,True,A:\project\data\raw\expanded_pdbs\4dqp.pdb,2689200,"A,D","B,C,E,F",21393,1.74,x-ray diffraction,False,True
+4DS5,STRUCT_4DS5_1,COMPLEX_4DS5_AD_BCEF,True,A:\project\data\raw\expanded_pdbs\4ds5.pdb,2587626,"A,D","B,C,E,F",20763,1.68,x-ray diffraction,False,True
+4DTM,STRUCT_4DTM_1,COMPLEX_4DTM_A_TP,True,A:\project\data\raw\pdb\4dtm.pdb,1425843,A,"T,P",8696,,PENDING_DOWNLOAD,False,True
+4DU1,STRUCT_4DU1_1,COMPLEX_4DU1_A_TP,True,A:\project\data\raw\expanded_pdbs\4du1.pdb,1420240,A,"T,P",8375,2.15,x-ray diffraction,True,True
+4DU3,STRUCT_4DU3_1,COMPLEX_4DU3_A_TP,True,A:\project\data\raw\expanded_pdbs\4du3.pdb,1424952,A,"T,P",8557,2.02,x-ray diffraction,True,True
+4ED5,STRUCT_4ED5_1,COMPLEX_4ED5__,True,A:\project\data\temp\PEMPNI\MT_PDB\4ED5_A.mut.N21A.pdb,138859,"A,B",NONE,0,2.0,x-ray diffraction,False,True
+4EGY,STRUCT_4EGY_1,COMPLEX_4EGY_AB_TU,True,A:\project\data\raw\pdb\4egy.pdb,394713,"A,B","T,U",2150,,PENDING_DOWNLOAD,False,True
+4EJY,STRUCT_4EJY_1,COMPLEX_4EJY_AB_CDEF,True,A:\project\data\raw\pdb\4ejy.pdb,579231,"A,B","C,D,E,F",6451,,PENDING_DOWNLOAD,False,True
+4EJZ,STRUCT_4EJZ_1,COMPLEX_4EJZ_AB_CDEF,True,A:\project\data\raw\pdb\4ejz.pdb,529983,"A,B","C,D,E,F",5958,,PENDING_DOWNLOAD,True,False
+4EOT,STRUCT_4EOT_1,COMPLEX_4EOT_AB_CD,True,A:\project\data\raw\pdb\4eot.pdb,389772,"A,B","C,D",2149,,PENDING_DOWNLOAD,False,True
+4ERD,STRUCT_4ERD_1,COMPLEX_4ERD__,True,A:\project\data\temp\PEMPNI\MT_PDB\4ERD_A.mut.R465A.pdb,148498,"A,B","C,D",0,2.59,x-ray diffraction,False,True
+4F2J,STRUCT_4F2J_1,COMPLEX_4F2J_C_A,True,A:\project\data\raw\pdb\4f2j.pdb,183951,C,A,857,,PENDING_DOWNLOAD,True,True
+4F6N,STRUCT_4F6N_1,COMPLEX_4F6N_A_DE,True,A:\project\data\raw\pdb\4f6n.pdb,351540,A,"D,E",1811,,PENDING_DOWNLOAD,False,True
+4FB3,STRUCT_4FB3_1,COMPLEX_4FB3_ABE_CW,True,A:\project\data\raw\pdb\4fb3.pdb,668979,"A,B,E","C,W",3787,,PENDING_DOWNLOAD,False,True
+4FGN,STRUCT_4FGN_1,COMPLEX_4FGN_AB_ZY,True,A:\project\data\raw\pdb\4fgn.pdb,528444,"A,B","Z,Y",2967,,PENDING_DOWNLOAD,False,True
+4FJI,STRUCT_4FJI_1,COMPLEX_4FJI_A_TP,True,A:\project\data\raw\expanded_pdbs\4fji.pdb,1376190,A,"T,P",8165,2.2,x-ray diffraction,False,True
+4FK0,STRUCT_4FK0_1,COMPLEX_4FK0_A_TP,True,A:\project\data\raw\expanded_pdbs\4fk0.pdb,1391823,A,"T,P",8341,2.18,x-ray diffraction,False,True
+4FLW,STRUCT_4FLW_1,COMPLEX_4FLW_A_PT,True,A:\project\data\raw\expanded_pdbs\4flw.pdb,1185111,A,"P,T",7242,2.15,x-ray diffraction,False,True
+4FTH,STRUCT_4FTH_1,COMPLEX_4FTH_AB_CD,True,A:\project\data\raw\pdb\4fth.pdb,345546,"A,B","C,D",1969,,PENDING_DOWNLOAD,False,True
+4G4O,STRUCT_4G4O_1,COMPLEX_4G4O_A_BC,True,A:\project\data\raw\expanded_pdbs\4g4o.pdb,484456,A,"B,C",2747,1.95,x-ray diffraction,True,True
+4G4R,STRUCT_4G4R_1,COMPLEX_4G4R_A_BC,True,A:\project\data\raw\expanded_pdbs\4g4r.pdb,482652,A,"B,C",2719,1.95,x-ray diffraction,True,True
+4G92,STRUCT_4G92_1,COMPLEX_4G92_ABC_DE,True,A:\project\data\raw\pdb\4g92.pdb,653265,"A,B,C","D,E",3760,,PENDING_DOWNLOAD,False,True
+4GAT,STRUCT_4GAT_1,COMPLEX_4GAT_A_BC,True,A:\project\data\raw\expanded_pdbs\4gat.pdb,177876,A,"B,C",1856,,solution nmr,True,True
+4GCK,STRUCT_4GCK_1,COMPLEX_4GCK_ABCD_WZ,True,A:\project\data\raw\pdb\4gck.pdb,626049,"A,B,C,D","W,Z",7088,,PENDING_DOWNLOAD,False,True
+4GCL,STRUCT_4GCL_1,COMPLEX_4GCL_ABCDEFGH_WZRT,True,A:\project\data\raw\pdb\4gcl.pdb,1201635,"A,B,C,D,E,F,G,H","W,Z,R,T",13922,,PENDING_DOWNLOAD,False,True
+4GUQ,STRUCT_4GUQ_1,COMPLEX_4GUQ_AB_EF,True,A:\project\data\raw\pdb\4guq.pdb,623295,"A,B","E,F",3533,,PENDING_DOWNLOAD,True,False
+4GZN,STRUCT_4GZN_1,COMPLEX_4GZN_C_AB,True,A:\project\data\raw\expanded_pdbs\4gzn.pdb,270945,C,"A,B",1200,0.99,x-ray diffraction,True,True
+4H10,STRUCT_4H10_1,COMPLEX_4H10_AB_CD,True,A:\project\data\raw\pdb\4h10.pdb,301482,"A,B","C,D",1673,,PENDING_DOWNLOAD,False,True
+4HDU,STRUCT_4HDU_1,COMPLEX_4HDU_A_BC,True,A:\project\data\raw\pdb\4hdu.pdb,148716,A,"B,C",1416,,PENDING_DOWNLOAD,True,False
+4HDV,STRUCT_4HDV_1,COMPLEX_4HDV_A_BC,True,A:\project\data\raw\pdb\4hdv.pdb,148068,A,"B,C",1418,,PENDING_DOWNLOAD,True,False
+4HF1,STRUCT_4HF1_1,COMPLEX_4HF1_AB_CD,True,A:\project\data\raw\pdb\4hf1.pdb,541890,"A,B","C,D",3096,2.22,x-ray diffraction,False,True
+4HF2,STRUCT_4HF2_1,COMPLEX_4HF2_AB_CD,True,A:\project\data\raw\pdb\4hf2.pdb,517509,"A,B","C,D",2927,,PENDING_DOWNLOAD,True,False
+4HJE,STRUCT_4HJE_1,COMPLEX_4HJE_ABCD_EF,True,A:\project\data\raw\expanded_pdbs\4hje.pdb,1211193,"A,B,C,D","E,F",7975,1.91,x-ray diffraction,False,True
+4HN5,STRUCT_4HN5_1,COMPLEX_4HN5_AB_CD,True,A:\project\data\raw\pdb\4hn5.pdb,206388,"A,B","C,D",1929,1.9,x-ray diffraction,False,True
+4HP1,STRUCT_4HP1_1,COMPLEX_4HP1_C_AB,True,A:\project\data\raw\pdb\4hp1.pdb,186219,C,"A,B",882,,PENDING_DOWNLOAD,False,True
+4HP3,STRUCT_4HP3_1,COMPLEX_4HP3_C_AB,True,A:\project\data\raw\pdb\4hp3.pdb,185733,C,"A,B",898,,PENDING_DOWNLOAD,False,True
+4HQB,STRUCT_4HQB_1,COMPLEX_4HQB_ABCDE_MN,True,A:\project\data\raw\pdb\4hqb.pdb,900153,"A,B,C,D,E","M,N",5062,2.3,x-ray diffraction,False,True
+4HT8,STRUCT_4HT8_1,COMPLEX_4HT8__,True,A:\project\data\temp\PEMPNI\MT_PDB\4HT8_A.mut.F42S.pdb,64420,"A,B,C,D,E,F","I,K",0,1.9,x-ray diffraction,False,True
+4HT9,STRUCT_4HT9_1,COMPLEX_4HT9__,True,A:\project\data\temp\PEMPNI\MT_PDB\4HT9_A.mut.F42S.pdb,54457,"A,B,C",D,0,1.8,x-ray diffraction,False,True
+4IQR,STRUCT_4IQR_1,COMPLEX_4IQR_ABEFIJKL_CDGH,True,A:\project\data\raw\expanded_pdbs\4iqr.pdb,1044009,"A,B,E,F,I,J,K,L","C,D,G,H",11783,2.9,x-ray diffraction,True,True
+4IRI,STRUCT_4IRI_1,COMPLEX_4IRI_A_BC,True,A:\project\data\raw\pdb\4iri.pdb,246483,A,"B,C",1272,,PENDING_DOWNLOAD,True,False
+4IUF,STRUCT_4IUF_1,COMPLEX_4IUF_A_B,True,A:\project\data\raw\expanded_pdbs\4iuf.pdb,223722,A,B,1565,2.75,x-ray diffraction,True,True
+4IVZ,STRUCT_4IVZ_1,COMPLEX_4IVZ_ABEF_CDGH,True,A:\project\data\raw\pdb\4ivz.pdb,371223,"A,B,E,F","C,D,G,H",4030,,PENDING_DOWNLOAD,True,False
+4J1J,STRUCT_4J1J_1,COMPLEX_4J1J_DABC_HI,True,A:\project\data\raw\pdb\4j1j.pdb,699921,"D,A,B,C","H,I",8075,,PENDING_DOWNLOAD,False,True
+4J2X,STRUCT_4J2X_1,COMPLEX_4J2X_ABCD_EFGH,True,A:\project\data\raw\expanded_pdbs\4j2x.pdb,1407942,"A,B,C,D","E,F,G,H",8143,2.85,x-ray diffraction,False,True
+4K4G,STRUCT_4K4G_1,COMPLEX_4K4G_AEIM_BCDFGHJKLNOP,True,A:\project\data\raw\expanded_pdbs\4k4g.pdb,1166040,"A,E,I,M","B,C,D,F,G,H,J,K,L,N,O,P",12538,2.15,x-ray diffraction,True,True
+4KB1,STRUCT_4KB1_1,COMPLEX_4KB1_AB_CD,True,A:\project\data\raw\pdb\4kb1.pdb,418122,"A,B","C,D",4475,,PENDING_DOWNLOAD,False,True
+4KIS,STRUCT_4KIS_1,COMPLEX_4KIS_ABCD_EFGHIJKL,True,A:\project\data\raw\expanded_pdbs\4kis.pdb,1252017,"A,B,C,D","E,F,G,H,I,J,K,L",14347,3.2,x-ray diffraction,False,True
+4KLD,STRUCT_4KLD_1,COMPLEX_4KLD_A_TPD,True,A:\project\data\raw\expanded_pdbs\4kld.pdb,334935,A,"T,P,D",3473,1.92,x-ray diffraction,False,True
+4KLQ,STRUCT_4KLQ_1,COMPLEX_4KLQ_A_TPD,True,A:\project\data\raw\expanded_pdbs\4klq.pdb,338256,A,"T,P,D",3467,2.0,x-ray diffraction,False,True
+4KMF,STRUCT_4KMF_1,COMPLEX_4KMF_A_B,True,A:\project\data\raw\expanded_pdbs\4kmf.pdb,144018,A,B,700,1.7,x-ray diffraction,True,True
+4KTQ,STRUCT_4KTQ_1,COMPLEX_4KTQ_A_BC,True,A:\project\data\raw\expanded_pdbs\4ktq.pdb,426951,A,"B,C",4769,2.5,x-ray diffraction,False,True
+4KUD,STRUCT_4KUD_1,COMPLEX_4KUD_ABCDEFGHKL_IJ,True,A:\project\data\raw\pdb\4kud.pdb,1357803,"A,B,C,D,E,F,G,H,K,L","I,J",15732,,PENDING_DOWNLOAD,True,False
+4L0Y,STRUCT_4L0Y_1,COMPLEX_4L0Y_AB_CD,True,A:\project\data\raw\pdb\4l0y.pdb,258876,"A,B","C,D",2584,,PENDING_DOWNLOAD,False,True
+4L0Z,STRUCT_4L0Z_1,COMPLEX_4L0Z_AB_CD,True,A:\project\data\raw\pdb\4l0z.pdb,262359,"A,B","C,D",2670,2.7,x-ray diffraction,False,True
+4L5R,STRUCT_4L5R_1,COMPLEX_4L5R_C_AB,True,A:\project\data\raw\pdb\4l5r.pdb,452061,C,"A,B",2568,1.87,x-ray diffraction,False,True
+4L5S,STRUCT_4L5S_1,COMPLEX_4L5S_AB_CDEFGHI,True,A:\project\data\raw\expanded_pdbs\4l5s.pdb,438291,"A,B","C,D,E,F,G,H,I",4705,2.94,x-ray diffraction,True,True
+4LD9,STRUCT_4LD9_1,COMPLEX_4LD9_ABCDEFGHKL_IJ,True,A:\project\data\raw\expanded_pdbs\4ld9.pdb,1330749,"A,B,C,D,E,F,G,H,K,L","I,J",15140,3.31,x-ray diffraction,False,True
+4LJR,STRUCT_4LJR_1,COMPLEX_4LJR_AB_CD,True,A:\project\data\raw\expanded_pdbs\4ljr.pdb,657639,"A,B","C,D",3845,1.8,x-ray diffraction,True,True
+4LLL,STRUCT_4LLL_1,COMPLEX_4LLL_ABCDIJMO_EFGHKL,True,A:\project\data\raw\expanded_pdbs\4lll.pdb,1927152,"A,B,C,D,I,J,M,O","E,F,G,H,K,L",11037,3.04,x-ray diffraction,True,True
+4LLN,STRUCT_4LLN_1,COMPLEX_4LLN_ABCDIJ_GHEFKL,True,A:\project\data\raw\expanded_pdbs\4lln.pdb,1609956,"A,B,C,D,I,J","G,H,E,F,K,L",9279,2.84,x-ray diffraction,False,True
+4LOZ,STRUCT_4LOZ_1,COMPLEX_4LOZ__,False,UNAVAILABLE,0,A,B,0,,PENDING_DOWNLOAD,True,False
+4M8B,STRUCT_4M8B_1,COMPLEX_4M8B_R_AB,True,A:\project\data\raw\pdb\4m8b.pdb,231093,R,"A,B",2397,,PENDING_DOWNLOAD,True,True
+4M9E,STRUCT_4M9E_1,COMPLEX_4M9E_A_BC,True,A:\project\data\raw\expanded_pdbs\4m9e.pdb,252963,A,"B,C",1247,1.85,x-ray diffraction,True,True
+4M9V,STRUCT_4M9V_1,COMPLEX_4M9V_CF_ABDE,True,A:\project\data\raw\pdb\4m9v.pdb,624105,"C,F","A,B,D,E",3861,,PENDING_DOWNLOAD,True,False
+4MDX,STRUCT_4MDX_1,COMPLEX_4MDX_C_,True,A:\project\data\temp\PEMPNI\MT_PDB\4MDX_A.mut.E78A.pdb,85871,C,C,1,1.5,x-ray diffraction,False,True
+4MHG,STRUCT_4MHG_1,COMPLEX_4MHG_A_BC,True,A:\project\data\raw\expanded_pdbs\4mhg.pdb,282852,A,"B,C",1482,2.2,x-ray diffraction,False,True
+4NGD,STRUCT_4NGD_1,COMPLEX_4NGD__,True,A:\project\data\temp\PEMPNI\MT_PDB\4NGD_A.mut.R927A.pdb,206060,A,B,0,1.96,x-ray diffraction,False,True
+4NHA,STRUCT_4NHA_1,COMPLEX_4NHA__,True,A:\project\data\temp\PEMPNI\MT_PDB\4NHA_A.mut.H982A.pdb,180464,A,B,0,3.4,x-ray diffraction,False,True
+4NI7,STRUCT_4NI7_1,COMPLEX_4NI7_A_B,True,A:\project\data\raw\pdb\4ni7.pdb,385722,A,B,1890,,PENDING_DOWNLOAD,False,True
+4NM6,STRUCT_4NM6_1,COMPLEX_4NM6_A_BC,True,A:\project\data\raw\pdb\4nm6.pdb,668979,A,"B,C",3778,2.03,x-ray diffraction,False,True
+4NNU,STRUCT_4NNU_1,COMPLEX_4NNU_AB_CEDF,True,A:\project\data\raw\pdb\4nnu.pdb,888813,"A,B","C,E,D,F",5077,,PENDING_DOWNLOAD,False,True
+4NOD,STRUCT_4NOD_1,COMPLEX_4NOD_ABGH_CEDFIKJL,True,A:\project\data\raw\pdb\4nod.pdb,1721655,"A,B,G,H","C,E,D,F,I,K,J,L",9985,,PENDING_DOWNLOAD,False,True
+4O3M,STRUCT_4O3M_1,COMPLEX_4O3M_A_PT,True,A:\project\data\raw\pdb\4o3m.pdb,945189,A,"P,T",5412,,PENDING_DOWNLOAD,False,True
+4OI0,STRUCT_4OI0_1,COMPLEX_4OI0__,True,A:\project\data\temp\PEMPNI\MT_PDB\4OI0_A.mut.D124A.pdb,254336,A,B,0,2.2,x-ray diffraction,False,True
+4ON0,STRUCT_4ON0_1,COMPLEX_4ON0_ABCD_EGFH,True,A:\project\data\raw\pdb\4on0.pdb,817209,"A,B,C,D","E,G,F,H",4686,,PENDING_DOWNLOAD,True,False
+4OOG,STRUCT_4OOG_1,COMPLEX_4OOG__,True,A:\project\data\temp\PEMPNI\MT_PDB\4OOG_C.mut.K392A.pdb,228983,"A,B,C",D,0,2.5,x-ray diffraction,False,True
+4OWX,STRUCT_4OWX_1,COMPLEX_4OWX_AB_L,True,A:\project\data\raw\pdb\4owx.pdb,846288,"A,B",L,4906,,PENDING_DOWNLOAD,False,True
+4PMW,STRUCT_4PMW_1,COMPLEX_4PMW__,True,A:\project\data\temp\PEMPNI\MT_PDB\4PMW_A.mut.N661A.pdb,468905,"A,B",NONE,0,2.95,x-ray diffraction,False,True
+4PU3,STRUCT_4PU3_1,COMPLEX_4PU3_ABDC_QP,True,A:\project\data\raw\pdb\4pu3.pdb,1463265,"A,B,D,C","Q,P",17163,,PENDING_DOWNLOAD,True,True
+4PXI,STRUCT_4PXI_1,COMPLEX_4PXI_ABCD_EF,True,A:\project\data\raw\pdb\4pxi.pdb,1182357,"A,B,C,D","E,F",6886,,PENDING_DOWNLOAD,False,True
+4PZI,STRUCT_4PZI_1,COMPLEX_4PZI_A_BC,True,A:\project\data\raw\pdb\4pzi.pdb,190593,A,"B,C",938,,PENDING_DOWNLOAD,False,True
+4QGU,STRUCT_4QGU_1,COMPLEX_4QGU_AB_CD,True,A:\project\data\raw\expanded_pdbs\4qgu.pdb,621270,"A,B","C,D",3608,2.55,x-ray diffraction,False,True
+4QJU,STRUCT_4QJU_1,COMPLEX_4QJU_AB_CD,True,A:\project\data\raw\pdb\4qju.pdb,231336,"A,B","C,D",2418,2.16,x-ray diffraction,False,True
+4QLC,STRUCT_4QLC_1,COMPLEX_4QLC_ABCDEFGHU_IJ,True,A:\project\data\raw\pdb\4qlc.pdb,1159839,"A,B,C,D,E,F,G,H,U","I,J",13355,,PENDING_DOWNLOAD,True,True
+4QPQ,STRUCT_4QPQ_1,COMPLEX_4QPQ_ABCDEFGH_PQ,True,A:\project\data\raw\pdb\4qpq.pdb,746091,"A,B,C,D,E,F,G,H","P,Q",4280,,PENDING_DOWNLOAD,False,True
+4QTJ,STRUCT_4QTJ_1,COMPLEX_4QTJ_A_BC,True,A:\project\data\raw\pdb\4qtj.pdb,339552,A,"B,C",1865,2.1,x-ray diffraction,False,True
+4QTK,STRUCT_4QTK_1,COMPLEX_4QTK_AB_CDEF,True,A:\project\data\raw\expanded_pdbs\4qtk.pdb,359478,"A,B","C,D,E,F",3738,2.99,x-ray diffraction,True,True
+4QVC,STRUCT_4QVC_1,COMPLEX_4QVC__,True,A:\project\data\temp\PEMPNI\MT_PDB\4QVC_D.mut.F42S.pdb,45518,"A,B,C,D,E,F",G,0,1.99,x-ray diffraction,False,True
+4QVD,STRUCT_4QVD_1,COMPLEX_4QVD__,True,A:\project\data\temp\PEMPNI\MT_PDB\4QVD_D.mut.F42S.pdb,46409,"A,B,C,D,E,F",H,0,1.97,x-ray diffraction,False,True
+4R22,STRUCT_4R22_1,COMPLEX_4R22_B_G,True,A:\project\data\raw\pdb\4r22.pdb,123687,B,G,1110,,PENDING_DOWNLOAD,False,True
+4R2E,STRUCT_4R2E_1,COMPLEX_4R2E_A_BC,True,A:\project\data\raw\pdb\4r2e.pdb,253611,A,"B,C",1335,,PENDING_DOWNLOAD,True,False
+4R56,STRUCT_4R56_1,COMPLEX_4R56_AB_CDEF,True,A:\project\data\raw\pdb\4r56.pdb,165807,"A,B","C,D,E,F",1686,2.3,x-ray diffraction,False,True
+4R64,STRUCT_4R64_1,COMPLEX_4R64_A_TPD,True,A:\project\data\raw\expanded_pdbs\4r64.pdb,330075,A,"T,P,D",3519,2.2,x-ray diffraction,False,True
+4R65,STRUCT_4R65_1,COMPLEX_4R65_A_TPD,True,A:\project\data\raw\expanded_pdbs\4r65.pdb,348219,A,"T,P,D",3670,1.95,x-ray diffraction,False,True
+4R66,STRUCT_4R66_1,COMPLEX_4R66_A_TPD,True,A:\project\data\raw\expanded_pdbs\4r66.pdb,356481,A,"T,P,D",3690,2.25,x-ray diffraction,False,True
+4RBO,STRUCT_4RBO_1,COMPLEX_4RBO_AD_BCEF,True,A:\project\data\raw\expanded_pdbs\4rbo.pdb,473769,"A,D","B,C,E,F",3391,3.3,x-ray diffraction,True,True
+4RDU,STRUCT_4RDU_1,COMPLEX_4RDU_AD_BCEF,True,A:\project\data\raw\pdb\4rdu.pdb,412938,"A,D","B,C,E,F",2355,1.85,x-ray diffraction,False,True
+4RKG,STRUCT_4RKG_1,COMPLEX_4RKG_AB_HI,True,A:\project\data\raw\pdb\4rkg.pdb,223722,"A,B","H,I",1110,2.5,x-ray diffraction,False,False
+4RKH,STRUCT_4RKH_1,COMPLEX_4RKH_CDEF_AB,True,A:\project\data\raw\expanded_pdbs\4rkh.pdb,234738,"C,D,E,F","A,B",2243,2.0,x-ray diffraction,False,True
+4S04,STRUCT_4S04_1,COMPLEX_4S04_ABEF_CDGH,True,A:\project\data\raw\expanded_pdbs\4s04.pdb,1567431,"A,B,E,F","C,D,G,H",9060,3.2,x-ray diffraction,True,True
+4S05,STRUCT_4S05_1,COMPLEX_4S05_AB_CD,True,A:\project\data\raw\expanded_pdbs\4s05.pdb,793395,"A,B","C,D",4528,3.8,x-ray diffraction,False,True
+4S0N,STRUCT_4S0N_1,COMPLEX_4S0N_ABCD_EFGH,True,A:\project\data\raw\pdb\4s0n.pdb,807408,"A,B,C,D","E,F,G,H",4812,,PENDING_DOWNLOAD,False,True
+4TMU,STRUCT_4TMU_1,COMPLEX_4TMU_A_B,True,A:\project\data\raw\pdb\4tmu.pdb,440073,A,B,4907,2.4,x-ray diffraction,False,True
+4UUV,STRUCT_4UUV_1,COMPLEX_4UUV_ADGJMPSV_BCEFHIKLNOQRTUWX,True,A:\project\data\raw\expanded_pdbs\4uuv.pdb,812187,"A,D,G,J,M,P,S,V","B,C,E,F,H,I,K,L,N,O,Q,R,T,U,W,X",9352,2.8,x-ray diffraction,False,True
+4UX5,STRUCT_4UX5_1,COMPLEX_4UX5_AB_CD,True,A:\project\data\raw\pdb\4ux5.pdb,453681,"A,B","C,D",2441,,PENDING_DOWNLOAD,True,True
+4WB2,STRUCT_4WB2_1,COMPLEX_4WB2_ABC_,True,A:\project\data\raw\expanded_pdbs\4wb2.pdb,831951,"A,B,C",NONE,3941,1.8,x-ray diffraction,False,True
+4WCG,STRUCT_4WCG_1,COMPLEX_4WCG_AB_CD,True,A:\project\data\raw\expanded_pdbs\4wcg.pdb,273306,"A,B","C,D",1364,1.5,x-ray diffraction,True,True
+4WUL,STRUCT_4WUL_1,COMPLEX_4WUL_AB_HC,True,A:\project\data\raw\pdb\4wul.pdb,376974,"A,B","H,C",2188,2.4,x-ray diffraction,False,False
+4WUZ,STRUCT_4WUZ_1,COMPLEX_4WUZ_ABC_DE,True,A:\project\data\raw\expanded_pdbs\4wuz.pdb,555255,"A,B,C","D,E",6148,2.38,x-ray diffraction,False,True
+4X0Q,STRUCT_4X0Q_1,COMPLEX_4X0Q_AB_EFGH,True,A:\project\data\raw\expanded_pdbs\4x0q.pdb,1890297,"A,B","E,F,G,H",10902,3.9,x-ray diffraction,False,True
+4X23,STRUCT_4X23_1,COMPLEX_4X23_ABCDEFGHVUKLMNOPQRXW_IJST,True,A:\project\data\raw\expanded_pdbs\4x23.pdb,2011473,"A,B,C,D,E,F,G,H,V,U,K,L,M,N,O,P,Q,R,X,W","I,J,S,T",23974,3.5,x-ray diffraction,True,True
+4X5V,STRUCT_4X5V_1,COMPLEX_4X5V_A_DPT,True,A:\project\data\raw\pdb\4x5v.pdb,529497,A,"D,P,T",3019,2.15,x-ray diffraction,False,True
+4X9J,STRUCT_4X9J_1,COMPLEX_4X9J_A_BC,True,A:\project\data\raw\pdb\4x9j.pdb,356076,A,"B,C",2344,,PENDING_DOWNLOAD,False,True
+4XQ8,STRUCT_4XQ8_1,COMPLEX_4XQ8_BA_PT,True,A:\project\data\raw\expanded_pdbs\4xq8.pdb,411804,"B,A","P,T",4236,2.8,x-ray diffraction,True,True
+4XR0,STRUCT_4XR0_1,COMPLEX_4XR0_A_BC,True,A:\project\data\raw\expanded_pdbs\4xr0.pdb,563094,A,"B,C",3125,2.8,x-ray diffraction,True,True
+4XRH,STRUCT_4XRH_1,COMPLEX_4XRH_BA_PT,True,A:\project\data\raw\expanded_pdbs\4xrh.pdb,392769,"B,A","P,T",4131,3.0,x-ray diffraction,False,True
+4Y5W,STRUCT_4Y5W_1,COMPLEX_4Y5W_ABDC_EFMN,True,A:\project\data\raw\expanded_pdbs\4y5w.pdb,1484730,"A,B,D,C","E,F,M,N",17072,3.1,x-ray diffraction,True,True
+4Y60,STRUCT_4Y60_1,COMPLEX_4Y60_C_AB,True,A:\project\data\raw\pdb\4y60.pdb,279450,C,"A,B",1517,,PENDING_DOWNLOAD,False,True
+4YG4,STRUCT_4YG4_1,COMPLEX_4YG4_ABCD_TF,True,A:\project\data\raw\expanded_pdbs\4yg4.pdb,293949,"A,B,C,D","T,F",3193,3.5,x-ray diffraction,True,True
+4YG7,STRUCT_4YG7_1,COMPLEX_4YG7_BDECGK_RT,True,A:\project\data\raw\expanded_pdbs\4yg7.pdb,936441,"B,D,E,C,G,K","R,T",10806,3.77,x-ray diffraction,False,True
+4YGI,STRUCT_4YGI_1,COMPLEX_4YGI_A_B,True,A:\project\data\raw\pdb\4ygi.pdb,145314,A,B,1356,,PENDING_DOWNLOAD,False,True
+4YVI,STRUCT_4YVI_1,COMPLEX_4YVI__,True,A:\project\data\temp\PEMPNI\MT_PDB\4YVI_A.mut.D169A.pdb,276125,"A,B",C,0,3.01,x-ray diffraction,False,True
+4ZPK,STRUCT_4ZPK_1,COMPLEX_4ZPK_AB_CD,True,A:\project\data\raw\pdb\4zpk.pdb,507870,"A,B","C,D",5624,,PENDING_DOWNLOAD,True,True
+4ZSF,STRUCT_4ZSF_1,COMPLEX_4ZSF_A_B,True,A:\project\data\raw\pdb\4zsf.pdb,491832,A,B,2735,1.8,x-ray diffraction,False,True
+5A77,STRUCT_5A77_1,COMPLEX_5A77_AB_CDEF,True,A:\project\data\raw\pdb\5a77.pdb,327969,"A,B","C,D,E,F",3471,,PENDING_DOWNLOAD,False,True
+5AK9,STRUCT_5AK9_1,COMPLEX_5AK9_AEJ_BCDFGHKLN,True,A:\project\data\raw\expanded_pdbs\5ak9.pdb,1363068,"A,E,J","B,C,D,F,G,H,K,L,N",7811,2.6,x-ray diffraction,False,True
+5AKF,STRUCT_5AKF_1,COMPLEX_5AKF_AEI_BCDFGHJKL,True,A:\project\data\raw\expanded_pdbs\5akf.pdb,1344600,"A,E,I","B,C,D,F,G,H,J,K,L",7754,2.45,x-ray diffraction,False,True
+5AKM,STRUCT_5AKM_1,COMPLEX_5AKM_AFK_BCDEGHIJLMNO,True,A:\project\data\raw\expanded_pdbs\5akm.pdb,1301508,"A,F,K","B,C,D,E,G,H,I,J,L,M,N,O",7572,2.4,x-ray diffraction,False,True
+5AWH,STRUCT_5AWH_1,COMPLEX_5AWH_ABCE_CDEF,True,A:\project\data\raw\pdb\5awh.pdb,2263707,"A,B,C,E","C,D,E,F",13805,2.0,x-ray diffraction,False,False
+5C53,STRUCT_5C53_1,COMPLEX_5C53_ABC_TP,True,A:\project\data\raw\pdb\5c53.pdb,1391985,"A,B,C","T,P",14634,,PENDING_DOWNLOAD,True,False
+5CA7,STRUCT_5CA7_1,COMPLEX_5CA7_BA_PT,True,A:\project\data\raw\expanded_pdbs\5ca7.pdb,410751,"B,A","P,T",4320,2.52,x-ray diffraction,False,True
+5CBX,STRUCT_5CBX_1,COMPLEX_5CBX_ABEF_CDGH,True,A:\project\data\raw\pdb\5cbx.pdb,371466,"A,B,E,F","C,D,G,H",3864,,PENDING_DOWNLOAD,False,True
+5CBY,STRUCT_5CBY_1,COMPLEX_5CBY_AB_CD,True,A:\project\data\raw\pdb\5cby.pdb,207684,"A,B","C,D",2012,,PENDING_DOWNLOAD,True,True
+5CBZ,STRUCT_5CBZ_1,COMPLEX_5CBZ_ABEF_CDGH,True,A:\project\data\raw\pdb\5cbz.pdb,366849,"A,B,E,F","C,D,G,H",3814,,PENDING_DOWNLOAD,False,True
+5CC0,STRUCT_5CC0_1,COMPLEX_5CC0_AB_CD,True,A:\project\data\raw\pdb\5cc0.pdb,182331,"A,B","C,D",1751,,PENDING_DOWNLOAD,True,True
+5CO8,STRUCT_5CO8_1,COMPLEX_5CO8_CA_RXH,True,A:\project\data\raw\pdb\5co8.pdb,686637,"C,A","R,X,H",7414,2.4,x-ray diffraction,False,True
+5D39,STRUCT_5D39_1,COMPLEX_5D39_ABCD_NMEF,True,A:\project\data\raw\expanded_pdbs\5d39.pdb,1504899,"A,B,C,D","N,M,E,F",17397,3.2,x-ray diffraction,False,True
+5D4R,STRUCT_5D4R_1,COMPLEX_5D4R_AB_TU,True,A:\project\data\raw\pdb\5d4r.pdb,359154,"A,B","T,U",2261,,PENDING_DOWNLOAD,False,True
+5D4S,STRUCT_5D4S_1,COMPLEX_5D4S_AB_TU,True,A:\project\data\raw\pdb\5d4s.pdb,391068,"A,B","T,U",2220,,PENDING_DOWNLOAD,False,True
+5D8C,STRUCT_5D8C_1,COMPLEX_5D8C_AB_CD,True,A:\project\data\raw\pdb\5d8c.pdb,568539,"A,B","C,D",3028,2.25,x-ray diffraction,False,True
+5D9Y,STRUCT_5D9Y_1,COMPLEX_5D9Y_A_BC,True,A:\project\data\raw\pdb\5d9y.pdb,380700,A,"B,C",4016,,PENDING_DOWNLOAD,False,True
+5DDM,STRUCT_5DDM_1,COMPLEX_5DDM_BA_PT,True,A:\project\data\raw\expanded_pdbs\5ddm.pdb,396819,"B,A","P,T",4167,2.8,x-ray diffraction,False,True
+5DEU,STRUCT_5DEU_1,COMPLEX_5DEU_A_BC,True,A:\project\data\raw\pdb\5deu.pdb,698787,A,"B,C",4060,,PENDING_DOWNLOAD,False,True
+5DFF,STRUCT_5DFF_1,COMPLEX_5DFF_AB_DPV,True,A:\project\data\raw\pdb\5dff.pdb,528444,"A,B","D,P,V",5867,1.57,x-ray diffraction,False,True
+5DNO,STRUCT_5DNO_1,COMPLEX_5DNO__,True,A:\project\data\temp\PEMPNI\MT_PDB\5DNO_A.mut.K436A.pdb,118499,A,B,0,1.8,x-ray diffraction,False,True
+5DWB,STRUCT_5DWB_1,COMPLEX_5DWB_AB_CD,True,A:\project\data\raw\pdb\5dwb.pdb,827577,"A,B","C,D",4954,2.4,x-ray diffraction,False,True
+5E24,STRUCT_5E24_1,COMPLEX_5E24_ABCDEF_GH,True,A:\project\data\raw\pdb\5e24.pdb,2475441,"A,B,C,D,E,F","G,H",14772,2.14,x-ray diffraction,False,True
+5E24;,STRUCT_5E24;_1,COMPLEX_5E24;__,False,UNAVAILABLE,0,A,B,0,,PENDING_DOWNLOAD,False,True
+5E3L,STRUCT_5E3L_1,COMPLEX_5E3L_AB_CD,True,A:\project\data\raw\expanded_pdbs\5e3l.pdb,453681,"A,B","C,D",2610,2.66,x-ray diffraction,False,True
+5E5O,STRUCT_5E5O_1,COMPLEX_5E5O_A_BC,True,A:\project\data\raw\pdb\5e5o.pdb,622242,A,"B,C",3476,,PENDING_DOWNLOAD,False,True
+5E69;,STRUCT_5E69;_1,COMPLEX_5E69;__,False,UNAVAILABLE,0,A,B,0,,PENDING_DOWNLOAD,False,True
+5E6A,STRUCT_5E6A_1,COMPLEX_5E6A_AB_CD,True,A:\project\data\raw\pdb\5e6a.pdb,196992,"A,B","C,D",1825,,PENDING_DOWNLOAD,False,True
+5E6C,STRUCT_5E6C_1,COMPLEX_5E6C_AB_CD,True,A:\project\data\raw\pdb\5e6c.pdb,196992,"A,B","C,D",1841,,PENDING_DOWNLOAD,False,True
+5E8I,STRUCT_5E8I_1,COMPLEX_5E8I_ADGJ_BCEFHIKL,True,A:\project\data\raw\expanded_pdbs\5e8i.pdb,435132,"A,D,G,J","B,C,E,F,H,I,K,L",4721,3.45,x-ray diffraction,True,True
+5ED4,STRUCT_5ED4_1,COMPLEX_5ED4_ABEF_CDGH,True,A:\project\data\raw\pdb\5ed4.pdb,1581930,"A,B,E,F","C,D,G,H",9317,2.4,x-ray diffraction,False,True
+5EDN,STRUCT_5EDN_1,COMPLEX_5EDN_ABGJ_CDEFHIKL,True,A:\project\data\raw\pdb\5edn.pdb,468018,"A,B,G,J","C,D,E,F,H,I,K,L",5197,,PENDING_DOWNLOAD,False,True
+5EEA,STRUCT_5EEA_1,COMPLEX_5EEA_BAGJ_DECFHIKL,True,A:\project\data\raw\pdb\5eea.pdb,496773,"B,A,G,J","D,E,C,F,H,I,K,L",5570,,PENDING_DOWNLOAD,False,True
+5EGB,STRUCT_5EGB_1,COMPLEX_5EGB_A_CD,True,A:\project\data\raw\pdb\5egb.pdb,201933,A,"C,D",1950,,PENDING_DOWNLOAD,False,True
+5EH2,STRUCT_5EH2_1,COMPLEX_5EH2_EF_CDAB,True,A:\project\data\raw\pdb\5eh2.pdb,356319,"E,F","C,D,A,B",3648,,PENDING_DOWNLOAD,True,True
+5EI9,STRUCT_5EI9_1,COMPLEX_5EI9_FE_ACBD,True,A:\project\data\raw\pdb\5ei9.pdb,362232,"F,E","A,C,B,D",3714,,PENDING_DOWNLOAD,True,True
+5EIM,STRUCT_5EIM_1,COMPLEX_5EIM__,True,A:\project\data\temp\PEMPNI\MT_PDB\5EIM_A.mut.R349A.pdb,128572,"A,B","C,D",0,1.54,x-ray diffraction,False,True
+5ELH,STRUCT_5ELH_1,COMPLEX_5ELH__,True,A:\project\data\temp\PEMPNI\MT_PDB\5ELH_A.mut.F149A.pdb,104729,"A,B",NONE,0,1.8,x-ray diffraction,False,True
+5ELK,STRUCT_5ELK_1,COMPLEX_5ELK__,True,A:\project\data\temp\PEMPNI\MT_PDB\5ELK_A.mut.F316A.pdb,89744,A,R,0,2.3,x-ray diffraction,False,True
+5EN1,STRUCT_5EN1_1,COMPLEX_5EN1__,True,A:\project\data\temp\PEMPNI\MT_PDB\5EN1_A.mut.D49A.pdb,133241,A,B,0,2.58,x-ray diffraction,False,True
+5EV1,STRUCT_5EV1_1,COMPLEX_5EV1__,True,A:\project\data\temp\PEMPNI\MT_PDB\5EV1_A.mut.Q147A.pdb,134618,A,NONE,0,2.04,x-ray diffraction,False,True
+5EXH,STRUCT_5EXH_1,COMPLEX_5EXH_C_AB,True,A:\project\data\raw\pdb\5exh.pdb,126360,C,"A,B",1076,1.3,x-ray diffraction,False,True
+5EYO,STRUCT_5EYO_1,COMPLEX_5EYO_AC_BD,True,A:\project\data\raw\expanded_pdbs\5eyo.pdb,384831,"A,C","B,D",2055,2.39,x-ray diffraction,True,True
+5F55,STRUCT_5F55_1,COMPLEX_5F55_A_C,True,A:\project\data\raw\pdb\5f55.pdb,966006,A,C,5675,2.6,x-ray diffraction,False,True
+5FD3,STRUCT_5FD3_1,COMPLEX_5FD3_AB_CDHI,True,A:\project\data\raw\pdb\5fd3.pdb,510948,"A,B","C,D,H,I",2704,2.42,x-ray diffraction,False,True
+5GAT,STRUCT_5GAT_1,COMPLEX_5GAT_A_BC,True,A:\project\data\raw\pdb\5gat.pdb,5319594,A,"B,C",1856,,PENDING_DOWNLOAD,False,True
+5GKF,STRUCT_5GKF_1,COMPLEX_5GKF_AB_CD,True,A:\project\data\raw\pdb\5gkf.pdb,463644,"A,B","C,D",4485,,PENDING_DOWNLOAD,True,False
+5GKR,STRUCT_5GKR_1,COMPLEX_5GKR_ABCD_T,True,A:\project\data\raw\pdb\5gkr.pdb,1088964,"A,B,C,D",T,6459,,PENDING_DOWNLOAD,False,True
+5GNJ,STRUCT_5GNJ_1,COMPLEX_5GNJ_GIABEFMN_KLCDHJOP,True,A:\project\data\raw\pdb\5gnj.pdb,1199610,"G,I,A,B,E,F,M,N","K,L,C,D,H,J,O,P",6894,,PENDING_DOWNLOAD,False,True
+5GPC,STRUCT_5GPC_1,COMPLEX_5GPC_ABCD_GE,True,A:\project\data\raw\pdb\5gpc.pdb,601020,"A,B,C,D","G,E",6959,,PENDING_DOWNLOAD,False,True
+5GXH,STRUCT_5GXH_1,COMPLEX_5GXH__,True,A:\project\data\temp\PEMPNI\MT_PDB\5GXH_A.mut.E197A.pdb,439907,A,NONE,0,1.8,x-ray diffraction,False,True
+5GZB,STRUCT_5GZB_1,COMPLEX_5GZB_A_BC,True,A:\project\data\raw\pdb\5gzb.pdb,137538,A,"B,C",1238,,PENDING_DOWNLOAD,False,True
+5HO4,STRUCT_5HO4_1,COMPLEX_5HO4__,True,A:\project\data\temp\PEMPNI\MT_PDB\5HO4_A.mut.D49A.pdb,134618,A,B,0,1.85,x-ray diffraction,False,True
+5HR9,STRUCT_5HR9_1,COMPLEX_5HR9_AB_CDEFGH,True,A:\project\data\raw\expanded_pdbs\5hr9.pdb,732240,"A,B","C,D,E,F,G,H",4100,2.2,x-ray diffraction,False,True
+5HRI,STRUCT_5HRI_1,COMPLEX_5HRI_AB_CDEFGH,True,A:\project\data\raw\expanded_pdbs\5hri.pdb,779949,"A,B","C,D,E,F,G,H",4375,2.2,x-ray diffraction,False,True
+5HRL,STRUCT_5HRL_1,COMPLEX_5HRL_AB_CDEFGH,True,A:\project\data\raw\expanded_pdbs\5hrl.pdb,414234,"A,B","C,D,E,F,G,H",4354,2.4,x-ray diffraction,False,True
+5HRT,STRUCT_5HRT_1,COMPLEX_5HRT_A_B,True,A:\project\data\raw\pdb\5hrt.pdb,1298997,A,B,7626,,PENDING_DOWNLOAD,False,True
+5I44,STRUCT_5I44_1,COMPLEX_5I44_BADEGFHIJK_UTZRPW,True,A:\project\data\raw\pdb\5i44.pdb,627021,"B,A,D,E,G,F,H,I,J,K","U,T,Z,R,P,W",7079,,PENDING_DOWNLOAD,False,True
+5III,STRUCT_5III_1,COMPLEX_5III_A_DPT,True,A:\project\data\raw\pdb\5iii.pdb,313146,A,"D,P,T",3173,1.8,x-ray diffraction,False,False
+5IIN,STRUCT_5IIN_1,COMPLEX_5IIN_A_DPT,True,A:\project\data\raw\expanded_pdbs\5iin.pdb,312092,A,"D,P,T",3191,2.15,x-ray diffraction,True,True
+5ITH,STRUCT_5ITH_1,COMPLEX_5ITH_A_B,True,A:\project\data\raw\pdb\5ith.pdb,141750,A,B,681,,PENDING_DOWNLOAD,False,True
+5IUD,STRUCT_5IUD_1,COMPLEX_5IUD_ADGJ_BCEFHIKL,True,A:\project\data\raw\pdb\5iud.pdb,4620807,"A,D,G,J","B,C,E,F,H,I,K,L",28207,,PENDING_DOWNLOAD,False,True
+5JBJ,STRUCT_5JBJ_1,COMPLEX_5JBJ__,True,A:\project\data\temp\PEMPNI\MT_PDB\5JBJ_A.mut.H406A.pdb,447145,A,"X,Y",0,3.58,x-ray diffraction,False,True
+5JH0,STRUCT_5JH0_1,COMPLEX_5JH0_AD_BCEF,True,A:\project\data\raw\pdb\5jh0.pdb,402246,"A,D","B,C,E,F",4489,,PENDING_DOWNLOAD,False,True
+5JK0,STRUCT_5JK0_1,COMPLEX_5JK0_ABCD_EFGH,True,A:\project\data\raw\pdb\5jk0.pdb,2352240,"A,B,C,D","E,F,G,H",14643,,PENDING_DOWNLOAD,False,True
+5K07,STRUCT_5K07_1,COMPLEX_5K07_A_BC,True,A:\project\data\raw\pdb\5k07.pdb,96066,A,"B,C",872,,PENDING_DOWNLOAD,False,True
+5K17,STRUCT_5K17_1,COMPLEX_5K17_AB_CDEF,True,A:\project\data\raw\pdb\5k17.pdb,168318,"A,B","C,D,E,F",1699,,PENDING_DOWNLOAD,False,True
+5K5H,STRUCT_5K5H_1,COMPLEX_5K5H_A_BC,True,A:\project\data\raw\pdb\5k5h.pdb,277020,A,"B,C",1443,,PENDING_DOWNLOAD,False,True
+5K83,STRUCT_5K83_1,COMPLEX_5K83_DCFEBA_IJH,True,A:\project\data\raw\pdb\5k83.pdb,867591,"D,C,F,E,B,A","I,J,H",9837,,PENDING_DOWNLOAD,False,True
+5KE6,STRUCT_5KE6_1,COMPLEX_5KE6_A_BC,True,A:\project\data\raw\expanded_pdbs\5ke6.pdb,299538,A,"B,C",2076,1.99,x-ray diffraction,True,True
+5KE9,STRUCT_5KE9_1,COMPLEX_5KE9_A_BC,True,A:\project\data\raw\pdb\5ke9.pdb,298323,A,"B,C",2056,,PENDING_DOWNLOAD,True,False
+5KEB,STRUCT_5KEB_1,COMPLEX_5KEB_A_BC,True,A:\project\data\raw\pdb\5keb.pdb,287631,A,"B,C",1982,,PENDING_DOWNLOAD,True,False
+5KKQ,STRUCT_5KKQ_1,COMPLEX_5KKQ_AD_BCEF,True,A:\project\data\raw\pdb\5kkq.pdb,991359,"A,D","B,C,E,F",7182,,PENDING_DOWNLOAD,False,True
+5KL2,STRUCT_5KL2_1,COMPLEX_5KL2_A_BC,True,A:\project\data\raw\expanded_pdbs\5kl2.pdb,351945,A,"B,C",2331,1.69,x-ray diffraction,True,True
+5KL6,STRUCT_5KL6_1,COMPLEX_5KL6_A_BC,True,A:\project\data\raw\pdb\5kl6.pdb,341982,A,"B,C",2285,,PENDING_DOWNLOAD,True,False
+5KUB,STRUCT_5KUB_1,COMPLEX_5KUB_A_BC,True,A:\project\data\raw\pdb\5kub.pdb,658125,A,"B,C",5004,1.73,x-ray diffraction,False,True
+5L0M,STRUCT_5L0M_1,COMPLEX_5L0M_A_CB,True,A:\project\data\raw\pdb\5l0m.pdb,230040,A,"C,B",2378,,PENDING_DOWNLOAD,False,True
+5M3H,STRUCT_5M3H_1,COMPLEX_5M3H_R_,True,A:\project\data\temp\PEMPNI\MT_PDB\5M3H_A.mut.R633A.pdb,510311,R,"R,V",1,2.5,x-ray diffraction,False,True
+5MEY,STRUCT_5MEY_1,COMPLEX_5MEY_A_D,True,A:\project\data\raw\pdb\5mey.pdb,243243,A,D,1468,,PENDING_DOWNLOAD,False,True
+5MEZ,STRUCT_5MEZ_1,COMPLEX_5MEZ_AB_DE,True,A:\project\data\raw\pdb\5mez.pdb,454491,"A,B","D,E",2530,,PENDING_DOWNLOAD,False,True
+5MHK,STRUCT_5MHK_1,COMPLEX_5MHK_ACDBJ_GHEF,True,A:\project\data\raw\pdb\5mhk.pdb,670194,"A,C,D,B,J","G,H,E,F",7508,,PENDING_DOWNLOAD,False,True
+5MPF,STRUCT_5MPF_1,COMPLEX_5MPF_AB_EF,True,A:\project\data\raw\pdb\5mpf.pdb,333234,"A,B","E,F",3602,,PENDING_DOWNLOAD,True,False
+5N8O,STRUCT_5N8O_1,COMPLEX_5N8O_A_C,True,A:\project\data\raw\expanded_pdbs\5n8o.pdb,989334,A,C,11351,3.9,electron microscopy,False,True
+5NO6,STRUCT_5NO6_1,COMPLEX_5NO6_ABIN_CFDE,True,A:\project\data\raw\pdb\5no6.pdb,338499,"A,B,I,N","C,F,D,E",3722,,PENDING_DOWNLOAD,True,False
+5SY7,STRUCT_5SY7_1,COMPLEX_5SY7_AB_CD,True,A:\project\data\raw\pdb\5sy7.pdb,490050,"A,B","C,D",5313,,PENDING_DOWNLOAD,False,True
+5SZX,STRUCT_5SZX_1,COMPLEX_5SZX_AB_CD,True,A:\project\data\raw\expanded_pdbs\5szx.pdb,306423,"A,B","C,D",1676,2.25,x-ray diffraction,True,True
+5T01,STRUCT_5T01_1,COMPLEX_5T01_AB_CD,True,A:\project\data\raw\pdb\5t01.pdb,338418,"A,B","C,D",1889,,PENDING_DOWNLOAD,True,False
+5T1J,STRUCT_5T1J_1,COMPLEX_5T1J_AB_CDEF,True,A:\project\data\raw\pdb\5t1j.pdb,872937,"A,B","C,D,E,F",5062,,PENDING_DOWNLOAD,False,True
+5T5C,STRUCT_5T5C_1,COMPLEX_5T5C_AB_CDEF,True,A:\project\data\raw\pdb\5t5c.pdb,1377081,"A,B","C,D,E,F",10712,1.85,x-ray diffraction,False,False
+5TWP,STRUCT_5TWP_1,COMPLEX_5TWP_A_TPD,True,A:\project\data\raw\pdb\5twp.pdb,564489,A,"T,P,D",3175,2.0,x-ray diffraction,False,False
+5U1J,STRUCT_5U1J_1,COMPLEX_5U1J_BACD_UW,True,A:\project\data\raw\pdb\5u1j.pdb,1683585,"B,A,C,D","U,W",10356,,PENDING_DOWNLOAD,False,True
+5U2R,STRUCT_5U2R_1,COMPLEX_5U2R_A_TPD,True,A:\project\data\raw\pdb\5u2r.pdb,346356,A,"T,P,D",3595,1.8,x-ray diffraction,False,True
+5U8G,STRUCT_5U8G_1,COMPLEX_5U8G_A_TPD,True,A:\project\data\raw\expanded_pdbs\5u8g.pdb,576072,A,"T,P,D",3359,2.17,x-ray diffraction,False,True
+5UAN,STRUCT_5UAN_1,COMPLEX_5UAN_ABCD_EF,True,A:\project\data\raw\pdb\5uan.pdb,967059,"A,B,C,D","E,F",5560,,PENDING_DOWNLOAD,True,True
+5UC6,STRUCT_5UC6_1,COMPLEX_5UC6_A_B,True,A:\project\data\raw\pdb\5uc6.pdb,221292,A,B,1916,,PENDING_DOWNLOAD,False,True
+5UDZ,STRUCT_5UDZ_1,COMPLEX_5UDZ__,True,A:\project\data\temp\PEMPNI\MT_PDB\5UDZ_A.mut.E151K.pdb,168505,"A,B","V,W",0,2.0,x-ray diffraction,False,True
+5UM9,STRUCT_5UM9_1,COMPLEX_5UM9_A_DEF,True,A:\project\data\raw\expanded_pdbs\5um9.pdb,591624,A,"D,E,F",6701,2.81,x-ray diffraction,False,True
+5V0L,STRUCT_5V0L_1,COMPLEX_5V0L_AB_CD,True,A:\project\data\raw\pdb\5v0l.pdb,333072,"A,B","C,D",3418,,PENDING_DOWNLOAD,False,True
+5V0Q,STRUCT_5V0Q_1,COMPLEX_5V0Q_A_BC,True,A:\project\data\raw\pdb\5v0q.pdb,320517,A,"B,C",3505,,PENDING_DOWNLOAD,False,True
+5VA0,STRUCT_5VA0_1,COMPLEX_5VA0_AB_CD,True,A:\project\data\raw\pdb\5va0.pdb,179577,"A,B","C,D",1788,,PENDING_DOWNLOAD,False,True
+5VA7,STRUCT_5VA7_1,COMPLEX_5VA7_AB_CD,True,A:\project\data\raw\pdb\5va7.pdb,181278,"A,B","C,D",1779,,PENDING_DOWNLOAD,False,True
+5VFX,STRUCT_5VFX_1,COMPLEX_5VFX_ABCDEFGH_IJKLMNOP,True,A:\project\data\raw\pdb\5vfx.pdb,897156,"A,B,C,D,E,F,G,H","I,J,K,L,M,N,O,P",10251,,PENDING_DOWNLOAD,False,True
+5VMU,STRUCT_5VMU_1,COMPLEX_5VMU_A_DE,True,A:\project\data\raw\pdb\5vmu.pdb,353241,A,"D,E",1787,,PENDING_DOWNLOAD,False,True
+5VMV,STRUCT_5VMV_1,COMPLEX_5VMV_A_DE,True,A:\project\data\raw\expanded_pdbs\5vmv.pdb,381105,A,"D,E",1799,2.31,x-ray diffraction,True,True
+5VMW,STRUCT_5VMW_1,COMPLEX_5VMW_A_DE,True,A:\project\data\raw\expanded_pdbs\5vmw.pdb,353322,A,"D,E",1806,2.4,x-ray diffraction,False,True
+5VMZ,STRUCT_5VMZ_1,COMPLEX_5VMZ_A_DE,True,A:\project\data\raw\pdb\5vmz.pdb,361179,A,"D,E",1868,,PENDING_DOWNLOAD,True,False
+5W1H,STRUCT_5W1H_1,COMPLEX_5W1H__,True,A:\project\data\temp\PEMPNI\MT_PDB\5W1H_A.mut.H328A.pdb,945104,A,B,0,1.99,x-ray diffraction,False,True
+5W2M,STRUCT_5W2M_1,COMPLEX_5W2M_ABCDJKLM_EN,True,A:\project\data\raw\expanded_pdbs\5w2m.pdb,1101600,"A,B,C,D,J,K,L,M","E,N",12926,3.7,x-ray diffraction,False,True
+5W34,STRUCT_5W34_1,COMPLEX_5W34_AB_CD,True,A:\project\data\raw\pdb\5w34.pdb,455544,"A,B","C,D",5137,,PENDING_DOWNLOAD,False,True
+5WWW,STRUCT_5WWW_1,COMPLEX_5WWW__,True,A:\project\data\temp\PEMPNI\MT_PDB\5WWW_A.mut.R271A.pdb,69656,"A,B",NONE,0,1.8,x-ray diffraction,False,True
+5WWX,STRUCT_5WWX_1,COMPLEX_5WWX__,True,A:\project\data\temp\PEMPNI\MT_PDB\5WWX_A.mut.K350A.pdb,63257,A,C,0,2.0,x-ray diffraction,False,True
+5X07,STRUCT_5X07_1,COMPLEX_5X07_FCIL_DEABGHJK,True,A:\project\data\raw\pdb\5x07.pdb,931176,"F,C,I,L","D,E,A,B,G,H,J,K",5405,,PENDING_DOWNLOAD,False,True
+5X11,STRUCT_5X11_1,COMPLEX_5X11_ABCDEFGH_IJMN,True,A:\project\data\raw\expanded_pdbs\5x11.pdb,2289627,"A,B,C,D,E,F,G,H","I,J,M,N",13422,2.65,x-ray diffraction,True,True
+5X5L,STRUCT_5X5L_1,COMPLEX_5X5L_ABEHMN_CDFG,True,A:\project\data\raw\pdb\5x5l.pdb,1145583,"A,B,E,H,M,N","C,D,F,G",6667,,PENDING_DOWNLOAD,True,True
+5XFQ,STRUCT_5XFQ_1,COMPLEX_5XFQ_ABEF_CD,True,A:\project\data\raw\pdb\5xfq.pdb,516375,"A,B,E,F","C,D",5601,2.4,x-ray diffraction,False,False
+5XFR,STRUCT_5XFR_1,COMPLEX_5XFR_ABCD_EF,True,A:\project\data\raw\pdb\5xfr.pdb,533223,"A,B,C,D","E,F",5844,2.25,x-ray diffraction,False,False
+5XRZ,STRUCT_5XRZ_1,COMPLEX_5XRZ_ABCDEFGHIJK_L,True,A:\project\data\raw\expanded_pdbs\5xrz.pdb,1444959,"A,B,C,D,E,F,G,H,I,J,K",L,16666,3.6,x-ray diffraction,False,True
+5XS0,STRUCT_5XS0_1,COMPLEX_5XS0_ABCDEFGHIJKLMNOPQRSTUV_WXYZ,True,A:\project\data\raw\expanded_pdbs\5xs0.pdb,2777733,"A,B,C,D,E,F,G,H,I,J,K,L,M,N,O,P,Q,R,S,T,U,V","W,X,Y,Z",32445,3.0,x-ray diffraction,True,True
+5YEJ,STRUCT_5YEJ_1,COMPLEX_5YEJ_ABC_DFG,True,A:\project\data\raw\expanded_pdbs\5yej.pdb,874395,"A,B,C","D,F,G",5011,2.7,x-ray diffraction,True,True
+5YI2,STRUCT_5YI2_1,COMPLEX_5YI2_ABEFIJMN_CGKODPLH,True,A:\project\data\raw\pdb\5yi2.pdb,1076490,"A,B,E,F,I,J,M,N","C,G,K,O,D,P,L,H",12188,,PENDING_DOWNLOAD,False,True
+5YI3,STRUCT_5YI3_1,COMPLEX_5YI3_ABEFIJMN_CGKOPLHD,True,A:\project\data\raw\pdb\5yi3.pdb,1026351,"A,B,E,F,I,J,M,N","C,G,K,O,P,L,H,D",11717,,PENDING_DOWNLOAD,True,False
+5YJ3,STRUCT_5YJ3_1,COMPLEX_5YJ3_CD_AB,True,A:\project\data\raw\expanded_pdbs\5yj3.pdb,347895,"C,D","A,B",1829,2.85,x-ray diffraction,False,True
+5YZZ,STRUCT_5YZZ_1,COMPLEX_5YZZ_C_AB,True,A:\project\data\raw\pdb\5yzz.pdb,149688,C,"A,B",1393,,PENDING_DOWNLOAD,True,True
+5Z2T,STRUCT_5Z2T_1,COMPLEX_5Z2T_CD_EF,True,A:\project\data\raw\expanded_pdbs\5z2t.pdb,329427,"C,D","E,F",2289,2.62,x-ray diffraction,True,True
+5Z6Z,STRUCT_5Z6Z_1,COMPLEX_5Z6Z_A_DE,True,A:\project\data\raw\expanded_pdbs\5z6z.pdb,337284,A,"D,E",1887,2.3,x-ray diffraction,True,True
+5ZKO,STRUCT_5ZKO_1,COMPLEX_5ZKO_ACGH_BD,True,A:\project\data\raw\expanded_pdbs\5zko.pdb,433350,"A,C,G,H","B,D",2404,3.05,x-ray diffraction,False,True
+5ZMD,STRUCT_5ZMD_1,COMPLEX_5ZMD_ACEG_BDFH,True,A:\project\data\raw\pdb\5zmd.pdb,1236708,"A,C,E,G","B,D,F,H",13828,,PENDING_DOWNLOAD,True,False
+5ZMO,STRUCT_5ZMO_1,COMPLEX_5ZMO_A_BC,True,A:\project\data\raw\expanded_pdbs\5zmo.pdb,173826,A,"B,C",1640,1.69,x-ray diffraction,True,True
+5ZUX,STRUCT_5ZUX_1,COMPLEX_5ZUX_A_BC,True,A:\project\data\raw\expanded_pdbs\5zux.pdb,4352940,A,"B,C",2663,,solution nmr,True,True
+5ZVA,STRUCT_5ZVA_1,COMPLEX_5ZVA_AB_C,True,A:\project\data\raw\expanded_pdbs\5zva.pdb,593568,"A,B",C,3415,2.3,x-ray diffraction,True,True
+5ZVB,STRUCT_5ZVB_1,COMPLEX_5ZVB_AB_C,True,A:\project\data\raw\expanded_pdbs\5zvb.pdb,619002,"A,B",C,3478,2.0,x-ray diffraction,True,True
+6A2H,STRUCT_6A2H_1,COMPLEX_6A2H_A_BC,True,A:\project\data\raw\pdb\6a2h.pdb,85050,A,"B,C",714,,PENDING_DOWNLOAD,False,True
+6A2I,STRUCT_6A2I_1,COMPLEX_6A2I_AB_CD,True,A:\project\data\raw\pdb\6a2i.pdb,157707,"A,B","C,D",1632,,PENDING_DOWNLOAD,False,True
+6A57,STRUCT_6A57_1,COMPLEX_6A57_A_BC,True,A:\project\data\raw\expanded_pdbs\6a57.pdb,185166,A,"B,C",1746,2.7,x-ray diffraction,False,True
+6AKO,STRUCT_6AKO_1,COMPLEX_6AKO_C_AB,True,A:\project\data\raw\pdb\6ako.pdb,281799,C,"A,B",1473,,PENDING_DOWNLOAD,False,True
+6AKP,STRUCT_6AKP_1,COMPLEX_6AKP_C_AB,True,A:\project\data\raw\pdb\6akp.pdb,279045,C,"A,B",1464,,PENDING_DOWNLOAD,False,True
+6ALG,STRUCT_6ALG_1,COMPLEX_6ALG_RGHIJKN_ABR,True,A:\project\data\raw\pdb\6alg.pdb,2232846,"R,G,H,I,J,K,N","A,B,R",26327,,PENDING_DOWNLOAD,True,False
+6AMK,STRUCT_6AMK_1,COMPLEX_6AMK_AB_RZ,True,A:\project\data\raw\pdb\6amk.pdb,318735,"A,B","R,Z",1698,,PENDING_DOWNLOAD,True,False
+6ASB,STRUCT_6ASB_1,COMPLEX_6ASB_CFIL_ABDEGHJK,True,A:\project\data\raw\pdb\6asb.pdb,898047,"C,F,I,L","A,B,D,E,G,H,J,K",4910,,PENDING_DOWNLOAD,False,True
+6ASD,STRUCT_6ASD_1,COMPLEX_6ASD_C_AB,True,A:\project\data\raw\pdb\6asd.pdb,181521,C,"A,B",911,,PENDING_DOWNLOAD,False,True
+6B0O,STRUCT_6B0O_1,COMPLEX_6B0O_AD_BCEF,True,A:\project\data\raw\expanded_pdbs\6b0o.pdb,570807,"A,D","B,C,E,F",3374,1.55,x-ray diffraction,True,True
+6B0Q,STRUCT_6B0Q_1,COMPLEX_6B0Q_DA_EFBC,True,A:\project\data\raw\pdb\6b0q.pdb,562707,"D,A","E,F,B,C",3106,,PENDING_DOWNLOAD,True,False
+6B0R,STRUCT_6B0R_1,COMPLEX_6B0R_DA_EFBC,True,A:\project\data\raw\pdb\6b0r.pdb,600291,"D,A","E,F,B,C",3362,,PENDING_DOWNLOAD,True,False
+6BLW,STRUCT_6BLW_1,COMPLEX_6BLW_A_BC,True,A:\project\data\raw\expanded_pdbs\6blw.pdb,319788,A,"B,C",1633,1.84,x-ray diffraction,True,True
+6BUX,STRUCT_6BUX_1,COMPLEX_6BUX_A_B,True,A:\project\data\raw\pdb\6bux.pdb,184194,A,B,1887,,PENDING_DOWNLOAD,False,True
+6BWY,STRUCT_6BWY_1,COMPLEX_6BWY_ABEG_ICDF,True,A:\project\data\raw\pdb\6bwy.pdb,2026620,"A,B,E,G","I,C,D,F",11882,,PENDING_DOWNLOAD,True,False
+6C1A,STRUCT_6C1A_1,COMPLEX_6C1A_ABEF_CDGH,True,A:\project\data\raw\expanded_pdbs\6c1a.pdb,569511,"A,B,E,F","C,D,G,H",3178,2.05,x-ray diffraction,True,True
+6C1V,STRUCT_6C1V_1,COMPLEX_6C1V_ABEF_CDGH,True,A:\project\data\raw\pdb\6c1v.pdb,548856,"A,B,E,F","C,D,G,H",3061,,PENDING_DOWNLOAD,False,True
+6C31,STRUCT_6C31_1,COMPLEX_6C31_ABCDEFGH_IJKL,True,A:\project\data\raw\pdb\6c31.pdb,1176606,"A,B,C,D,E,F,G,H","I,J,K,L",13639,,PENDING_DOWNLOAD,False,True
+6CNP,STRUCT_6CNP_1,COMPLEX_6CNP_AB_CDEF,True,A:\project\data\raw\pdb\6cnp.pdb,374625,"A,B","C,D,E,F",1968,,PENDING_DOWNLOAD,False,True
+6CNQ,STRUCT_6CNQ_1,COMPLEX_6CNQ_AB_DCEF,True,A:\project\data\raw\pdb\6cnq.pdb,383859,"A,B","D,C,E,F",2048,,PENDING_DOWNLOAD,False,True
+6CRM,STRUCT_6CRM_1,COMPLEX_6CRM_A_B,True,A:\project\data\raw\expanded_pdbs\6crm.pdb,756378,A,B,4450,2.19,x-ray diffraction,True,True
+6CRO,STRUCT_6CRO_1,COMPLEX_6CRO_A_RU,True,A:\project\data\raw\pdb\6cro.pdb,147825,A,"R,U",1298,3.0,x-ray diffraction,False,False
+6E93;,STRUCT_6E93;_1,COMPLEX_6E93;__,False,UNAVAILABLE,0,A,B,0,,PENDING_DOWNLOAD,False,True
+6EO7,STRUCT_6EO7_1,COMPLEX_6EO7_LH_D,True,A:\project\data\raw\pdb\6eo7.pdb,297513,"L,H",D,2935,,PENDING_DOWNLOAD,False,True
+6ES2,STRUCT_6ES2_1,COMPLEX_6ES2_KL_ABDE,True,A:\project\data\raw\pdb\6es2.pdb,482031,"K,L","A,B,D,E",2722,,PENDING_DOWNLOAD,False,True
+6ES3,STRUCT_6ES3_1,COMPLEX_6ES3_KM_ABFE,True,A:\project\data\raw\pdb\6es3.pdb,499446,"K,M","A,B,F,E",2841,,PENDING_DOWNLOAD,False,True
+6FQP,STRUCT_6FQP_1,COMPLEX_6FQP_AB_LM,True,A:\project\data\raw\expanded_pdbs\6fqp.pdb,301806,"A,B","L,M",3223,2.42,x-ray diffraction,True,True
+6FWR,STRUCT_6FWR_1,COMPLEX_6FWR_A_B,True,A:\project\data\raw\expanded_pdbs\6fwr.pdb,519048,A,B,5894,2.5,x-ray diffraction,True,True
+6GAT,STRUCT_6GAT_1,COMPLEX_6GAT_A_BC,True,A:\project\data\raw\expanded_pdbs\6gat.pdb,178038,A,"B,C",1854,,solution nmr,True,True
+6H8Q,STRUCT_6H8Q_1,COMPLEX_6H8Q_ABGH_EFCD,True,A:\project\data\raw\pdb\6h8q.pdb,1438074,"A,B,G,H","E,F,C,D",16363,,PENDING_DOWNLOAD,False,True
+6IIQ,STRUCT_6IIQ_1,COMPLEX_6IIQ_ABC_DEFG,True,A:\project\data\raw\expanded_pdbs\6iiq.pdb,575991,"A,B,C","D,E,F,G",3278,1.85,x-ray diffraction,False,True
+6J5B,STRUCT_6J5B_1,COMPLEX_6J5B_ACDFHJ_BEGIKU,True,A:\project\data\raw\expanded_pdbs\6j5b.pdb,462429,"A,C,D,F,H,J","B,E,G,I,K,U",5214,2.7,x-ray diffraction,True,True
+6JNL,STRUCT_6JNL_1,COMPLEX_6JNL_A_DC,True,A:\project\data\raw\pdb\6jnl.pdb,147420,A,"D,C",1259,,PENDING_DOWNLOAD,False,True
+6JNM,STRUCT_6JNM_1,COMPLEX_6JNM_AB_DCFE,True,A:\project\data\raw\pdb\6jnm.pdb,274104,"A,B","D,C,F,E",2652,,PENDING_DOWNLOAD,False,True
+6KBS,STRUCT_6KBS_1,COMPLEX_6KBS_B_D,True,A:\project\data\raw\expanded_pdbs\6kbs.pdb,387180,B,D,2232,1.6,x-ray diffraction,True,True
+6KI6,STRUCT_6KI6_1,COMPLEX_6KI6_AB_CDEF,True,A:\project\data\raw\expanded_pdbs\6ki6.pdb,407511,"A,B","C,D,E,F",2179,2.5,x-ray diffraction,True,True
+6KKS,STRUCT_6KKS_1,COMPLEX_6KKS_A_BC,True,A:\project\data\raw\expanded_pdbs\6kks.pdb,175365,A,"B,C",1755,2.15,x-ray diffraction,True,True
+6LQF,STRUCT_6LQF_1,COMPLEX_6LQF_AP_BC,True,A:\project\data\raw\expanded_pdbs\6lqf.pdb,378594,"A,P","B,C",2133,1.5,x-ray diffraction,False,True
+6MHT,STRUCT_6MHT_1,COMPLEX_6MHT_A_CD,True,A:\project\data\raw\expanded_pdbs\6mht.pdb,317115,A,"C,D",3275,2.05,x-ray diffraction,False,True
+6O6P,STRUCT_6O6P_1,COMPLEX_6O6P_AB_CD,True,A:\project\data\raw\expanded_pdbs\6o6p.pdb,670761,"A,B","C,D",3803,3.85,x-ray diffraction,True,True
+6R64,STRUCT_6R64_1,COMPLEX_6R64_AB_CDEF,True,A:\project\data\raw\expanded_pdbs\6r64.pdb,314928,"A,B","C,D,E,F",3278,2.64,x-ray diffraction,False,True
+6S6H,STRUCT_6S6H_1,COMPLEX_6S6H_AB_CD,True,A:\project\data\raw\expanded_pdbs\6s6h.pdb,496206,"A,B","C,D",2825,2.4,x-ray diffraction,True,True
+6U7T,STRUCT_6U7T_1,COMPLEX_6U7T_A_BC,True,A:\project\data\raw\pdb\6u7t.pdb,551691,A,"B,C",6133,,PENDING_DOWNLOAD,False,True
+6YCS,STRUCT_6YCS_1,COMPLEX_6YCS_ABCD_,True,A:\project\data\raw\expanded_pdbs\6ycs.pdb,615276,"A,B,C,D",NONE,2667,3.05,x-ray diffraction,False,True
+6Z8V,STRUCT_6Z8V_1,COMPLEX_6Z8V_LH_A,True,A:\project\data\raw\pdb\6z8v.pdb,514836,"L,H",A,2785,,PENDING_DOWNLOAD,False,True
+6Z8X,STRUCT_6Z8X_1,COMPLEX_6Z8X_LH_B,True,A:\project\data\raw\pdb\6z8x.pdb,257094,"L,H",B,2511,,PENDING_DOWNLOAD,False,True
+7CBY,STRUCT_7CBY_1,COMPLEX_7CBY_C_AB,True,A:\project\data\raw\expanded_pdbs\7cby.pdb,322947,C,"A,B",1833,1.65,x-ray diffraction,True,True
+7CC9,STRUCT_7CC9_1,COMPLEX_7CC9_ABC_DEFGHI,True,A:\project\data\raw\expanded_pdbs\7cc9.pdb,915219,"A,B,C","D,E,F,G,H,I",5167,2.06,x-ray diffraction,False,True
+7ICR,STRUCT_7ICR_1,COMPLEX_7ICR_A_TP,True,A:\project\data\raw\pdb\7icr.pdb,321894,A,"T,P",3029,,PENDING_DOWNLOAD,False,True
+7JK5,STRUCT_7JK5_1,COMPLEX_7JK5_BCDEFA_HI,True,A:\project\data\raw\expanded_pdbs\7jk5.pdb,1569780,"B,C,D,E,F,A","H,I",17408,3.9,electron microscopy,False,True
+8AG6,STRUCT_8AG6_1,COMPLEX_8AG6_AB_EF,True,A:\project\data\raw\pdb\8ag6.pdb,1386963,"A,B","E,F",15943,,PENDING_DOWNLOAD,True,False
+IHJB,STRUCT_IHJB_1,COMPLEX_IHJB__,False,UNAVAILABLE,0,A,B,0,,PENDING_DOWNLOAD,True,False

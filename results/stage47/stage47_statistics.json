@@ -1,0 +1,85 @@
+{
+  "benchmark_sample_size": 976,
+  "benchmark_sst": 1444.0118,
+  "stage41_baseline": {
+    "r2": 0.278143,
+    "sse": 1042.3707
+  },
+  "stage46_provisional_reference": {
+    "r2": 0.280347,
+    "sse": 1039.188
+  },
+  "stage47_champion": {
+    "r2": 0.28071644408879703,
+    "sse": 1038.6539422817368,
+    "delta_r2_vs_s41": 0.0025739014776303692,
+    "delta_sse_vs_s41": -3.7167441057356427,
+    "delta_r2_vs_s46": 0.0003698179348061714,
+    "delta_sse_vs_s46": -0.5340214617117454,
+    "beats_stage46_provisional": true
+  },
+  "paired_bootstrap_vs_s41": {
+    "n_replicates": 2000,
+    "delta_r2_point": 0.0025739014776303692,
+    "delta_r2_ci95": [
+      -0.0028607056132568336,
+      0.008462567207317771
+    ],
+    "delta_r2_se": 0.0029265276905592924,
+    "delta_sse_point": -3.7167441057356427,
+    "delta_sse_ci95": [
+      -12.220046905659945,
+      4.130892661869004
+    ],
+    "delta_sse_se": 4.225940518194368,
+    "prob_r2_positive": 0.8225
+  },
+  "paired_bootstrap_vs_s46": {
+    "n_replicates": 2000,
+    "delta_r2_point": 0.0003698179348061714,
+    "delta_r2_ci95": [
+      -0.0009686607818005704,
+      0.00175961225287512
+    ],
+    "delta_r2_se": 0.0006963861368151496,
+    "delta_sse_point": -0.5340214617117454,
+    "delta_sse_ci95": [
+      -2.540900856576235,
+      1.398757599117175
+    ],
+    "delta_sse_se": 1.0055897989174902,
+    "prob_r2_positive": 0.698
+  },
+  "paired_permutation_vs_s41": {
+    "n_permutations": 10000,
+    "observed_mean_err_diff": -0.0038081394525979447,
+    "one_sided_p_val": 0.1858,
+    "two_sided_p_val": 0.3634
+  },
+  "paired_permutation_vs_s46": {
+    "n_permutations": 10000,
+    "observed_mean_err_diff": -0.000547153136999564,
+    "one_sided_p_val": 0.3023,
+    "two_sided_p_val": 0.596
+  },
+  "complex_clustered_bootstrap_vs_s41": {
+    "n_replicates": 2000,
+    "n_complexes": 93,
+    "complex_delta_r2_ci95": [
+      -0.002400152039886164,
+      0.008844452134529468
+    ],
+    "complex_delta_sse_ci95": [
+      -12.771493246795576,
+      3.4658478673895226
+    ],
+    "prob_complex_r2_positive": 0.825
+  },
+  "promotion_decision": {
+    "is_new_provisional_best": true,
+    "is_statistically_validated": false,
+    "retained_permanent_champion": "Stage 41",
+    "new_working_provisional_reference": "Stage 47",
+    "verdict": "NEW_PROVISIONAL_BEST_OBSERVED"
+  }
+}

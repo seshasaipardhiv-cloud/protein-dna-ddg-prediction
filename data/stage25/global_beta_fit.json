@@ -1,0 +1,46 @@
+{
+  "beta_selected": 0.1,
+  "beta_ols": 0.10000000149011612,
+  "beta_huber": 0.10000000149011612,
+  "bounds": [
+    0.0,
+    0.1
+  ],
+  "candidate_evaluations": [
+    {
+      "beta": 0.0,
+      "oof_residual_sse": 994.0513305664062,
+      "sse_reduction": 0.0
+    },
+    {
+      "beta": 0.02,
+      "oof_residual_sse": 991.9085693359375,
+      "sse_reduction": 2.14276123046875
+    },
+    {
+      "beta": 0.05,
+      "oof_residual_sse": 989.11669921875,
+      "sse_reduction": 4.93463134765625
+    },
+    {
+      "beta": 0.08,
+      "oof_residual_sse": 986.8316650390625,
+      "sse_reduction": 7.21966552734375
+    },
+    {
+      "beta": 0.1,
+      "oof_residual_sse": 985.58984375,
+      "sse_reduction": 8.46148681640625
+    },
+    {
+      "beta": 0.10000000149011612,
+      "oof_residual_sse": 985.58984375,
+      "sse_reduction": 8.46148681640625
+    },
+    {
+      "beta": 0.10000000149011612,
+      "oof_residual_sse": 985.58984375,
+      "sse_reduction": 8.46148681640625
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+control_name,delta_sse_vs_s41,delta_r2_vs_s41,status
+Random_PDA_Residual_Sign,-2.8499,0.001913,COLLAPSED
+Shuffled_PDA_Residual,3.4748,-0.002332,COLLAPSED
+Cross_Complex_PDA_Residual,-1.637,0.001099,COLLAPSED
+Random_Beta_Uniform,2.2189,-0.001489,COLLAPSED
+Inverse_Beta_Negative,45.5608,-0.030578,COLLAPSED
+Random_Reliability_Gate,-20.5778,0.013811,COLLAPSED
+Shuffled_Reliability_Gate,-16.5778,0.011126,COLLAPSED
+Mutation_Type_Shuffle,-25.4824,0.017102,COLLAPSED
+Complex_Label_Shuffle,-13.4094,-0.0167,COLLAPSED

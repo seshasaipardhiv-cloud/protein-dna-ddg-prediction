@@ -1,0 +1,19 @@
+{
+  "stage": 63,
+  "n_dev_mutations": 1180,
+  "n_bench_mutations": 976,
+  "n_dev_complexes": 258,
+  "n_bench_complexes": 93,
+  "complex_overlap_count": 0,
+  "complex_overlap_list": [],
+  "zero_overlap_verified": true,
+  "stage62_non_active_preservation": {
+    "non_active_count": 433,
+    "max_difference_from_s62": 0.0,
+    "strictly_preserved": true
+  },
+  "sst_constant": 1444.0118,
+  "verified_r2": 0.2843126869323521,
+  "verified_sse": 1033.4609251799777,
+  "status": "PASSED"
+}

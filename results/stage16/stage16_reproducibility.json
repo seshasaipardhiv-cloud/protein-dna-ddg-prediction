@@ -1,0 +1,44 @@
+{
+  "stage": "Stage 16: Robust Major-Population Outlier Exclusion Engine",
+  "input_external_pool": {
+    "path": "data/stage16/stage16_full_pool.parquet",
+    "sha256": "553ecff1da4d4da4d9f69c0ffc7bdde98377cedbf574262b7afdd6e660ea04f3",
+    "n_samples": 2639
+  },
+  "filtered_external_pool": {
+    "path": "data/stage16/stage16_filtered_pool.parquet",
+    "sha256": "f086d24d6d6cfd9a370a453bf877387f12ef44cabdef1ba01d8934dcbac91f66",
+    "n_samples": 2263
+  },
+  "benchmark": {
+    "n_mutations": 976,
+    "sst_fixed": 1444.0118,
+    "capital_R2": 0.2497,
+    "pearson_r": 0.5236,
+    "mae": 0.7366,
+    "rmse": 1.0536,
+    "sse": 1083.5003
+  },
+  "artifacts_sha256": {
+    "data/stage16/stage16_full_pool.parquet": "553ecff1da4d4da4d9f69c0ffc7bdde98377cedbf574262b7afdd6e660ea04f3",
+    "data/stage16/stage16_filtered_pool.parquet": "f086d24d6d6cfd9a370a453bf877387f12ef44cabdef1ba01d8934dcbac91f66",
+    "data/stage16/stage16_borderline_pool.parquet": "21aaef55f13c7f6fc6bf28ebd2bd788fd467fd4f393fbc4d3aa569e0302608e2",
+    "data/stage16/stage16_excluded_pool.parquet": "02517cef24e452abc35706c5ded3f1495e5cc6a560229b7be0cef4b9341ded96",
+    "results/stage16/stage16_input_manifest.json": "b5d76a1e117aeb0b45f8e81349e7aaeff497f45fd7c62cd407c1eb4384276385",
+    "results/stage16/hierarchical_distribution_profiles.json": "173787354aea774a0793acd5bec1fa3ea11dcf49ab2e4fd62d93a1351bb10de5",
+    "results/stage16/stage16_outlier_audit.csv": "3540576758eab729690f0cb96d93770abfb505f4ae28ab969065ce2071ec7d7a",
+    "results/stage16/stage16_excluded_cases.csv": "1e7da3ce58a160472c812c6422295a0c5a454b349ee46b0bd5b31294e345e8c9",
+    "results/stage16/stage16_retained_cases.csv": "6a8c8d9a9f0225349a0b6bf8f66b5f0036e181d8408b12c5a69563f6bea6e124",
+    "results/stage16/stage16_outlier_statistics.json": "8e2f59ae6aedc3bbd79a0418b383d4a105ac58022ef6f4871ea092a04df425fc",
+    "results/stage16/negative_control_comparison.json": "4ca0be74260a2bf8b4e788b0e0a828753fd11055fd8a02805458dc5dbfabbe35",
+    "results/stage16/stage16_ablation.csv": "e858d09b1b1ce2a7c2e2e4244b8910d6bd6edd0f59593cfb51c882c0447cf98d",
+    "results/stage16/STAGE16_ABLATION_MATRIX.md": "c1d84ea4c0c73573657dbc567a5ec9fc1d64515f1f3ae43eeb9a562562a8dc5b",
+    "results/stage16/stage16_transfer_predictions.parquet": "9a8d96f98931293bb54b2a4861e4493eba401c2cad3021898f0bb479a30d660f",
+    "results/stage16/stage16_benchmark_predictions.parquet": "94234934013c54589699030f0bc54f84a9177a5243b2c680464bf86a8c1e38bd",
+    "results/stage16/stage16_benchmark_metrics.json": "beaeb30cc5bcf4df1a3d56a526548fc5d7598624e4777063b57ce48b2de978ac",
+    "results/stage16/champion_gate_summary.json": "8e043652ad5dce9c0fa6f5f9099b640c0222df832514a00ecb50c71c7fdc5f1f",
+    "results/stage16/stage16_bootstrap.json": "b38aeaf7b75c91ef48020f3fd0492144b1d7feda5f3e5935b42d39be2d5e0f58",
+    "results/stage16/STAGE16_RESULT.txt": "db41ebaadd3ee0d490c34081e323fc6c8680f4c8f17477031f756de3d8901692",
+    "reports/stage16/stage16_report.md": "ca18bc1b7131af696d561d705a39c0909bfce39ea9b7b144b340f3bf1021faaa"
+  }
+}

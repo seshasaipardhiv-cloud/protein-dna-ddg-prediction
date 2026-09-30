@@ -1,0 +1,23 @@
+{
+  "stage": "Stage 54",
+  "timestamp_utc": "2026-09-29T16:15:42.486263Z",
+  "candidate_name": "Candidate J (Full Selective Stage 54)",
+  "metrics": {
+    "sse": 1038.5119350255516,
+    "r2": 0.2808147862603674,
+    "pearson_r": 0.5375760680967537,
+    "mae": 0.7203649074297295,
+    "rmse": 1.0315275632554315
+  },
+  "comparisons": {
+    "delta_sse_vs_stage53": -0.11116497444845663,
+    "delta_r2_vs_stage53": 7.678626036738967e-05
+  },
+  "correction_stats": {
+    "active_count": 49,
+    "active_pct": 5.020491803278689,
+    "median_abs": 0.0,
+    "p95_abs": 0.0125,
+    "max_abs": 0.05
+  }
+}

@@ -1,0 +1,4 @@
+split,mutations,states,snapshots_per_state,total_conformers
+train,850,2,10,17000
+benchmark,976,2,10,19520
+total,1826,2,10,36520

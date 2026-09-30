@@ -1,0 +1,62 @@
+[
+  {
+    "component": "E_electrostatic",
+    "std": 5.166248911663778,
+    "pearson_r_with_ddG": -0.033232063147340216,
+    "p_value": 0.2996618272774653
+  },
+  {
+    "component": "E_Hbond",
+    "std": 8.272005235655872,
+    "pearson_r_with_ddG": -0.040711982475714115,
+    "p_value": 0.20380694322645554
+  },
+  {
+    "component": "E_vdw",
+    "std": 19.277614365777445,
+    "pearson_r_with_ddG": -0.018614783359886394,
+    "p_value": 0.5613418871175162
+  },
+  {
+    "component": "E_packing",
+    "std": 7.514111516586524,
+    "pearson_r_with_ddG": 0.016172343397536825,
+    "p_value": 0.6138217567946123
+  },
+  {
+    "component": "E_solvation",
+    "std": 11.162394171298052,
+    "pearson_r_with_ddG": -0.029274786046762084,
+    "p_value": 0.36092846451472704
+  },
+  {
+    "component": "E_stacking",
+    "std": 5.970131523581057,
+    "pearson_r_with_ddG": 0.03636521933581043,
+    "p_value": 0.2563730968376974
+  },
+  {
+    "component": "E_shape",
+    "std": 8.249065717651375,
+    "pearson_r_with_ddG": -0.009005521241889657,
+    "p_value": 0.7787206485591175
+  },
+  {
+    "component": "E_conformational",
+    "std": 5.431075429818816,
+    "pearson_r_with_ddG": 0.027515475308561042,
+    "p_value": 0.39052154764250935
+  },
+  {
+    "component": "E_network",
+    "std": 15.175514056371751,
+    "pearson_r_with_ddG": -0.041102712019510455,
+    "p_value": 0.19949683578827052
+  },
+  {
+    "component": "E_long_range",
+    "std": 9.025460114142167,
+    "pearson_r_with_ddG": -0.08019141427758816,
+    "p_value": 0.012207582921946498
+  }
+]

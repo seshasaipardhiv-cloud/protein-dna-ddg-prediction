@@ -1,0 +1,7 @@
+{
+  "step01_reproduce_stage36_labels_used": "stored predictions verification only",
+  "step02_to_step10_benchmark_labels_seen": false,
+  "step11_single_benchmark_evaluation_executed": true,
+  "step12_to_step15_post_hoc_tuning": false,
+  "protocol_compliance": "Strict zero-shot protocol upheld."
+}

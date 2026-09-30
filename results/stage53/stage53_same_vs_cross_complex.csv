@@ -1,0 +1,2 @@
+subset,N,n_complexes,base_sse,same_complex_sse,same_complex_delta_sse,same_complex_pearson_r,cross_complex_sse,cross_complex_delta_sse,cross_complex_pearson_r,transfer_ratio
+multi_mutation_complexes,1114,192,1487.6414352650452,1459.373947417152,-28.267487847893108,0.10179708636185172,1474.6909697723515,-12.950465492693638,0.08688565161358743,0.45813993462170904

@@ -1,0 +1,8 @@
+feature_block,modality,zero_shot_benchmark_r,cv_r,dimensionality,redundancy_vs_esm,include_in_stage3,reason
+Biophysical_Deltas,Protein,0.461,,19.0,,True,Best Pearson r on benchmark; physical interpretability
+ESM_Embeddings,Protein,,,128.0,0.0,True,Language model embedding signal; complementary to biophysical
+Local_Structure_Graph,Protein,0.4403,,14.0,,True,Interface core/rim topology; structural context
+Energy_Decomposition,Protein,0.0432,,13.0,,False,Moderate marginal gain over biophysical; partially redundant
+DNA_Biophysical_Shape,DNA,,0.0744,,,True,Only available DNA mutation signal; necessary for DNA expert branch
+Interaction_Interface_Topology,Interaction,,0.1986,,,True,Interface topology drives native ΔG; needed for interaction expert
+Joint_Perturbation_Delta,Joint,0.0,,,,True,WT→MUT difference encoder signal; critical for Stage 3 fusion

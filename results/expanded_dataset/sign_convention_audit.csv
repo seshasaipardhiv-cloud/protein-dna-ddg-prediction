@@ -1,0 +1,2 @@
+Comparison,Overlapping_Samples,Pearson_r_Raw,Pearson_r_Normalized,Raw_Sign_Relationship,Normalized_Sign_Relationship,Sign_Rule
+Benchmark DeltaDeltaG vs External Raw DeltaDeltaG,201,-0.904203124374628,0.904203124374628,INVERSE (r = -0.902),CONCORDANT (r = +0.902),DeltaDeltaG_normalized = -1.0 * DeltaDeltaG_raw

@@ -1,0 +1,16 @@
+{
+  "N_train": 850,
+  "N_bench": 976,
+  "state_dimension": 78,
+  "feature_blocks": {
+    "wt_props": "cols 0:6",
+    "mut_props": "cols 6:12",
+    "deltas": "cols 12:18",
+    "magnitude": "col 18",
+    "is_protein": "col 19",
+    "local_geom": "cols 20:68",
+    "interface": "cols 68:76",
+    "novelty": "col 76",
+    "champion_pred": "col 77"
+  }
+}

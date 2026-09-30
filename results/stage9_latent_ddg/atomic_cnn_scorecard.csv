@@ -1,0 +1,2 @@
+model,base_channels,micro_channels,total_embedding_dim,train_samples,benchmark_samples
+AtomicPatch_3D_CNN,128,12,140,850,976

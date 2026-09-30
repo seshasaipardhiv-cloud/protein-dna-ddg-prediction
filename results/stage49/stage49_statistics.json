@@ -1,0 +1,83 @@
+{
+  "stage": 49,
+  "n_samples": 976,
+  "n_complexes": 93,
+  "point_estimates": {
+    "r2_stage41": 0.27814254261116667,
+    "r2_stage47": 0.28071644408879703,
+    "r2_stage49": 0.2630397368456763,
+    "sse_stage41": 1042.3706863874725,
+    "sse_stage47": 1038.6539422817368,
+    "sse_stage49": 1064.1793161259486,
+    "delta_r2_vs_s41": -0.01510280576549039,
+    "delta_sse_vs_s41": 21.808629738476156,
+    "delta_r2_vs_s47": -0.01767670724312076,
+    "delta_sse_vs_s47": 25.5253738442118
+  },
+  "paired_mutation_bootstrap_vs_s41": {
+    "n_replicates": 5000,
+    "delta_r2_ci95": [
+      -0.02902036445497628,
+      -0.001287014996459019
+    ],
+    "delta_sse_ci95": [
+      1.8584648416637666,
+      41.90574871328631
+    ],
+    "delta_r2_std": 0.007067474355606199,
+    "delta_sse_std": 10.205516365692747,
+    "prob_positive_delta_r2": 0.016
+  },
+  "paired_mutation_bootstrap_vs_s47": {
+    "n_replicates": 5000,
+    "delta_r2_ci95": [
+      -0.027174390970824462,
+      -0.008184116336490669
+    ],
+    "delta_sse_ci95": [
+      11.817960562465288,
+      39.24014121968398
+    ],
+    "delta_r2_std": 0.004851494996877207,
+    "delta_sse_std": 7.00561602313165,
+    "prob_positive_delta_r2": 0.0
+  },
+  "complex_clustered_bootstrap_vs_s41": {
+    "n_replicates": 5000,
+    "n_complexes": 93,
+    "delta_r2_ci95": [
+      -0.03248646164271653,
+      0.004626754058548596
+    ],
+    "delta_sse_ci95": [
+      -6.681087456242073,
+      46.910833952330044
+    ],
+    "prob_positive_delta_r2": 0.057
+  },
+  "complex_clustered_bootstrap_vs_s47": {
+    "n_replicates": 5000,
+    "n_complexes": 93,
+    "delta_r2_ci95": [
+      -0.031303447861965907,
+      -0.0035927971873936544
+    ],
+    "delta_sse_ci95": [
+      5.188041533603229,
+      45.20254809336353
+    ],
+    "prob_positive_delta_r2": 0.0082
+  },
+  "permutation_tests": {
+    "vs_stage41": {
+      "n_permutations": 10000,
+      "observed_mean_diff": 0.022344907518930642,
+      "two_sided_p_value": 0.0319
+    },
+    "vs_stage47": {
+      "n_permutations": 10000,
+      "observed_mean_diff": 0.026153046971528586,
+      "two_sided_p_value": 0.0
+    }
+  }
+}

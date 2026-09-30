@@ -1,0 +1,25 @@
+{
+  "stage": "Stage 54",
+  "title": "Bayes-Optimal Selective Residual Field + Conformal Risk Gate",
+  "timestamp_utc": "2026-09-29T16:16:31.784168Z",
+  "governance_classification": "NEW_BEST_OBSERVED",
+  "benchmark_metrics": {
+    "r2": 0.2808147862603674,
+    "sse": 1038.5119350255516,
+    "pearson_r": 0.5375760680967537,
+    "delta_r2_vs_stage53": 7.678626036738967e-05,
+    "delta_sse_vs_stage53": -0.11116497444845663
+  },
+  "governance_targets": {
+    "stage53_r2": 0.280738,
+    "stage53_sse": 1038.6231
+  },
+  "winning_candidate": "Candidate J (Full Selective Stage 54)",
+  "config_sha256": "7621310f0eafeab8bf037f2ac7ed981f6b7cb989adca3ba5a290503efa6de315",
+  "critical_tests": {
+    "pseudoblind_median_dsse_negative": true,
+    "placebo_anti_overfit_passed": true,
+    "correction_stability_passed": true,
+    "all_pre_freeze_tests_passed": true
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "zero_correction": {
+    "mean_delta_sse_vs_s41": 0.0,
+    "max_delta_sse_vs_s41": 0.0,
+    "n_folds_improving": 0,
+    "total_folds": 5,
+    "interpretation": "PASS: Controls do not systematically improve SSE"
+  },
+  "random_sign_beta010": {
+    "mean_delta_sse_vs_s41": 0.08997938301847057,
+    "max_delta_sse_vs_s41": 0.24791304615132503,
+    "n_folds_improving": 0,
+    "total_folds": 5,
+    "interpretation": "PASS: Controls do not systematically improve SSE"
+  },
+  "permuted_c_sign_transport": {
+    "mean_delta_sse_vs_s41": 1.4525671058502838,
+    "max_delta_sse_vs_s41": 6.755231873987043,
+    "n_folds_improving": 2,
+    "total_folds": 5,
+    "interpretation": "PASS: Controls do not systematically improve SSE"
+  }
+}

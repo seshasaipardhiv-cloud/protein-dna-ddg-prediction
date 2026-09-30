@@ -1,0 +1,29 @@
+{
+  "model_version": "Stage 14 / Stage 15 Operational Champion",
+  "model_hash": "4ccbcb2c383e4d6e67b069ebb34797cf2a244c8360c57dc4a64172bb886f2460",
+  "prediction_hash": "eef4444f0cd185891bda4d447e9581804fcff1440d117fbe87139b4252589263",
+  "oof_prediction_hash": "ec5ca7cd7723870cd1819a767ef37e5b2d37ead95f878f522de9321c91218557",
+  "feature_hash": "83ef8031d9fc0ee738da458050252b4313560cd9cb6401ec53d956460cc3d627",
+  "training_sources": [
+    "PDA_MUTPRED_2026",
+    "PDA_MUTPRED_2026;PEMPNI;PNBACE_PROTEIN",
+    "PDA_MUTPRED_2026;PEMPNI;PNBACE_PROTEIN;SAMPDI_3Dv2_PROTEIN",
+    "PDA_MUTPRED_2026;PNBACE_PROTEIN;SAMPDI_3Dv2_PROTEIN",
+    "PEMPNI;PNBACE_PROTEIN",
+    "PEMPNI;PNBACE_PROTEIN;SAMPDI_3Dv2_PROTEIN",
+    "PNBACE_PROTEIN;SAMPDI_3Dv2_PROTEIN"
+  ],
+  "training_mutations": 850,
+  "training_PDBs": 232,
+  "benchmark_mutations": 976,
+  "benchmark_PDBs": 93,
+  "sign_convention": "standard_positive_destabilizing",
+  "target_definition": "normalized_ddg (kcal/mol)",
+  "SST": 1444.0118,
+  "champion_SSE": 1083.5003,
+  "champion_R2": 0.2497,
+  "champion_r": 0.5236,
+  "champion_MAE": 0.7366,
+  "champion_RMSE": 1.0536,
+  "circuit_breaker_condition": "candidate_SSE < 1083.5003 and candidate_R2 > 0.2497"
+}

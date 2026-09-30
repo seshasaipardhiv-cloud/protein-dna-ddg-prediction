@@ -1,0 +1,68 @@
+{
+  "stage": "Stage45",
+  "verdict": "REJECT_PROMOTION_KEEP_STAGE41",
+  "champion_model": "Stage 41 Leakage-Safe Residual Stacking",
+  "champion_metrics": {
+    "R2": 0.27814254,
+    "SSE": 1042.3707,
+    "Pearson_r": 0.536576,
+    "MAE": 0.720366,
+    "RMSE": 1.033442
+  },
+  "oof_forensic_metrics": {
+    "n_protein_mutations": 1180,
+    "n_dna_mutations": 450,
+    "pearson_r_c_e41": 0.2851,
+    "spearman_rho_c_e41": 0.3472,
+    "ols_slope": 0.6118,
+    "residual_var_explained_pct": 8.13,
+    "partial_corr_full_controls": 0.1883
+  },
+  "benchmark_candidates": {
+    "stage41_champion": {
+      "R2": 0.278143,
+      "SSE": 1042.3707
+    },
+    "stage44_reference_b_minus005": {
+      "R2": 0.280252,
+      "SSE": 1039.3252,
+      "delta_R2": 0.002109,
+      "delta_SSE": -3.0455,
+      "bootstrap_ci95": [
+        -0.0002499990922824102,
+        0.0045370133790238664
+      ],
+      "permutation_p_val": 0.0756,
+      "significant": false
+    },
+    "stage45_oof_learned_b010": {
+      "R2": 0.269164,
+      "SSE": 1055.3356,
+      "delta_R2": -0.008978,
+      "delta_SSE": 12.9649
+    },
+    "stage45_oof_learned_b020": {
+      "R2": 0.253839,
+      "SSE": 1077.4655,
+      "delta_R2": -0.024304,
+      "delta_SSE": 35.0948,
+      "bootstrap_ci95": [
+        -0.03392361282597299,
+        -0.014829830260103522
+      ],
+      "permutation_p_val": 0.0,
+      "significant": false
+    }
+  },
+  "promotion_criteria_audit": {
+    "aggregate_R2_exceeds_stage41": false,
+    "aggregate_SSE_below_stage41": false,
+    "bootstrap_95ci_excludes_zero": false,
+    "permutation_p_below_005": false,
+    "protein_only_mask_enforced": true,
+    "dna_leakage_prevented": true,
+    "benchmark_tuning_avoided": true,
+    "placebos_collapsed": true,
+    "outcome": "OUTCOME_B_KEEP_STAGE41"
+  }
+}

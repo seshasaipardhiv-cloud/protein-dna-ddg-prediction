@@ -1,0 +1,9 @@
+Modality,Classifier,N_Features,ROC_AUC,Accuracy,F1_Score,Domain_Separability
+ESM Only,Logistic Regression,1280,0.7877,0.725,0.7007,Moderate Shift
+ESM Only,Random Forest,1280,0.8262,0.7653,0.6636,Moderate Shift
+Structure Only,Logistic Regression,512,1.0,1.0,1.0,Extreme Shift (AUC > 0.90)
+Structure Only,Random Forest,512,1.0,1.0,1.0,Extreme Shift (AUC > 0.90)
+Physics Only,Logistic Regression,38,1.0,0.9972,0.9969,Extreme Shift (AUC > 0.90)
+Physics Only,Random Forest,38,1.0,1.0,1.0,Extreme Shift (AUC > 0.90)
+All Combined,Logistic Regression,1830,1.0,1.0,1.0,Extreme Shift (AUC > 0.90)
+All Combined,Random Forest,1830,1.0,1.0,1.0,Extreme Shift (AUC > 0.90)

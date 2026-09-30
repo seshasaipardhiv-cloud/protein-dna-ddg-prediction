@@ -1,0 +1,28 @@
+{
+  "stage": 56,
+  "governance_classification": "NEW_BEST_OBSERVED",
+  "timestamp_utc": "2026-09-29T17:09:57.664512+00:00",
+  "config_sha256": "d52bd4bc7610be0e7023b330fa15132b56785972716eb3076524b8e434c30410",
+  "baseline_stage55": {
+    "r2": 0.2809133622992993,
+    "sse": 1038.3695900621367
+  },
+  "benchmark_metrics": {
+    "r2_stage55": 0.28091333539916363,
+    "sse_stage55": 1038.36962890625,
+    "r2_stage56": 0.2817775421907477,
+    "sse_stage56": 1037.1217041015625,
+    "delta_r2": 0.0008642067915840546,
+    "delta_sse": -1.2479248046875,
+    "pearson_r": 0.5372126245515874,
+    "mae": 0.7217247486114502,
+    "rmse": 1.0308369398117065,
+    "n_benchmark": 976,
+    "n_complexes": 93
+  },
+  "selective_intervention_audit": {
+    "active_count": 367,
+    "active_fraction": 0.3760245901639344,
+    "abstained_count": 609
+  }
+}

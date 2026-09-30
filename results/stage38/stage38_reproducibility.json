@@ -1,0 +1,14 @@
+{
+  "seeds_used": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "n_outer_folds": 5,
+  "n_inner_folds": 5,
+  "xgb_deterministic": true,
+  "alpha_selection_deterministic": true,
+  "benchmark_evaluation_count": 1
+}

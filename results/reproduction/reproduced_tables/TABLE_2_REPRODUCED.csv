@@ -1,0 +1,3 @@
+Subgroup,Sample_Count,Reproduced_Pearson_r,Reproduced_MAE
+Double_Stranded_DNA (dsDNA),853,0.397,0.752
+Single_Stranded_DNA (ssDNA),123,0.728,0.816

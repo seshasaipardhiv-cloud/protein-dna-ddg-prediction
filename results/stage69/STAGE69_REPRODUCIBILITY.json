@@ -1,0 +1,292 @@
+{
+  "stage": 69,
+  "title": "Causal Invariant Mutation Law + Domain-Randomized Structural Foundation + Unlabeled Test-Domain Adaptation",
+  "generated_timestamp": "2026-09-30T22:59:38.312646",
+  "n_pipeline_scripts": 53,
+  "scripts_sha256": {
+    "01_freeze_governance.py": "c425bf4a82343c43f0a53f7ce41bd8fb5d0faa0b75966c7dbc90c05b652f1b33",
+    "02_stage68_forensic_audit.py": "82f694071e443f9ece9b94b2fc5e301c6c48ea16279063303a8d26d49ca14520",
+    "03_registry.py": "3b8425907baed903a5ba8dc0d0ff683e669a23c35bca906756044d57b2a3bacc",
+    "04_build_wt_mut_pairs.py": "131e0fb5b96a6bdc1146ec6e1ce5f7bf4b0fc6e5e885ccc8d8d3ceac082e2776",
+    "05_build_multiview_structural_representation.py": "7f4aa82598b6f84e830c8c3643bd4770f8e8d93fa8a9455536e675edba0ab40a",
+    "06_build_mutation_operator.py": "05ca330576cb9d65b6887999265d63ba8388adb936f59e7ce43cf18a98e36a86",
+    "07_build_causal_nuisance_factorization.py": "35b386dfd7c6b87bf3c89fca73871d1ef6c607256c1dedacf2c1e5a59c4939b8",
+    "08_build_domain_partitions.py": "802b7f94b17903630a0edc853dc677219b6eb453679e1897612b09e401ef5869",
+    "09_build_domain_randomizations.py": "3ff663f3eb39cc7dde5b44499ac09c8878ad5ccc25ea09163469e99466579eb0",
+    "10_train_self_supervised_foundation.py": "1e087cdfa156cd8c06f6671762293ee079d0b3f435cbb52de52ca1e2d277f104",
+    "11_train_wt_encoder.py": "74346318c57ac165d799095e3100bd56e70b96294e9e7441f320544b17f4b6d7",
+    "12_train_mut_encoder.py": "aa012890a204bd3d451333f52ce9c11158227300d89d037c5d6c6e70bc6ea982",
+    "13_train_difference_encoder.py": "46efdd6beee4a1a6311a09b4ae83c591cf030043394a637390e63b652bbb6691",
+    "14_train_cross_partner_encoder.py": "c9372d0a916f9139328660bd1bb3cebe50d9f2082734b9c8b63a0c93622ee23b",
+    "15_train_mechanism_heads.py": "fb43bc70e95030d88c795754e692ff25016945cc58bf6dce68e294740426db7f",
+    "16_train_invariant_risk_model.py": "c2283b6a1149240bd3eda8a6ad7a953ca499cb99aa5abff82d25290bf599ab6f",
+    "17_train_groupdro_model.py": "24985b9dd5d3d357a0e65e3c4a757be0d16fe79e059af9a7a531f4f5167d97ee",
+    "18_train_domain_adversarial_model.py": "963337aa0342758104da85ddc8a81b1adc9186d2af66af613b1602800d54b2d2",
+    "19_train_target_adaptation.py": "0717a8c7a3f44385f88e050366029b8641d2e37e90d3b832acb506836c8ab157",
+    "20_build_unlabeled_target_statistics.py": "6a623443d2682d12c37448634ca3e95532a3c5548a006e1ee072c2e86603e43b",
+    "21_build_optimal_transport_adapter.py": "fbc83700bf54ef606695e1a6ce3ca56a70a675b44752cfe9b4bd0b66b3037f09",
+    "22_train_adaptive_energy_field.py": "6b46a3e34b82b7ee81ae8c750ffe963abf082cc9f264388ee5866748ee2ca828",
+    "23_train_causal_expert1.py": "b6a12089a653edac7df0b65f7a3ea1b0d419c38961cbd51f783bff22dd6a9768",
+    "24_train_causal_expert2.py": "6e7bdf46a0b6b0509024024a90c56da5297c57896f6f1a7e6fb50aef8490a9f0",
+    "25_train_causal_expert3.py": "306eafe1564ecc9cdcba9439e1fb4474d7bb6453314bd59f7c1312e1ff814c91",
+    "26_train_domain_adapted_expert.py": "3a00f34dd83d15e5d18c8538466a899676b2113ad82a04bd2b22ee36b409f6b6",
+    "27_train_cross_partner_expert.py": "aab8efd8f0041a4423687cb77f1b34427febfa52b7909b802f19dd23521c6862",
+    "28_generate_all_expert_oof.py": "411ef2e8b01e5c794eb1a731a24bca992fa071d15c02e14fff9b5b16ff113e18",
+    "29_error_correlation.py": "a31f14a43e6316b85c4ab82fd56386dce4b8feb89e081bd43a3001a04b5698a1",
+    "30_pseudo_target_domain_adaptation.py": "65c102050fdfabe11f2e02bac5e7506f9da23c475a63749096ee924f542df5de",
+    "31_train_risk_model.py": "197af69e44e4170b67929f7d5bbd3bbfd4cbabffcd19e8fa318197413112d656",
+    "32_train_router.py": "30db94bc1ef06ab54da5290bfcc5eb5cf821cad05fbe6a07e60af3f0eeb16684",
+    "33_nested_loco_cv.py": "ac06eb3da39242d8e0920fb34f6c3aaa7daad19c1acedbbe4efbe5631c9beb4c",
+    "34_random_complex_holdouts.py": "15e1c7150bc8e318d9a00742bbedb149b5795eee353b69d4289da408d71470cf",
+    "35_adversarial_holdouts.py": "6f561aeaf7ec40fff7c2d09f87d288cb9af1f3d63cf1ec241a55af80005b3ce8",
+    "36_mutation_family_holdouts.py": "1e431d761f8786165490ecccf2e8935b97049de2ff325a5273ca164974b5a292",
+    "37_transformation_holdouts.py": "a4293915f70c044b13bb5940ef30c3f3c0ef49f9f125d181a79399efbf0d7144",
+    "38_source_holdouts.py": "aaf1bbff96eec1fb9e48491c4766ee53529cc4aeadef14a308f9c82719a2f07e",
+    "39_high_ood_holdouts.py": "f61d50fe8eb69247d56fa53e2d2d54c1a0ebd9ab6d6bb03ed917064913d9e512",
+    "40_negative_controls.py": "93f5a5f6b53fd4770d29450d34289fc85f69a56da4b843aa0204fbf7ac694b26",
+    "41_random_oracle.py": "933d909662e64d067a479dc421e7f0226322e9506661ecc759f85800b32f3fb3",
+    "42_generalization_score.py": "8312af13e7ead23d0f210fc2a677ff4f1de3e263ba23cab2ae51f7a17af8baa9",
+    "43_freeze_config.py": "bcf31d58a6e5c56414ced05e03333fbf1944c74974c493affe41e3f8e35147fe",
+    "44_final_benchmark.py": "499808e5f19926213e5850023d01ae157f5044517225492adaf39ee1b2892f8b",
+    "45_statistics.py": "f26be56877f4adf2a75fca5439245215430da8e0bef58132e6b41bab6c3a2a32",
+    "46_complex_analysis.py": "c33f25bf472197ce0afeb1daf3b8aeec26b7d261ad05b0cef77c737fa72aaf72",
+    "47_domain_shift_analysis.py": "15dd9448fcd250fa5baaf6e63a7054ab7a22be7457a4c54a183687d0fc882eff",
+    "48_energy_analysis.py": "4d392f32dbe1314e59cfc29e5d130c92e7699e76553feed3c0c32dfb6554faa2",
+    "49_error_concentration.py": "0af2488fd3183d0fbefb7d30e64adc3c275ee1d1e36c9c8e2747c6521f61747c",
+    "50_leakage_final_audit.py": "03070645473cd8ac4728c118673a066d8a33540a37beebe2cf83a74f86e1d362",
+    "51_reproducibility.py": "2950de4764339a6fa48c752f5472ed1dab5aa96bc1e488d8b50dcdb667172185",
+    "52_generate_report.py": "1f58ab3da08050b66fa97b42637a7909886928f72f3f6d24a428ef37cfe4b3ed",
+    "run_stage69_pipeline.py": "d07da4a7171650a0df900bb9e8b466196a7c3d8cb6d4f3c6552dc99bc68f08b3"
+  },
+  "n_artifacts": 57,
+  "artifacts": {
+    "STAGE69_BOOTSTRAP_RESULTS.csv": {
+      "sha256": "c7077af9b1cf5265bb35d3c2cdb139230595cf0e952db20f18d5bc52717298d4",
+      "size_bytes": 556
+    },
+    "STAGE69_COMPLEX_ANALYSIS.csv": {
+      "sha256": "7481516ed2b769755f49f5d52e94376928b4554ae0ea48c324deee8d7a13e589",
+      "size_bytes": 13565
+    },
+    "STAGE69_DOMAIN_ADAPTATION.csv": {
+      "sha256": "e9732e9f8553f98396c9a12ef40a8a2e42f09e51ead8e307f2efba2fe325f60d",
+      "size_bytes": 5297
+    },
+    "STAGE69_ERROR_CORRELATION.csv": {
+      "sha256": "1a66342e84403291442ed5d89658ebca8c9a4e0ca78a4b2a12f0cebf5e67eeb6",
+      "size_bytes": 1248
+    },
+    "STAGE69_EXPERT_PREDICTIONS_OOF.csv": {
+      "sha256": "c539b9f25ea3341b191509674feb28dd04cdbb36a20270daf0f3bbb910749c38",
+      "size_bytes": 149050
+    },
+    "STAGE69_FROZEN_CONFIG.json": {
+      "sha256": "84f4297f598055103a5ea7a7667728d855fa08f8f2dabead6143f881f16cd553",
+      "size_bytes": 1424
+    },
+    "STAGE69_HOLDOUT_RESULTS.csv": {
+      "sha256": "f41e329368dd7104688ab164014c50e44c2faa6e518ce691eceb3d6fa3f5beea",
+      "size_bytes": 376
+    },
+    "STAGE69_LEAKAGE_AUDIT.json": {
+      "sha256": "22c3a52f1242bc826428f949d9c3f76ea6e1c8d2acd3083ac84eff27e1f616ea",
+      "size_bytes": 1029
+    },
+    "STAGE69_NEGATIVE_CONTROLS.csv": {
+      "sha256": "c33a822adf0d2ef61ff6d66c1b9163ccac895f117adfd707b6fbd6b80283cd66",
+      "size_bytes": 97054
+    },
+    "STAGE69_PREDICTIONS.csv": {
+      "sha256": "d6539acb0613d91953a20eaa6ed2bc2d4f7dd2806846694edac3895e1f3a1f21",
+      "size_bytes": 322239
+    },
+    "STAGE69_PSEUDO_TARGET_RESULTS.csv": {
+      "sha256": "f283db0d67bf9565b4414081476e681e1f1e4edbce26bd27e06d72d7abf670a9",
+      "size_bytes": 65017
+    },
+    "STAGE69_RANDOM_ORACLE.csv": {
+      "sha256": "ef1faf75f798f2d59ac1576aaedb864f82b78369a90f0b8e5e68fa99de554985",
+      "size_bytes": 145
+    },
+    "STAGE69_RESULT.json": {
+      "sha256": "12d9edd0083618ce4639b993204686528b4ee2a68afbdfd2918774f0ec8f113a",
+      "size_bytes": 918
+    },
+    "STAGE69_RESULT.txt": {
+      "sha256": "0335df851fe219509ab05173d11c455fca5195d79a1dcb6d26bfc2107dd261c6",
+      "size_bytes": 1269
+    },
+    "STAGE69_ROUTER_OOF.csv": {
+      "sha256": "2d99dc43266030fb4106300d0a6467801a0dcd86e53e1a3ee7ecb3200ac7edde",
+      "size_bytes": 331512
+    },
+    "stage68_forensic_audit.json": {
+      "sha256": "114d2ff685c8c25b19106f0ceafac516c17e5969e3035beea2261f585362273f",
+      "size_bytes": 2065
+    },
+    "stage69_adaptive_energy_field.npz": {
+      "sha256": "b726b6742f121c584b984ea27259751788a8c54b216543299cced14b2746d84f",
+      "size_bytes": 8133
+    },
+    "stage69_adversarial_holdouts.csv": {
+      "sha256": "49521c7958cc6c7457c026d94ef6c1211ae5b7043a71e2f52cca1a5c23393812",
+      "size_bytes": 54959
+    },
+    "stage69_aligned_dev.parquet": {
+      "sha256": "373e74f293a4ca57848c84bd174d354f5058327632a2a9a6a5f562123e1222a6",
+      "size_bytes": 208224
+    },
+    "stage69_causal_nuisance_split.npz": {
+      "sha256": "3ceb85594bded67edfbd16eeb184bd071146bd94aede0c964c5c55e03039d0a6",
+      "size_bytes": 1815298
+    },
+    "stage69_cross_partner_encoder.npz": {
+      "sha256": "fc3420078b3c1c2ab112adf51c82670590782723a63743f3306c92c66d495c52",
+      "size_bytes": 649447
+    },
+    "stage69_difference_encoder.npz": {
+      "sha256": "12547deb38d7a87586fc980deff592ff1dcadbccbd49e1cd76dcc47ff9a758f8",
+      "size_bytes": 1290358
+    },
+    "stage69_domain_adversarial_model.npz": {
+      "sha256": "67b9b021929d5f4501cb87db3e1f668480d962983f94e6fc029fe5de43811fbf",
+      "size_bytes": 8291
+    },
+    "stage69_domain_partitions.npz": {
+      "sha256": "f1f5c27d6ded9b90ae3db86037305638dbd73309837dc29e1593a3ca1a380792",
+      "size_bytes": 2105
+    },
+    "stage69_domain_randomizations.npz": {
+      "sha256": "0f01e7459c5a7993ea4f2fa53460e4c2579cdb1c6549287968899922ceb8d684",
+      "size_bytes": 2051743
+    },
+    "stage69_domain_shift_analysis.csv": {
+      "sha256": "a93f70ba431de11e4829d6452457b19cc82b767ed6c8c654f39e2fd0f5c57207",
+      "size_bytes": 7212
+    },
+    "stage69_energy_analysis.csv": {
+      "sha256": "a1e999a62054e71b0002637cd42d499fc0951cd8b4a80984aca94e3f0a4df475",
+      "size_bytes": 1030
+    },
+    "stage69_error_concentration.csv": {
+      "sha256": "34ce8464d5effd66f34c6d48755b9197e1f2571c26c00864a1a192c23423a93f",
+      "size_bytes": 410
+    },
+    "stage69_expert1_causal.npz": {
+      "sha256": "515a3927b7b9c5656648658fea94ece42e885aebc6689967b01dd94a4f0c9d79",
+      "size_bytes": 8097
+    },
+    "stage69_expert2_irm.npz": {
+      "sha256": "4d30cf99f0081c6e50af322fb9ed87913bc98ed22655724e6f1f8e0395904f68",
+      "size_bytes": 8422
+    },
+    "stage69_expert3_groupdro.npz": {
+      "sha256": "a8cb7f5203bb6940c296e4ee011147b854e9337d2ee11470ef870ab5e694380d",
+      "size_bytes": 8416
+    },
+    "stage69_expert4_adapted.npz": {
+      "sha256": "b394f107189144b44c5031d6ef43cf0de2ec6feb68c9b85e7e0c67a2925f9390",
+      "size_bytes": 8108
+    },
+    "stage69_expert5_cross_partner.npz": {
+      "sha256": "371b7768cd8ad28481ea2999d569ef381859b533431e80a2931c9689dfecf4d8",
+      "size_bytes": 8067
+    },
+    "stage69_expert_predictions_bench.csv": {
+      "sha256": "1f9747b01f5b4a94d0ded4ecea5e905d6fed55cd515f2396a4d867d3ab8d7dc2",
+      "size_bytes": 104861
+    },
+    "stage69_full_registry.csv": {
+      "sha256": "0ab5b3e369c82d7e456cc9086bcbef67b2d7b3d5b4b37ac8a3ad5944a2c8e07e",
+      "size_bytes": 122887
+    },
+    "stage69_governance.json": {
+      "sha256": "bb9dbdb6046044f633e447714bf82166042193ad312ed47a1e3a2759e2963cc2",
+      "size_bytes": 1868
+    },
+    "stage69_groupdro_model.npz": {
+      "sha256": "ae6ce738d4c9d4d7557a9796d04a7fd4ace408ffad3d1313f3cf458d4c63b0f7",
+      "size_bytes": 8424
+    },
+    "stage69_high_ood_holdouts.csv": {
+      "sha256": "3f0bae98f8deaf0cbf43f2b2324266dcb05fe029260df2bd7cfef00016a57a1f",
+      "size_bytes": 34879
+    },
+    "stage69_irm_model.npz": {
+      "sha256": "086a812b9cfd0b0c0be7db8fe4dd272797c0d817ff76734f0f539a8eb0fd94ab",
+      "size_bytes": 8426
+    },
+    "stage69_mechanism_heads.npz": {
+      "sha256": "fe7d3277cb16b44569c6428780a2152e481d86462d54d300c99b3bbc4581c1dd",
+      "size_bytes": 85201
+    },
+    "stage69_multiview_representations.npz": {
+      "sha256": "f96ff579bf1ebdb50f64f63d9e2d325156c6bb9cc68d8248c815672d4806e32b",
+      "size_bytes": 1693715
+    },
+    "stage69_mut_encoder.npz": {
+      "sha256": "7be16a84b7360bcff43c368b48e73ac98037b933eef0ce29ad7da43d9a7646fb",
+      "size_bytes": 259606
+    },
+    "stage69_mutation_family_holdouts.csv": {
+      "sha256": "730ac50ed07c304e8a9562d822f77960fe448597c0898ff18ba59ad4fc9bdacc",
+      "size_bytes": 68810
+    },
+    "stage69_mutation_operator.npz": {
+      "sha256": "cd2456d8e5bbb5ede2a75369fe5bc72a110c97936d6882b7e83c5dfd9a3f5b9f",
+      "size_bytes": 115593
+    },
+    "stage69_nested_cv_results.csv": {
+      "sha256": "3455e9408a26a5369ceeb6dd3ab6f6593a06487ea85a76eb59bdfc7460fe2ad1",
+      "size_bytes": 647
+    },
+    "stage69_optimal_transport.npz": {
+      "sha256": "7d94f47f50c99e02874c8b93f255252b6077bb61522416689702cede62f634eb",
+      "size_bytes": 4170584
+    },
+    "stage69_random_complex_holdouts.csv": {
+      "sha256": "0c2cf42f7d6e25f8c05952476ca5f03e908b7c01e3021cdc95df447909aef48e",
+      "size_bytes": 111055
+    },
+    "stage69_risk_model.npz": {
+      "sha256": "0d457e7e41e63341fd3df446a6f7fa0a9ee8bc63fb177524ae338d602a48987f",
+      "size_bytes": 163919
+    },
+    "stage69_router_policy.npz": {
+      "sha256": "896717ccb58e6bb11fbc0fc7d783da4a4a9b6d1a7a99346f7ab909d4bd2d09c8",
+      "size_bytes": 82220
+    },
+    "stage69_self_supervised_foundation.npz": {
+      "sha256": "3fd93f6c0b1712565e25eb47ae01342680aa17bb46d6129cee8ee04818142caf",
+      "size_bytes": 499813
+    },
+    "stage69_source_holdouts.csv": {
+      "sha256": "b44bbe72dad0b8537330935c6fae1a58e6eb735e402e922eb8df8a71d2d0a7bf",
+      "size_bytes": 36266
+    },
+    "stage69_statistical_summary.json": {
+      "sha256": "aa26f16f64aef54c0097a4e951e976b443bba82e5f7a3113689e0ed4f0d44c16",
+      "size_bytes": 509
+    },
+    "stage69_target_adaptation.npz": {
+      "sha256": "c5c5d82b413f82f1278037a2e085d35713a2d69c90c2d21b4e82d6676d6ae3cc",
+      "size_bytes": 409710
+    },
+    "stage69_target_statistics.npz": {
+      "sha256": "77f837bf3848ba25ceea504f8ea161ee7b733168582aa6cc656592e0ea98d7cb",
+      "size_bytes": 11422
+    },
+    "stage69_transformation_holdouts.csv": {
+      "sha256": "cc2121b48e4cde92c9cb136a914349c1b19a0933d71eef6fc97ff945ecb1a678",
+      "size_bytes": 47021
+    },
+    "stage69_wt_encoder.npz": {
+      "sha256": "6b406a721ae5e6a9329cbdb9830e35e23015507339ca40d3e101d199bb26b334",
+      "size_bytes": 259815
+    },
+    "stage69_wt_mut_pairs.npz": {
+      "sha256": "5eaf66fe815af090f0090a9b878efe942d864d703ffb92e950b0fd54cd20a035",
+      "size_bytes": 2202245
+    }
+  }
+}

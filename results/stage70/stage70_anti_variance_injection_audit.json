@@ -1,0 +1,16 @@
+{
+  "sse_stage66_loco": 1139.1892,
+  "best_single_system": "D",
+  "sse_best_single_loco": 1370.0817,
+  "sse_stage70_combined_loco": 1145.5831,
+  "residual_variance_stage66": 0.9654,
+  "residual_variance_stage70": 0.9708,
+  "mean_adversarial_delta_sse": -35.3063,
+  "checks": {
+    "hard_holdouts_improved": true,
+    "beats_best_single_expert": true,
+    "residual_variance_controlled": true,
+    "loco_error_bounded": true
+  },
+  "anti_variance_injection_status": "PASSED"
+}

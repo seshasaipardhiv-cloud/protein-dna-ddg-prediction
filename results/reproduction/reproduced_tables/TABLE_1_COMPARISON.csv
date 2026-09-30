@@ -1,0 +1,5 @@
+Model,Metric,Published,Reproduced,Absolute_Diff,Relative_Diff_Pct,Explanation
+Multiple_Linear_Regression,Pearson_r,0.58,0.462,0.118,20.3,Absence of FoldX DeltaDeltaG_fold feature and 976 vs 1069 dataset subset size
+Multiple_Linear_Regression,MAE (kcal/mol),0.81,0.759,0.051,6.4,Error magnitude is slightly lower (-6.3%) on the 976-mutation benchmark
+XGBoost_Regressor,Pearson_r,0.69,0.465,0.225,32.5,DeltaDeltaG_fold was identified in paper as primary non-linear energy feature; excluding it accounts for the correlation drop
+XGBoost_Regressor,MAE (kcal/mol),0.73,0.76,0.03,4.1,Reproduced MAE (0.760 kcal/mol) matches published level within 0.030 kcal/mol (+4.1%)

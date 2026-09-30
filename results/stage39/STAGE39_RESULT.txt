@@ -1,0 +1,25 @@
+STAGE 39 RESULT
+============================================================
+Verdict: KEEP_STAGE36_CHAMPION
+Stage39 R2:  0.269343
+Stage39 SSE: 1055.0777
+Stage36 R2:  0.269270
+Stage36 SSE: 1055.1831
+Delta R2:    +0.000073
+Delta SSE:   -0.1054
+
+Mechanism: Stage 36 remains official champion. While risk calibration and conditional magnitude substantially reduced overcorrection variance relative to Stage 38, the residual transport does not reliably improve benchmark R2 across unseen complexes.
+
+Promotion Rules:
+  [PASS] r2_exceeds_stage36
+  [PASS] sse_below_stage36
+  [PASS] amplitude_oof_calibrated
+  [PASS] sign_calibration_valid
+  [PASS] magnitude_calibration_valid
+  [FAIL] bootstrap_ci_excludes_zero
+  [PASS] permutation_significant
+  [PASS] placebo_controls_fail
+  [PASS] overcorrection_reduced
+  [PASS] complex_widespread
+  [PASS] leakage_free
+============================================================

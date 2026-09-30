@@ -1,0 +1,519 @@
+{
+  "executive_summary": {
+    "stage": 49,
+    "verdict": "NO_IMPROVEMENT",
+    "provisional_champion_retained": "Stage 47 (R2 = 0.280716, SSE = 1038.6539)",
+    "validated_baseline_champion_retained": "Stage 41 (R2 = 0.278143, SSE = 1042.3707)",
+    "beats_stage47_numerical_target": false,
+    "beats_stage41_baseline": false,
+    "is_statistically_validated": false
+  },
+  "benchmark_metrics": {
+    "n_mutations": 976,
+    "n_complexes": 93,
+    "benchmark_sst": 1444.0118,
+    "stage49": {
+      "sse": 1064.1793161259486,
+      "r2": 0.2630397368456763,
+      "mae": 0.737208410851535,
+      "rmse": 1.0441971365432445,
+      "pearson_r": 0.5293153008172752,
+      "n_samples": 976
+    },
+    "stage41": {
+      "sse": 1042.3706863874725,
+      "r2": 0.27814254261116667,
+      "mae": 0.7203656711354841,
+      "rmse": 1.0334421863104781,
+      "pearson_r": 0.5365759566481791,
+      "n_samples": 976
+    },
+    "stage47": {
+      "sse": 1038.6539422817368,
+      "r2": 0.28071644408879703,
+      "mae": 0.7201196854634372,
+      "rmse": 1.031598086947423,
+      "pearson_r": 0.5379270858576283,
+      "n_samples": 976
+    },
+    "stage48": {
+      "sse": 1053.3704279475162,
+      "r2": 0.2705250553025147,
+      "mae": 0.7335298634790117,
+      "rmse": 1.0388806377319881,
+      "pearson_r": 0.5273387029388108,
+      "n_samples": 976
+    },
+    "deltas_vs_stage41": {
+      "delta_r2": -0.01510280576549039,
+      "delta_sse": 21.808629738476156,
+      "delta_mae": 0.01684273971605088,
+      "delta_rmse": 0.010754950232766403,
+      "delta_pearson_r": -0.0072606558309039615
+    },
+    "deltas_vs_stage47": {
+      "delta_r2": -0.01767670724312076,
+      "delta_sse": 25.5253738442118,
+      "delta_mae": 0.017088725388097803,
+      "delta_rmse": 0.012599049595821477,
+      "delta_pearson_r": -0.008611785040353093
+    },
+    "deltas_vs_stage48": {
+      "delta_r2": -0.007485318456838419,
+      "delta_sse": 10.808888178432426
+    }
+  },
+  "stability_analysis": {
+    "correction_distribution": {
+      "mean_correction": -0.06392911041693589,
+      "std_correction": 0.12607962088734395,
+      "median_correction": -0.01543401490828795,
+      "min_correction": -0.8396204677214665,
+      "max_correction": 0.2151771880750833,
+      "p95_abs_correction": 0.324305825353274,
+      "p99_abs_correction": 0.4745446348126089,
+      "n_severe_corrections_gt_1": 0,
+      "fraction_severe_corrections": 0.0
+    },
+    "benchmark_beta_distribution": {
+      "mean_beta": 1.0952749833508748,
+      "std_beta": 0.5703527405898711,
+      "median_beta": 1.192974322515929,
+      "min_beta": -0.1769440679338083,
+      "max_beta": 2.153228991830168,
+      "p05_beta": -0.1769440679338083,
+      "p95_beta": 1.8605156814404795,
+      "fraction_positive": 0.9272540983606558,
+      "fraction_gt_0_5": 0.8729508196721312
+    }
+  },
+  "statistical_tests": {
+    "stage": 49,
+    "n_samples": 976,
+    "n_complexes": 93,
+    "point_estimates": {
+      "r2_stage41": 0.27814254261116667,
+      "r2_stage47": 0.28071644408879703,
+      "r2_stage49": 0.2630397368456763,
+      "sse_stage41": 1042.3706863874725,
+      "sse_stage47": 1038.6539422817368,
+      "sse_stage49": 1064.1793161259486,
+      "delta_r2_vs_s41": -0.01510280576549039,
+      "delta_sse_vs_s41": 21.808629738476156,
+      "delta_r2_vs_s47": -0.01767670724312076,
+      "delta_sse_vs_s47": 25.5253738442118
+    },
+    "paired_mutation_bootstrap_vs_s41": {
+      "n_replicates": 5000,
+      "delta_r2_ci95": [
+        -0.02902036445497628,
+        -0.001287014996459019
+      ],
+      "delta_sse_ci95": [
+        1.8584648416637666,
+        41.90574871328631
+      ],
+      "delta_r2_std": 0.007067474355606199,
+      "delta_sse_std": 10.205516365692747,
+      "prob_positive_delta_r2": 0.016
+    },
+    "paired_mutation_bootstrap_vs_s47": {
+      "n_replicates": 5000,
+      "delta_r2_ci95": [
+        -0.027174390970824462,
+        -0.008184116336490669
+      ],
+      "delta_sse_ci95": [
+        11.817960562465288,
+        39.24014121968398
+      ],
+      "delta_r2_std": 0.004851494996877207,
+      "delta_sse_std": 7.00561602313165,
+      "prob_positive_delta_r2": 0.0
+    },
+    "complex_clustered_bootstrap_vs_s41": {
+      "n_replicates": 5000,
+      "n_complexes": 93,
+      "delta_r2_ci95": [
+        -0.03248646164271653,
+        0.004626754058548596
+      ],
+      "delta_sse_ci95": [
+        -6.681087456242073,
+        46.910833952330044
+      ],
+      "prob_positive_delta_r2": 0.057
+    },
+    "complex_clustered_bootstrap_vs_s47": {
+      "n_replicates": 5000,
+      "n_complexes": 93,
+      "delta_r2_ci95": [
+        -0.031303447861965907,
+        -0.0035927971873936544
+      ],
+      "delta_sse_ci95": [
+        5.188041533603229,
+        45.20254809336353
+      ],
+      "prob_positive_delta_r2": 0.0082
+    },
+    "permutation_tests": {
+      "vs_stage41": {
+        "n_permutations": 10000,
+        "observed_mean_diff": 0.022344907518930642,
+        "two_sided_p_value": 0.0319
+      },
+      "vs_stage47": {
+        "n_permutations": 10000,
+        "observed_mean_diff": 0.026153046971528586,
+        "two_sided_p_value": 0.0
+      }
+    }
+  },
+  "amplitude_calibration": [
+    {
+      "metric": "Pearson_r(beta_pred, beta_obs)",
+      "value": 0.6168048782695115
+    },
+    {
+      "metric": "Spearman_rho(beta_pred, beta_obs)",
+      "value": 0.5963250761911517
+    },
+    {
+      "metric": "MAE_beta",
+      "value": 0.4950567220765761
+    },
+    {
+      "metric": "RMSE_beta",
+      "value": 0.6040773457977829
+    },
+    {
+      "metric": "Calibration_Slope",
+      "value": 1.0143128334580978
+    },
+    {
+      "metric": "Calibration_Intercept",
+      "value": -0.3273450497005321
+    },
+    {
+      "metric": "Mean_Fold_Weight_Correlation",
+      "value": 0.9901545383004152
+    }
+  ],
+  "negative_controls": [
+    {
+      "experiment": "2_Randomized_Noise_Descriptors",
+      "is_negative_control": true,
+      "outer_oof_sse": 1522.985385571707,
+      "delta_sse_vs_s41": -79.95958611919514,
+      "outer_oof_r": 0.2507905970215544,
+      "mean_fold_delta_sse": -15.991917223839062,
+      "std_fold_delta_sse": 8.359759413385122
+    },
+    {
+      "experiment": "4_Complex_ID_Only_Encoding",
+      "is_negative_control": true,
+      "outer_oof_sse": 1524.316350983417,
+      "delta_sse_vs_s41": -78.6286207074852,
+      "outer_oof_r": 0.2473606392994888,
+      "mean_fold_delta_sse": -15.72572414149704,
+      "std_fold_delta_sse": 8.791280775829
+    },
+    {
+      "experiment": "3_Cross_Complex_Shuffled",
+      "is_negative_control": true,
+      "outer_oof_sse": 1524.6562261308814,
+      "delta_sse_vs_s41": -78.28874556002074,
+      "outer_oof_r": 0.2473426938436254,
+      "mean_fold_delta_sse": -15.657749112004172,
+      "std_fold_delta_sse": 8.323169939733376
+    },
+    {
+      "experiment": "1_Genuine_Descriptors",
+      "is_negative_control": false,
+      "outer_oof_sse": 1532.3217724457231,
+      "delta_sse_vs_s41": -70.62319924517897,
+      "outer_oof_r": 0.2394575739743346,
+      "mean_fold_delta_sse": -14.12463984903582,
+      "std_fold_delta_sse": 7.755794019635994
+    }
+  ],
+  "cross_validation_summaries": {
+    "group_cv_5fold": [
+      {
+        "metric": "SSE",
+        "stage41": 1602.944971690902,
+        "stage49_oof": 1532.3217724457231,
+        "delta": -70.62319924517897
+      },
+      {
+        "metric": "Capital_R2",
+        "stage41": -0.0757973459926744,
+        "stage49_oof": -0.0283994304963426,
+        "delta": 0.0473979154963317
+      },
+      {
+        "metric": "MAE",
+        "stage41": 0.8131349853618896,
+        "stage49_oof": 0.7947685466741619,
+        "delta": -0.0183664386877276
+      },
+      {
+        "metric": "RMSE",
+        "stage41": 1.1655161698195928,
+        "stage49_oof": 1.13955156673978,
+        "delta": -0.0259646030798128
+      },
+      {
+        "metric": "Pearson_r",
+        "stage41": 0.0404408097897102,
+        "stage49_oof": 0.1110523836387365,
+        "delta": 0.0706115738490263
+      }
+    ],
+    "loco_summary": [
+      {
+        "metric": "Overall_SSE",
+        "stage41": 1602.944971690902,
+        "stage49_loco": 1527.7537098631474,
+        "delta": -75.19126182775472
+      },
+      {
+        "metric": "Capital_R2",
+        "stage41": -0.0757973459926744,
+        "stage49_loco": -0.0253336299296023,
+        "delta": 0.050463716063072
+      },
+      {
+        "metric": "MAE",
+        "stage41": 0.8131349853618896,
+        "stage49_loco": 0.7921382621715876,
+        "delta": -0.0209967231903019
+      },
+      {
+        "metric": "RMSE",
+        "stage41": 1.1655161698195928,
+        "stage49_loco": 1.1378517187148456,
+        "delta": -0.0276644511047472
+      },
+      {
+        "metric": "Pearson_r",
+        "stage41": 0.0404408097897102,
+        "stage49_loco": 0.1158990266453259,
+        "delta": 0.0754582168556156
+      },
+      {
+        "metric": "Complexes_Improved",
+        "stage41": 0.0,
+        "stage49_loco": 161.0,
+        "delta": 161.0
+      },
+      {
+        "metric": "Complexes_Worsened",
+        "stage41": 0.0,
+        "stage49_loco": 97.0,
+        "delta": 97.0
+      },
+      {
+        "metric": "Bootstrap_95_CI_Low",
+        "stage41": 0.0,
+        "stage49_loco": -109.50285846043728,
+        "delta": -109.50285846043728
+      },
+      {
+        "metric": "Bootstrap_95_CI_High",
+        "stage41": 0.0,
+        "stage49_loco": -41.36927744640333,
+        "delta": -41.36927744640333
+      }
+    ],
+    "candidate_competition": [
+      {
+        "candidate_id": 1,
+        "candidate_name": "Complex_Ridge_MetaModel_CN_ON_NP_Orthogonalized",
+        "description": "Ridge(alpha=500) meta-model predicting complex amplitude with CN+ON+NP orthogonalized specialist",
+        "outer_oof_sse": 1532.3218,
+        "delta_sse_vs_s41": -70.6232,
+        "outer_oof_r": 0.2395,
+        "selection_status": "PRE_REGISTERED_WINNER"
+      },
+      {
+        "candidate_id": 2,
+        "candidate_name": "Complex_Ridge_MetaModel_CN_ON_Orthogonalized",
+        "description": "Ridge(alpha=500) meta-model with CN+ON orthogonalized specialist",
+        "outer_oof_sse": 1532.4113,
+        "delta_sse_vs_s41": -70.5337,
+        "outer_oof_r": 0.2393,
+        "selection_status": "RUNNER_UP"
+      },
+      {
+        "candidate_id": 3,
+        "candidate_name": "Complex_Ridge_MetaModel_All_4_Orthogonalized",
+        "description": "Ridge(alpha=500) meta-model with All 4 channels orthogonalized specialist",
+        "outer_oof_sse": 1553.3234,
+        "delta_sse_vs_s41": -49.6216,
+        "outer_oof_r": 0.1772,
+        "selection_status": "ELIMINATED"
+      },
+      {
+        "candidate_id": 4,
+        "candidate_name": "Global_Constant_Beta_Baseline",
+        "description": "Constant global beta baseline without complex adaptation",
+        "outer_oof_sse": 1567.3279,
+        "delta_sse_vs_s41": -35.6171,
+        "outer_oof_r": 0.1572,
+        "selection_status": "ELIMINATED"
+      },
+      {
+        "candidate_id": 5,
+        "candidate_name": "Mutation_Conditioned_Amplitude_Model",
+        "description": "Ridge model predicting mutation-level amplitude from complex + mutation features",
+        "outer_oof_sse": 1575.5406,
+        "delta_sse_vs_s41": -27.4044,
+        "outer_oof_r": 0.1511,
+        "selection_status": "ELIMINATED"
+      },
+      {
+        "candidate_id": 6,
+        "candidate_name": "Quadratic_All_4_Orthogonalized",
+        "description": "Quadratic interaction expansion on all 4 channels",
+        "outer_oof_sse": 1664.7491,
+        "delta_sse_vs_s41": 61.8041,
+        "outer_oof_r": 0.023,
+        "selection_status": "OVERFITTED_ELIMINATED"
+      }
+    ],
+    "fold_stability": [
+      {
+        "outer_fold": 0,
+        "n_complexes": 50,
+        "mean_beta": 1.5896462302002057,
+        "median_beta": 1.6324272320649758,
+        "std_beta": 0.237711120253535,
+        "p05_beta": 1.1835969438775926,
+        "p95_beta": 1.8747340234257472,
+        "min_beta": 0.7060104053306187,
+        "max_beta": 1.9134910896201327,
+        "fraction_positive": 1.0,
+        "fraction_gt_0.5": 1.0
+      },
+      {
+        "outer_fold": 1,
+        "n_complexes": 52,
+        "mean_beta": 2.0776051935609026,
+        "median_beta": 2.108947695895997,
+        "std_beta": 0.2922361551834582,
+        "p05_beta": 1.588099517953189,
+        "p95_beta": 2.418471408757515,
+        "min_beta": 1.1975123145352082,
+        "max_beta": 2.5289043174722763,
+        "fraction_positive": 1.0,
+        "fraction_gt_0.5": 1.0
+      },
+      {
+        "outer_fold": 2,
+        "n_complexes": 52,
+        "mean_beta": 2.438371948607426,
+        "median_beta": 2.494941328115376,
+        "std_beta": 0.3890502268374529,
+        "p05_beta": 1.7347041904275606,
+        "p95_beta": 2.894313855099427,
+        "min_beta": 1.3617634727333177,
+        "max_beta": 3.022671093877872,
+        "fraction_positive": 1.0,
+        "fraction_gt_0.5": 1.0
+      },
+      {
+        "outer_fold": 3,
+        "n_complexes": 52,
+        "mean_beta": 2.007408357539314,
+        "median_beta": 2.057781631761827,
+        "std_beta": 0.2528951229875094,
+        "p05_beta": 1.513315110399413,
+        "p95_beta": 2.342195534088369,
+        "min_beta": 1.3731442492905035,
+        "max_beta": 2.364732282841556,
+        "fraction_positive": 1.0,
+        "fraction_gt_0.5": 1.0
+      },
+      {
+        "outer_fold": 4,
+        "n_complexes": 52,
+        "mean_beta": 2.205077865828148,
+        "median_beta": 2.265519783572614,
+        "std_beta": 0.2884040644152493,
+        "p05_beta": 1.6688810027138472,
+        "p95_beta": 2.598133639357421,
+        "min_beta": 1.3681628587897623,
+        "max_beta": 2.688056062311063,
+        "fraction_positive": 1.0,
+        "fraction_gt_0.5": 1.0
+      }
+    ]
+  },
+  "forensic_audit": {
+    "stage": 49,
+    "title": "STAGE 49 FORENSIC LEAKAGE AUDIT",
+    "complex_disjointness": {
+      "n_training_complexes": 258,
+      "n_benchmark_complexes": 93,
+      "n_overlapping_complexes": 0,
+      "status": "PASSED_STRICTLY_DISJOINT"
+    },
+    "target_separation": {
+      "benchmark_labels_used_in_descriptor_extraction": false,
+      "benchmark_labels_used_in_meta_target_construction": false,
+      "benchmark_labels_used_in_meta_model_selection": false,
+      "benchmark_labels_used_in_hyperparameter_tuning": false,
+      "benchmark_labels_used_in_bounded_amplitude_search": false,
+      "benchmark_labels_used_in_shrinkage_selection": false,
+      "benchmark_labels_used_in_candidate_competition": false,
+      "benchmark_labels_used_in_stopping": false,
+      "status": "PASSED_ZERO_LEAKAGE"
+    },
+    "governance_integrity": {
+      "benchmark_frozen_flag": true,
+      "pipeline_sha256_hash": "f3d497a0e3707cc0bbf5d4f5595119930e11fe1a7f3bdb92eaf736a067a11837",
+      "evaluated_strictly_once": true,
+      "status": "PASSED_PRE_REGISTERED_FROZEN"
+    },
+    "final_audit_verdict": "VERIFIED_LEAKAGE_FREE"
+  },
+  "reproducibility": {
+    "stage": 49,
+    "seeds_tested": [
+      42,
+      123,
+      999
+    ],
+    "metrics_by_seed": {
+      "42": {
+        "sse": 1064.17931591182,
+        "r2": 0.26303973699396366,
+        "mae": 0.7372084107566806,
+        "rmse": 1.0441971364381906,
+        "pearson_r": 0.5293153008920307,
+        "n_samples": 976
+      },
+      "123": {
+        "sse": 1064.17931591182,
+        "r2": 0.26303973699396366,
+        "mae": 0.7372084107566806,
+        "rmse": 1.0441971364381906,
+        "pearson_r": 0.5293153008920307,
+        "n_samples": 976
+      },
+      "999": {
+        "sse": 1064.17931591182,
+        "r2": 0.26303973699396366,
+        "mae": 0.7372084107566806,
+        "rmse": 1.0441971364381906,
+        "pearson_r": 0.5293153008920307,
+        "n_samples": 976
+      }
+    },
+    "max_absolute_prediction_difference": 0.0,
+    "is_deterministic": true,
+    "status": "PASSED_FULLY_REPRODUCIBLE"
+  }
+}

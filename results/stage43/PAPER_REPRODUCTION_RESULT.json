@@ -1,0 +1,59 @@
+{
+  "stage": 43,
+  "parity_status": "PARTIAL_PARITY",
+  "n_features_computable": 8,
+  "n_features_total": 10,
+  "missing_features": [
+    "StabilityGroup2_mut",
+    "helix dipole"
+  ],
+  "missing_reason": "FoldX required; not available on Windows",
+  "self_consistency": {
+    "n": 974,
+    "r": 0.3754824604197677,
+    "rho": 0.39193261516220884,
+    "mae": 0.768411276958942,
+    "rmse": 1.0999524156143836,
+    "r2": 0.12455443849141623
+  },
+  "loco_cv": {
+    "n_complexes": 250,
+    "r": 0.17486181694715328,
+    "rho": 0.1702832858188673,
+    "mae": 0.8556790653227406,
+    "rmse": 1.1783933941903295,
+    "r2": -0.004759099775559772
+  },
+  "benchmark": {
+    "n": 976,
+    "r": 0.4669234028329269,
+    "mae": 0.7466174784989204,
+    "rmse": 1.1177370949770031,
+    "sse": 1219.3521443639272,
+    "r2": 0.15558020761054225
+  },
+  "champion": {
+    "stage": 41,
+    "r2": 0.27814254261116667,
+    "sse": 1042.3706863874725,
+    "r": 0.536575956648179
+  },
+  "promotion_eligible": false,
+  "parity_gates": {
+    "self_r": {
+      "target": 0.74,
+      "achieved": 0.3754824604197677,
+      "pass": false
+    },
+    "loco_r": {
+      "target": 0.64,
+      "achieved": 0.17486181694715328,
+      "pass": false
+    },
+    "loco_mae": {
+      "target": 0.82,
+      "achieved": 0.8556790653227406,
+      "pass": false
+    }
+  }
+}

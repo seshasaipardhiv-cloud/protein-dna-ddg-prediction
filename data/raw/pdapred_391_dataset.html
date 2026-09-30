@@ -1,0 +1,607 @@
+Title: Live Content
+
+Description: Fetched live
+
+Source: https://web.iitm.ac.in/bioinfo2/pdapred/dataset.html
+
+---
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="protein-DNA complex binding affinity predictor" />
+    <meta name="keywords" content="protein interaction, DNA interaction, protein-DNA interaction, protein binding affinity, protein-DNA binding affinity, protein-DNA complexes, PDA-Pred, pdbap, Gromiha, Michael, binding free energy change, dissociation constant, Bioinformatics database" />
+    <meta name="author" content="Gromiha, Michael, Michael gromiha, Gromiha MM,Siva Shanmugam, Shanmugam NRS, Siva Shanmugam NR, Protein Bioinformatics Lab" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <title>PDA-Pred</title>
+
+    <!-- Bootstrap CSS CDN -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.0/css/bootstrap.min.css" integrity="sha384-9gVQ4dYFwwWSjIDZnLEWnxCjeSWFphJiwGPXr1jddIhOegiu1FwO5qRGvFXOdJZ4" crossorigin="anonymous">
+    <!-- Our Custom CSS -->
+    <link rel="stylesheet" href="style4.css">
+
+    <link rel="shortcut icon" href="IIT_Madras_Logo.png" type="image/png" />
+    <!-- Font Awesome JS -->
+    <script defer src="https://use.fontawesome.com/releases/v5.0.13/js/solid.js" integrity="sha384-tzzSw1/Vo+0N5UhStP3bvwWPq+uvzCMfrN1fEFe+xBmv1C/AtVX5K0uZtmcHitFZ" crossorigin="anonymous"></script>
+    <script defer src="https://use.fontawesome.com/releases/v5.0.13/js/fontawesome.js" integrity="sha384-6OIrr52G08NpOFSZdxxz1xdNSndlD4vdcf/q2myIUVO0VsqaGHJsB0RaBE01VTOY" crossorigin="anonymous"></script>
+<style>
+
+.blank_row
+{
+    height: 20px !important; /* overwrites any other rules */
+}
+
+
+#customers {
+    font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;
+    border-collapse: collapse;
+    width:;
+    overflow:scroll;
+    }
+
+#customers td, #customers th {
+    border: 1px solid #ddd;
+    padding: 8px;
+}
+
+#customers tr:nth-child(even){background-color: white ;}
+#customers tr:nth-child(odd){background-color: #f2f2f2;}
+
+
+#customers tr:hover {background-color: #ddd;}
+
+#customers th {
+    padding-top: 12px;
+    padding-bottom: 12px;
+    text-align: left;
+    background-color: #33cccc;
+    color: white;
+}
+
+
+</style>
+</head>
+
+<body>
+
+    <div class="wrapper">
+        <!-- Sidebar  -->
+        <nav id="sidebar">
+            <div class="sidebar-header">
+                <h3>PDA-Pred</h3>
+                <strong>PD</strong>
+            </div>
+
+            <ul class="list-unstyled components">
+                <li class="active">
+                    <a href="index.html">
+                        <i class="fas fa-home"></i>&nbsp;
+                        Home
+                    </a>
+                </li>
+                <li>
+                    <a href="predict.html">
+                        <i class="fas fa-search"></i>&nbsp;
+                        Predict
+                    </a>
+                </li>
+                <li>
+                    <a href="faq.html">
+                        <i class="fas fa-question"></i>&nbsp;&nbsp;&nbsp;
+                        FAQs&nbsp;&nbsp;
+                    </a>
+                </li>
+                <li>
+                    <a href="contact.html">
+                        <i class="fas fa-paper-plane"></i>&nbsp;
+                        Contact
+                    </a>
+                </li>
+                <li>
+                    <a href="about.html">
+<!--                         <i class="fas fa-info"></i>&nbsp;&nbsp;&nbsp;
+ -->                    <i class="fas fa-info-circle"></i>&nbsp;
+                        About
+                    </a>
+                </li>
+            </ul>
+
+            <ul class="list-unstyled CTAs">
+                <li><i class="fa fa-link" aria-hidden="true"></i> Related Links</li><br/>
+                <li>
+                    <a href="http://web.iitm.ac.in/bioinfo2/pronab/" class="article" target="_blank">ProNAB</a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Page Content  -->
+        <div id="content">
+            <center> 
+                <table width="100%" style=background:#123456;border-color:white;border-style:solid;color:white;font-size:12>
+                    <tr>
+                    <td align="left" width="25%"><img src="IIT_Madras_Logo.png" alt="IIT Madras" style="width:100px;height:100px;"></td>
+                    <td align="center" width="50%" rowspan=2><h1>PDA-Pred</h1><b>P</b>rotein-<b>D</b>NA complex Binding <b>A</b>ffinity <b>Pred</b>iction</td>
+                    <td align="right" width="25%"><img src="PBL_logo.png" alt="Protein Bioinformatics Lab" style="width:100px;height:100px;"></td>
+                    </tr>
+                </table>
+            </center>
+            <nav class="navbar navbar-expand-lg navbar-light bg-light">
+
+                <div class="container-fluid">
+                    <button type="button" id="sidebarCollapse" class="btn btn-info">
+                        <i class="fas fa-align-left"></i>
+                        <span></span>
+                    </button>
+                    <button class="btn btn-dark d-inline-block d-lg-none ml-auto" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                        <i class="fas fa-align-justify"></i>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="nav navbar-nav ml-auto">
+                            <li class="nav-item active">
+                                <a class="nav-link" href="index.html">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="predict.html">Predict</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="faq.html">FAQs</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="tutorial.html">Tutorial</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="datasetdetails.html">Dataset</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="contact.html">Contact</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="disclaimer.html">Disclaimer</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="useful_links.html">Useful Links</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+<!-- Header with content end tag
+ -->
+
+        <!-- Page Content  -->
+<div>
+
+<center><h3>Training data</h3></center>
+
+<table id="customers">
+    <tr><th>S.No</th><th>PDB</th><th>Structural class</th><th>Functional class</th><th>Experimental ΔG</th></tr><tr>
+    <tr><td>1</td><td>1aay</td><td>Alpha Beta</td><td>Regulatory</td><td>-11.8</td></tr>
+<tr><td>2</td><td>1ais</td><td>Alpha Beta</td><td>Regulatory</td><td>-8.72</td></tr>
+<tr><td>3</td><td>1az0</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-17.43</td></tr>
+<tr><td>4</td><td>1azp</td><td>All Beta</td><td>Not-regulatory</td><td>-8.22</td></tr>
+<tr><td>5</td><td>1b3t</td><td>Alpha Beta</td><td>Regulatory</td><td>-8.31</td></tr>
+<tr><td>6</td><td>1b72</td><td>All Alpha</td><td>Regulatory</td><td>-7.31</td></tr>
+<tr><td>7</td><td>1bdi</td><td>All Alpha</td><td>Regulatory</td><td>-11.73</td></tr>
+<tr><td>8</td><td>1bdt</td><td>All Alpha</td><td>Regulatory</td><td>-9.63</td></tr>
+<tr><td>9</td><td>1bf5</td><td>All Alpha</td><td>Regulatory</td><td>-9.8</td></tr>
+<tr><td>10</td><td>1bhm</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-12.16</td></tr>
+<tr><td>11</td><td>1bnz</td><td>All Beta</td><td>Not-regulatory</td><td>-7.65</td></tr>
+<tr><td>12</td><td>1bua</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-13.85</td></tr>
+<tr><td>13</td><td>1by4</td><td>Alpha Beta</td><td>Regulatory</td><td>-8.77</td></tr>
+<tr><td>14</td><td>1ckq</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-15.71</td></tr>
+<tr><td>15</td><td>1ckt</td><td>All Alpha</td><td>Regulatory</td><td>-8.79</td></tr>
+<tr><td>16</td><td>1cma</td><td>All Alpha</td><td>Regulatory</td><td>-7.97</td></tr>
+<tr><td>17</td><td>1e7j</td><td>All Alpha</td><td>Not-regulatory</td><td>-8.32</td></tr>
+<tr><td>18</td><td>1ebm</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-10.25</td></tr>
+<tr><td>19</td><td>1ecr</td><td>Alpha Beta</td><td>Regulatory</td><td>-9.16</td></tr>
+<tr><td>20</td><td>1emh</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-6.88</td></tr>
+<tr><td>21</td><td>1eyg</td><td>All Beta</td><td>Regulatory</td><td>-10.9</td></tr>
+<tr><td>22</td><td>1g9z</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-13.76</td></tr>
+<tr><td>23</td><td>1gcc</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-13.33</td></tr>
+<tr><td>24</td><td>1glu</td><td>Alpha Beta</td><td>Regulatory</td><td>-8.17</td></tr>
+<tr><td>25</td><td>1h8a</td><td>All Alpha</td><td>Regulatory</td><td>-10.93</td></tr>
+<tr><td>26</td><td>1h9t</td><td>All Alpha</td><td>Regulatory</td><td>-12.98</td></tr>
+<tr><td>27</td><td>1hcq</td><td>Alpha Beta</td><td>Regulatory</td><td>-9.49</td></tr>
+<tr><td>28</td><td>1hcr</td><td>All Alpha</td><td>Not-regulatory</td><td>-10.58</td></tr>
+<tr><td>29</td><td>1hjb</td><td>All Alpha</td><td>Regulatory</td><td>-10.15</td></tr>
+<tr><td>30</td><td>1hry</td><td>All Alpha</td><td>Not-regulatory</td><td>-14.65</td></tr>
+<tr><td>31</td><td>1hvn</td><td>others</td><td>Not-regulatory</td><td>-7.35</td></tr>
+<tr><td>32</td><td>1i8m</td><td>All Beta</td><td>Not-regulatory</td><td>-7.59</td></tr>
+<tr><td>33</td><td>1ig4</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-10.22</td></tr>
+<tr><td>34</td><td>1ign</td><td>All Alpha</td><td>Regulatory</td><td>-14.84</td></tr>
+<tr><td>35</td><td>1ihf</td><td>others</td><td>Regulatory</td><td>-7.7</td></tr>
+<tr><td>36</td><td>1ijw</td><td>All Alpha</td><td>Not-regulatory</td><td>-11.4</td></tr>
+<tr><td>37</td><td>1imh</td><td>All Beta</td><td>Regulatory</td><td>-10.26</td></tr>
+<tr><td>38</td><td>1j5n</td><td>All Alpha</td><td>Not-regulatory</td><td>-10.95</td></tr>
+<tr><td>39</td><td>1jey</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-12.03</td></tr>
+<tr><td>40</td><td>1jj4</td><td>Alpha Beta</td><td>Regulatory</td><td>-11.99</td></tr>
+<tr><td>41</td><td>1jmc</td><td>All Beta</td><td>Regulatory</td><td>-9.69</td></tr>
+<tr><td>42</td><td>1lau</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-6.94</td></tr>
+<tr><td>43</td><td>1lbg</td><td>Alpha Beta</td><td>Regulatory</td><td>-9.45</td></tr>
+<tr><td>44</td><td>1lei</td><td>All Beta</td><td>Regulatory</td><td>-12.81</td></tr>
+<tr><td>45</td><td>1lmb</td><td>All Alpha</td><td>Regulatory</td><td>-8.97</td></tr>
+<tr><td>46</td><td>1mdm</td><td>All Alpha</td><td>Regulatory</td><td>-14.94</td></tr>
+<tr><td>47</td><td>1mhd</td><td>Alpha Beta</td><td>Regulatory</td><td>-9.47</td></tr>
+<tr><td>48</td><td>1mht</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-12.94</td></tr>
+<tr><td>49</td><td>1mse</td><td>All Alpha</td><td>Not-regulatory</td><td>-11.29</td></tr>
+<tr><td>50</td><td>1nh2</td><td>Alpha Beta</td><td>Regulatory</td><td>-10.85</td></tr>
+<tr><td>51</td><td>1noy</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-10.78</td></tr>
+<tr><td>52</td><td>1otc</td><td>All Beta</td><td>Not-regulatory</td><td>-9.44</td></tr>
+<tr><td>53</td><td>1owg</td><td>others</td><td>Regulatory</td><td>-9.13</td></tr>
+<tr><td>54</td><td>1owr</td><td>All Beta</td><td>Regulatory</td><td>-11.68</td></tr>
+<tr><td>55</td><td>1p47</td><td>Alpha Beta</td><td>Regulatory</td><td>-20.01</td></tr>
+<tr><td>56</td><td>1p51</td><td>others</td><td>Not-regulatory</td><td>-10.34</td></tr>
+<tr><td>57</td><td>1pnr</td><td>All Alpha</td><td>Regulatory</td><td>-11.48</td></tr>
+<tr><td>58</td><td>1po6</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-9.28</td></tr>
+<tr><td>59</td><td>1pp8</td><td>All Alpha</td><td>Regulatory</td><td>-9.16</td></tr>
+<tr><td>60</td><td>1pue</td><td>All Alpha</td><td>Regulatory</td><td>-9.23</td></tr>
+<tr><td>61</td><td>1puf</td><td>All Alpha</td><td>Regulatory</td><td>-9.05</td></tr>
+<tr><td>62</td><td>1pvi</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-9.22</td></tr>
+<tr><td>63</td><td>1qbj</td><td>All Alpha</td><td>Not-regulatory</td><td>-9.18</td></tr>
+<tr><td>64</td><td>1qp0</td><td>All Alpha</td><td>Regulatory</td><td>-10.17</td></tr>
+<tr><td>65</td><td>1qp4</td><td>All Alpha</td><td>Regulatory</td><td>-10.91</td></tr>
+<tr><td>66</td><td>1qrv</td><td>All Alpha</td><td>Regulatory</td><td>-5.83</td></tr>
+<tr><td>67</td><td>1qzg</td><td>All Beta</td><td>Not-regulatory</td><td>-8.62</td></tr>
+<tr><td>68</td><td>1r8d</td><td>All Alpha</td><td>Regulatory</td><td>-9.57</td></tr>
+<tr><td>69</td><td>1r8e</td><td>Alpha Beta</td><td>Regulatory</td><td>-11.75</td></tr>
+<tr><td>70</td><td>1rpe</td><td>All Alpha</td><td>Regulatory</td><td>-13.56</td></tr>
+<tr><td>71</td><td>1run</td><td>All Beta</td><td>Regulatory</td><td>-14.39</td></tr>
+<tr><td>72</td><td>1s40</td><td>All Beta</td><td>Not-regulatory</td><td>-12.91</td></tr>
+<tr><td>73</td><td>1sfu</td><td>All Alpha</td><td>Not-regulatory</td><td>-9.63</td></tr>
+<tr><td>74</td><td>1skr</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-10.62</td></tr>
+<tr><td>75</td><td>1t2t</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-11.28</td></tr>
+<tr><td>76</td><td>1tau</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-10.55</td></tr>
+<tr><td>77</td><td>1tc3</td><td>All Alpha</td><td>Not-regulatory</td><td>-9.31</td></tr>
+<tr><td>78</td><td>1tdz</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-11.62</td></tr>
+<tr><td>79</td><td>1tro</td><td>All Alpha</td><td>Regulatory</td><td>-13.31</td></tr>
+<tr><td>80</td><td>1tsr</td><td>All Beta</td><td>Regulatory</td><td>-11.87</td></tr>
+<tr><td>81</td><td>1tw8</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-8.83</td></tr>
+<tr><td>82</td><td>1u1k</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-8.86</td></tr>
+<tr><td>83</td><td>1u1n</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-8.86</td></tr>
+<tr><td>84</td><td>1u1o</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-9.86</td></tr>
+<tr><td>85</td><td>1u1p</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-9.11</td></tr>
+<tr><td>86</td><td>1u1q</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-9.71</td></tr>
+<tr><td>87</td><td>1vfc</td><td>All Alpha</td><td>Not-regulatory</td><td>-8.35</td></tr>
+<tr><td>88</td><td>1w36</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-9.04</td></tr>
+<tr><td>89</td><td>1w7a</td><td>Alpha Beta</td><td>Regulatory</td><td>-6.99</td></tr>
+<tr><td>90</td><td>1xjv</td><td>All Beta</td><td>Not-regulatory</td><td>-10.96</td></tr>
+<tr><td>91</td><td>1ysa</td><td>Alpha Beta</td><td>Regulatory</td><td>-9.51</td></tr>
+<tr><td>92</td><td>1ytb</td><td>Alpha Beta</td><td>Regulatory</td><td>-12.15</td></tr>
+<tr><td>93</td><td>1z63</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-9.45</td></tr>
+<tr><td>94</td><td>1zjm</td><td>All Alpha</td><td>Not-regulatory</td><td>-10.71</td></tr>
+<tr><td>95</td><td>1zq3</td><td>All Alpha</td><td>Regulatory</td><td>-12.77</td></tr>
+<tr><td>96</td><td>1zzi</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-7.89</td></tr>
+<tr><td>97</td><td>2a66</td><td>Alpha Beta</td><td>Regulatory</td><td>-9.33</td></tr>
+<tr><td>98</td><td>2b0d</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-8.16</td></tr>
+<tr><td>99</td><td>2bop</td><td>Alpha Beta</td><td>Regulatory</td><td>-9.26</td></tr>
+<tr><td>100</td><td>2bpf</td><td>All Alpha</td><td>Not-regulatory</td><td>-5.74</td></tr>
+<tr><td>101</td><td>2ezd</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-7.01</td></tr>
+<tr><td>102</td><td>2fr4</td><td>All Beta</td><td>Not-regulatory</td><td>-7.98</td></tr>
+<tr><td>103</td><td>2g1p</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-9.5</td></tr>
+<tr><td>104</td><td>2gat</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-11.99</td></tr>
+<tr><td>105</td><td>2ge5</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-8.66</td></tr>
+<tr><td>106</td><td>2gzk</td><td>All Alpha</td><td>Not-regulatory</td><td>-9.35</td></tr>
+<tr><td>107</td><td>2h1k</td><td>All Alpha</td><td>Regulatory</td><td>-12.16</td></tr>
+<tr><td>108</td><td>2hax</td><td>All Beta</td><td>Regulatory</td><td>-10.09</td></tr>
+<tr><td>109</td><td>2hhu</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-4.03</td></tr>
+<tr><td>110</td><td>2hvh</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-6.47</td></tr>
+<tr><td>111</td><td>2iso</td><td>All Alpha</td><td>Not-regulatory</td><td>-7.5</td></tr>
+<tr><td>112</td><td>2isz</td><td>All Alpha</td><td>Regulatory</td><td>-7.32</td></tr>
+<tr><td>113</td><td>2jxi</td><td>All Alpha</td><td>Not-regulatory</td><td>-8.76</td></tr>
+<tr><td>114</td><td>2kae</td><td>Alpha Beta</td><td>Regulatory</td><td>-11.04</td></tr>
+<tr><td>115</td><td>2kdz</td><td>All Alpha</td><td>Regulatory</td><td>-12.14</td></tr>
+<tr><td>116</td><td>2kkf</td><td>others</td><td>Not-regulatory</td><td>-5.94</td></tr>
+<tr><td>117</td><td>2kmk</td><td>others</td><td>Regulatory</td><td>-13.07</td></tr>
+<tr><td>118</td><td>2ky8</td><td>Alpha Beta</td><td>Regulatory</td><td>-7.74</td></tr>
+<tr><td>119</td><td>2l4l</td><td>others</td><td>Not-regulatory</td><td>-7.77</td></tr>
+<tr><td>120</td><td>2lev</td><td>others</td><td>Regulatory</td><td>-8.12</td></tr>
+<tr><td>121</td><td>2lkx</td><td>All Alpha</td><td>Regulatory</td><td>-10.65</td></tr>
+<tr><td>122</td><td>2ltt</td><td>All Beta</td><td>Not-regulatory</td><td>-10.63</td></tr>
+<tr><td>123</td><td>2moe</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-7.08</td></tr>
+<tr><td>124</td><td>2mru</td><td>All Beta</td><td>Regulatory</td><td>-7.16</td></tr>
+<tr><td>125</td><td>2n8a</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-9.58</td></tr>
+<tr><td>126</td><td>2ntc</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-8.35</td></tr>
+<tr><td>127</td><td>2o8k</td><td>All Alpha</td><td>Regulatory</td><td>-9.47</td></tr>
+<tr><td>128</td><td>2oxv</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-13.48</td></tr>
+<tr><td>129</td><td>2p7c</td><td>All Alpha</td><td>Regulatory</td><td>-13.86</td></tr>
+<tr><td>130</td><td>2pi5</td><td>All Alpha</td><td>Not-regulatory</td><td>-8.45</td></tr>
+<tr><td>131</td><td>2q2k</td><td>others</td><td>Not-regulatory</td><td>-10.58</td></tr>
+<tr><td>132</td><td>2r5z</td><td>All Alpha</td><td>Regulatory</td><td>-11.0</td></tr>
+<tr><td>133</td><td>2rbf</td><td>All Alpha</td><td>Not-regulatory</td><td>-9.11</td></tr>
+<tr><td>134</td><td>2vla</td><td>All Alpha</td><td>Not-regulatory</td><td>-11.09</td></tr>
+<tr><td>135</td><td>2vs7</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-9.49</td></tr>
+<tr><td>136</td><td>2vye</td><td>others</td><td>Not-regulatory</td><td>-9.83</td></tr>
+<tr><td>137</td><td>2w42</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-10.1</td></tr>
+<tr><td>138</td><td>2w8k</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-6.19</td></tr>
+<tr><td>139</td><td>2x6v</td><td>All Beta</td><td>Regulatory</td><td>-9.49</td></tr>
+<tr><td>140</td><td>2ypf</td><td>Alpha Beta</td><td>Regulatory</td><td>-9.62</td></tr>
+<tr><td>141</td><td>3aaf</td><td>All Alpha</td><td>Not-regulatory</td><td>-9.0</td></tr>
+<tr><td>142</td><td>3bep</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-9.34</td></tr>
+<tr><td>143</td><td>3brd</td><td>All Beta</td><td>Regulatory</td><td>-10.22</td></tr>
+<tr><td>144</td><td>3brf</td><td>All Beta</td><td>Regulatory</td><td>-7.76</td></tr>
+<tr><td>145</td><td>3brg</td><td>All Beta</td><td>Regulatory</td><td>-5.76</td></tr>
+<tr><td>146</td><td>3bs1</td><td>All Beta</td><td>Regulatory</td><td>-9.68</td></tr>
+<tr><td>147</td><td>3coq</td><td>others</td><td>Regulatory</td><td>-10.38</td></tr>
+<tr><td>148</td><td>3cro</td><td>All Alpha</td><td>Regulatory</td><td>-9.13</td></tr>
+<tr><td>149</td><td>3cvv</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-6.91</td></tr>
+<tr><td>150</td><td>3d2w</td><td>Alpha Beta</td><td>Regulatory</td><td>-9.35</td></tr>
+<tr><td>151</td><td>3eyi</td><td>All Alpha</td><td>Regulatory</td><td>-8.6</td></tr>
+<tr><td>152</td><td>3fd2</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-10.25</td></tr>
+<tr><td>153</td><td>3fyl</td><td>Alpha Beta</td><td>Regulatory</td><td>-8.88</td></tr>
+<tr><td>154</td><td>3g6p</td><td>Alpha Beta</td><td>Regulatory</td><td>-8.52</td></tr>
+<tr><td>155</td><td>3g8u</td><td>Alpha Beta</td><td>Regulatory</td><td>-8.11</td></tr>
+<tr><td>156</td><td>3g99</td><td>Alpha Beta</td><td>Regulatory</td><td>-9.51</td></tr>
+<tr><td>157</td><td>3g9m</td><td>Alpha Beta</td><td>Regulatory</td><td>-9.15</td></tr>
+<tr><td>158</td><td>3gfi</td><td>All Alpha</td><td>Regulatory</td><td>-8.82</td></tr>
+<tr><td>159</td><td>3glf</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-6.47</td></tr>
+<tr><td>160</td><td>3gli</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-8.75</td></tr>
+<tr><td>161</td><td>3gqc</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-10.73</td></tr>
+<tr><td>162</td><td>3gut</td><td>All Beta</td><td>Regulatory</td><td>-12.03</td></tr>
+<tr><td>163</td><td>3gx4</td><td>All Alpha</td><td>Regulatory</td><td>-12.89</td></tr>
+<tr><td>164</td><td>3gxq</td><td>All Alpha</td><td>Regulatory</td><td>-9.4</td></tr>
+<tr><td>165</td><td>3h0d</td><td>Alpha Beta</td><td>Regulatory</td><td>-10.61</td></tr>
+<tr><td>166</td><td>3h15</td><td>All Beta</td><td>Regulatory</td><td>-7.46</td></tr>
+<tr><td>167</td><td>3hdd</td><td>All Alpha</td><td>Regulatory</td><td>-10.86</td></tr>
+<tr><td>168</td><td>3imb</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-12.68</td></tr>
+<tr><td>169</td><td>3iv5</td><td>All Alpha</td><td>Regulatory</td><td>-13.23</td></tr>
+<tr><td>170</td><td>3kxt</td><td>All Beta</td><td>Not-regulatory</td><td>-7.04</td></tr>
+<tr><td>171</td><td>3l2c</td><td>All Alpha</td><td>Regulatory</td><td>-8.71</td></tr>
+<tr><td>172</td><td>3lwh</td><td>All Beta</td><td>Not-regulatory</td><td>-7.76</td></tr>
+<tr><td>173</td><td>3mfk</td><td>All Alpha</td><td>Regulatory</td><td>-9.84</td></tr>
+<tr><td>174</td><td>3mkw</td><td>All Alpha</td><td>Not-regulatory</td><td>-10.81</td></tr>
+<tr><td>175</td><td>3mq6</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-12.57</td></tr>
+<tr><td>176</td><td>3o9x</td><td>Alpha Beta</td><td>Regulatory</td><td>-12.4</td></tr>
+<tr><td>177</td><td>3od8</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-7.78</td></tr>
+<tr><td>178</td><td>3ode</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-10.22</td></tr>
+<tr><td>179</td><td>3odh</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-10.76</td></tr>
+<tr><td>180</td><td>3on0</td><td>All Alpha</td><td>Regulatory</td><td>-11.34</td></tr>
+<tr><td>181</td><td>3ool</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-10.46</td></tr>
+<tr><td>182</td><td>3oqm</td><td>All Alpha</td><td>Not-regulatory</td><td>-11.99</td></tr>
+<tr><td>183</td><td>3oqn</td><td>All Alpha</td><td>Not-regulatory</td><td>-7.53</td></tr>
+<tr><td>184</td><td>3osf</td><td>All Alpha</td><td>Regulatory</td><td>-10.21</td></tr>
+<tr><td>185</td><td>3osg</td><td>All Alpha</td><td>Regulatory</td><td>-9.49</td></tr>
+<tr><td>186</td><td>3pih</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-11.89</td></tr>
+<tr><td>187</td><td>3pov</td><td>All Alpha</td><td>Not-regulatory</td><td>-7.12</td></tr>
+<tr><td>188</td><td>3pvp</td><td>All Alpha</td><td>Regulatory</td><td>-9.85</td></tr>
+<tr><td>189</td><td>3pvv</td><td>All Alpha</td><td>Regulatory</td><td>-9.0</td></tr>
+<tr><td>190</td><td>3q0b</td><td>All Beta</td><td>Not-regulatory</td><td>-8.14</td></tr>
+<tr><td>191</td><td>3q0d</td><td>All Beta</td><td>Not-regulatory</td><td>-7.23</td></tr>
+<tr><td>192</td><td>3q0f</td><td>All Beta</td><td>Not-regulatory</td><td>-6.9</td></tr>
+<tr><td>193</td><td>3qfq</td><td>Alpha Beta</td><td>Regulatory</td><td>-8.92</td></tr>
+<tr><td>194</td><td>3qym</td><td>All Beta</td><td>Regulatory</td><td>-6.72</td></tr>
+<tr><td>195</td><td>3r8f</td><td>Alpha Beta</td><td>Regulatory</td><td>-9.49</td></tr>
+<tr><td>196</td><td>3rn2</td><td>All Beta</td><td>Regulatory</td><td>-9.06</td></tr>
+<tr><td>197</td><td>3rnu</td><td>All Beta</td><td>Regulatory</td><td>-7.93</td></tr>
+<tr><td>198</td><td>3thw</td><td>Alpha Beta</td><td>Regulatory</td><td>-14.05</td></tr>
+<tr><td>199</td><td>3thx</td><td>Alpha Beta</td><td>Regulatory</td><td>-13.85</td></tr>
+<tr><td>200</td><td>3thz</td><td>Alpha Beta</td><td>Regulatory</td><td>-13.64</td></tr>
+<tr><td>201</td><td>3tmm</td><td>All Alpha</td><td>Regulatory</td><td>-11.21</td></tr>
+<tr><td>202</td><td>3ufd</td><td>All Alpha</td><td>Regulatory</td><td>-12.56</td></tr>
+<tr><td>203</td><td>3vxv</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-9.55</td></tr>
+<tr><td>204</td><td>3vxx</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-9.56</td></tr>
+<tr><td>205</td><td>3vyb</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-9.26</td></tr>
+<tr><td>206</td><td>3wpc</td><td>Alpha Beta</td><td>Regulatory</td><td>-10.5</td></tr>
+<tr><td>207</td><td>3wpd</td><td>Alpha Beta</td><td>Regulatory</td><td>-8.54</td></tr>
+<tr><td>208</td><td>3zda</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-8.31</td></tr>
+<tr><td>209</td><td>3zh2</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-10.06</td></tr>
+<tr><td>210</td><td>3zi5</td><td>All Beta</td><td>Not-regulatory</td><td>-11.86</td></tr>
+<tr><td>211</td><td>3zkc</td><td>All Alpha</td><td>Regulatory</td><td>-4.7</td></tr>
+<tr><td>212</td><td>3zpl</td><td>All Alpha</td><td>Regulatory</td><td>-11.56</td></tr>
+<tr><td>213</td><td>4a15</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-9.84</td></tr>
+<tr><td>214</td><td>4a75</td><td>All Beta</td><td>Regulatory</td><td>-9.08</td></tr>
+<tr><td>215</td><td>4a76</td><td>All Beta</td><td>Regulatory</td><td>-9.69</td></tr>
+<tr><td>216</td><td>4aqu</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-11.73</td></tr>
+<tr><td>217</td><td>4ati</td><td>others</td><td>Regulatory</td><td>-11.73</td></tr>
+<tr><td>218</td><td>4atk</td><td>others</td><td>Regulatory</td><td>-11.96</td></tr>
+<tr><td>219</td><td>4b20</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-9.49</td></tr>
+<tr><td>220</td><td>4b5f</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-9.05</td></tr>
+<tr><td>221</td><td>4bnc</td><td>All Alpha</td><td>Regulatory</td><td>-13.05</td></tr>
+<tr><td>222</td><td>4bqa</td><td>All Alpha</td><td>Regulatory</td><td>-12.98</td></tr>
+<tr><td>223</td><td>4c2t</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-8.79</td></tr>
+<tr><td>224</td><td>4ch1</td><td>Alpha Beta</td><td>Regulatory</td><td>-9.52</td></tr>
+<tr><td>225</td><td>4cja</td><td>Alpha Beta</td><td>Regulatory</td><td>-10.37</td></tr>
+<tr><td>226</td><td>4cn2</td><td>Alpha Beta</td><td>Regulatory</td><td>-10.12</td></tr>
+<tr><td>227</td><td>4cn3</td><td>Alpha Beta</td><td>Regulatory</td><td>-10.03</td></tr>
+<tr><td>228</td><td>4cn5</td><td>Alpha Beta</td><td>Regulatory</td><td>-10.09</td></tr>
+<tr><td>229</td><td>4cn7</td><td>Alpha Beta</td><td>Regulatory</td><td>-9.29</td></tr>
+<tr><td>230</td><td>4dtm</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-3.87</td></tr>
+<tr><td>231</td><td>4du1</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-10.15</td></tr>
+<tr><td>232</td><td>4du3</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-8.42</td></tr>
+<tr><td>233</td><td>4egy</td><td>All Alpha</td><td>Regulatory</td><td>-9.0</td></tr>
+<tr><td>234</td><td>4ejy</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-12.36</td></tr>
+<tr><td>235</td><td>4eot</td><td>All Alpha</td><td>Regulatory</td><td>-12.73</td></tr>
+<tr><td>236</td><td>4f2j</td><td>Alpha Beta</td><td>Regulatory</td><td>-10.37</td></tr>
+<tr><td>237</td><td>4f6n</td><td>Alpha Beta</td><td>Regulatory</td><td>-13.26</td></tr>
+<tr><td>238</td><td>4fb3</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-10.12</td></tr>
+<tr><td>239</td><td>4fgn</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-10.79</td></tr>
+<tr><td>240</td><td>4fth</td><td>All Alpha</td><td>Regulatory</td><td>-9.13</td></tr>
+<tr><td>241</td><td>4g92</td><td>others</td><td>Regulatory</td><td>-11.56</td></tr>
+<tr><td>242</td><td>4gck</td><td>All Alpha</td><td>Regulatory</td><td>-9.92</td></tr>
+<tr><td>243</td><td>4gcl</td><td>All Alpha</td><td>Regulatory</td><td>-9.28</td></tr>
+<tr><td>244</td><td>4gzn</td><td>Alpha Beta</td><td>Regulatory</td><td>-9.68</td></tr>
+<tr><td>245</td><td>4h10</td><td>others</td><td>Not-regulatory</td><td>-7.93</td></tr>
+<tr><td>246</td><td>4hn5</td><td>Alpha Beta</td><td>Regulatory</td><td>-8.68</td></tr>
+<tr><td>247</td><td>4hp1</td><td>Alpha Beta</td><td>Regulatory</td><td>-7.03</td></tr>
+<tr><td>248</td><td>4hp3</td><td>Alpha Beta</td><td>Regulatory</td><td>-7.77</td></tr>
+<tr><td>249</td><td>4hqb</td><td>Alpha Beta</td><td>Regulatory</td><td>-7.42</td></tr>
+<tr><td>250</td><td>4iqr</td><td>Alpha Beta</td><td>Regulatory</td><td>-9.6</td></tr>
+<tr><td>251</td><td>4j1j</td><td>All Alpha</td><td>Not-regulatory</td><td>-8.44</td></tr>
+<tr><td>252</td><td>4kb1</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-9.26</td></tr>
+<tr><td>253</td><td>4kmf</td><td>All Alpha</td><td>Not-regulatory</td><td>-8.28</td></tr>
+<tr><td>254</td><td>4l0y</td><td>All Beta</td><td>Regulatory</td><td>-11.6</td></tr>
+<tr><td>255</td><td>4ljr</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-10.23</td></tr>
+<tr><td>256</td><td>4lll</td><td>All Alpha</td><td>Regulatory</td><td>-10.36</td></tr>
+<tr><td>257</td><td>4m8b</td><td>Alpha Beta</td><td>Regulatory</td><td>-11.81</td></tr>
+<tr><td>258</td><td>4m9e</td><td>others</td><td>Regulatory</td><td>-9.97</td></tr>
+<tr><td>259</td><td>4ni7</td><td>All Alpha</td><td>Regulatory</td><td>-13.23</td></tr>
+<tr><td>260</td><td>4nnu</td><td>All Alpha</td><td>Regulatory</td><td>-11.09</td></tr>
+<tr><td>261</td><td>4nod</td><td>All Alpha</td><td>Regulatory</td><td>-11.11</td></tr>
+<tr><td>262</td><td>4o3m</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-10.76</td></tr>
+<tr><td>263</td><td>4owx</td><td>All Beta</td><td>Regulatory</td><td>-6.94</td></tr>
+<tr><td>264</td><td>4pu3</td><td>All Alpha</td><td>Not-regulatory</td><td>-11.26</td></tr>
+<tr><td>265</td><td>4pxi</td><td>All Alpha</td><td>Regulatory</td><td>-9.13</td></tr>
+<tr><td>266</td><td>4pzi</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-7.19</td></tr>
+<tr><td>267</td><td>4qju</td><td>others</td><td>Not-regulatory</td><td>-8.77</td></tr>
+<tr><td>268</td><td>4qlc</td><td>All Alpha</td><td>Not-regulatory</td><td>-8.8</td></tr>
+<tr><td>269</td><td>4qpq</td><td>All Alpha</td><td>Regulatory</td><td>-9.13</td></tr>
+<tr><td>270</td><td>4r22</td><td>All Alpha</td><td>Regulatory</td><td>-10.82</td></tr>
+<tr><td>271</td><td>4r56</td><td>All Beta</td><td>Not-regulatory</td><td>-9.37</td></tr>
+<tr><td>272</td><td>4rbo</td><td>All Alpha</td><td>Regulatory</td><td>-7.13</td></tr>
+<tr><td>273</td><td>4s0n</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-10.75</td></tr>
+<tr><td>274</td><td>4tmu</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-12.03</td></tr>
+<tr><td>275</td><td>4ux5</td><td>Alpha Beta</td><td>Regulatory</td><td>-8.31</td></tr>
+<tr><td>276</td><td>4wcg</td><td>All Alpha</td><td>Not-regulatory</td><td>-8.55</td></tr>
+<tr><td>277</td><td>4x23</td><td>All Alpha</td><td>Not-regulatory</td><td>-9.54</td></tr>
+<tr><td>278</td><td>4x9j</td><td>Alpha Beta</td><td>Regulatory</td><td>-10.73</td></tr>
+<tr><td>279</td><td>4xr0</td><td>Alpha Beta</td><td>Regulatory</td><td>-12.97</td></tr>
+<tr><td>280</td><td>4y5w</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-10.37</td></tr>
+<tr><td>281</td><td>4y60</td><td>All Alpha</td><td>Regulatory</td><td>-11.2</td></tr>
+<tr><td>282</td><td>4yg4</td><td>All Alpha</td><td>Regulatory</td><td>-9.96</td></tr>
+<tr><td>283</td><td>4ygi</td><td>All Beta</td><td>Not-regulatory</td><td>-7.94</td></tr>
+<tr><td>284</td><td>4zpk</td><td>Alpha Beta</td><td>Regulatory</td><td>-10.02</td></tr>
+<tr><td>285</td><td>4zsf</td><td>others</td><td>Not-regulatory</td><td>-11.64</td></tr>
+<tr><td>286</td><td>5a77</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-9.72</td></tr>
+<tr><td>287</td><td>5cbx</td><td>Alpha Beta</td><td>Regulatory</td><td>-9.49</td></tr>
+<tr><td>288</td><td>5cby</td><td>Alpha Beta</td><td>Regulatory</td><td>-9.44</td></tr>
+<tr><td>289</td><td>5cbz</td><td>Alpha Beta</td><td>Regulatory</td><td>-9.51</td></tr>
+<tr><td>290</td><td>5cc0</td><td>Alpha Beta</td><td>Regulatory</td><td>-8.77</td></tr>
+<tr><td>291</td><td>5co8</td><td>others</td><td>Not-regulatory</td><td>-10.88</td></tr>
+<tr><td>292</td><td>5d4r</td><td>All Alpha</td><td>Regulatory</td><td>-9.01</td></tr>
+<tr><td>293</td><td>5d4s</td><td>All Alpha</td><td>Regulatory</td><td>-8.94</td></tr>
+<tr><td>294</td><td>5d8c</td><td>All Alpha</td><td>Regulatory</td><td>-10.36</td></tr>
+<tr><td>295</td><td>5d9y</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-8.24</td></tr>
+<tr><td>296</td><td>5deu</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-8.12</td></tr>
+<tr><td>297</td><td>5dff</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-11.49</td></tr>
+<tr><td>298</td><td>5dwb</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-12.33</td></tr>
+<tr><td>299</td><td>5e24;</td><td>All Beta</td><td>Not-regulatory</td><td>-11.86</td></tr>
+<tr><td>300</td><td>5e5o</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-9.3</td></tr>
+<tr><td>301</td><td>5e69;</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-6.5</td></tr>
+<tr><td>302</td><td>5e6a</td><td>Alpha Beta</td><td>Regulatory</td><td>-5.86</td></tr>
+<tr><td>303</td><td>5e6c</td><td>Alpha Beta</td><td>Regulatory</td><td>-7.355</td></tr>
+<tr><td>304</td><td>5e8i</td><td>All Alpha</td><td>Regulatory</td><td>-10.52</td></tr>
+<tr><td>305</td><td>5ed4</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-10.52</td></tr>
+<tr><td>306</td><td>5edn</td><td>All Alpha</td><td>Regulatory</td><td>-10.0</td></tr>
+<tr><td>307</td><td>5eea</td><td>All Alpha</td><td>Regulatory</td><td>-10.07</td></tr>
+<tr><td>308</td><td>5egb</td><td>others</td><td>Not-regulatory</td><td>-10.18</td></tr>
+<tr><td>309</td><td>5eh2</td><td>others</td><td>Not-regulatory</td><td>-10.3</td></tr>
+<tr><td>310</td><td>5ei9</td><td>others</td><td>Not-regulatory</td><td>-10.15</td></tr>
+<tr><td>311</td><td>5exh</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-7.16</td></tr>
+<tr><td>312</td><td>5eyo</td><td>others</td><td>Regulatory</td><td>-10.24</td></tr>
+<tr><td>313</td><td>5fd3</td><td>Alpha Beta</td><td>Regulatory</td><td>-7.58</td></tr>
+<tr><td>314</td><td>5gat</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-10.38</td></tr>
+<tr><td>315</td><td>5gkr</td><td>All Beta</td><td>Not-regulatory</td><td>-11.37</td></tr>
+<tr><td>316</td><td>5gnj</td><td>Alpha Beta</td><td>Regulatory</td><td>-8.17</td></tr>
+<tr><td>317</td><td>5gpc</td><td>All Alpha</td><td>Regulatory</td><td>-9.54</td></tr>
+<tr><td>318</td><td>5gzb</td><td>All Alpha</td><td>Regulatory</td><td>-9.05</td></tr>
+<tr><td>319</td><td>5hrl</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-8.77</td></tr>
+<tr><td>320</td><td>5hrt</td><td>others</td><td>Not-regulatory</td><td>-12.12</td></tr>
+<tr><td>321</td><td>5i44</td><td>All Alpha</td><td>Not-regulatory</td><td>-6.87</td></tr>
+<tr><td>322</td><td>5ith</td><td>Alpha Beta</td><td>Regulatory</td><td>-10.26</td></tr>
+<tr><td>323</td><td>5iud</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-8.62</td></tr>
+<tr><td>324</td><td>5jh0</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-9.59</td></tr>
+<tr><td>325</td><td>5jk0</td><td>others</td><td>Not-regulatory</td><td>-9.46</td></tr>
+<tr><td>326</td><td>5k07</td><td>All Beta</td><td>Not-regulatory</td><td>-6.12</td></tr>
+<tr><td>327</td><td>5k17</td><td>All Beta</td><td>Not-regulatory</td><td>-6.89</td></tr>
+<tr><td>328</td><td>5k5h</td><td>others</td><td>Regulatory</td><td>-8.89</td></tr>
+<tr><td>329</td><td>5k83</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-7.91</td></tr>
+<tr><td>330</td><td>5ke6</td><td>others</td><td>Regulatory</td><td>-9.07</td></tr>
+<tr><td>331</td><td>5kkq</td><td>others</td><td>Regulatory</td><td>-10.97</td></tr>
+<tr><td>332</td><td>5l0m</td><td>Alpha Beta</td><td>Regulatory</td><td>-9.85</td></tr>
+<tr><td>333</td><td>5mey</td><td>Alpha Beta</td><td>Regulatory</td><td>-9.11</td></tr>
+<tr><td>334</td><td>5mez</td><td>Alpha Beta</td><td>Regulatory</td><td>-8.85</td></tr>
+<tr><td>335</td><td>5mhk</td><td>All Alpha</td><td>Regulatory</td><td>-11.99</td></tr>
+<tr><td>336</td><td>5sy7</td><td>Alpha Beta</td><td>Regulatory</td><td>-10.58</td></tr>
+<tr><td>337</td><td>5t1j</td><td>All Beta</td><td>Regulatory</td><td>-10.53</td></tr>
+<tr><td>338</td><td>5u1j</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-9.46</td></tr>
+<tr><td>339</td><td>5uan</td><td>Alpha Beta</td><td>Regulatory</td><td>-10.37</td></tr>
+<tr><td>340</td><td>5uc6</td><td>All Beta</td><td>Regulatory</td><td>-11.09</td></tr>
+<tr><td>341</td><td>5v0l</td><td>others</td><td>Regulatory</td><td>-11.34</td></tr>
+<tr><td>342</td><td>5v0q</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-13.36</td></tr>
+<tr><td>343</td><td>5va0</td><td>Alpha Beta</td><td>Regulatory</td><td>-8.72</td></tr>
+<tr><td>344</td><td>5va7</td><td>Alpha Beta</td><td>Regulatory</td><td>-10.8</td></tr>
+<tr><td>345</td><td>5vfx</td><td>Alpha Beta</td><td>Regulatory</td><td>-8.42</td></tr>
+<tr><td>346</td><td>5vmu</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-13.23</td></tr>
+<tr><td>347</td><td>5vmv</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-12.77</td></tr>
+<tr><td>348</td><td>5w34</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-8.51</td></tr>
+<tr><td>349</td><td>5x07</td><td>All Alpha</td><td>Regulatory</td><td>-9.22</td></tr>
+<tr><td>350</td><td>5x11</td><td>All Alpha</td><td>Regulatory</td><td>-11.02</td></tr>
+<tr><td>351</td><td>5x5l</td><td>Alpha Beta</td><td>Regulatory</td><td>-7.71</td></tr>
+<tr><td>352</td><td>5yej</td><td>Alpha Beta</td><td>Regulatory</td><td>-10.72</td></tr>
+<tr><td>353</td><td>5yi2</td><td>All Alpha</td><td>Regulatory</td><td>-10.73</td></tr>
+<tr><td>354</td><td>5yj3</td><td>others</td><td>Not-regulatory</td><td>-9.08</td></tr>
+<tr><td>355</td><td>5yzz</td><td>All Beta</td><td>Regulatory</td><td>-7.11</td></tr>
+<tr><td>356</td><td>5z2t</td><td>All Alpha</td><td>Regulatory</td><td>-7.01</td></tr>
+<tr><td>357</td><td>5z6z</td><td>Alpha Beta</td><td>Regulatory</td><td>-10.02</td></tr>
+<tr><td>358</td><td>5zmo</td><td>others</td><td>Not-regulatory</td><td>-7.96</td></tr>
+<tr><td>359</td><td>5zva</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-5.81</td></tr>
+<tr><td>360</td><td>5zvb</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-5.99</td></tr>
+<tr><td>361</td><td>6a2h</td><td>All Beta</td><td>Not-regulatory</td><td>-8.83</td></tr>
+<tr><td>362</td><td>6a2i</td><td>All Beta</td><td>Not-regulatory</td><td>-8.7</td></tr>
+<tr><td>363</td><td>6ako</td><td>All Alpha</td><td>Regulatory</td><td>-8.32</td></tr>
+<tr><td>364</td><td>6akp</td><td>All Alpha</td><td>Regulatory</td><td>-5.34</td></tr>
+<tr><td>365</td><td>6asb</td><td>Alpha Beta</td><td>Regulatory</td><td>-7.32</td></tr>
+<tr><td>366</td><td>6asd</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-7.51</td></tr>
+<tr><td>367</td><td>6b0o</td><td>others</td><td>Regulatory</td><td>-10.26</td></tr>
+<tr><td>368</td><td>6bux</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-5.81</td></tr>
+<tr><td>369</td><td>6c1a</td><td>Alpha Beta</td><td>Regulatory</td><td>-7.01</td></tr>
+<tr><td>370</td><td>6c1v</td><td>Alpha Beta</td><td>Regulatory</td><td>-6.66</td></tr>
+<tr><td>371</td><td>6c31</td><td>All Alpha</td><td>Regulatory</td><td>-8.79</td></tr>
+<tr><td>372</td><td>6cnp</td><td>Alpha Beta</td><td>Regulatory</td><td>-8.39</td></tr>
+<tr><td>373</td><td>6cnq</td><td>Alpha Beta</td><td>Regulatory</td><td>-8.24</td></tr>
+<tr><td>374</td><td>6crm</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-7.26</td></tr>
+<tr><td>375</td><td>6e93;</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-11.32</td></tr>
+<tr><td>376</td><td>6eo7</td><td>All Beta</td><td>Not-regulatory</td><td>-11.66</td></tr>
+<tr><td>377</td><td>6es2</td><td>All Alpha</td><td>Regulatory</td><td>-9.52</td></tr>
+<tr><td>378</td><td>6es3</td><td>All Alpha</td><td>Regulatory</td><td>-10.23</td></tr>
+<tr><td>379</td><td>6fwr</td><td>others</td><td>Not-regulatory</td><td>-8.87</td></tr>
+<tr><td>380</td><td>6h8q</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-7.71</td></tr>
+<tr><td>381</td><td>6jnl</td><td>others</td><td>Not-regulatory</td><td>-9.73</td></tr>
+<tr><td>382</td><td>6jnm</td><td>others</td><td>Not-regulatory</td><td>-9.49</td></tr>
+<tr><td>383</td><td>6kbs</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-7.71</td></tr>
+<tr><td>384</td><td>6ki6</td><td>others</td><td>Regulatory</td><td>-9.74</td></tr>
+<tr><td>385</td><td>6kks</td><td>All Alpha</td><td>Regulatory</td><td>-9.94</td></tr>
+<tr><td>386</td><td>6mht</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-10.47</td></tr>
+<tr><td>387</td><td>6r64</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-11.81</td></tr>
+<tr><td>388</td><td>6u7t</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-12.68</td></tr>
+<tr><td>389</td><td>6z8v</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-10.82</td></tr>
+<tr><td>390</td><td>6z8x</td><td>Alpha Beta</td><td>Not-regulatory</td><td>-10.86</td></tr>
+<tr><td>391</td><td>7icr</td><td>All Alpha</td><td>Not-regulatory</td><td>-10.81</td></tr>
+    </table>
+
+<b>*</b>Dataset used for training the model.
+
+</div>
+
+
+        </div>
+
+</div>
+    </div>
+    <footer class="site-footer">
+    <button id="addFooterContent" class="light">
+    Copyright © <a href="https://www.iitm.ac.in/bioinfo/Gromiha/index.html">Protein Bioinformatics Lab,</a><br>
+      <a href="https://www.biotech.iitm.ac.in/">Department of Biotechnology</a>, <a href="https://www.iitm.ac.in/">Indian Institute of Technology Madras.</a></button>
+    </footer>
+    <!-- jQuery CDN - Slim version (=without AJAX) -->
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+    <!-- Popper.JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.0/umd/popper.min.js" integrity="sha384-cs/chFZiN24E4KMATLdqdvsezGxaGsi4hLGOzlXwp5UZB1LY//20VyM2taTB4QvJ" crossorigin="anonymous"></script>
+    <!-- Bootstrap JS -->
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.1.0/js/bootstrap.min.js" integrity="sha384-uefMccjFJAIv6A+rW+L4AHf99KvxDjWSu1z9VI8SKNVmz4sk7buKt/6v9KI65qnm" crossorigin="anonymous"></script>
+
+    <script type="text/javascript">
+        $(document).ready(function () {
+            $('#sidebarCollapse').on('click', function () {
+                $('#sidebar').toggleClass('active');
+            });
+        });
+    </script>
+</body>
+
+<a hidden href="/D5HqoxpvpIyI_acOO0kE5-P3cOgJKbHc2bN6fDjcCh8=.html">D5HqoxpvpIyI_acOO0kE5-P3cOgJKbHc2bN6fDjcCh8=.html</a><script type="text/javascript">var _0xcaad=["indexOf","; path=/","cookie","=","x-bni-ja","stack","phantomjs","plugins","length","onmousemove"];var err;function indexOfString(_0x1ce0x3,_0x1ce0x4){return _0x1ce0x3[_0xcaad[0]](_0x1ce0x4)}try{null[0]()}catch(e){err=e};function setCookie(_0x1ce0x6){var _0x1ce0x7=26639690;var _0x1ce0x8=1484058789;var _0x1ce0x9=_0x1ce0x7+_0x1ce0x8+_0xcaad[1];document[_0xcaad[2]]=_0x1ce0x6+_0xcaad[3]+_0x1ce0x9}function set_answer_cookie(){setCookie(_0xcaad[4])}function set_answer_cookie_1(){set_answer_cookie()}if((indexOfString(err[_0xcaad[5]],_0xcaad[6])> -1)||(!(navigator[_0xcaad[7]] instanceof PluginArray)||navigator[_0xcaad[7]][_0xcaad[8]]==0)){}else {document[_0xcaad[9]]=function() {set_answer_cookie_1();};}</script></html>
+
+

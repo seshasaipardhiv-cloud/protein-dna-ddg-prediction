@@ -1,0 +1,5 @@
+stage,initial_N,filter,removed_N,remaining_N
+0_raw_dataset,2353,none,0,2353
+1_ddg_boundary,2353,-7 <= ddg <= 7,2,2351
+2_strand_double,2351,strand_y == 'Double',284,2067
+2b_strand_single,2351,strand_y == 'Single',2067,284

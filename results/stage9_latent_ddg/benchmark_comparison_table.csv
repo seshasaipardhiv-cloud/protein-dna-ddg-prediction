@@ -1,0 +1,11 @@
+System Generation,Model Identifier,Bench R2,Pearson r,Pearson r2,MAE (kcal/mol),RMSE (kcal/mol),SSE,Status vs Gate
+Stage 6,Stage 6 Final,0.2433,0.5078,0.2579,0.7409,1.0581,1092.6837,EXPLORATORY
+Stage 7,Stage 7 Static + Condition,0.2441,0.4994,0.2494,0.7428,1.0575,1091.5285,EXPLORATORY
+Stage 8,Stage 8 Full Selective MOE,0.2448,0.5062,0.2562,0.7433,1.057,1090.5177,AUTHORITATIVE BASELINE
+Stage 9,Stage 9 Latent Target Model,0.1159,0.3964,0.1572,0.7782,1.1437,1276.6219,EXPLORATORY
+Stage 9,Stage 9 + Atomic H-Bond Geometry,0.2235,0.49,0.2401,0.759,1.0718,1121.214,EXPLORATORY
+Stage 9,Stage 9 + Water-Mediated Network,0.1792,0.4426,0.1959,0.7894,1.102,1185.26,EXPLORATORY
+Stage 9,Stage 9 + Atomic Interaction Graph,0.2199,0.483,0.2333,0.7696,1.0743,1126.4255,EXPLORATORY
+Stage 9,Stage 9 + Auxiliary Physical Heads,0.2088,0.4732,0.2239,0.7725,1.0819,1142.4951,EXPLORATORY
+Stage 9,Stage 9 Full Latent-Atomic Fusion,0.191,0.4783,0.2288,0.7902,1.0941,1168.2409,EXPLORATORY
+Stage 9,Stage 9 Static-Dynamic-Atomic MOE,0.2451,0.5108,0.2609,0.7395,1.0568,1090.1125,BEATS BASELINE

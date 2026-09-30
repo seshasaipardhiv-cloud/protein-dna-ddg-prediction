@@ -1,0 +1,20 @@
+{
+  "graph_encoder": {
+    "in_dim": 52,
+    "hidden_dim": 64,
+    "out_dim": 32,
+    "n_relations": 7,
+    "activation": "GELU",
+    "layer_norm": true
+  },
+  "geometry_branch": {
+    "input_dim": 7,
+    "hidden_dim": 32,
+    "out_dim": 16,
+    "invariance": [
+      "translation_invariant_deltas",
+      "rotation_invariant_distances",
+      "wt_mut_identity_consistency"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "gamma": 0.7761810345059245,
+  "max_amplitude": 2.0,
+  "quantile_dampening": [
+    {
+      "quantile": 0.1,
+      "raw_abs_c_pda": 0.0613,
+      "saturated_amplitude": 0.0585,
+      "damping_ratio": 0.9546
+    },
+    {
+      "quantile": 0.25,
+      "raw_abs_c_pda": 0.1415,
+      "saturated_amplitude": 0.1275,
+      "damping_ratio": 0.901
+    },
+    {
+      "quantile": 0.5,
+      "raw_abs_c_pda": 0.279,
+      "saturated_amplitude": 0.2293,
+      "damping_ratio": 0.822
+    },
+    {
+      "quantile": 0.75,
+      "raw_abs_c_pda": 0.5234,
+      "saturated_amplitude": 0.3722,
+      "damping_ratio": 0.7111
+    },
+    {
+      "quantile": 0.9,
+      "raw_abs_c_pda": 0.8573,
+      "saturated_amplitude": 0.5148,
+      "damping_ratio": 0.6004
+    },
+    {
+      "quantile": 0.99,
+      "raw_abs_c_pda": 1.8987,
+      "saturated_amplitude": 0.7675,
+      "damping_ratio": 0.4042
+    }
+  ]
+}

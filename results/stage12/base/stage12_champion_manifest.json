@@ -1,0 +1,33 @@
+{
+  "stage": "Stage 12",
+  "champion_source": "Stage 10",
+  "champion_model": "Stage 9 Static-Dynamic-Atomic MOE + OOD-Gated Residual System",
+  "champion_metrics": {
+    "n": 976,
+    "SST": 1444.0118,
+    "SSE": 1089.6971,
+    "R2": 0.2454,
+    "pearson_r": 0.5113,
+    "pearson_r2": 0.2614,
+    "MAE": 0.7386,
+    "RMSE": 1.0566
+  },
+  "training_mutations": 850,
+  "training_PDBs": 232,
+  "benchmark_mutations": 976,
+  "benchmark_PDBs": 93,
+  "benchmark_SST": 1444.0118,
+  "champion_SSE": 1089.6971,
+  "promotion_threshold_R2": 0.2454,
+  "promotion_threshold_SSE": 1089.6971,
+  "target_definition": "ddg_kcal_per_mol",
+  "sign_convention": "ddg = dG_mut - dG_wt (negative = destabilizing)",
+  "latent_target_supervision": false,
+  "benchmark_labels_in_training": false,
+  "hashes": {
+    "s10_benchmark_predictions": "c4144ea0b2da54b8c16372ab3a90176ad79fce12c5d3cc82003d47d7dd21ae84",
+    "s10_oof_predictions": "1271d829d41dd73317daa1ff92b4e16b026f047862abb43e1bb1f1db75cb4300",
+    "benchmark_manifest": "2fc0fd74bf851c017f69b3de687a2b4615f0a4029cb6cf88eccac4043a4e86f3",
+    "train_manifest": "f8c0c9ab1ea67d6743066be8c9abd2798d951658e7b2094ef7d7c379e87379ee"
+  }
+}

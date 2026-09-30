@@ -1,0 +1,18 @@
+{
+  "global_simplex_weights": {
+    "electrostatics": 0.0843,
+    "hbond": 0.0,
+    "packing": 0.7828,
+    "hydrophobic": 0.0,
+    "aromatic": 0.1329,
+    "dna_geometry": 0.0,
+    "topology": 0.0,
+    "generic": 0.0
+  },
+  "oof_r": 0.1795,
+  "oof_mae": 0.7842,
+  "bench_r2": 0.1122,
+  "bench_r": 0.4716,
+  "bench_mae": 0.8068,
+  "bench_sse": 1281.97
+}

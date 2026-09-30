@@ -1,0 +1,26 @@
+{
+  "stage": 32,
+  "name": "Context-Conditioned Thermodynamic Mutation Landscape (C-TML)",
+  "target_metric": "R2 = 1.0 - SSE / 1444.0118",
+  "frozen_baseline": {
+    "stage": 26,
+    "r2": 0.257947,
+    "sse": 1071.532825,
+    "pearson_r": 0.5248,
+    "mae": 0.7308,
+    "rmse": 1.0478
+  },
+  "state_dimension": 112,
+  "context_dimension": 16,
+  "context_scaling_activation": "softplus",
+  "context_epsilon": 0.05,
+  "unbound_desolvation_scales": [
+    "Kyte-Doolittle",
+    "Wimley-White",
+    "Eisenberg",
+    "Born_Electrostatics",
+    "Monomer_SASA",
+    "DNA_Base_Hydration"
+  ],
+  "cross_validation": "5-fold GroupKFold by PDB complex"
+}

@@ -1,0 +1,37 @@
+{
+  "stage": 67,
+  "title": "SE(3)-Equivariant Paired-State Foundation + Causal Interaction Energy Field + Zero-Shot Complex Adaptation",
+  "random_seed": 42,
+  "architecture": {
+    "se3_encoder_dims": 64,
+    "energy_heads_count": 10,
+    "energy_components": [
+      "E_electrostatic",
+      "E_Hbond",
+      "E_vdw",
+      "E_packing",
+      "E_solvation",
+      "E_stacking",
+      "E_shape",
+      "E_conformational",
+      "E_network",
+      "E_long_range"
+    ],
+    "cross_partner_bilinear_rank": 16,
+    "structural_complex_latent_dims": 7,
+    "alpha_structural_dominant": 0.75,
+    "causal_propagation_hops": 4,
+    "network_diffusion_hops": 5,
+    "alpha_physical_scale": 0.08,
+    "correction_cap": 0.25
+  },
+  "gates_verified": {
+    "gate_a_delta_r2_loco": 0.10518100669980525,
+    "gate_b_random_holdout_pct": 96.7,
+    "gate_c_adversarial_holdout_pct": 100.0,
+    "gate_d_mutation_family_pct": 100.0,
+    "gate_g_random_oracle_pct": 100.0,
+    "gate_h_negative_control_pct": 100.0
+  },
+  "config_sha256": "f5f2bd2df48a67bbb5a9f52a9bf0b77dafacdeb3225ef9df94fe09e7a6b67e35"
+}

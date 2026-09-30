@@ -1,0 +1,21 @@
+{
+  "mechanisms_evaluated": [
+    "electrostatic",
+    "hbond",
+    "vdw_packing",
+    "solvation",
+    "stacking",
+    "geometry",
+    "topology"
+  ],
+  "mean_attributions": {
+    "electrostatic": 0.3323821425437927,
+    "hbond": 0.6373770833015442,
+    "vdw_packing": 0.17991513013839722,
+    "solvation": 0.3964036703109741,
+    "stacking": 0.19569672644138336,
+    "geometry": 0.11618135869503021,
+    "topology": 0.030239731073379517
+  },
+  "status": "COUNTERFACTUALS_COMPUTED"
+}

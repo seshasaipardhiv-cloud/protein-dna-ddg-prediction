@@ -1,0 +1,10 @@
+Model,OOF_R2,OOF_r,Benchmark_R2,Pearson_r,Pearson_r2,MAE,RMSE,Delta_R2_vs_Stage9
+Model A: Stage 9 Base,0.0143,0.2106,0.2451,0.5108,0.2609,0.7395,1.0568,0.0
+Model B: Base + raw residual,0.0196,0.215,0.2439,0.5102,0.2603,0.7408,1.0577,-0.0012
+Model C: Base + gated residual,0.0154,0.2116,0.245,0.5108,0.2609,0.7397,1.0569,-0.0001
+Model D: Base + OOD gate,0.0165,0.2123,0.2448,0.5109,0.2611,0.7399,1.057,-0.0003
+Model E: Base + dir/mag residual,0.0126,0.2083,0.2454,0.5113,0.2614,0.7388,1.0566,0.0003
+Model F: Base + condition residual,0.0144,0.2112,0.2451,0.5108,0.2609,0.7395,1.0568,0.0
+Model G: Base + source residual,0.0143,0.2109,0.2451,0.5108,0.2609,0.7395,1.0568,0.0
+Model H: Base + specialist ensemble,0.0148,0.2106,0.2451,0.5111,0.2612,0.7394,1.0568,-0.0
+Model I: Full Stage 10 System,0.0122,0.2078,0.2454,0.5113,0.2614,0.7386,1.0566,0.0003

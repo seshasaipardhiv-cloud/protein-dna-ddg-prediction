@@ -1,0 +1,53 @@
+{
+  "stage": 55,
+  "title": "Safe Policy Learning for Residual Interventions + Counterfactual Utility Model",
+  "timestamp_utc": "2026-09-29T22:00:00Z",
+  "permanent_working_baseline": "STAGE54",
+  "baseline_metrics": {
+    "r2": 0.280815,
+    "sse": 1038.5119,
+    "n_benchmark": 976,
+    "n_complexes": 93,
+    "sst": 1444.0118
+  },
+  "winning_candidate": "Candidate J (Full Safe Policy)",
+  "action_grid": [
+    0.0,
+    -0.05,
+    -0.03,
+    -0.02,
+    -0.01,
+    -0.005,
+    0.005,
+    0.01,
+    0.02,
+    0.03,
+    0.05
+  ],
+  "utility_loss": "squared_error_reduction (U(a) = 2*a*e - a^2)",
+  "concavity_constraint": "d^2 U / da^2 = -2 <= 0 strictly enforced",
+  "uncertainty_formulation": "sigma_U(x, a) = 2 * |a| * sigma_e(x)",
+  "conformal_calibration": {
+    "method": "split-conformal nonconformity on held-out PDB complexes",
+    "coverage_target": 0.8,
+    "calibrated_quantile": 1.9363331625141036
+  },
+  "policy_parameters": {
+    "kappa_uncertainty_discount": 1.0,
+    "probability_threshold": 0.52,
+    "stability_threshold": 0.75,
+    "active_budget_fraction": 0.15,
+    "max_action_bound": 0.05
+  },
+  "operator_hierarchy": {
+    "levels": 6,
+    "tau_shrinkage": 10.0,
+    "min_mutations": 10,
+    "min_complexes": 5
+  },
+  "random_seeds": {
+    "numpy_seed": 42,
+    "cv_splits": 5
+  },
+  "config_sha256": "3aadb940d7e4818f59bfe0f57410e3960485f6be3d7e675d8a870d543f8652cb"
+}

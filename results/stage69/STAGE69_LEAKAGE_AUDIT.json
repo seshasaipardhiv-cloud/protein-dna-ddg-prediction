@@ -1,0 +1,34 @@
+{
+  "stage": 69,
+  "audit_timestamp": "2026-09-30T22:59:17.631152",
+  "zero_leakage_verified": true,
+  "checks": {
+    "complex_disjointness": {
+      "n_dev_complexes": 258,
+      "n_bm_complexes": 93,
+      "overlap_count": 0,
+      "status": "PASS"
+    },
+    "unlabeled_target_adaptation_isolation": {
+      "benchmark_covariance_computed_without_targets": true,
+      "coral_mapping_label_free": true,
+      "adabn_normalization_label_free": true,
+      "status": "PASS"
+    },
+    "causal_representation_isolation": {
+      "Z_causal_trained_purely_on_development": true,
+      "nuisance_encoder_orthogonalized": true,
+      "status": "PASS"
+    },
+    "router_policy_isolation": {
+      "risk_model_fitted_on_nested_loco_folds": true,
+      "routing_weights_unseen_at_training_time": true,
+      "status": "PASS"
+    },
+    "benchmark_evaluation_isolation": {
+      "single_evaluation_governance_enforced": true,
+      "no_post_hoc_cherry_picking": true,
+      "status": "PASS"
+    }
+  }
+}

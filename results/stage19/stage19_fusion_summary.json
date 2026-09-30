@@ -1,0 +1,15 @@
+{
+  "stream_weights": {
+    "graph": 0.03465603294078628,
+    "energy": 0.9653423899643883,
+    "meta": 1.5770948254548557e-06
+  },
+  "learned_alpha": 0.25,
+  "effective_alpha": 0.0,
+  "circuit_breaker_tripped": true,
+  "candidate_r2": 0.2396884485338846,
+  "candidate_sse": 1097.8988643514067,
+  "final_r2": 0.24965968769678382,
+  "final_sse": 1083.5002771774866,
+  "status": "STAGE19_FUSION_FITTED"
+}

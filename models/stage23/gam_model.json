@@ -1,0 +1,15 @@
+{
+  "model_type": "LowCapacityGAMCalibrator",
+  "alpha_ridge": 5.0,
+  "coefs": [
+    0.2694916107484271,
+    -0.0023566602177929885,
+    -0.22058516815987889
+  ],
+  "g_zero": 0.0,
+  "sse_in_sample": 986.192626953125,
+  "delta_sse_in_sample": -8.9930419921875,
+  "sse_cv": 1000.3741455078125,
+  "delta_sse_cv": 5.1884765625,
+  "capital_r2_cv": 0.03671786107219088
+}

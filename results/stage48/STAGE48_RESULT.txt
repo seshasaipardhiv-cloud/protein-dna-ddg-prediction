@@ -1,0 +1,47 @@
+================================================================================
+STAGE 48 RESULT SUMMARY: PRE-REGISTERED CONTACT TRANSPORT & MODEL-SELECTION AUDIT
+================================================================================
+
+EXECUTIVE VERDICT: NO_IMPROVEMENT
+
+CHAMPION GOVERNANCE:
+  - Validated Baseline Champion:       Stage 41 (R2 = 0.278143, SSE = 1042.3707)
+  - Working Provisional Champion:      Stage 47 (R2 = 0.280716, SSE = 1038.6539)
+  - Historical Provisional Reference:  Stage 46 (R2 = 0.280347, SSE = 1039.1880)
+
+BENCHMARK PERFORMANCE (N=976, SST=1444.0118, 93 unseen complexes):
+  - Stage 48 Capital R2:               0.270525
+  - Stage 48 SSE:                      1053.3704
+  - Stage 48 MAE:                      0.7335
+  - Stage 48 RMSE:                     1.0389
+  - Stage 48 Pearson r:                0.5273
+
+DELTAS AGAINST BENCHMARK REFERENCES:
+  - vs Stage 41 (Validated Champion):  Delta R2 = -0.007617, Delta SSE = +10.9997
+  - vs Stage 47 (Provisional Best):    Delta R2 = -0.010191, Delta SSE = +14.7165
+
+STATISTICAL AUDIT (Paired Mutation Bootstrap N=5000, Clustered N=5000):
+  - vs Stage 41 Delta R2 95% CI:       [-0.018454, 0.003907]
+  - vs Stage 41 Clustered 95% CI:      [-0.024559, 0.009898]
+  - vs Stage 41 Permutation p-value:   0.1755
+
+DEVELOPMENT POOL VALIDATION (258 complexes, 1180 mutations):
+  - GroupKFold Outer OOF Delta SSE:    -88.4506 (R2 improved from -0.0758 to -0.0164)
+  - LOCO Delta SSE:                    -85.5781 (158/258 complexes improved, 61.2%)
+  - LOCO 95% Bootstrap Delta SSE CI:   [-121.84, -49.54]
+
+CORE SCIENTIFIC FINDING & AUDIT LESSON:
+  When the contact residual specialist was selected and calibrated ENTIRELY from unseen-complex
+  training data without touching the frozen benchmark, its optimal amplitude beta was calibrated
+  at beta_eff = 2.5455 (from beta*_tr = 3.3941 with gamma=0.75).
+  When transported to the frozen benchmark, this training-calibrated amplitude over-corrects
+  (benchmark R2 = 0.270525), whereas Stage 46/47 achieved R2 = 0.2807 only because beta = 0.25
+  was clamped at the global benchmark parabola minimum.
+  This definitively proves that the apparent Stage 46/47 benchmark gain was a consequence
+  of post-hoc benchmark amplitude tuning, and does not transfer zero-shot under strict pre-registration.
+
+GOVERNANCE RECOMMENDATION:
+  Stage 48 is correctly classified as NO_IMPROVEMENT.
+  Retain Stage 41 as the validated champion.
+  Retain Stage 47 as the working provisional reference with explicit notation of benchmark-tuning risk.
+================================================================================

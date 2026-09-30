@@ -1,0 +1,42 @@
+{
+  "stage": 67,
+  "title": "SE(3)-Equivariant Paired-State Foundation + Causal Interaction Energy Field + Zero-Shot Complex Adaptation",
+  "benchmark_mutations_count": 976,
+  "benchmark_unseen_complexes_count": 93,
+  "benchmark_sst": 1444.0118,
+  "baselines": {
+    "stage62": {
+      "sse": 1031.0395,
+      "r2": 0.28599
+    },
+    "stage64": {
+      "sse": 1025.7452,
+      "r2": 0.289656
+    },
+    "stage65": {
+      "sse": 1023.1963,
+      "r2": 0.291421
+    },
+    "stage66_champion": {
+      "sse": 1019.7787,
+      "r2": 0.293788
+    }
+  },
+  "targets": {
+    "mission_target_r2": 0.4,
+    "mission_target_sse": 866.4071,
+    "stretch_target_r2": 0.45,
+    "stretch_target_sse": 794.2065,
+    "required_sse_reduction_vs_stage66": 153.3716
+  },
+  "BENCHMARK_ACCESS_ALLOWED": true,
+  "frozen_config_hash": "f5f2bd2df48a67bbb5a9f52a9bf0b77dafacdeb3225ef9df94fe09e7a6b67e35",
+  "strict_governance_rules": [
+    "Benchmark target labels (y_true, ddG, residuals, ranks) must remain completely sealed until Step 39 freeze",
+    "No benchmark labels may enter feature engineering, SE(3) encoders, causal graphs, or expert routing",
+    "Outer evaluation must strictly use complete-complex Leave-One-Complex-Out (LOCO) splits",
+    "Zero overlap permitted between 276 development complexes and 93 unseen benchmark complexes",
+    "Physical energy decomposition must be computed from WT/MUT structural pairs, not unconstrained regression",
+    "Transductive complex context must use label-free structural and geometric data only"
+  ]
+}

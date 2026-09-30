@@ -1,0 +1,35 @@
+{
+  "stage": 47,
+  "title": "CONTACT-MECHANISM DECOMPOSITION + DISTRIBUTIONALLY ROBUST RESIDUAL TRANSPORT",
+  "baseline_champion": {
+    "name": "Stage 41 Leakage-Safe Residual Stacking",
+    "capital_r2": 0.278143,
+    "sse": 1042.3707,
+    "status": "VALIDATED_ZERO_SHOT_BASELINE_CHAMPION"
+  },
+  "former_provisional_reference": {
+    "name": "Stage 46 Normalized Contact Residual Specialist",
+    "capital_r2": 0.280347,
+    "sse": 1039.188,
+    "status": "FORMER_PROVISIONAL_REFERENCE"
+  },
+  "winning_candidate": {
+    "name": "Stage 47 Quadratic Contact Mechanism Specialist",
+    "model_type": "quadratic_ridge",
+    "feature_set": "Channels A, B, C, D + quadratic terms (x_i^2)",
+    "n_features": 8,
+    "alpha": 100.0,
+    "calibrated_beta": 0.25,
+    "nested_shrinkage_gamma": 0.75,
+    "capital_r2": 0.28071644408879703,
+    "sse": 1038.6539422817368,
+    "status": "NEW_PROVISIONAL_BEST_OBSERVED"
+  },
+  "promotion_decision": {
+    "is_new_provisional_best": true,
+    "is_statistically_validated": false,
+    "retained_permanent_champion": "Stage 41",
+    "new_working_provisional_reference": "Stage 47",
+    "verdict": "NEW_PROVISIONAL_BEST_OBSERVED"
+  }
+}

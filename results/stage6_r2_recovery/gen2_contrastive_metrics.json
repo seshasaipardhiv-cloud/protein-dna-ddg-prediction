@@ -1,0 +1,8 @@
+{
+  "n_train": 850,
+  "n_bench": 976,
+  "embedding_dim": 64,
+  "final_triplet_loss": 0.0014686584708688397,
+  "min_loss": 6.070194116806046e-05,
+  "margin": 0.25
+}

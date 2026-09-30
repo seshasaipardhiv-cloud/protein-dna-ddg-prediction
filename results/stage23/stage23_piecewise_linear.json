@@ -1,0 +1,12 @@
+{
+  "model_type": "PiecewiseLinearCalibrator",
+  "alpha": 0.079081299840794,
+  "c_neg": 0.5,
+  "c_pos": 0.5,
+  "g_zero": 0.0,
+  "sse_in_sample": 989.3916015625,
+  "delta_sse_in_sample": -5.7940673828125,
+  "sse_cv": 994.6280517578125,
+  "delta_sse_cv": -0.5576171875,
+  "capital_r2_cv": 0.042250900388365986
+}

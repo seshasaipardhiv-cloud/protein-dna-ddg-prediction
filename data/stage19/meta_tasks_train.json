@@ -1,0 +1,1763 @@
+[
+  {
+    "pdb_id": "1AZQ",
+    "total_mutations": 2,
+    "support_indices": [
+      1
+    ],
+    "query_indices": [
+      0
+    ]
+  },
+  {
+    "pdb_id": "1B94",
+    "total_mutations": 3,
+    "support_indices": [
+      4
+    ],
+    "query_indices": [
+      5,
+      3
+    ]
+  },
+  {
+    "pdb_id": "1BP7",
+    "total_mutations": 4,
+    "support_indices": [
+      12
+    ],
+    "query_indices": [
+      14,
+      11,
+      13
+    ]
+  },
+  {
+    "pdb_id": "1ECR",
+    "total_mutations": 4,
+    "support_indices": [
+      21
+    ],
+    "query_indices": [
+      18,
+      19,
+      20
+    ]
+  },
+  {
+    "pdb_id": "1FOS",
+    "total_mutations": 16,
+    "support_indices": [
+      22,
+      30,
+      37,
+      35,
+      23,
+      33
+    ],
+    "query_indices": [
+      27,
+      24,
+      31,
+      34,
+      25,
+      26,
+      29,
+      36,
+      32,
+      28
+    ]
+  },
+  {
+    "pdb_id": "1G9Z",
+    "total_mutations": 4,
+    "support_indices": [
+      41
+    ],
+    "query_indices": [
+      40,
+      38,
+      39
+    ]
+  },
+  {
+    "pdb_id": "1HJB",
+    "total_mutations": 4,
+    "support_indices": [
+      43
+    ],
+    "query_indices": [
+      45,
+      44,
+      46
+    ]
+  },
+  {
+    "pdb_id": "1HJC",
+    "total_mutations": 8,
+    "support_indices": [
+      48,
+      54,
+      53
+    ],
+    "query_indices": [
+      49,
+      52,
+      47,
+      50,
+      51
+    ]
+  },
+  {
+    "pdb_id": "1I8M",
+    "total_mutations": 13,
+    "support_indices": [
+      56,
+      67,
+      63,
+      60,
+      59
+    ],
+    "query_indices": [
+      65,
+      55,
+      62,
+      58,
+      61,
+      57,
+      66,
+      64
+    ]
+  },
+  {
+    "pdb_id": "1IO4",
+    "total_mutations": 5,
+    "support_indices": [
+      72,
+      71
+    ],
+    "query_indices": [
+      69,
+      70,
+      68
+    ]
+  },
+  {
+    "pdb_id": "1JK1",
+    "total_mutations": 2,
+    "support_indices": [
+      77
+    ],
+    "query_indices": [
+      76
+    ]
+  },
+  {
+    "pdb_id": "1K82",
+    "total_mutations": 3,
+    "support_indices": [
+      78
+    ],
+    "query_indices": [
+      80,
+      79
+    ]
+  },
+  {
+    "pdb_id": "1MSE",
+    "total_mutations": 15,
+    "support_indices": [
+      96,
+      88,
+      93,
+      90,
+      83,
+      85
+    ],
+    "query_indices": [
+      94,
+      95,
+      89,
+      86,
+      84,
+      87,
+      97,
+      91,
+      92
+    ]
+  },
+  {
+    "pdb_id": "1NWQ",
+    "total_mutations": 4,
+    "support_indices": [
+      100
+    ],
+    "query_indices": [
+      102,
+      101,
+      103
+    ]
+  },
+  {
+    "pdb_id": "1PVI",
+    "total_mutations": 3,
+    "support_indices": [
+      108
+    ],
+    "query_indices": [
+      110,
+      109
+    ]
+  },
+  {
+    "pdb_id": "1QBJ",
+    "total_mutations": 2,
+    "support_indices": [
+      111
+    ],
+    "query_indices": [
+      112
+    ]
+  },
+  {
+    "pdb_id": "1S40",
+    "total_mutations": 8,
+    "support_indices": [
+      117,
+      119,
+      124
+    ],
+    "query_indices": [
+      123,
+      118,
+      121,
+      122,
+      120
+    ]
+  },
+  {
+    "pdb_id": "1U0C",
+    "total_mutations": 3,
+    "support_indices": [
+      126
+    ],
+    "query_indices": [
+      128,
+      127
+    ]
+  },
+  {
+    "pdb_id": "1VFC",
+    "total_mutations": 5,
+    "support_indices": [
+      134,
+      132
+    ],
+    "query_indices": [
+      131,
+      130,
+      133
+    ]
+  },
+  {
+    "pdb_id": "2CCZ",
+    "total_mutations": 6,
+    "support_indices": [
+      140,
+      137
+    ],
+    "query_indices": [
+      139,
+      138,
+      142,
+      141
+    ]
+  },
+  {
+    "pdb_id": "2ERE",
+    "total_mutations": 12,
+    "support_indices": [
+      146,
+      148,
+      147,
+      150
+    ],
+    "query_indices": [
+      145,
+      156,
+      151,
+      149,
+      155,
+      153,
+      154,
+      152
+    ]
+  },
+  {
+    "pdb_id": "2HDD",
+    "total_mutations": 7,
+    "support_indices": [
+      166,
+      162
+    ],
+    "query_indices": [
+      167,
+      165,
+      163,
+      164,
+      161
+    ]
+  },
+  {
+    "pdb_id": "2HOF",
+    "total_mutations": 5,
+    "support_indices": [
+      169,
+      171
+    ],
+    "query_indices": [
+      168,
+      172,
+      170
+    ]
+  },
+  {
+    "pdb_id": "2HR1",
+    "total_mutations": 12,
+    "support_indices": [
+      177,
+      186,
+      180,
+      176
+    ],
+    "query_indices": [
+      182,
+      175,
+      185,
+      178,
+      183,
+      181,
+      184,
+      179
+    ]
+  },
+  {
+    "pdb_id": "2KMK",
+    "total_mutations": 2,
+    "support_indices": [
+      190
+    ],
+    "query_indices": [
+      189
+    ]
+  },
+  {
+    "pdb_id": "2KO0",
+    "total_mutations": 9,
+    "support_indices": [
+      198,
+      191,
+      192
+    ],
+    "query_indices": [
+      199,
+      194,
+      193,
+      195,
+      196,
+      197
+    ]
+  },
+  {
+    "pdb_id": "2KY8",
+    "total_mutations": 5,
+    "support_indices": [
+      201,
+      203
+    ],
+    "query_indices": [
+      204,
+      200,
+      202
+    ]
+  },
+  {
+    "pdb_id": "2LD5",
+    "total_mutations": 4,
+    "support_indices": [
+      208
+    ],
+    "query_indices": [
+      205,
+      206,
+      207
+    ]
+  },
+  {
+    "pdb_id": "2NOE",
+    "total_mutations": 4,
+    "support_indices": [
+      213
+    ],
+    "query_indices": [
+      212,
+      214,
+      211
+    ]
+  },
+  {
+    "pdb_id": "2NTZ",
+    "total_mutations": 3,
+    "support_indices": [
+      217
+    ],
+    "query_indices": [
+      216,
+      218
+    ]
+  },
+  {
+    "pdb_id": "2QBY",
+    "total_mutations": 5,
+    "support_indices": [
+      225,
+      227
+    ],
+    "query_indices": [
+      228,
+      224,
+      226
+    ]
+  },
+  {
+    "pdb_id": "2QFJ",
+    "total_mutations": 3,
+    "support_indices": [
+      229
+    ],
+    "query_indices": [
+      231,
+      230
+    ]
+  },
+  {
+    "pdb_id": "2UZK",
+    "total_mutations": 3,
+    "support_indices": [
+      234
+    ],
+    "query_indices": [
+      235,
+      233
+    ]
+  },
+  {
+    "pdb_id": "2VLA",
+    "total_mutations": 4,
+    "support_indices": [
+      237
+    ],
+    "query_indices": [
+      236,
+      239,
+      238
+    ]
+  },
+  {
+    "pdb_id": "2VWJ",
+    "total_mutations": 10,
+    "support_indices": [
+      247,
+      241,
+      248,
+      240
+    ],
+    "query_indices": [
+      242,
+      246,
+      244,
+      245,
+      249,
+      243
+    ]
+  },
+  {
+    "pdb_id": "2VY1",
+    "total_mutations": 2,
+    "support_indices": [
+      251
+    ],
+    "query_indices": [
+      250
+    ]
+  },
+  {
+    "pdb_id": "2X6V",
+    "total_mutations": 4,
+    "support_indices": [
+      252
+    ],
+    "query_indices": [
+      253,
+      255,
+      254
+    ]
+  },
+  {
+    "pdb_id": "3BDN",
+    "total_mutations": 4,
+    "support_indices": [
+      256
+    ],
+    "query_indices": [
+      258,
+      257,
+      259
+    ]
+  },
+  {
+    "pdb_id": "3BS1",
+    "total_mutations": 3,
+    "support_indices": [
+      262
+    ],
+    "query_indices": [
+      261,
+      260
+    ]
+  },
+  {
+    "pdb_id": "3C2I",
+    "total_mutations": 12,
+    "support_indices": [
+      273,
+      274,
+      263,
+      269
+    ],
+    "query_indices": [
+      264,
+      265,
+      270,
+      272,
+      266,
+      268,
+      267,
+      271
+    ]
+  },
+  {
+    "pdb_id": "3D6Y",
+    "total_mutations": 2,
+    "support_indices": [
+      275
+    ],
+    "query_indices": [
+      276
+    ]
+  },
+  {
+    "pdb_id": "3D6Z",
+    "total_mutations": 2,
+    "support_indices": [
+      278
+    ],
+    "query_indices": [
+      277
+    ]
+  },
+  {
+    "pdb_id": "3GQC",
+    "total_mutations": 9,
+    "support_indices": [
+      280,
+      285,
+      283
+    ],
+    "query_indices": [
+      282,
+      286,
+      284,
+      281,
+      287,
+      279
+    ]
+  },
+  {
+    "pdb_id": "3HDD",
+    "total_mutations": 2,
+    "support_indices": [
+      289
+    ],
+    "query_indices": [
+      288
+    ]
+  },
+  {
+    "pdb_id": "3IMB",
+    "total_mutations": 4,
+    "support_indices": [
+      291
+    ],
+    "query_indices": [
+      294,
+      292,
+      293
+    ]
+  },
+  {
+    "pdb_id": "3IV5",
+    "total_mutations": 5,
+    "support_indices": [
+      299,
+      298
+    ],
+    "query_indices": [
+      296,
+      295,
+      297
+    ]
+  },
+  {
+    "pdb_id": "3KHC",
+    "total_mutations": 5,
+    "support_indices": [
+      304,
+      303
+    ],
+    "query_indices": [
+      301,
+      302,
+      300
+    ]
+  },
+  {
+    "pdb_id": "3KMD",
+    "total_mutations": 8,
+    "support_indices": [
+      310,
+      306,
+      309
+    ],
+    "query_indices": [
+      308,
+      305,
+      307,
+      311,
+      312
+    ]
+  },
+  {
+    "pdb_id": "3LSP",
+    "total_mutations": 5,
+    "support_indices": [
+      315,
+      317
+    ],
+    "query_indices": [
+      316,
+      314,
+      313
+    ]
+  },
+  {
+    "pdb_id": "3LWL",
+    "total_mutations": 3,
+    "support_indices": [
+      322
+    ],
+    "query_indices": [
+      320,
+      321
+    ]
+  },
+  {
+    "pdb_id": "3MVA",
+    "total_mutations": 5,
+    "support_indices": [
+      331,
+      330
+    ],
+    "query_indices": [
+      332,
+      333,
+      329
+    ]
+  },
+  {
+    "pdb_id": "3O9X",
+    "total_mutations": 2,
+    "support_indices": [
+      339
+    ],
+    "query_indices": [
+      338
+    ]
+  },
+  {
+    "pdb_id": "3OD8",
+    "total_mutations": 6,
+    "support_indices": [
+      344,
+      345
+    ],
+    "query_indices": [
+      343,
+      341,
+      340,
+      342
+    ]
+  },
+  {
+    "pdb_id": "3ODE",
+    "total_mutations": 4,
+    "support_indices": [
+      349
+    ],
+    "query_indices": [
+      346,
+      348,
+      347
+    ]
+  },
+  {
+    "pdb_id": "3OOL",
+    "total_mutations": 5,
+    "support_indices": [
+      353,
+      351
+    ],
+    "query_indices": [
+      352,
+      354,
+      350
+    ]
+  },
+  {
+    "pdb_id": "3OSF",
+    "total_mutations": 7,
+    "support_indices": [
+      355,
+      357
+    ],
+    "query_indices": [
+      360,
+      361,
+      358,
+      359,
+      356
+    ]
+  },
+  {
+    "pdb_id": "3Q05",
+    "total_mutations": 3,
+    "support_indices": [
+      363
+    ],
+    "query_indices": [
+      364,
+      365
+    ]
+  },
+  {
+    "pdb_id": "3QFQ",
+    "total_mutations": 4,
+    "support_indices": [
+      366
+    ],
+    "query_indices": [
+      367,
+      369,
+      368
+    ]
+  },
+  {
+    "pdb_id": "3QI5",
+    "total_mutations": 2,
+    "support_indices": [
+      371
+    ],
+    "query_indices": [
+      370
+    ]
+  },
+  {
+    "pdb_id": "3R8F",
+    "total_mutations": 5,
+    "support_indices": [
+      378,
+      377
+    ],
+    "query_indices": [
+      375,
+      376,
+      374
+    ]
+  },
+  {
+    "pdb_id": "3RN2",
+    "total_mutations": 9,
+    "support_indices": [
+      385,
+      386,
+      379
+    ],
+    "query_indices": [
+      387,
+      381,
+      384,
+      380,
+      382,
+      383
+    ]
+  },
+  {
+    "pdb_id": "3SM4",
+    "total_mutations": 12,
+    "support_indices": [
+      392,
+      388,
+      389,
+      397
+    ],
+    "query_indices": [
+      394,
+      396,
+      395,
+      391,
+      390,
+      393,
+      398,
+      399
+    ]
+  },
+  {
+    "pdb_id": "3SPD",
+    "total_mutations": 2,
+    "support_indices": [
+      401
+    ],
+    "query_indices": [
+      400
+    ]
+  },
+  {
+    "pdb_id": "3UPU",
+    "total_mutations": 4,
+    "support_indices": [
+      407
+    ],
+    "query_indices": [
+      408,
+      410,
+      409
+    ]
+  },
+  {
+    "pdb_id": "3W1S",
+    "total_mutations": 3,
+    "support_indices": [
+      412
+    ],
+    "query_indices": [
+      413,
+      411
+    ]
+  },
+  {
+    "pdb_id": "3W1T",
+    "total_mutations": 3,
+    "support_indices": [
+      414
+    ],
+    "query_indices": [
+      415,
+      416
+    ]
+  },
+  {
+    "pdb_id": "3W6V",
+    "total_mutations": 2,
+    "support_indices": [
+      417
+    ],
+    "query_indices": [
+      418
+    ]
+  },
+  {
+    "pdb_id": "3WPD",
+    "total_mutations": 3,
+    "support_indices": [
+      420
+    ],
+    "query_indices": [
+      421,
+      419
+    ]
+  },
+  {
+    "pdb_id": "3WTT",
+    "total_mutations": 6,
+    "support_indices": [
+      424,
+      427
+    ],
+    "query_indices": [
+      423,
+      426,
+      422,
+      425
+    ]
+  },
+  {
+    "pdb_id": "3ZI5",
+    "total_mutations": 16,
+    "support_indices": [
+      432,
+      440,
+      433,
+      435,
+      439,
+      429
+    ],
+    "query_indices": [
+      428,
+      438,
+      431,
+      436,
+      443,
+      434,
+      430,
+      437,
+      441,
+      442
+    ]
+  },
+  {
+    "pdb_id": "4ATI",
+    "total_mutations": 5,
+    "support_indices": [
+      445,
+      447
+    ],
+    "query_indices": [
+      446,
+      444,
+      448
+    ]
+  },
+  {
+    "pdb_id": "4B5F",
+    "total_mutations": 2,
+    "support_indices": [
+      450
+    ],
+    "query_indices": [
+      449
+    ]
+  },
+  {
+    "pdb_id": "4CH1",
+    "total_mutations": 18,
+    "support_indices": [
+      457,
+      462,
+      455,
+      452,
+      468,
+      460,
+      465
+    ],
+    "query_indices": [
+      464,
+      461,
+      451,
+      463,
+      456,
+      458,
+      454,
+      466,
+      467,
+      453,
+      459
+    ]
+  },
+  {
+    "pdb_id": "4F2J",
+    "total_mutations": 2,
+    "support_indices": [
+      471
+    ],
+    "query_indices": [
+      472
+    ]
+  },
+  {
+    "pdb_id": "4GZN",
+    "total_mutations": 6,
+    "support_indices": [
+      478,
+      480
+    ],
+    "query_indices": [
+      481,
+      479,
+      477,
+      482
+    ]
+  },
+  {
+    "pdb_id": "4HDU",
+    "total_mutations": 2,
+    "support_indices": [
+      483
+    ],
+    "query_indices": [
+      484
+    ]
+  },
+  {
+    "pdb_id": "4HDV",
+    "total_mutations": 2,
+    "support_indices": [
+      485
+    ],
+    "query_indices": [
+      486
+    ]
+  },
+  {
+    "pdb_id": "4HF2",
+    "total_mutations": 5,
+    "support_indices": [
+      489,
+      487
+    ],
+    "query_indices": [
+      490,
+      491,
+      488
+    ]
+  },
+  {
+    "pdb_id": "4IQR",
+    "total_mutations": 7,
+    "support_indices": [
+      494,
+      493
+    ],
+    "query_indices": [
+      498,
+      497,
+      495,
+      492,
+      496
+    ]
+  },
+  {
+    "pdb_id": "4IUF",
+    "total_mutations": 8,
+    "support_indices": [
+      505,
+      501,
+      507
+    ],
+    "query_indices": [
+      506,
+      500,
+      502,
+      503,
+      504
+    ]
+  },
+  {
+    "pdb_id": "4IVZ",
+    "total_mutations": 3,
+    "support_indices": [
+      509
+    ],
+    "query_indices": [
+      508,
+      510
+    ]
+  },
+  {
+    "pdb_id": "4KMF",
+    "total_mutations": 2,
+    "support_indices": [
+      512
+    ],
+    "query_indices": [
+      513
+    ]
+  },
+  {
+    "pdb_id": "4L5S",
+    "total_mutations": 4,
+    "support_indices": [
+      515
+    ],
+    "query_indices": [
+      518,
+      516,
+      517
+    ]
+  },
+  {
+    "pdb_id": "4LJR",
+    "total_mutations": 14,
+    "support_indices": [
+      525,
+      522,
+      519,
+      528,
+      523
+    ],
+    "query_indices": [
+      520,
+      527,
+      529,
+      526,
+      530,
+      521,
+      531,
+      524,
+      532
+    ]
+  },
+  {
+    "pdb_id": "4LLL",
+    "total_mutations": 2,
+    "support_indices": [
+      534
+    ],
+    "query_indices": [
+      533
+    ]
+  },
+  {
+    "pdb_id": "4LOZ",
+    "total_mutations": 5,
+    "support_indices": [
+      537,
+      536
+    ],
+    "query_indices": [
+      538,
+      539,
+      535
+    ]
+  },
+  {
+    "pdb_id": "4M8B",
+    "total_mutations": 28,
+    "support_indices": [
+      557,
+      559,
+      541,
+      549,
+      562,
+      550,
+      546,
+      555,
+      554,
+      566,
+      561
+    ],
+    "query_indices": [
+      567,
+      563,
+      540,
+      552,
+      547,
+      544,
+      548,
+      565,
+      545,
+      560,
+      553,
+      551,
+      564,
+      556,
+      542,
+      543,
+      558
+    ]
+  },
+  {
+    "pdb_id": "4QLC",
+    "total_mutations": 29,
+    "support_indices": [
+      584,
+      595,
+      599,
+      594,
+      575,
+      576,
+      587,
+      590,
+      598,
+      583,
+      591
+    ],
+    "query_indices": [
+      578,
+      577,
+      582,
+      580,
+      572,
+      596,
+      588,
+      592,
+      600,
+      573,
+      586,
+      589,
+      585,
+      579,
+      574,
+      597,
+      593,
+      581
+    ]
+  },
+  {
+    "pdb_id": "4QTK",
+    "total_mutations": 9,
+    "support_indices": [
+      602,
+      606,
+      608
+    ],
+    "query_indices": [
+      603,
+      607,
+      601,
+      609,
+      605,
+      604
+    ]
+  },
+  {
+    "pdb_id": "4RBO",
+    "total_mutations": 9,
+    "support_indices": [
+      614,
+      613,
+      617
+    ],
+    "query_indices": [
+      610,
+      612,
+      615,
+      616,
+      618,
+      611
+    ]
+  },
+  {
+    "pdb_id": "4S04",
+    "total_mutations": 8,
+    "support_indices": [
+      621,
+      619,
+      622
+    ],
+    "query_indices": [
+      625,
+      620,
+      626,
+      623,
+      624
+    ]
+  },
+  {
+    "pdb_id": "4UX5",
+    "total_mutations": 2,
+    "support_indices": [
+      627
+    ],
+    "query_indices": [
+      628
+    ]
+  },
+  {
+    "pdb_id": "4WCG",
+    "total_mutations": 2,
+    "support_indices": [
+      629
+    ],
+    "query_indices": [
+      630
+    ]
+  },
+  {
+    "pdb_id": "4X23",
+    "total_mutations": 13,
+    "support_indices": [
+      632,
+      633,
+      639,
+      637,
+      642
+    ],
+    "query_indices": [
+      634,
+      640,
+      638,
+      631,
+      635,
+      641,
+      643,
+      636
+    ]
+  },
+  {
+    "pdb_id": "4XQ8",
+    "total_mutations": 6,
+    "support_indices": [
+      646,
+      644
+    ],
+    "query_indices": [
+      645,
+      649,
+      648,
+      647
+    ]
+  },
+  {
+    "pdb_id": "4XR0",
+    "total_mutations": 3,
+    "support_indices": [
+      651
+    ],
+    "query_indices": [
+      650,
+      652
+    ]
+  },
+  {
+    "pdb_id": "4Y5W",
+    "total_mutations": 3,
+    "support_indices": [
+      655
+    ],
+    "query_indices": [
+      654,
+      653
+    ]
+  },
+  {
+    "pdb_id": "4ZPK",
+    "total_mutations": 3,
+    "support_indices": [
+      657
+    ],
+    "query_indices": [
+      659,
+      658
+    ]
+  },
+  {
+    "pdb_id": "5EYO",
+    "total_mutations": 2,
+    "support_indices": [
+      667
+    ],
+    "query_indices": [
+      666
+    ]
+  },
+  {
+    "pdb_id": "5KE6",
+    "total_mutations": 2,
+    "support_indices": [
+      670
+    ],
+    "query_indices": [
+      669
+    ]
+  },
+  {
+    "pdb_id": "5KL2",
+    "total_mutations": 2,
+    "support_indices": [
+      673
+    ],
+    "query_indices": [
+      674
+    ]
+  },
+  {
+    "pdb_id": "5MPF",
+    "total_mutations": 8,
+    "support_indices": [
+      680,
+      675,
+      679
+    ],
+    "query_indices": [
+      682,
+      676,
+      678,
+      677,
+      681
+    ]
+  },
+  {
+    "pdb_id": "5NO6",
+    "total_mutations": 21,
+    "support_indices": [
+      701,
+      698,
+      686,
+      685,
+      695,
+      689,
+      692,
+      693
+    ],
+    "query_indices": [
+      699,
+      687,
+      690,
+      702,
+      688,
+      696,
+      684,
+      697,
+      700,
+      683,
+      694,
+      691,
+      703
+    ]
+  },
+  {
+    "pdb_id": "5UAN",
+    "total_mutations": 2,
+    "support_indices": [
+      706
+    ],
+    "query_indices": [
+      707
+    ]
+  },
+  {
+    "pdb_id": "5VMV",
+    "total_mutations": 2,
+    "support_indices": [
+      708
+    ],
+    "query_indices": [
+      709
+    ]
+  },
+  {
+    "pdb_id": "5X11",
+    "total_mutations": 19,
+    "support_indices": [
+      716,
+      718,
+      712,
+      713,
+      719,
+      727,
+      723
+    ],
+    "query_indices": [
+      717,
+      726,
+      721,
+      720,
+      725,
+      714,
+      711,
+      728,
+      722,
+      724,
+      715,
+      729
+    ]
+  },
+  {
+    "pdb_id": "5XS0",
+    "total_mutations": 2,
+    "support_indices": [
+      731
+    ],
+    "query_indices": [
+      732
+    ]
+  },
+  {
+    "pdb_id": "5YEJ",
+    "total_mutations": 5,
+    "support_indices": [
+      733,
+      735
+    ],
+    "query_indices": [
+      734,
+      736,
+      737
+    ]
+  },
+  {
+    "pdb_id": "5Z2T",
+    "total_mutations": 4,
+    "support_indices": [
+      740
+    ],
+    "query_indices": [
+      743,
+      741,
+      742
+    ]
+  },
+  {
+    "pdb_id": "5Z6Z",
+    "total_mutations": 8,
+    "support_indices": [
+      747,
+      750,
+      751
+    ],
+    "query_indices": [
+      749,
+      748,
+      744,
+      745,
+      746
+    ]
+  },
+  {
+    "pdb_id": "5ZMD",
+    "total_mutations": 5,
+    "support_indices": [
+      756,
+      753
+    ],
+    "query_indices": [
+      754,
+      755,
+      752
+    ]
+  },
+  {
+    "pdb_id": "5ZMO",
+    "total_mutations": 4,
+    "support_indices": [
+      759
+    ],
+    "query_indices": [
+      757,
+      758,
+      760
+    ]
+  },
+  {
+    "pdb_id": "5ZUX",
+    "total_mutations": 7,
+    "support_indices": [
+      762,
+      767
+    ],
+    "query_indices": [
+      763,
+      765,
+      766,
+      761,
+      764
+    ]
+  },
+  {
+    "pdb_id": "5ZVA",
+    "total_mutations": 7,
+    "support_indices": [
+      774,
+      769
+    ],
+    "query_indices": [
+      773,
+      768,
+      770,
+      771,
+      772
+    ]
+  },
+  {
+    "pdb_id": "5ZVB",
+    "total_mutations": 7,
+    "support_indices": [
+      780,
+      781
+    ],
+    "query_indices": [
+      779,
+      775,
+      778,
+      777,
+      776
+    ]
+  },
+  {
+    "pdb_id": "6ALG",
+    "total_mutations": 5,
+    "support_indices": [
+      785,
+      786
+    ],
+    "query_indices": [
+      784,
+      782,
+      783
+    ]
+  },
+  {
+    "pdb_id": "6FQP",
+    "total_mutations": 2,
+    "support_indices": [
+      794
+    ],
+    "query_indices": [
+      793
+    ]
+  },
+  {
+    "pdb_id": "6FWR",
+    "total_mutations": 7,
+    "support_indices": [
+      797,
+      799
+    ],
+    "query_indices": [
+      800,
+      798,
+      796,
+      795,
+      801
+    ]
+  },
+  {
+    "pdb_id": "6J5B",
+    "total_mutations": 5,
+    "support_indices": [
+      803,
+      805
+    ],
+    "query_indices": [
+      806,
+      807,
+      804
+    ]
+  },
+  {
+    "pdb_id": "6KBS",
+    "total_mutations": 12,
+    "support_indices": [
+      818,
+      813,
+      808,
+      819
+    ],
+    "query_indices": [
+      817,
+      815,
+      812,
+      809,
+      811,
+      814,
+      816,
+      810
+    ]
+  },
+  {
+    "pdb_id": "6KI6",
+    "total_mutations": 7,
+    "support_indices": [
+      822,
+      821
+    ],
+    "query_indices": [
+      826,
+      825,
+      824,
+      820,
+      823
+    ]
+  },
+  {
+    "pdb_id": "6KKS",
+    "total_mutations": 5,
+    "support_indices": [
+      829,
+      831
+    ],
+    "query_indices": [
+      830,
+      827,
+      828
+    ]
+  },
+  {
+    "pdb_id": "6O6P",
+    "total_mutations": 2,
+    "support_indices": [
+      832
+    ],
+    "query_indices": [
+      833
+    ]
+  },
+  {
+    "pdb_id": "6S6H",
+    "total_mutations": 2,
+    "support_indices": [
+      835
+    ],
+    "query_indices": [
+      834
+    ]
+  },
+  {
+    "pdb_id": "7CBY",
+    "total_mutations": 6,
+    "support_indices": [
+      840,
+      841
+    ],
+    "query_indices": [
+      837,
+      839,
+      838,
+      836
+    ]
+  },
+  {
+    "pdb_id": "8AG6",
+    "total_mutations": 2,
+    "support_indices": [
+      843
+    ],
+    "query_indices": [
+      842
+    ]
+  },
+  {
+    "pdb_id": "IHJB",
+    "total_mutations": 6,
+    "support_indices": [
+      845,
+      846
+    ],
+    "query_indices": [
+      844,
+      847,
+      848,
+      849
+    ]
+  }
+]

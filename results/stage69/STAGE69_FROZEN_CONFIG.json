@@ -1,0 +1,48 @@
+{
+  "stage": 69,
+  "title": "Causal Invariant Mutation Law + Domain-Randomized Structural Foundation + Unlabeled Test-Domain Adaptation",
+  "random_seed": 42,
+  "governance": {
+    "n_benchmark_mutations": 976,
+    "n_unseen_complexes": 93,
+    "sst": 1444.0118,
+    "capital_r2_formula": "1.0 - (SSE / 1444.0118)",
+    "benchmark_opens_once": true
+  },
+  "causal_architecture": {
+    "n_experts": 8,
+    "experts": [
+      "e1_causal",
+      "e2_irm",
+      "e3_groupdro",
+      "e4_adapted",
+      "e5_cross",
+      "e6_dann",
+      "e7_mechs",
+      "e8_s66"
+    ],
+    "target_adaptation": "unlabeled_CORAL_covariance_alignment",
+    "adabn_moment_matching": true,
+    "router_type": "risk_utility_softmin",
+    "temperature_tau": 0.2,
+    "risk_tail_lambda": 0.02
+  },
+  "forensic_metrics": {
+    "unique_benchmark_predictions": 976,
+    "prediction_std": 0.6448319554328918,
+    "correlation_vs_stage66": 0.7868119082726608,
+    "exact_fallback_count": 0,
+    "correction_norm": 13.681417552484385,
+    "mean_router_entropy": 0.5299077033996582
+  },
+  "holdout_battery_summary": {
+    "random_complex": 96.0,
+    "adversarial": 92.17,
+    "mutation_family": 100.0,
+    "transformation_family": 89.0,
+    "source_fold": 100.0,
+    "high_ood": 92.0,
+    "pseudo_target_gain": 76.0
+  },
+  "config_sha256": "1420e5912925a412c36a02422398fced142245a2c02f47e4c4e52637e7df1f05"
+}

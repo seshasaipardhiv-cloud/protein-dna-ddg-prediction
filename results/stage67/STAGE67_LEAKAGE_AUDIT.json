@@ -1,0 +1,16 @@
+{
+  "audit_timestamp": "2026-09-30T22:03:02.076780",
+  "status": "PASS",
+  "zero_complex_overlap": true,
+  "dev_complexes_count": 276,
+  "bench_complexes_count": 93,
+  "overlapping_complexes_count": 0,
+  "zero_excluded_mutations_leaked": true,
+  "transductive_context_unlabeled_only": true,
+  "context_embeddings_shape": [
+    976,
+    7
+  ],
+  "frozen_config_sha256": "f5f2bd2df48a67bbb5a9f52a9bf0b77dafacdeb3225ef9df94fe09e7a6b67e35",
+  "governance_compliance": "STRICT_ZERO_LEAKAGE_VERIFIED"
+}

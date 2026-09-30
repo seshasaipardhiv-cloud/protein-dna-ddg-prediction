@@ -1,0 +1,19 @@
+{
+  "method": "nnls_gate",
+  "weights": {
+    "stage10": 0.10138869682405718,
+    "protein": 0.5892637014889497,
+    "dna": 0.0,
+    "sequence": 0.15296266396414046,
+    "interface": 0.0,
+    "physics": 0.15638493772285253
+  },
+  "intercept": 0.0,
+  "safety_constraint": "gated_OOF_SSE < stage10_OOF_SSE",
+  "stage10_oof_sse": 1025.8223348838687,
+  "gated_oof_sse": 938.3208025635655,
+  "gated_bench_sse": 1282.2739240707829,
+  "stage10_bench_sse": 1089.697116212522,
+  "gated_oof_r2": 0.09647038825758014,
+  "gated_bench_r2": 0.11200593609965848
+}

@@ -1,0 +1,16 @@
+================================================================================
+STAGE 29 — PROTEIN-DNA INTERACTION PATCH ATLAS & MUTATION-EFFECT TRANSFER
+================================================================================
+Frozen Benchmark (N=976, SST=1444.0118, Unseen Complexes=93):
+
+Stage 26 Champion : R² = 0.257947, SSE = 1071.5328, r = 0.5248, MAE = 0.7308, RMSE = 1.0478
+Stage 29 Candidate: R² = 0.186333, SSE = 1174.9448, r = 0.4781, MAE = 0.7840, RMSE = 1.0972
+Stage 29 Delivered: R² = 0.257947, SSE = 1071.5328, r = 0.5248, MAE = 0.7308, RMSE = 1.0478
+Delta (S29 - S26) : ΔR² = -0.071614, ΔSSE = +103.4120
+
+Promotion Condition: R² > 0.257947 AND SSE < 1071.5328
+Promotion Status   : REJECTED (DELIVERY GATED)
+
+VERDICT:
+KEEP STAGE26 CHAMPION
+================================================================================

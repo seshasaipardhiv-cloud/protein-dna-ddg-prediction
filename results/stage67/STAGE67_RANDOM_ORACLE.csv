@@ -1,0 +1,2 @@
+n_trials,wins,win_rate,p_value,sse_routed
+20000,20000,100.0,0.0,1138.705921977877

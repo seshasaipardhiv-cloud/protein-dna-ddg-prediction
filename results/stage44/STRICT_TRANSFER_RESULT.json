@@ -1,0 +1,30 @@
+{
+  "benchmark_dataset": {
+    "N": 976,
+    "n_unseen_complexes": 93,
+    "SST": 1444.0118
+  },
+  "clean_training_set": {
+    "N": 1423,
+    "n_clean_complexes": 188,
+    "overlapping_removed_N": 644
+  },
+  "standalone_pda_mutpred_metrics": {
+    "pearson_r": 0.2243,
+    "spearman_rho": 0.285,
+    "p_value": 1.3529607935367106e-12,
+    "mae": 0.9899,
+    "rmse": 1.2741,
+    "sse": 1584.4471,
+    "capital_r2": -0.0973
+  },
+  "comparison_vs_stage41_champion": {
+    "stage41_r2": 0.27814254,
+    "stage41_sse": 1042.3707,
+    "pda_r2": -0.0973,
+    "pda_sse": 1584.4471,
+    "delta_r2_vs_stage41": -0.375396,
+    "delta_sse_vs_stage41": 542.0764,
+    "pda_alone_beats_stage41": false
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "stage": 65,
+  "total_sse_stage64": 1025.7452463577283,
+  "total_sse_stage65": 1023.1963052995847,
+  "total_delta_sse": -2.548941058143811,
+  "error_concentration_percentiles": {
+    "top_1pct_stage64_errors_count": 10,
+    "top_1pct_delta_sse": 2.646332186535094,
+    "top_5pct_stage64_errors_count": 49,
+    "top_5pct_delta_sse": 3.6415081576663613,
+    "top_10pct_stage64_errors_count": 98,
+    "top_10pct_delta_sse": 2.628504782883135,
+    "remaining_90pct_delta_sse": -5.177445841026946
+  },
+  "extreme_deltas": {
+    "worst_1pct_degradation": 4.292599124460458,
+    "worst_5pct_degradation": 11.423805859372882,
+    "worst_10pct_degradation": 16.42252469307911,
+    "best_1pct_improvement": -2.8073512739836306,
+    "best_5pct_improvement": -9.510580777142387,
+    "best_10pct_improvement": -14.993857918878273
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "n_samples": 1180,
+  "n_unique_predictions": 1145,
+  "exact_equality_fraction": 0.0,
+  "prediction_std_stage70": 0.5161,
+  "prediction_std_stage66": 0.5664,
+  "correlation_with_stage66": 0.9872,
+  "mean_correction_norm": 0.0769,
+  "effective_num_experts": 1.5404,
+  "expert_weights": [
+    0.8,
+    0.0546,
+    0.0106,
+    0.0287,
+    0.0055,
+    0.0,
+    0.0,
+    0.06,
+    0.0406
+  ],
+  "checks": {
+    "exact_equality_below_90pct": true,
+    "non_zero_prediction_variance": true,
+    "meaningful_correction_norm": true,
+    "active_expert_utilization": true
+  },
+  "anti_collapse_status": "PASSED"
+}

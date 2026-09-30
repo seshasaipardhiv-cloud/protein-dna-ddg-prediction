@@ -1,0 +1,5 @@
+regime,train_n,bench_n,oof_residual_r,oof_residual_mae
+near_neutral,123,302,-0.0037,0.6762
+small_effect,188,311,0.1131,0.8479
+moderate_effect,537,362,0.0044,0.8133
+extreme_effect,2,1,0.0,2.02

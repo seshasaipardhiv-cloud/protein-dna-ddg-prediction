@@ -1,0 +1,74 @@
+[
+  {
+    "model": "Champion Baseline",
+    "type": "Baseline",
+    "in_sample_sse": 995.1856689453125,
+    "in_sample_r2": 0.041713958605643975,
+    "cv_sse": 995.1856689453125,
+    "cv_r2": 0.041713958605643975,
+    "cv_delta_sse": 0.0
+  },
+  {
+    "model": "Historical Linear (alpha=0.05)",
+    "type": "Linear",
+    "in_sample_sse": 990.1752,
+    "in_sample_r2": 0.04653864871218605,
+    "cv_sse": 990.1752,
+    "cv_r2": 0.04653864871218605,
+    "cv_delta_sse": -5.010468945312482
+  },
+  {
+    "model": "OOF-Optimal Linear (alpha=0.0791)",
+    "type": "Linear",
+    "in_sample_sse": 989.3916015625,
+    "in_sample_r2": 0.047293192781847404,
+    "cv_sse": 989.3916015625,
+    "cv_r2": 0.047293192781847404,
+    "cv_delta_sse": -5.7940673828125
+  },
+  {
+    "model": "Foldwise-Shrunk Linear (alpha=0.1027)",
+    "type": "Linear",
+    "in_sample_sse": 989.395,
+    "in_sample_r2": 0.04728992035206836,
+    "cv_sse": 989.395,
+    "cv_r2": 0.04728992035206836,
+    "cv_delta_sse": -5.790668945312518
+  },
+  {
+    "model": "Piecewise Linear (Saturated)",
+    "type": "Nonlinear",
+    "in_sample_sse": 989.3916015625,
+    "in_sample_r2": 0.047293192781847404,
+    "cv_sse": 994.6280517578125,
+    "cv_r2": 0.042250900388365986,
+    "cv_delta_sse": -0.5576171875
+  },
+  {
+    "model": "Low-Capacity GAM",
+    "type": "Nonlinear",
+    "in_sample_sse": 986.192626953125,
+    "in_sample_r2": 0.050373555382112634,
+    "cv_sse": 1000.3741455078125,
+    "cv_r2": 0.03671786107219088,
+    "cv_delta_sse": 5.1884765625
+  },
+  {
+    "model": "Monotonic Cubic Spline",
+    "type": "Nonlinear",
+    "in_sample_sse": 987.08837890625,
+    "in_sample_r2": 0.04951101623990295,
+    "cv_sse": 1001.6473388671875,
+    "cv_r2": 0.03549187534675535,
+    "cv_delta_sse": 6.461669921875
+  },
+  {
+    "model": "Isotonic Regression",
+    "type": "Nonlinear",
+    "in_sample_sse": 975.3021240234375,
+    "in_sample_r2": 0.060860258785251475,
+    "cv_sse": 1051.026123046875,
+    "cv_r2": -0.012056035658200459,
+    "cv_delta_sse": 55.8404541015625
+  }
+]

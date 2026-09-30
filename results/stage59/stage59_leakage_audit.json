@@ -1,0 +1,19 @@
+{
+  "timestamp_utc": "2026-09-29T18:02:27.270232+00:00",
+  "stage": 59,
+  "leakage_status": "LEAKAGE_FREE",
+  "checks": {
+    "complex_overlap_dev_vs_bm": 0,
+    "same_pdb_contamination_in_dev": 0,
+    "single_benchmark_evaluation": true,
+    "target_free_gate_formulation": true
+  },
+  "development_pool": {
+    "n_mutations": 1180,
+    "n_complexes": 258
+  },
+  "benchmark_pool": {
+    "n_mutations": 976,
+    "n_complexes": 93
+  }
+}

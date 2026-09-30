@@ -1,0 +1,32 @@
+{
+  "audit_name": "Stage 27 Target-Free Transductive Adaptation Audit",
+  "timestamp": "2026-09-24T11:25:00Z",
+  "status": "PASSED",
+  "checks": [
+    {
+      "check": "Benchmark Delta-Delta-G labels excluded from adaptation payload",
+      "status": "PASSED"
+    },
+    {
+      "check": "Benchmark residuals excluded from adaptation payload",
+      "status": "PASSED"
+    },
+    {
+      "check": "Stage 25 errors excluded from adaptation payload",
+      "status": "PASSED"
+    },
+    {
+      "check": "Adaptation inputs strictly limited to (X, complex_id, y_base)",
+      "status": "PASSED"
+    },
+    {
+      "check": "Information barrier auditor returned PASSED",
+      "status": "PASSED"
+    }
+  ],
+  "audited_inputs": [
+    "X_features",
+    "complex_ids",
+    "y_base_predictions"
+  ]
+}

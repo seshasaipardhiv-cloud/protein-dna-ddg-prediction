@@ -1,0 +1,52 @@
+{
+  "stage": "Stage 16: Robust Major-Population Outlier Exclusion Engine",
+  "operational_champion": {
+    "name": "Stage 14 / Stage 15 Champion",
+    "capital_R2": 0.2497,
+    "pearson_r": 0.5236,
+    "mae": 0.7366,
+    "rmse": 1.0536,
+    "sse": 1083.5003,
+    "sst": 1444.0118,
+    "benchmark_predictions_path": "results/stage16/base/stage15_champion_bench.parquet",
+    "benchmark_predictions_sha256": "66636ce9ce9f487182f1cd9c894ccc9c1f8fb7dcc705c1d3b205da54125d8e01"
+  },
+  "safety_fallback": {
+    "name": "Stage 13 Baseline",
+    "capital_R2": 0.2487,
+    "pearson_r": 0.52,
+    "sse": 1084.8805
+  },
+  "external_pretrain_pool": {
+    "source_path": "data/stage15/independent_pretrain_pool.parquet",
+    "full_pool_path": "data/stage16/stage16_full_pool.parquet",
+    "sha256": "553ecff1da4d4da4d9f69c0ffc7bdde98377cedbf574262b7afdd6e660ea04f3",
+    "n_samples": 2639,
+    "n_unique_keys": 2639,
+    "n_unique_pdbs": 370,
+    "sources": {
+      "DeepPNI": 785,
+      "PDA_MutPred": 562,
+      "SAMPDI": 450,
+      "PNBACE": 450,
+      "PDA_MutPred+PNBACE+SAMPDI": 244,
+      "PNBACE+SAMPDI": 74,
+      "PDA_MutPred+PEMPNI+PNBACE+SAMPDI": 26,
+      "PEMPNI+PNBACE+SAMPDI": 22,
+      "PEMPNI+PNBACE": 20,
+      "PDA_MutPred+PEMPNI+PNBACE": 6
+    },
+    "target_stats": {
+      "mean": 0.6274839460352406,
+      "std": 1.040143275610893,
+      "min": -3.45,
+      "median": 0.42,
+      "max": 6.642000198
+    }
+  },
+  "frozen_benchmark": {
+    "n_samples": 976,
+    "fixed_sst": 1444.0118,
+    "n_unseen_complexes": 93
+  }
+}

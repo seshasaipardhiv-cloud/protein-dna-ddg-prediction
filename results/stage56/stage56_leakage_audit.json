@@ -1,0 +1,9 @@
+{
+  "bm_dev_cid_overlap": [],
+  "n_overlap": 0,
+  "decomp_cids_in_benchmark": [],
+  "pairwise_cids_in_benchmark": [],
+  "config_frozen_before_benchmark": true,
+  "benchmark_access_log_exists": true,
+  "leakage_free": true
+}

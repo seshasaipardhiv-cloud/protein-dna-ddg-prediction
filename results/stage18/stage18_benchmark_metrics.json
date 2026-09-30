@@ -1,0 +1,18 @@
+{
+  "benchmark_samples": 976,
+  "SST": 1444.0118,
+  "champion_SSE": 1083.5002,
+  "champion_R2": 0.2497,
+  "champion_r": 0.5236,
+  "champion_MAE": 0.7366,
+  "champion_RMSE": 1.0536,
+  "final_SSE": 1083.5002,
+  "final_R2": 0.2497,
+  "final_r": 0.5236,
+  "final_r2_pearson": 0.2741,
+  "final_MAE": 0.7366,
+  "final_RMSE": 1.0536,
+  "delta_SSE": 0.0,
+  "delta_R2": 0.0,
+  "gate_weight": 0.0
+}

@@ -1,0 +1,2 @@
+model,pdb_grouped_r,oof_pred_std,bench_pred_std,generalization_assessment
+Condition/Source Bias Ridge,0.008,0.2241,0.0,Weak Nuisance Component

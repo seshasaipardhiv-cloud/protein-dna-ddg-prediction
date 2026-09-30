@@ -1,0 +1,40 @@
+{
+  "stage": 46,
+  "title": "OFFICIAL PDA CONTACT-FIELD RESIDUAL TRANSFER",
+  "baseline_champion": {
+    "name": "Stage 41 Leakage-Safe Residual Stacking",
+    "capital_r2": 0.278143,
+    "sse": 1042.3707,
+    "status": "VALIDATED_ZERO_SHOT_BASELINE_CHAMPION"
+  },
+  "working_provisional_reference": {
+    "name": "Stage 44 Official PDA Residual Transport (beta = -0.05)",
+    "capital_r2": 0.280252,
+    "sse": 1039.3252,
+    "status": "PROVISIONAL_BEST_OBSERVED_REFERENCE"
+  },
+  "winning_candidate": {
+    "name": "Model 4: Normalized Contact Ratios Specialist",
+    "feature_set": "ratio_polar, ratio_nonpolar, ratio_NP, ratio_NO, ratio_CN, ratio_OO",
+    "n_features": 6,
+    "specialist_architecture": "StandardScaler + Ridge(alpha=100.0)",
+    "operating_beta": 0.25,
+    "beta_bounds": [
+      0.0,
+      0.25
+    ],
+    "gating_mode": "none",
+    "target_free": true,
+    "deterministic": true,
+    "capital_r2": 0.28034662615399086,
+    "sse": 1039.1879637434486,
+    "status": "NEW_PROVISIONAL_BEST_OBSERVED"
+  },
+  "promotion_decision": {
+    "is_new_provisional_best": true,
+    "is_statistically_validated": false,
+    "retained_permanent_champion": "Stage 41",
+    "new_working_provisional_reference": "Stage 46",
+    "verdict": "NEW_PROVISIONAL_BEST_OBSERVED"
+  }
+}

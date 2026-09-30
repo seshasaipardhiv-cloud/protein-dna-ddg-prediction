@@ -1,0 +1,32 @@
+{
+  "stage": 58,
+  "timestamp_utc": "2026-09-29T17:32:29.881268+00:00",
+  "baseline_stage": 57,
+  "baseline_r2": 0.2818824507917802,
+  "baseline_sse": 1036.97021484375,
+  "sst": 1444.0118,
+  "benchmark_access_allowed": false,
+  "benchmark_evaluated": false,
+  "historical_selection_allowed": false,
+  "stage57_artifact_hashes": {
+    "STAGE57_PREDICTIONS.csv": "d55696e8b3790153c7c98d49d35914029066f19bcaa988d67d76db3faa2ab9e8",
+    "STAGE57_FROZEN_CONFIG.json": "00878fbe96f32c831b337456cf754038d0ccf4ba41c7e85a138b457140a827af",
+    "STAGE57_RESULT.json": "0797c52ef503a771d03612bb3f0351475b60e572698bd6d5382a9210219ed277",
+    "STAGE57_REPORT.md": "c5e71f51d9f2a4b0ff357b4fdfeb08da5c26ce6057f6893c1ee5311e782ba345",
+    "stage57_reproducibility.json": "d8c7e468466725b5f1fb7da4a375f02f555ba27310c5ae93d945aa8d1a684b58",
+    "stage57_leakage_audit.json": "40317b1756ec36813cf6e3a902248a0e4d9e781556de751e6deda1a84400c1b7"
+  },
+  "rules": [
+    "Stage 57 is completely frozen \u2014 additive second-order correction c_extra only",
+    "Strict OOF development residual: e57 = y_true - y_hat_57_OOF",
+    "Target for curvature: r_H = e57 - c_J (residual after first-order transport)",
+    "Low-rank and sparse Hessian tensor H(q) conditioned on local environment",
+    "Cross-complex triplets for second-difference validation",
+    "Orthogonalization against Stage 57 signals within training folds",
+    "Preserve Stage 57 active corrections",
+    "Decision-theoretic utility safety (U_safe > 0)",
+    "Zero-correction safety: c_extra = 0 is acceptable",
+    "Benchmark evaluated exactly once after freeze",
+    "Capital R2 only: 1 - SSE/1444.0118"
+  ]
+}

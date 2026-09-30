@@ -1,0 +1,8 @@
+source,raw_convention,raw_unit,canonical_convention,canonical_unit,multiplier,sign_flip,description
+project_standard,ΔΔG = ΔG_MUT - ΔG_WT,kcal/mol,ΔΔG = ΔG_MUT - ΔG_WT,kcal/mol,1.0,False,Native project convention: positive indicates loss of affinity.
+coulomb_elec_si,Electrostatic interaction energy,kJ/mol,ΔΔG contribution,kcal/mol,0.239006,False,SI units converted to kcal/mol.
+rosetta_reu,Rosetta Energy Units (REU),REU,ΔΔG contribution,kcal/mol,1.0,False,REU roughly corresponds to kcal/mol.
+foldx_ddg,FoldX ΔΔG = ΔG_MUT - ΔG_WT,kcal/mol,ΔΔG = ΔG_MUT - ΔG_WT,kcal/mol,1.0,False,FoldX uses identical destabilizing positive sign in kcal/mol.
+sampdi_score,SAMPDI ΔΔG,kcal/mol,ΔΔG = ΔG_MUT - ΔG_WT,kcal/mol,1.0,False,Standard literature benchmark kcal/mol.
+reverse_affinity_kd,RT ln(Kd_mut / Kd_wt),kcal/mol,ΔΔG = ΔG_MUT - ΔG_WT,kcal/mol,1.0,False,Thermodynamic ΔΔG = RT * ln(Kd_mut / Kd_wt).
+inverse_stabilizing,ΔΔG = ΔG_WT - ΔG_MUT,kcal/mol,ΔΔG = ΔG_MUT - ΔG_WT,kcal/mol,1.0,True,Inverted convention negated to match project standard.

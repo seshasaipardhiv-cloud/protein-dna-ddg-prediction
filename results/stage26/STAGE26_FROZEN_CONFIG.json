@@ -1,0 +1,54 @@
+{
+  "stage": 26,
+  "paradigm": "Counterfactual Local Interaction Field + Physics-Bottleneck + Invariant Mechanism Learning",
+  "timestamp": "2026-09-24T09:30:00Z",
+  "working_champion": {
+    "source": "Stage 25 Primary Model E",
+    "r2": 0.257947,
+    "sse": 1071.533,
+    "pearson_r": 0.5248,
+    "mae": 0.7308,
+    "rmse": 1.0478
+  },
+  "frozen_benchmark": {
+    "n_mutations": 976,
+    "n_complexes": 93,
+    "sst": 1444.0118,
+    "path": "data/unified_2026/stage4/manifests/stage4_benchmark_dataset.parquet"
+  },
+  "model_architecture": {
+    "input_dimension": 61,
+    "specialist_bottleneck_dim": 48,
+    "prototype_similarities_dim": 12,
+    "partner_token_dim": 1,
+    "latent_dim": 32,
+    "lambda_cpx": 0.4,
+    "lambda_assay": 0.2,
+    "n_folds": 5,
+    "validation_scheme": "5-fold PDB GroupKFold"
+  },
+  "residual_correction": {
+    "beta_selected": 6.610696135189609e-06,
+    "beta_bounds": [
+      0.0,
+      0.1
+    ],
+    "beta_selection_source": "Strict 5-fold OOF residual SSE minimization ONLY"
+  },
+  "dataset_hashes": {
+    "mechanism_signatures.npz": "7e28968675ef17ec",
+    "mechanism_prototypes.npz": "0c2c3d3dba1639b0",
+    "interaction_events.npz": "634537e32327062a",
+    "field_electrostatic.npz": "954ac196aeb8fa05",
+    "field_hbond.npz": "52a9b883d97719a5",
+    "field_packing.npz": "b5699ec2d523e2dd",
+    "field_stacking.npz": "6cbaba24a510bc33",
+    "field_solvation.npz": "b060e8fcefc98b0c",
+    "field_conformation.npz": "01abb8cdc0d03495"
+  },
+  "rules": [
+    "ZERO benchmark-driven modifications",
+    "Promotion strictly requires R2 > 0.257947 and SSE < 1071.5330 on raw benchmark evaluation",
+    "If raw candidate fails, safety gate enforces KEEP STAGE25 CHAMPION"
+  ]
+}

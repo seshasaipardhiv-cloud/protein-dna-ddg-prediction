@@ -1,0 +1,61 @@
+{
+  "model": "nested_elastic_net",
+  "n_features": 13,
+  "features": [
+    "expert_B",
+    "expert_C",
+    "expert_D",
+    "expert_E",
+    "expert_F",
+    "expert_G",
+    "expert_H",
+    "expert_I",
+    "expert_J",
+    "expert_K",
+    "expert_L",
+    "expert_M",
+    "expert_N"
+  ],
+  "selected_params": [
+    {
+      "alpha": 0.01,
+      "l1_ratio": 0.01
+    },
+    {
+      "alpha": 0.05,
+      "l1_ratio": 0.01
+    },
+    {
+      "alpha": 0.01,
+      "l1_ratio": 0.01
+    },
+    {
+      "alpha": 0.05,
+      "l1_ratio": 0.2
+    },
+    {
+      "alpha": 0.05,
+      "l1_ratio": 0.01
+    }
+  ],
+  "mean_weights": {
+    "expert_B": 0.14226377417735073,
+    "expert_C": 0.402435324645262,
+    "expert_D": 0.29849003638831906,
+    "expert_E": 0.2504612069833968,
+    "expert_F": 0.008979964839416574,
+    "expert_G": -0.034444509910601516,
+    "expert_H": -0.02631315574244497,
+    "expert_I": -0.0021476015149936136,
+    "expert_J": -0.005908434914637942,
+    "expert_K": 0.10797185765721869,
+    "expert_L": -0.2472413153884462,
+    "expert_M": 0.3147114540514001,
+    "expert_N": 0.05213522568854469
+  },
+  "oof_sse": 1395.3300429827432,
+  "delta_sse": -207.6149287081589,
+  "oof_mae": 0.7452990396330169,
+  "oof_rmse": 1.0874203820388466,
+  "oof_r": 0.25355521296096606
+}

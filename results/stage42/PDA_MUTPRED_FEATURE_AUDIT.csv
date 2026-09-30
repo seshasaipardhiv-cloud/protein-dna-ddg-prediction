@@ -1,0 +1,91 @@
+feature_name,feature_family,data_type,n_features_in_family,wt_mut_aware,description,paper_reference
+total_contacts,A: Local Atom Contacts,float64,24,False,Atomic interface contacts and distance bins (total_contacts),Section 2.2 / aa_20vdrch.csv
+contacts_CC,A: Local Atom Contacts,float64,24,False,Atomic interface contacts and distance bins (contacts_CC),Section 2.2 / aa_20vdrch.csv
+contacts_CN,A: Local Atom Contacts,float64,24,False,Atomic interface contacts and distance bins (contacts_CN),Section 2.2 / aa_20vdrch.csv
+contacts_CO,A: Local Atom Contacts,float64,24,False,Atomic interface contacts and distance bins (contacts_CO),Section 2.2 / aa_20vdrch.csv
+contacts_NN,A: Local Atom Contacts,float64,24,False,Atomic interface contacts and distance bins (contacts_NN),Section 2.2 / aa_20vdrch.csv
+contacts_NO,A: Local Atom Contacts,float64,24,False,Atomic interface contacts and distance bins (contacts_NO),Section 2.2 / aa_20vdrch.csv
+contacts_OO,A: Local Atom Contacts,float64,24,False,Atomic interface contacts and distance bins (contacts_OO),Section 2.2 / aa_20vdrch.csv
+contacts_CP,A: Local Atom Contacts,float64,24,False,Atomic interface contacts and distance bins (contacts_CP),Section 2.2 / aa_20vdrch.csv
+contacts_NP,A: Local Atom Contacts,float64,24,False,Atomic interface contacts and distance bins (contacts_NP),Section 2.2 / aa_20vdrch.csv
+contacts_OP,A: Local Atom Contacts,float64,24,False,Atomic interface contacts and distance bins (contacts_OP),Section 2.2 / aa_20vdrch.csv
+polar_contacts,A: Local Atom Contacts,float64,24,False,Atomic interface contacts and distance bins (polar_contacts),Section 2.2 / aa_20vdrch.csv
+nonpolar_contacts,A: Local Atom Contacts,float64,24,False,Atomic interface contacts and distance bins (nonpolar_contacts),Section 2.2 / aa_20vdrch.csv
+min_dna_distance,A: Local Atom Contacts,float64,24,False,Atomic interface contacts and distance bins (min_dna_distance),Section 2.2 / aa_20vdrch.csv
+delta_interface_contacts,A: Local Atom Contacts,float64,24,True,Atomic interface contacts and distance bins (delta_interface_contacts),Section 2.2 / aa_20vdrch.csv
+contact_density,A: Local Atom Contacts,float64,24,False,Atomic interface contacts and distance bins (contact_density),Section 2.2 / aa_20vdrch.csv
+contact_bin_2A,A: Local Atom Contacts,float64,24,False,Atomic interface contacts and distance bins (contact_bin_2A),Section 2.2 / aa_20vdrch.csv
+contact_bin_3A,A: Local Atom Contacts,float64,24,False,Atomic interface contacts and distance bins (contact_bin_3A),Section 2.2 / aa_20vdrch.csv
+contact_bin_4A,A: Local Atom Contacts,float64,24,False,Atomic interface contacts and distance bins (contact_bin_4A),Section 2.2 / aa_20vdrch.csv
+contact_bin_5A,A: Local Atom Contacts,float64,24,False,Atomic interface contacts and distance bins (contact_bin_5A),Section 2.2 / aa_20vdrch.csv
+contact_bin_6A,A: Local Atom Contacts,float64,24,False,Atomic interface contacts and distance bins (contact_bin_6A),Section 2.2 / aa_20vdrch.csv
+contact_bin_8A,A: Local Atom Contacts,float64,24,False,Atomic interface contacts and distance bins (contact_bin_8A),Section 2.2 / aa_20vdrch.csv
+is_direct_contact,A: Local Atom Contacts,float64,24,False,Atomic interface contacts and distance bins (is_direct_contact),Section 2.2 / aa_20vdrch.csv
+is_water_mediated,A: Local Atom Contacts,float64,24,False,Atomic interface contacts and distance bins (is_water_mediated),Section 2.2 / aa_20vdrch.csv
+is_distal,A: Local Atom Contacts,float64,24,False,Atomic interface contacts and distance bins (is_distal),Section 2.2 / aa_20vdrch.csv
+hb_sidechain_wt,B: Side-Chain Hydrogen Bonding,float64,14,True,Sidechain and backbone hydrogen bonding metrics (hb_sidechain_wt),Section 2.3 / HBPLUS rules
+hb_sidechain_mut,B: Side-Chain Hydrogen Bonding,float64,14,True,Sidechain and backbone hydrogen bonding metrics (hb_sidechain_mut),Section 2.3 / HBPLUS rules
+delta_hb_sidechain,B: Side-Chain Hydrogen Bonding,float64,14,True,Sidechain and backbone hydrogen bonding metrics (delta_hb_sidechain),Section 2.3 / HBPLUS rules
+hb_backbone,B: Side-Chain Hydrogen Bonding,float64,14,False,Sidechain and backbone hydrogen bonding metrics (hb_backbone),Section 2.3 / HBPLUS rules
+hb_total,B: Side-Chain Hydrogen Bonding,float64,14,False,Sidechain and backbone hydrogen bonding metrics (hb_total),Section 2.3 / HBPLUS rules
+hb_lost,B: Side-Chain Hydrogen Bonding,float64,14,True,Sidechain and backbone hydrogen bonding metrics (hb_lost),Section 2.3 / HBPLUS rules
+hb_gained,B: Side-Chain Hydrogen Bonding,float64,14,True,Sidechain and backbone hydrogen bonding metrics (hb_gained),Section 2.3 / HBPLUS rules
+sc_donors_wt,B: Side-Chain Hydrogen Bonding,float64,14,True,Sidechain and backbone hydrogen bonding metrics (sc_donors_wt),Section 2.3 / HBPLUS rules
+sc_donors_mut,B: Side-Chain Hydrogen Bonding,float64,14,True,Sidechain and backbone hydrogen bonding metrics (sc_donors_mut),Section 2.3 / HBPLUS rules
+delta_donors,B: Side-Chain Hydrogen Bonding,float64,14,True,Sidechain and backbone hydrogen bonding metrics (delta_donors),Section 2.3 / HBPLUS rules
+sc_acceptors_wt,B: Side-Chain Hydrogen Bonding,float64,14,True,Sidechain and backbone hydrogen bonding metrics (sc_acceptors_wt),Section 2.3 / HBPLUS rules
+sc_acceptors_mut,B: Side-Chain Hydrogen Bonding,float64,14,True,Sidechain and backbone hydrogen bonding metrics (sc_acceptors_mut),Section 2.3 / HBPLUS rules
+delta_acceptors,B: Side-Chain Hydrogen Bonding,float64,14,True,Sidechain and backbone hydrogen bonding metrics (delta_acceptors),Section 2.3 / HBPLUS rules
+is_hb_disrupted,B: Side-Chain Hydrogen Bonding,float64,14,False,Sidechain and backbone hydrogen bonding metrics (is_hb_disrupted),Section 2.3 / HBPLUS rules
+wt_hydropathy,C: Amino-Acid Physicochemistry,float64,26,True,"WT, MUT, and Delta physicochemical properties (wt_hydropathy)",Section 2.4 / Gromiha scales
+mut_hydropathy,C: Amino-Acid Physicochemistry,float64,26,True,"WT, MUT, and Delta physicochemical properties (mut_hydropathy)",Section 2.4 / Gromiha scales
+delta_hydropathy,C: Amino-Acid Physicochemistry,float64,26,True,"WT, MUT, and Delta physicochemical properties (delta_hydropathy)",Section 2.4 / Gromiha scales
+wt_polarity,C: Amino-Acid Physicochemistry,float64,26,True,"WT, MUT, and Delta physicochemical properties (wt_polarity)",Section 2.4 / Gromiha scales
+mut_polarity,C: Amino-Acid Physicochemistry,float64,26,True,"WT, MUT, and Delta physicochemical properties (mut_polarity)",Section 2.4 / Gromiha scales
+delta_polarity,C: Amino-Acid Physicochemistry,float64,26,True,"WT, MUT, and Delta physicochemical properties (delta_polarity)",Section 2.4 / Gromiha scales
+wt_volume,C: Amino-Acid Physicochemistry,float64,26,True,"WT, MUT, and Delta physicochemical properties (wt_volume)",Section 2.4 / Gromiha scales
+mut_volume,C: Amino-Acid Physicochemistry,float64,26,True,"WT, MUT, and Delta physicochemical properties (mut_volume)",Section 2.4 / Gromiha scales
+delta_volume,C: Amino-Acid Physicochemistry,float64,26,True,"WT, MUT, and Delta physicochemical properties (delta_volume)",Section 2.4 / Gromiha scales
+wt_charge,C: Amino-Acid Physicochemistry,float64,26,True,"WT, MUT, and Delta physicochemical properties (wt_charge)",Section 2.4 / Gromiha scales
+mut_charge,C: Amino-Acid Physicochemistry,float64,26,True,"WT, MUT, and Delta physicochemical properties (mut_charge)",Section 2.4 / Gromiha scales
+delta_charge,C: Amino-Acid Physicochemistry,float64,26,True,"WT, MUT, and Delta physicochemical properties (delta_charge)",Section 2.4 / Gromiha scales
+wt_pI,C: Amino-Acid Physicochemistry,float64,26,True,"WT, MUT, and Delta physicochemical properties (wt_pI)",Section 2.4 / Gromiha scales
+mut_pI,C: Amino-Acid Physicochemistry,float64,26,True,"WT, MUT, and Delta physicochemical properties (mut_pI)",Section 2.4 / Gromiha scales
+delta_pI,C: Amino-Acid Physicochemistry,float64,26,True,"WT, MUT, and Delta physicochemical properties (delta_pI)",Section 2.4 / Gromiha scales
+wt_mw,C: Amino-Acid Physicochemistry,float64,26,True,"WT, MUT, and Delta physicochemical properties (wt_mw)",Section 2.4 / Gromiha scales
+mut_mw,C: Amino-Acid Physicochemistry,float64,26,True,"WT, MUT, and Delta physicochemical properties (mut_mw)",Section 2.4 / Gromiha scales
+delta_mw,C: Amino-Acid Physicochemistry,float64,26,True,"WT, MUT, and Delta physicochemical properties (delta_mw)",Section 2.4 / Gromiha scales
+wt_aromatic,C: Amino-Acid Physicochemistry,float64,26,True,"WT, MUT, and Delta physicochemical properties (wt_aromatic)",Section 2.4 / Gromiha scales
+mut_aromatic,C: Amino-Acid Physicochemistry,float64,26,True,"WT, MUT, and Delta physicochemical properties (mut_aromatic)",Section 2.4 / Gromiha scales
+delta_aromatic,C: Amino-Acid Physicochemistry,float64,26,True,"WT, MUT, and Delta physicochemical properties (delta_aromatic)",Section 2.4 / Gromiha scales
+delta_cf_helix,C: Amino-Acid Physicochemistry,float64,26,True,"WT, MUT, and Delta physicochemical properties (delta_cf_helix)",Section 2.4 / Gromiha scales
+delta_cf_sheet,C: Amino-Acid Physicochemistry,float64,26,True,"WT, MUT, and Delta physicochemical properties (delta_cf_sheet)",Section 2.4 / Gromiha scales
+blosum62_score,C: Amino-Acid Physicochemistry,float64,26,False,"WT, MUT, and Delta physicochemical properties (blosum62_score)",Section 2.4 / Gromiha scales
+is_to_alanine,C: Amino-Acid Physicochemistry,float64,26,False,"WT, MUT, and Delta physicochemical properties (is_to_alanine)",Section 2.4 / Gromiha scales
+is_from_alanine,C: Amino-Acid Physicochemistry,float64,26,False,"WT, MUT, and Delta physicochemical properties (is_from_alanine)",Section 2.4 / Gromiha scales
+delta_vdw_energy,D: Unfolding & Stability Energy,float64,8,True,Thermodynamic and contact potential stability terms (delta_vdw_energy),Section 2.5 / FoldX surrogate
+delta_elec_energy,D: Unfolding & Stability Energy,float64,8,True,Thermodynamic and contact potential stability terms (delta_elec_energy),Section 2.5 / FoldX surrogate
+e_contact_potential,D: Unfolding & Stability Energy,float64,8,False,Thermodynamic and contact potential stability terms (e_contact_potential),Section 2.5 / FoldX surrogate
+total_delta_energy,D: Unfolding & Stability Energy,float64,8,True,Thermodynamic and contact potential stability terms (total_delta_energy),Section 2.5 / FoldX surrogate
+raw_severe_clashes,D: Unfolding & Stability Energy,float64,8,False,Thermodynamic and contact potential stability terms (raw_severe_clashes),Section 2.5 / FoldX surrogate
+relaxed_severe_clashes,D: Unfolding & Stability Energy,float64,8,False,Thermodynamic and contact potential stability terms (relaxed_severe_clashes),Section 2.5 / FoldX surrogate
+delta_severe_clashes,D: Unfolding & Stability Energy,float64,8,True,Thermodynamic and contact potential stability terms (delta_severe_clashes),Section 2.5 / FoldX surrogate
+unfolding_proxy,D: Unfolding & Stability Energy,float64,8,False,Thermodynamic and contact potential stability terms (unfolding_proxy),Section 2.5 / FoldX surrogate
+rsa_complex,E: Structural & Network Features,float64,18,False,"Solvent accessibility, secondary structure, and graph centrality (rsa_complex)",Section 2.6 / NACCESS + NetworkX
+rsa_free,E: Structural & Network Features,float64,18,False,"Solvent accessibility, secondary structure, and graph centrality (rsa_free)",Section 2.6 / NACCESS + NetworkX
+delta_asa_binding,E: Structural & Network Features,float64,18,True,"Solvent accessibility, secondary structure, and graph centrality (delta_asa_binding)",Section 2.6 / NACCESS + NetworkX
+wt_sasa,E: Structural & Network Features,float64,18,True,"Solvent accessibility, secondary structure, and graph centrality (wt_sasa)",Section 2.6 / NACCESS + NetworkX
+mut_sasa,E: Structural & Network Features,float64,18,True,"Solvent accessibility, secondary structure, and graph centrality (mut_sasa)",Section 2.6 / NACCESS + NetworkX
+delta_sasa,E: Structural & Network Features,float64,18,True,"Solvent accessibility, secondary structure, and graph centrality (delta_sasa)",Section 2.6 / NACCESS + NetworkX
+is_buried_complex,E: Structural & Network Features,float64,18,False,"Solvent accessibility, secondary structure, and graph centrality (is_buried_complex)",Section 2.6 / NACCESS + NetworkX
+is_exposed_complex,E: Structural & Network Features,float64,18,False,"Solvent accessibility, secondary structure, and graph centrality (is_exposed_complex)",Section 2.6 / NACCESS + NetworkX
+is_interface_buried,E: Structural & Network Features,float64,18,False,"Solvent accessibility, secondary structure, and graph centrality (is_interface_buried)",Section 2.6 / NACCESS + NetworkX
+interface_exclusion,E: Structural & Network Features,float64,18,False,"Solvent accessibility, secondary structure, and graph centrality (interface_exclusion)",Section 2.6 / NACCESS + NetworkX
+ss_helix,E: Structural & Network Features,float64,18,False,"Solvent accessibility, secondary structure, and graph centrality (ss_helix)",Section 2.6 / NACCESS + NetworkX
+ss_sheet,E: Structural & Network Features,float64,18,False,"Solvent accessibility, secondary structure, and graph centrality (ss_sheet)",Section 2.6 / NACCESS + NetworkX
+ss_turn,E: Structural & Network Features,float64,18,False,"Solvent accessibility, secondary structure, and graph centrality (ss_turn)",Section 2.6 / NACCESS + NetworkX
+ss_coil,E: Structural & Network Features,float64,18,False,"Solvent accessibility, secondary structure, and graph centrality (ss_coil)",Section 2.6 / NACCESS + NetworkX
+rin_degree,E: Structural & Network Features,float64,18,False,"Solvent accessibility, secondary structure, and graph centrality (rin_degree)",Section 2.6 / NACCESS + NetworkX
+rin_closeness,E: Structural & Network Features,float64,18,False,"Solvent accessibility, secondary structure, and graph centrality (rin_closeness)",Section 2.6 / NACCESS + NetworkX
+rin_betweenness,E: Structural & Network Features,float64,18,False,"Solvent accessibility, secondary structure, and graph centrality (rin_betweenness)",Section 2.6 / NACCESS + NetworkX
+is_network_hub,E: Structural & Network Features,float64,18,False,"Solvent accessibility, secondary structure, and graph centrality (is_network_hub)",Section 2.6 / NACCESS + NetworkX

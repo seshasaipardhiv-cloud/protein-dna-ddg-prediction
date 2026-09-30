@@ -1,0 +1,47 @@
+{
+  "grid": {
+    "box_size": 20.0,
+    "voxel_size": 1.0,
+    "sigma": 0.85,
+    "vdw_cutoff": 0.5
+  },
+  "channels": {
+    "protein_atoms": ["C", "N", "O", "S"],
+    "dna_atoms": ["C", "N", "O", "P"],
+    "num_channels": 8,
+    "names": [
+      "Protein_C", "Protein_N", "Protein_O", "Protein_S",
+      "DNA_C", "DNA_N", "DNA_O", "DNA_P"
+    ]
+  },
+  "model": {
+    "in_channels": 8,
+    "conv_channels": [32, 64, 128],
+    "kernel_size": 3,
+    "pool_size": 2,
+    "fc_hidden": 64,
+    "dropout": 0.3
+  },
+  "training": {
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "max_epochs": 35,
+    "patience": 8,
+    "loss": "mse",
+    "seed": 42,
+    "device": "auto",
+    "num_workers": 0
+  },
+  "data": {
+    "dataset_csv": "data/processed/mutation_structure_mapping_v2.csv",
+    "pdb_dir": "data/raw/pdb",
+    "voxel_dir": "data/processed/voxels",
+    "rotabase_path": "data/raw/reference/rotabase.txt"
+  },
+  "evaluation": {
+    "kfold_splits": 10,
+    "group_splits": 5,
+    "results_dir": "results/cnn"
+  }
+}

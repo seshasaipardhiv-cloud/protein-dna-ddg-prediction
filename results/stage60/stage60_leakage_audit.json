@@ -1,0 +1,17 @@
+{
+  "dev_samples": 1180,
+  "benchmark_samples": 976,
+  "dev_unique_complexes": 258,
+  "benchmark_unique_complexes": 93,
+  "dev_unique_pdbs": 258,
+  "benchmark_unique_pdbs": 93,
+  "pdb_overlap_count": 0,
+  "complex_overlap_count": 0,
+  "pdb_overlap_list": [],
+  "benchmark_access_count": 1,
+  "single_benchmark_execution_verified": true,
+  "benchmark_access_timestamp": "2026-09-29T18:21:13.049848+00:00",
+  "frozen_config_hash": "6c2643fa5422f66aaccaeda458dd9bfe488dbb7523f1f35e4211301dfb8be818",
+  "target_leakage_detected": false,
+  "leakage_audit_status": "PASSED_STRICT_ISOLATION"
+}

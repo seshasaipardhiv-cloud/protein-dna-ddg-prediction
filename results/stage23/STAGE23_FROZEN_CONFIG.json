@@ -1,0 +1,51 @@
+{
+  "stage": 23,
+  "name": "OOF-Optimal Global Pairwise Calibration",
+  "status": "LOCKED_PRE_BENCHMARK",
+  "selected_oof_primary_model": "linear_alpha_star",
+  "oof_optimal_alpha": 0.07908130652150244,
+  "candidate_models": [
+    "A_champion_baseline",
+    "B_linear_alpha_005",
+    "C_linear_alpha_015_diagnostic",
+    "D_linear_alpha_star",
+    "E_linear_alpha_shrunk",
+    "F_monotonic_cubic_spline",
+    "G_isotonic_regression",
+    "H_piecewise_linear",
+    "I_low_capacity_gam",
+    "J_bilinear_2d_surface",
+    "K_piecewise_plus_orthogonal",
+    "L_random_correction_control",
+    "M_shuffled_correction_control",
+    "N_permuted_pairwise_control"
+  ],
+  "zero_anchor_constraint": "g(0) = 0 strictly enforced",
+  "sign_conservation": "sign(g(p)) = sign(p) enforced where applicable",
+  "benchmark_contract": {
+    "n_benchmark": 976,
+    "n_complexes": 93,
+    "sst_frozen": 1444.0118,
+    "working_champion_sse": 1072.8873,
+    "working_champion_r2": 0.257009
+  },
+  "random_seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "primary_seed": 42,
+  "file_hashes": {
+    "data/stage23/pairwise_residual_dataset.npz": "618d228acc549ed451e719db52a41117426f8321cd7b0adfa1f99770410b1066",
+    "data/stage23/pairwise_oof_corrections.npz": "efee4fef7ca803e054eeb11783ec01c3b3f707a286a78250ecc9f551f5cbbe32",
+    "data/stage23/grouped_oof_predictions.npz": "e54a6b439ffd83ecc4d6b6ead0e1570e99dc2fe4bf4dcfb728db078d4b7f1adc",
+    "data/stage23/orthogonal_secondary_features.npz": "d67afe4b391f302c3ec6fe4c685db863568e1182bef62a622a74c2f37108c01e",
+    "data/unified_2026/stage4/manifests/stage4_benchmark_dataset.parquet": "2fc0fd74bf851c017f69b3de687a2b4615f0a4029cb6cf88eccac4043a4e86f3",
+    "src/models/stage23/calibration_engine.py": "3c591cc292392d1b4e050373f18a52e2e1ea5b4496fa5b5ca649c5d32d750ab6",
+    "src/models/stage23/orthogonal_features.py": "dfa17bbbdc33baa4c0b3f7985ddd90ba5a90f0a4b97e7b88ac161b77dd14bf6d",
+    "src/models/stage23/negative_controls.py": "66c737ee625f43386628b1b620a388226365f4e7baccb7f8bf1b8ce829debcdb",
+    "src/models/stage23/statistical_testing.py": "ee3c055e18f4106236a3aed929317ccc10fcd03424a853684115e816f1680eb9"
+  }
+}

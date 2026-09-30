@@ -1,0 +1,12 @@
+{
+  "k_neighbors": [
+    1,
+    3,
+    5,
+    10
+  ],
+  "train_mean_support_dist": 8.503602981567383,
+  "bench_mean_support_dist": 14.08647346496582,
+  "train_mean_support_density": 0.03988127410411835,
+  "bench_mean_support_density": 0.021514860913157463
+}

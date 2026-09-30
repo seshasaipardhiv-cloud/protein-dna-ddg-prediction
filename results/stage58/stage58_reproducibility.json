@@ -1,0 +1,33 @@
+{
+  "timestamp_utc": "2026-09-29T17:46:34.745755+00:00",
+  "stage": 58,
+  "reproducibility_status": "VERIFIED_DETERMINISTIC",
+  "config_sha256": "8259b0dea07651a1ba3dc4ca14d8a67c78b91728c0072539ec34a0d77279653a",
+  "artifact_hashes": {
+    "STAGE58_RESULT.txt": "16f984c3d88fb29bfd6bb7f9e01e774d2ec505174e84132c5c5e5814076aed9b",
+    "STAGE58_RESULT.json": "b3e92240d03dabd72f97c4e71f7ecff57bbdd66d5f90289c1cc3716e788241c2",
+    "STAGE58_FROZEN_CONFIG.json": "7df46aec264b0d56456ee5ba7ed90350d7e781c5f5e68579d1e2f793a89ae33a",
+    "STAGE58_PREDICTIONS.csv": "4109f9a2cc28e4406a99edc331f65ae6604a385c0caa5c857390e846b7f1a899",
+    "stage58_oof_residuals.csv": "bea8e27e6aa670ea4e73debe1819c9ef760e5df269908e25fcdb531e3ba4b5d7",
+    "stage58_hessian.csv": "701c156d4aa1ed633b8ca408267460d31fbdb9bc9295a475bd7c5a47eec29df2",
+    "stage58_hessian_eigenvalues.csv": "6e3414e7f97548af3ab2c2631d075f07e9a81206381b1c40f1f98a900a57ef9d",
+    "stage58_second_difference_field.csv": "c9dbb20d29f309b8222ebc44d6bf90d41cfc64b8ef7418a2de165a20e77553da",
+    "stage58_environment_conditioned_field.csv": "0cbcb6fa89d8cf2c8af12e491e5f001f6b12d3174475a26783752b984b87b67c",
+    "stage58_curvature_consensus.csv": "2c241a7848dbdfec3a3f463a07974ebe4f374832972b70fa6e4ad33f9aa61fc0",
+    "stage58_orthogonalized_signal.csv": "1f22087f298019e816268153b73c3c8ac32f7d440b07fa7e2343a58e160bced8",
+    "stage58_uncertainty.csv": "71b4a0c6922bdc63924735a2c8c7d285e48106028a0a9a03c64d849c12a25f53",
+    "stage58_decision_gate.csv": "b782ac0b6c2a032d553799fc7432ace0aab90e77e6c1856ea616657c815eaf9e",
+    "stage58_candidate_competition.csv": "3ce18908bae52ca9f75a6c15e8d392e2e13273f816a0f3ea9889eb2298d25371",
+    "stage58_pseudoblind_results.csv": "517afa93240ef417d9862739043b6357e0917323af0c700d1b9e0f4f59cbbbff",
+    "stage58_hessian_placebos.csv": "c64e3e754d3356c0b3d5231975dcd1cf2205185bbe118523db9bd75cbb329c1a",
+    "stage58_random_oracle.csv": "3e6c53b4881c049e0cbd9c17f9db513af804227ee9c97a2ddf7f699add8b882f",
+    "stage58_stress_test.csv": "826c1fd3cf6808d3ac3ccb43203513007ae59249da739a6c396a34352a9c024f",
+    "stage58_sign_reversal.csv": "1e663edce8c41f66a8bdccd7de0bfc519da51ddd6cb5a057772cc20ba303cc09",
+    "stage58_complex_analysis.csv": "d0d09cea8256b7f65140e896dbcf21d33a74d2d107333543f2849cfac4d02ddb",
+    "stage58_statistical_tests.json": "00d08fa5301fdc51ce8667fe0414b431beec369f8d91e62ec4e26e97cc07a8e8",
+    "stage58_leakage_audit.json": "65c2821ac03befce048dc889d46988b42bd15255a03026f8af0621b460f916d7"
+  },
+  "random_seed": 2024,
+  "python_environment": "Python 3.11 Windows",
+  "governance_classification": "NO_IMPROVEMENT"
+}

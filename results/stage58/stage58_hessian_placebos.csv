@@ -1,0 +1,9 @@
+null,mean_delta_sse,p_value
+Null A (Permuted Residuals),-0.56992431640625,0.942
+Null B (Permuted Environment),-0.540128173828125,0.872
+Null C (Vector Rotation),-0.4005460205078125,0.148
+Null D (Random Eigenvectors),-0.4555238037109375,0.708
+Null E (Random Eigenvalues),-0.489873779296875,0.789
+Null F (Complex-ID Permutation),-0.51148486328125,0.713
+Null G (Second-Diff Permutation),-0.542733642578125,0.882
+Null H (Curvature Sign Reversal),-0.362060546875,1.0

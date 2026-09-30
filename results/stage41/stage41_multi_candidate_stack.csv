@@ -1,0 +1,17 @@
+combination,stacker_method,coefficients,benchmark_R2,benchmark_SSE,delta_sse_vs_s36,delta_r2_vs_s36,mean_abs_corr,max_abs_corr
+Stage36_alone,baseline_none,none,0.26926974,1055.1831,0.0,0.0,0.0,0.0
+Stage36_plus_S37,bounded_lbfgs_010,c_s37_unconstrained=0.1000,0.27809622,1042.4376,-12.7455,0.00882622,0.0325,0.0917
+Stage36_plus_S37,bounded_lbfgs_005,c_s37_unconstrained=0.0500,0.27390377,1048.4915,-6.6916,0.00463377,0.0163,0.0458
+Stage36_plus_S37,nnls_bounded,c_s37_unconstrained=0.1000,0.27809622,1042.4376,-12.7455,0.00882622,0.0325,0.0917
+Stage36_plus_S37,ridge_alpha_10,c_s37_unconstrained=0.1000,0.27809622,1042.4376,-12.7455,0.00882622,0.0325,0.0917
+Stage36_plus_S37,elastic_net_alpha_1,c_s37_unconstrained=0.0000,0.26926974,1055.1831,0.0,-2.6e-07,0.0,0.0
+Stage36_plus_S40,bounded_lbfgs_010,c_s40_complex_calibrated=0.1000,0.26932499,1055.1033,-0.0798,5.499e-05,0.0002,0.0008
+Stage36_plus_S40,bounded_lbfgs_005,c_s40_complex_calibrated=0.0500,0.26929738,1055.1432,-0.0399,2.738e-05,0.0001,0.0004
+Stage36_plus_S40,nnls_bounded,c_s40_complex_calibrated=0.1000,0.26932499,1055.1033,-0.0798,5.499e-05,0.0002,0.0008
+Stage36_plus_S40,ridge_alpha_10,c_s40_complex_calibrated=0.1000,0.26932499,1055.1033,-0.0798,5.499e-05,0.0002,0.0008
+Stage36_plus_S40,elastic_net_alpha_1,c_s40_complex_calibrated=0.0000,0.26926974,1055.1831,0.0,-2.6e-07,0.0,0.0
+Stage36_plus_S37_plus_S40,bounded_lbfgs_010,"c_s37_unconstrained=0.1000, c_s40_complex_calibrated=0.1000",0.27814254,1042.3707,-12.8124,0.00887254,0.0327,0.0924
+Stage36_plus_S37_plus_S40,bounded_lbfgs_005,"c_s37_unconstrained=0.0500, c_s40_complex_calibrated=0.0500",0.27392918,1048.4548,-6.7283,0.00465918,0.0163,0.0462
+Stage36_plus_S37_plus_S40,nnls_bounded,"c_s37_unconstrained=0.1000, c_s40_complex_calibrated=0.1000",0.27814254,1042.3707,-12.8124,0.00887254,0.0327,0.0924
+Stage36_plus_S37_plus_S40,ridge_alpha_10,"c_s37_unconstrained=0.1000, c_s40_complex_calibrated=0.1000",0.27814254,1042.3707,-12.8124,0.00887254,0.0327,0.0924
+Stage36_plus_S37_plus_S40,elastic_net_alpha_1,"c_s37_unconstrained=0.0000, c_s40_complex_calibrated=0.0000",0.26926974,1055.1831,0.0,-2.6e-07,0.0,0.0

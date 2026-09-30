@@ -1,0 +1,7 @@
+Biological_Property,Expanded_Training_Pool,Frozen_Benchmark,Comparison_Ratio_or_Diff,Biological_Implication
+Unique Macromolecular Complexes (PDBs),258.0,93,2.77x broader pool in training,Training pool has 2.77x more complex diversity.
+Average Mutations per Complex,4.57,10.49,2.29x more dense in benchmark,Benchmark has deep mutational scans on fewer complexes (1LMB has 396 mutations!).
+Alanine-Scan Fraction (X -> Ala),0.6407,0.3842,+0.2565,Training pool is 68.6% alanine-scan; benchmark is 45.4% alanine scan.
+Reverse Mutations Fraction,0.0,0.4662,+46.62% in benchmark,Benchmark has 455 synthetic reverse pairs; training pool has 0 reverse pairs.
+Mean Interface Contacts (N_contacts_total),11.33,15.45,-4.12,Physical contact density is comparable between training and benchmark.
+Mean Experimental Resolution (Angstroms),2.52,2.25 (PDB reference),2.52 vs 2.25,Both datasets are derived from high-resolution X-ray crystallographic structures.

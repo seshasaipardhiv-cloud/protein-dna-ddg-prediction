@@ -1,0 +1,23 @@
+{
+  "Model_L_random_correction": {
+    "sse": 1082.6158447265625,
+    "capital_r2": 0.2502721620927457,
+    "delta_sse_vs_candidate": 8.1414794921875,
+    "delta_sse_vs_s21": 9.728515625,
+    "pearson_r": 0.5200720794604664
+  },
+  "Model_M_shuffled_correction": {
+    "sse": 1082.211669921875,
+    "capital_r2": 0.250552059254727,
+    "delta_sse_vs_candidate": 7.7373046875,
+    "delta_sse_vs_s21": 9.3243408203125,
+    "pearson_r": 0.519919108490504
+  },
+  "Model_N_permuted_pairwise": {
+    "sse": 1082.211669921875,
+    "capital_r2": 0.250552059254727,
+    "delta_sse_vs_candidate": 7.7373046875,
+    "delta_sse_vs_s21": 9.3243408203125,
+    "pearson_r": 0.519919108490504
+  }
+}

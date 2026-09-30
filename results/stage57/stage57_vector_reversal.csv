@@ -1,0 +1,5 @@
+configuration,sse,delta_sse
+Stage 56 Baseline,1536.4620361328125,0.0
+Forward Vector Field,1536.091552734375,-0.3704833984375
+Direct Negation (-c_fwd),1536.834228515625,0.3721923828125
+Reversed Gated Policy,1536.09765625,-0.3643798828125

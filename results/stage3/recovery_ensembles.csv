@@ -1,0 +1,4 @@
+Experiment_ID,Experiment,Benchmark_r,Benchmark_Spearman_rho,Benchmark_R2,Benchmark_MAE,Benchmark_RMSE,Stage2_Baseline_Benchmark_r,Stage2_Baseline_Benchmark_R2,Architecture,Rationale
+E1,E1: R3+R7 Equal Average,0.3184,0.2921,0.0474,0.8718,1.1872,0.1082,-0.224,Ensemble,Equal/weighted average using only internal CV r for weights
+E2,E2: R3+R6+R7 Equal Average,0.3196,0.305,0.0669,0.85,1.175,0.1082,-0.224,Ensemble,Equal/weighted average using only internal CV r for weights
+E3,E3: R3+R6+R7 InternalCV-Weighted,0.3193,0.3031,0.0645,0.8521,1.1765,0.1082,-0.224,Ensemble,Equal/weighted average using only internal CV r for weights

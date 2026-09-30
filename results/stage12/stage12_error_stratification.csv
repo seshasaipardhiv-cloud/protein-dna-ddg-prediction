@@ -1,0 +1,6 @@
+Stratification,N,S10_R2,S12_R2,Delta_R2,S10_MAE,S12_MAE
+Overall benchmark,976,0.2454,0.2454,0.0,0.7386,0.7386
+Effect size: small,686,-0.2287,-0.2287,0.0,0.4415,0.4415
+Effect size: medium,238,0.3645,0.3645,0.0,1.1145,1.1145
+Effect size: large,52,-2.0034,-2.0034,0.0,2.9379,2.9379
+Molecule: unknown,976,0.2454,0.2454,0.0,0.7386,0.7386

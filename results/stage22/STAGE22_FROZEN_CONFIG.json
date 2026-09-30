@@ -1,0 +1,59 @@
+{
+  "stage": 22,
+  "name": "Adaptive Pairwise Correction Field + Contextual Shrinkage + Orthogonal Residual Learning",
+  "timestamp_frozen": "2026-09-24T00:45:00Z",
+  "status": "LOCKED_PRE_BENCHMARK",
+  "working_champion": {
+    "name": "Stage 21 alpha=0.15 Diagnostic Champion",
+    "capital_r2": 0.257,
+    "sse": 1072.8873,
+    "pearson_r": 0.5241,
+    "mae": 0.7252,
+    "rmse": 1.0485
+  },
+  "primary_model": {
+    "formula": "y_champ + alpha_i * r_pairwise + beta * r_orth",
+    "alpha_bounds": [
+      0.0,
+      0.3
+    ],
+    "alpha_center": 0.15,
+    "beta": 0.05,
+    "shrinkage_lambda": 0.05,
+    "description": "Contextual error-correction field with shrinkage to proven alpha=0.15 champion"
+  },
+  "negative_controls": [
+    {
+      "code": "J",
+      "name": "Adaptive alpha + random residual",
+      "beta": 0.05
+    },
+    {
+      "code": "K",
+      "name": "Shuffled adaptive alpha + orthogonal residual",
+      "beta": 0.05
+    }
+  ],
+  "frozen_benchmark_contract": {
+    "N": 976,
+    "complexes": 93,
+    "SST": 1444.0118,
+    "promotion_criteria": {
+      "metric": "Capital R\u00b2 = 1 - SSE/SST",
+      "required_sse": "< 1072.8873",
+      "required_r2": "> 0.2570",
+      "statistical_significance": "p < 0.05 in bootstrap and permutation",
+      "zero_leakage": "100% verified across 8 channels",
+      "negative_controls": "must not match or exceed primary model"
+    }
+  },
+  "artifact_hashes": {
+    "data/stage22/mutation_state_train.npz": "9c39fe11cc1d1efbd8a3eb39ce2f784b8bb8cd58a5c48afc29555c5cd80ae90b",
+    "data/stage22/oof_adaptive_alpha_dataset.npz": "b6dd6ae10abf37b1286e6514488adb407ea4e5a236105998d77c22ddd9ab0c2d",
+    "data/stage22/stage21_champion_predictions.npz": "0c5c63677a6a117ae716f3f39df719492211145a5c6b469bb1cda6a76516e466",
+    "data/stage22/oof_adaptive_predictions.npz": "50437b26f64975069471748dd712849293bafa462f6e0c3ce33d38bb75bb41c8",
+    "data/stage22/orthogonal_training_artifacts.npz": "35651c396ca609b68e1e00f5c9b9b0fc83087a56bdffdce3d90b2ef08a50c169",
+    "models/stage22/contextual_alpha_gate.pt": "fecabcb52b0b2ca2e40cf58f5c43e7c95390450d44ea7aee7d8dab22b678df02",
+    "models/stage22/two_stage_shrinkage_model.pt": "60a8ad461177334f3a39430fce2832e68c1342a827e1b4dde2c68f3c0a78be7f"
+  }
+}

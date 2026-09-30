@@ -1,0 +1,13 @@
+{
+  "benchmark_labels_used_in_direction_training": false,
+  "benchmark_labels_used_in_confidence_binning": false,
+  "benchmark_labels_used_in_amplitude_modeling": false,
+  "benchmark_labels_used_in_reliability_gating": false,
+  "benchmark_labels_used_in_domain_support": false,
+  "benchmark_labels_used_in_cap_derivation": false,
+  "mutation_id_overlap": 0,
+  "complex_id_overlap": 0,
+  "benchmark_complex_count": 93,
+  "leakage_detected": false,
+  "zero_shot_isolation_strictly_preserved": true
+}

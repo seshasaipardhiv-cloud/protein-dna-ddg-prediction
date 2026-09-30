@@ -1,0 +1,39 @@
+{
+  "stage": 59,
+  "freeze_timestamp_utc": "2026-09-29T18:00:54.776770+00:00",
+  "baseline_stage": 57,
+  "baseline_r2": 0.2818824507917802,
+  "baseline_sse": 1036.97021484375,
+  "sst": 1444.0118,
+  "model_architecture": "Causal Interface-Microenvironment Transport + Difference-in-Differences Field",
+  "causal_interface_modeling": {
+    "wt_background_features": 49,
+    "interaction_transformation_features": 25,
+    "matched_controls_k": 10,
+    "propensity_model": "PCA(15) + LogisticRegression(balanced)",
+    "nuisance_model": "PCA(12) + HuberRegressor(alpha=5.0)",
+    "doubly_robust_estimator": "tau_model(\u0394M) + 0.25*w_overlap*(r_adj - tau_model)",
+    "prototype_clustering_k": 16,
+    "heterogeneity_metric": "within-prototype variance Var(tau_g)",
+    "counterfactual_matching": "joint B and \u0394M cross-complex matching"
+  },
+  "decision_policy": {
+    "winner_candidate": "J (FULL STAGE59 POLICY)",
+    "winner_cmax": 0.02,
+    "winner_kappa": 0.5,
+    "selected_active_frac": 0.01,
+    "selected_n_active": 11,
+    "delta_sse_dev": -0.482421875,
+    "residual_stratification": "preserve Stage 57 active corrections, evaluate on abstained subset"
+  },
+  "validation_results_summary": {
+    "pseudoblind_300_splits_median_delta_sse": -0.0346,
+    "pseudoblind_fraction_improving": 1.0,
+    "random_oracle_trials_beating": "0 / 5000 (p = 0.00000)",
+    "prototype_holdout_improving": "13 / 15 (86.7%)",
+    "effect_density_monotonic": true
+  },
+  "benchmark_access_allowed": true,
+  "benchmark_evaluation_done": true,
+  "config_sha256": "226b59a14169016456e3bfa6573ad5c818b3a08325cf9c4b5911edcf5a3f50b1"
+}

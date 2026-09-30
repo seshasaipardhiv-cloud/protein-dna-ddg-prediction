@@ -1,0 +1,26 @@
+{
+  "filtered_pool": {
+    "path": "data/stage18\\stage18_filtered_pool.parquet",
+    "sha256": "f086d24d6d6cfd9a370a453bf877387f12ef44cabdef1ba01d8934dcbac91f66",
+    "count": 2263,
+    "protein_count": 1203,
+    "dna_count": 1060,
+    "unique_pdbs": 337
+  },
+  "full_control_pool": {
+    "path": "data/stage18\\stage18_full_control_pool.parquet",
+    "sha256": "553ecff1da4d4da4d9f69c0ffc7bdde98377cedbf574262b7afdd6e660ea04f3",
+    "count": 2639,
+    "protein_count": 1404,
+    "dna_count": 1235,
+    "unique_pdbs": 370
+  },
+  "excluded_pool": {
+    "path": "data/stage18\\stage18_excluded_pool.parquet",
+    "sha256": "02517cef24e452abc35706c5ded3f1495e5cc6a560229b7be0cef4b9341ded96",
+    "count": 376,
+    "protein_count": 201,
+    "dna_count": 175,
+    "unique_pdbs": 125
+  }
+}

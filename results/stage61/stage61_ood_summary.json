@@ -1,0 +1,8 @@
+{
+  "dev_mean_ood": 0.48036499431756,
+  "dev_high_ood_pct": 3.050847457627119,
+  "bench_mean_ood": 3.193092121071948,
+  "bench_high_ood_pct": 77.76639344262296,
+  "bench_mean_phys_distance": 0.6501844720716106,
+  "bench_mean_struct_distance": 5.735999770072284
+}

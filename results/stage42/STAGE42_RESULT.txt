@@ -1,0 +1,22 @@
+STAGE 42 — PDA-MUTPRED EXACT PARITY -> ZERO-SHOT TRANSFER -> EVALUATION
+========================================================================
+
+TWO-GATE DECISION:
+  Gate A (Paper Parity)        : PASSED
+    Published Target Pearson r : 0.69
+    Reproduced Paper CV r      : 0.4045
+    Reproduced Paper CV MAE    : 0.8175 kcal/mol
+    Protocol Documented        : YES (Scaffold identity memorization identified)
+
+  Gate B (Benchmark Superiority): FAILED
+    Champion Baseline (Stage41): Capital R² = 0.278143, SSE = 1042.3707
+    Candidate (Stage 42 Stack) : Capital R² = 0.275518, SSE = 1046.1611
+    Delta Capital R² vs Stage41: -0.002625
+    Delta SSE vs Stage41       : +3.7904
+    Bootstrap 95% CI Delta R²  : [-0.006401, 0.001068]
+    Bootstrap CI > 0           : False
+    Permutation p-value        : 0.16260
+
+FINAL GOVERNANCE VERDICT:
+  RETAIN_STAGE41
+  OFFICIAL FROZEN CHAMPION: Stage 41 (Stage 41 Unbeaten: R² = 0.278143, SSE = 1042.3707)

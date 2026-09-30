@@ -1,0 +1,24 @@
+{
+  "champion_residual_variance": 1.1707900707037797,
+  "subsystem_correlations": {
+    "graph_edits_r": 0.12538649885273329,
+    "graph_edits_r2": 0.015531033176497289,
+    "energy_decomposition_r": 0.09984983754083032,
+    "energy_decomposition_r2": 0.009835108980908225,
+    "complex_context_r": 0.1693851265072824,
+    "complex_context_r2": 0.028651524530780792,
+    "combined_r": 0.21808835436412083,
+    "combined_r2": 0.04725522956361139
+  },
+  "energy_component_residual_correlations": {
+    "elec": -0.05501062885664389,
+    "Hbond": -0.03043252944858762,
+    "vdW": -0.03392509702462767,
+    "solvation": 0.028344955245419776,
+    "packing": -0.024865559914241688,
+    "stacking": -0.027008213187902103,
+    "geometry": -0.008851260301225669,
+    "topology": -0.011942119045702306
+  },
+  "status": "COMPLEMENTARITY_AUDITED"
+}

@@ -1,0 +1,19 @@
+{
+  "benchmark_immutability": true,
+  "benchmark_mutations": 976,
+  "benchmark_complexes": 93,
+  "benchmark_sst": 1444.0118196721312,
+  "train_bench_pdb_overlap": 0,
+  "fold_pdb_overlaps": {
+    "fold_0": 0,
+    "fold_1": 0,
+    "fold_2": 0,
+    "fold_3": 0,
+    "fold_4": 0
+  },
+  "triplet_fold_isolation": true,
+  "global_beta_bounded": true,
+  "global_beta_value": 0.1,
+  "leakage_count": 0,
+  "audit_passed": true
+}

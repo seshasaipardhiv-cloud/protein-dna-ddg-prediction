@@ -1,0 +1,8 @@
+{
+  "n_samples": 900,
+  "r": 0.1661,
+  "mae": 0.796,
+  "rmse": 1.0545,
+  "epochs": 40,
+  "model_path": "models/stage15/dna_pretrained_model.pt"
+}

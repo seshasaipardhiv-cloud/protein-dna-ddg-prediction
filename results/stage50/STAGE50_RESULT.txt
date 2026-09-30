@@ -1,0 +1,61 @@
+================================================================================
+STAGE 50 RESULT SUMMARY: DOMAIN-SCALE RESIDUAL TRANSPORT + CALIBRATION
+================================================================================
+
+EXECUTIVE VERDICT: NO_IMPROVEMENT
+
+CHAMPION GOVERNANCE:
+  - Validated Baseline Champion:       Stage 41 (R2 = 0.278143, SSE = 1042.3707)
+  - Working Provisional Reference:     Stage 47 (R2 = 0.280716, SSE = 1038.6539)
+  - Stage 48 Reference:                Stage 48 (R2 = 0.270525, SSE = 1053.3704, NO_IMPROVEMENT)
+  - Stage 49 Reference:                Stage 49 (R2 = 0.263040, SSE = 1064.1793, NO_IMPROVEMENT)
+
+BENCHMARK PERFORMANCE (N=976, SST=1444.0118, 93 unseen complexes):
+  - Stage 50 Capital R2:               0.194255
+  - Stage 50 SSE:                      1163.5057
+  - Stage 50 MAE:                      0.7809
+  - Stage 50 RMSE:                     1.0918
+  - Stage 50 Pearson r:                0.4546
+
+DELTAS AGAINST BENCHMARK REFERENCES:
+  - vs Stage 41 (Validated Champion):  Delta R2 = -0.083888, Delta SSE = +121.1351
+  - vs Stage 47 (Provisional Best):    Delta R2 = -0.086462, Delta SSE = +124.8518
+  - vs Stage 48 (NO_IMP Reference):    Delta R2 = -0.076270, Delta SSE = +110.1353
+  - vs Stage 49 (NO_IMP Reference):    Delta R2 = -0.068785, Delta SSE = +99.3264
+
+STATISTICAL AUDIT (Paired Mutation Bootstrap N=5000, Clustered N=5000):
+  - vs Stage 41 Delta R2 95% CI:       [-0.116596, -0.051776]
+  - vs Stage 41 Clustered 95% CI:      [-0.125891, -0.042459]
+  - vs Stage 41 Permutation p-value:   0.0000
+  - vs Stage 47 Permutation p-value:   0.0000
+
+DEVELOPMENT POOL VALIDATION (258 complexes, 1180 mutations):
+  - GroupKFold Outer OOF Delta SSE:    -110.2669 (R2 improved from -0.0758 to -0.0018)
+  - LOCO Delta SSE:                    -143.7885 (150/258 complexes improved, 58.1%)
+  - LOCO 95% Bootstrap Delta SSE CI:   [-217.07, -76.27]
+  - Domain Classifier AUC:             0.8472 (Logistic Regression C=10.0 on 71 features)
+
+NEGATIVE CONTROL FINDING (Section 12):
+  - Genuine Candidate I Delta SSE:     -110.2669
+  - Shuffled Weights Delta SSE:        -59.5584 (p = 0.004, 0.4% beat genuine)
+  - Random LogNormal Weights:          -99.2365 (0.0% beat genuine)
+  - Shuffled Quantile Ranks:           -35.3446 (0.0% beat genuine)
+  - Sign Randomization Delta SSE:      +3.7213  (0.0% beat genuine, signal destroyed)
+  - Target Permutation Delta SSE:      -3.7025  (0.0% beat genuine, signal destroyed)
+
+CORE SCIENTIFIC CONCLUSION FOR STAGE 50:
+  The large development-vs-benchmark amplitude mismatch is NOT explained by
+  observable domain/covariate shift or measurement-scale differences.
+  Even when development training data are re-weighted by benchmark density ratios
+  and mapped through empirical quantile ranks, the development dataset robustly
+  demands a large correction (median beta_eff ~ 4.19, corrections up to +-0.88 kcal/mol).
+  When applied zero-shot to the frozen benchmark, these corrections cause severe
+  over-correction (Capital R2 = 0.194255, SSE = 1163.5057).
+  This confirms that contact residual amplitude is fundamentally not zero-shot
+  transportable via target-free domain calibration.
+
+GOVERNANCE RECOMMENDATION:
+  Stage 50 is officially classified as NO_IMPROVEMENT.
+  Retain Stage 41 as the validated baseline champion.
+  Retain Stage 47 as the provisional working reference.
+================================================================================

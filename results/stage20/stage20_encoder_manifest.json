@@ -1,0 +1,13 @@
+{
+  "in_dim": 78,
+  "hidden_dim": 64,
+  "n_params": 21252,
+  "trunks": [
+    "protein_trunk",
+    "dna_trunk"
+  ],
+  "heads": [
+    "scalar_head (z_i)",
+    "sign_head (3-class)"
+  ]
+}

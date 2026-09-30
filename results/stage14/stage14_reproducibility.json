@@ -1,0 +1,68 @@
+{
+  "stage": 14,
+  "champion_prior": "Stage 13 (R2 = 0.2487, SSE = 1084.8805)",
+  "fallback_prior": "Stage 10 (R2 = 0.2454, SSE = 1089.6971)",
+  "decision": "PROMOTE STAGE 14",
+  "metrics_benchmark": {
+    "n_samples": 976,
+    "sst": 1444.0118,
+    "sse": 1075.5904,
+    "R2": 0.2551,
+    "r": 0.5266,
+    "r2_pearson": 0.2773,
+    "mae": 0.7326,
+    "rmse": 1.0498
+  },
+  "delta_vs_stage13": {
+    "delta_R2": 0.0064,
+    "delta_r": 0.0066,
+    "delta_sse": -9.29
+  },
+  "bootstrap": {
+    "n_replicates": 2000,
+    "delta_r2": 0.0064,
+    "ci_95": [
+      -0.0036,
+      0.0171
+    ],
+    "p_value": 0.1075,
+    "delta_sse": -9.1904,
+    "delta_mae": -0.0034,
+    "delta_rmse": -0.0045,
+    "fraction_improved": 0.5215,
+    "fraction_worsened": 0.4775
+  },
+  "gate_summary": {
+    "alpha_opt": 0.4883,
+    "mean_gate_score_bench": 0.3712,
+    "stage10_baseline": {
+      "R2": 0.2454,
+      "r": 0.5113,
+      "sse": 1089.6971
+    },
+    "stage13_champion": {
+      "R2": 0.2487,
+      "r": 0.52,
+      "sse": 1084.8805
+    },
+    "stage14_final": {
+      "R2": 0.2551,
+      "r": 0.5266,
+      "mae": 0.7326,
+      "rmse": 1.0498,
+      "sse": 1075.5904
+    },
+    "delta_vs_stage13": {
+      "delta_R2": 0.0064,
+      "delta_r": 0.0066,
+      "delta_sse": -9.29
+    },
+    "stage14_trusted": true,
+    "decision": "PROMOTE_STAGE_14"
+  },
+  "file_hashes": {
+    "stage14_benchmark_predictions.parquet": "573a2abde02b578617a531312c69490c40cb679c0f0413f44b7633dc545acca6",
+    "stage14_ablation.csv": "3081a6f734b667de74a267200e43c09d8912ea950af54420384217767ac2ffd6",
+    "stage14_bootstrap.json": "6276fad84525c6912ab4562ae94d666a2ab9fb8825569e496e955ddf3044fcd3"
+  }
+}

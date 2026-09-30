@@ -1,0 +1,34 @@
+{
+  "model_version": "Stage 9 Static-Dynamic-Atomic MOE",
+  "feature_versions": [
+    "tabular_curated_v4",
+    "condition_latent_v9",
+    "routed_dynamic_v8",
+    "atomic_hbond_v9",
+    "atomic_graph_v9"
+  ],
+  "training_sources": [
+    "PDA_MUTPRED_2026",
+    "PDA_MUTPRED_2026;PEMPNI;PNBACE_PROTEIN",
+    "PDA_MUTPRED_2026;PEMPNI;PNBACE_PROTEIN;SAMPDI_3Dv2_PROTEIN",
+    "PDA_MUTPRED_2026;PNBACE_PROTEIN;SAMPDI_3Dv2_PROTEIN",
+    "PEMPNI;PNBACE_PROTEIN",
+    "PEMPNI;PNBACE_PROTEIN;SAMPDI_3Dv2_PROTEIN",
+    "PNBACE_PROTEIN;SAMPDI_3Dv2_PROTEIN"
+  ],
+  "training_mutations": 850,
+  "training_PDBs": 232,
+  "benchmark_mutations": 976,
+  "benchmark_PDBs": 93,
+  "target_definition": "ddg_kcal_per_mol",
+  "sign_convention": "ddg = dG_mut - dG_wt (negative = destabilizing)",
+  "preprocessing_hash": "2fc0fd74bf851c017f69b3de687a2b4615f0a4029cb6cf88eccac4043a4e86f3",
+  "model_hash": "d7e8680bd1169dd44908767846e8bcd92304f69123130a41f123b07f522c52c7",
+  "prediction_hash": "493495a7cd03435e2204c0ed311db078ef98f47068d56657bc17f04d519758ea",
+  "SST": 1444.0118,
+  "baseline_SSE": 1090.1125,
+  "baseline_R2": 0.2451,
+  "baseline_r": 0.5108,
+  "baseline_MAE": 0.7395,
+  "baseline_RMSE": 1.0568
+}

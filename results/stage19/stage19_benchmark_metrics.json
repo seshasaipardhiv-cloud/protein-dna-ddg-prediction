@@ -1,0 +1,16 @@
+{
+  "benchmark_samples": 976,
+  "SST": 1444.0118,
+  "champion_R2": 0.24965967925089905,
+  "champion_SSE": 1083.5002771774866,
+  "champion_r": 0.5235798849091094,
+  "final_R2": 0.24965967925089905,
+  "final_SSE": 1083.5002771774866,
+  "final_r": 0.5235798849091094,
+  "final_r2_pearson": 0.2741358958814363,
+  "final_MAE": 0.736552200710884,
+  "final_RMSE": 1.0536335827109333,
+  "delta_R2": 0.0,
+  "delta_SSE": 0.0,
+  "status": "BENCHMARK_EVALUATION_COMPLETE"
+}

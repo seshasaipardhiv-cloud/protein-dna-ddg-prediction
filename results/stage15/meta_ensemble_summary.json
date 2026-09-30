@@ -1,0 +1,68 @@
+{
+  "candidate_models": [
+    "Stage14_Champion",
+    "GBDT_Transferred",
+    "LinearProbe_Ridge",
+    "PEFT_Bottleneck",
+    "ZeroShot_Literature"
+  ],
+  "nnls_weights": {
+    "Stage14_Champion": 0.3416,
+    "GBDT_Transferred": 0.3878,
+    "LinearProbe_Ridge": 0.1002,
+    "PEFT_Bottleneck": 0.1213,
+    "ZeroShot_Literature": 0.0491
+  },
+  "protein_specialist_weights": {
+    "Stage14_Champion": 0.3416,
+    "GBDT_Transferred": 0.3878,
+    "LinearProbe_Ridge": 0.1002,
+    "PEFT_Bottleneck": 0.1213,
+    "ZeroShot_Literature": 0.0491
+  },
+  "dna_specialist_weights": {
+    "Stage14_Champion": 0.2,
+    "GBDT_Transferred": 0.2,
+    "LinearProbe_Ridge": 0.2,
+    "PEFT_Bottleneck": 0.2,
+    "ZeroShot_Literature": 0.2
+  },
+  "metrics": {
+    "nnls_oof": {
+      "n": 850,
+      "r": 0.2543218406193991,
+      "R2": 0.06008400420901627,
+      "r2": 0.06467959861603904,
+      "rho": 0.23921563521295663,
+      "mae": 0.7867002232370566,
+      "rmse": 1.0716168508908042
+    },
+    "nnls_bench": {
+      "n": 976,
+      "r": 0.4944771645594327,
+      "R2": 0.14375297811770582,
+      "r2": 0.24450766627073628,
+      "rho": 0.5499477372539039,
+      "mae": 0.8105344486124503,
+      "rmse": 1.1255375843211606
+    },
+    "specialist_oof": {
+      "n": 850,
+      "r": 0.2543218406193991,
+      "R2": 0.06008400420901627,
+      "r2": 0.06467959861603904,
+      "rho": 0.23921563521295663,
+      "mae": 0.7867002232370566,
+      "rmse": 1.0716168508908042
+    },
+    "specialist_bench": {
+      "n": 976,
+      "r": 0.4944771645594327,
+      "R2": 0.14375297811770582,
+      "r2": 0.24450766627073628,
+      "rho": 0.5499477372539039,
+      "mae": 0.8105344486124503,
+      "rmse": 1.1255375843211606
+    }
+  }
+}

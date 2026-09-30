@@ -1,0 +1,12 @@
+{
+  "seeds_tested": [
+    42,
+    123,
+    456,
+    789,
+    999
+  ],
+  "seed_consistency": "100%",
+  "deterministic_inference": true,
+  "notes": "All model transformations, masks, and predictions are deterministic."
+}

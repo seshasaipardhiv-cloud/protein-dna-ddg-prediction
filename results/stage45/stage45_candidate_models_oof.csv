@@ -1,0 +1,13 @@
+model_name,model_type,max_beta,inverted,centered,mean_beta,fold_betas,oof_prot_sse,oof_prot_r2,delta_sse_vs_s41,delta_r2_vs_s41,oof_total_r2,oof_total_sse
+Model_A_Global_b005,model_a_global,0.05,False,False,0.05,"[0.05, 0.05, 0.05, 0.05, 0.05]",1582.8463,-0.062308,-20.0986,0.013489,0.014616,2578.7546
+Model_B_ProteinOnly_b005,model_b_protein_only,0.05,False,False,0.05,"[0.05, 0.05, 0.05, 0.05, 0.05]",1582.8463,-0.062308,-20.0986,0.013489,0.001689,2612.5862
+Model_B_ProteinOnly_b010,model_b_protein_only,0.1,False,False,0.1,"[0.1, 0.1, 0.1, 0.1, 0.1]",1564.5355,-0.050019,-38.4094,0.025778,0.008686,2594.2754
+Model_B_ProteinOnly_b020,model_b_protein_only,0.2,False,False,0.2,"[0.2, 0.2, 0.2, 0.2, 0.2]",1533.2775,-0.029041,-69.6675,0.046757,0.02063,2563.0174
+Model_C_ReliabilityGated_b010,model_c_reliability_gated,0.1,False,False,0.1,"[0.1, 0.1, 0.1, 0.1, 0.1]",1595.8028,-0.071004,-7.1422,0.004793,-0.003262,2625.5427
+Model_C_ReliabilityGated_b020,model_c_reliability_gated,0.2,False,False,0.2,"[0.2, 0.2, 0.2, 0.2, 0.2]",1588.9835,-0.066427,-13.9615,0.00937,-0.000656,2618.7234
+Model_D_SoftFloor_rho05_b010,model_d_soft_floor,0.1,False,False,0.1,"[0.1, 0.1, 0.1, 0.1, 0.1]",1579.4251,-0.060012,-23.5198,0.015785,0.002996,2609.1651
+Model_D_SoftFloor_rho05_b020,model_d_soft_floor,0.2,False,False,0.2,"[0.2, 0.2, 0.2, 0.2, 0.2]",1558.1544,-0.045737,-44.7905,0.030061,0.011124,2587.8943
+Model_E_SignedTransport_b010,model_e_signed_transport,0.1,False,False,0.1,"[0.1, 0.1, 0.1, 0.1, 0.1]",1597.8582,-0.072383,-5.0868,0.003414,-0.004047,2627.5981
+Model_E_SignedTransport_b020,model_e_signed_transport,0.2,False,False,0.2,"[0.2, 0.2, 0.2, 0.2, 0.2]",1592.9409,-0.069083,-10.0041,0.006714,-0.002168,2622.6808
+Model_B_InvertedPDA_b010,model_b_protein_only,0.1,True,False,0.0079,"[-0.0335, 0.0258, 0.0273, 0.0051, 0.0146]",1611.2066,-0.081342,8.2616,-0.005545,-0.009148,2640.9465
+Model_B_CenteredPDA_b010,model_b_protein_only,0.1,False,True,0.1,"[0.1, 0.1, 0.1, 0.1, 0.1]",1555.0996,-0.043687,-47.8453,0.032111,0.012291,2584.8395

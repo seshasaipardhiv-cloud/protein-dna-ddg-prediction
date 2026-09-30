@@ -1,0 +1,4 @@
+Regime,N_Train,Pearson_r,R2,MAE
+Half Expanded Pool (50%),590,0.0983,-0.203,0.9815
+Strict Non-Homologous (<80% ID),820,0.0395,-0.3558,1.0521
+Full Expanded Pool (100%),1180,0.1082,-0.224,0.9461

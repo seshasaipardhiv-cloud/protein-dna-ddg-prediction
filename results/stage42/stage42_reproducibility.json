@@ -1,0 +1,23 @@
+{
+  "random_seed": 42,
+  "python_version": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "pipeline_steps": [
+    "audit_paper_dataset.py",
+    "build_pda_features.py",
+    "train_linear.py",
+    "train_ridge.py",
+    "train_xgboost.py",
+    "run_paper_cv.py",
+    "run_complex_cv.py",
+    "run_loco.py",
+    "run_benchmark.py",
+    "run_ablation.py",
+    "run_residual_stack.py",
+    "run_negative_controls.py",
+    "run_statistics.py",
+    "audit_stage42_leakage.py",
+    "generate_visualizations.py",
+    "generate_final_report.py"
+  ],
+  "artifacts_verified": true
+}

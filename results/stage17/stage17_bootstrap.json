@@ -1,0 +1,96 @@
+{
+  "candidate_vs_champion": {
+    "n_boot": 2000,
+    "delta_R2_mean": 1.595203819627361e-05,
+    "delta_R2_95ci": [
+      8.336140416775883e-06,
+      2.3233094426991507e-05
+    ],
+    "delta_SSE_mean": -0.023034931389468282,
+    "delta_SSE_95ci": [
+      -0.033548862503113244,
+      -0.012037485128342957
+    ],
+    "delta_MAE_mean": -1.1164602439711124e-05,
+    "delta_MAE_95ci": [
+      -1.6750596370149194e-05,
+      -5.595424506485425e-06
+    ],
+    "delta_RMSE_mean": -1.1231207894147499e-05,
+    "delta_RMSE_95ci": [
+      -1.6528736427737224e-05,
+      -5.888547562254992e-06
+    ],
+    "delta_r_mean": 9.046542351049709e-06,
+    "delta_r_95ci": [
+      2.4828499350926262e-08,
+      1.79730286264168e-05
+    ],
+    "p_value_R2": 0.0,
+    "fraction_improved": 1.0
+  },
+  "counts": {
+    "total_benchmark": 976,
+    "improved_strict": 277,
+    "worsened_strict": 215,
+    "unchanged_strict": 484,
+    "improved": 277,
+    "worsened": 215,
+    "unchanged": 484,
+    "macro_improved_0_01": 0,
+    "macro_worsened_0_01": 0,
+    "macro_unchanged_0_01": 976
+  },
+  "subgroups": [
+    {
+      "subgroup": "Protein Mutations",
+      "n_samples": 976,
+      "champion_MAE": 0.7366,
+      "candidate_MAE": 0.7365,
+      "delta_MAE": -0.0,
+      "champion_SSE": 1083.5003,
+      "candidate_SSE": 1083.4773,
+      "delta_SSE": -0.023
+    },
+    {
+      "subgroup": "Small Effects (<1.0)",
+      "n_samples": 686,
+      "champion_MAE": 0.4423,
+      "candidate_MAE": 0.4423,
+      "delta_MAE": -0.0,
+      "champion_SSE": 215.0341,
+      "candidate_SSE": 215.0297,
+      "delta_SSE": -0.0044
+    },
+    {
+      "subgroup": "Medium Effects (1.0-2.5)",
+      "n_samples": 238,
+      "champion_MAE": 1.1027,
+      "candidate_MAE": 1.1027,
+      "delta_MAE": -0.0,
+      "champion_SSE": 358.9318,
+      "candidate_SSE": 358.9134,
+      "delta_SSE": -0.0184
+    },
+    {
+      "subgroup": "Large Effects (2.5-4.0)",
+      "n_samples": 38,
+      "champion_MAE": 2.4299,
+      "candidate_MAE": 2.4299,
+      "delta_MAE": -0.0,
+      "champion_SSE": 236.7376,
+      "candidate_SSE": 236.7366,
+      "delta_SSE": -0.001
+    },
+    {
+      "subgroup": "Extreme Effects (>=4.0)",
+      "n_samples": 14,
+      "champion_MAE": 4.3326,
+      "candidate_MAE": 4.3326,
+      "delta_MAE": 0.0,
+      "champion_SSE": 272.7968,
+      "candidate_SSE": 272.7976,
+      "delta_SSE": 0.0008
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "stage": 66,
+  "title": "Transductive Complex-Set Meta-Learning + Multi-View Mutation Operator + Hierarchical Energy Field",
+  "benchmark_mutations_count": 976,
+  "benchmark_unseen_complexes_count": 93,
+  "benchmark_sst": 1444.0118,
+  "baselines": {
+    "stage62": {
+      "sse": 1031.0395,
+      "r2": 0.28599
+    },
+    "stage64": {
+      "sse": 1025.7452,
+      "r2": 0.289656
+    },
+    "stage65_observed_candidate": {
+      "sse": 1023.1963,
+      "r2": 0.291421
+    }
+  },
+  "targets": {
+    "minimum_acceptance_r2": 0.33,
+    "required_target_r2": 0.35,
+    "primary_ambition_r2": 0.37,
+    "stretch_target_r2": 0.4,
+    "target_sse_35": 938.61,
+    "target_sse_37": 909.73,
+    "target_sse_40": 866.41
+  },
+  "BENCHMARK_ACCESS_ALLOWED": true,
+  "frozen_config_hash": "ac2c6f033ccafbebc92e721b3aefa1fe876789942cf654dfd9e12208282cdc96",
+  "transductive_governance_rules": [
+    "Benchmark query mutation sets S_j may provide unlabeled structural & geometric context only",
+    "Zero benchmark experimental labels (y_true, ddG, residuals, ranks) may enter any encoder or router",
+    "Episodic meta-learning must strictly enforce complete-complex LOCO outer loops",
+    "Multi-view feature encoders must be pre-aligned without experimental regression labels",
+    "The benchmark test set must remain sealed until Step 38 configuration freeze"
+  ]
+}

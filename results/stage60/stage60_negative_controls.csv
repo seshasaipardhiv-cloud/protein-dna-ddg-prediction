@@ -1,0 +1,11 @@
+null,mean_null_sse,delta_vs_s59,gain_destroyed
+Null A: Shuffle Mutation Labels,1582.9595182521882,49.01740451775072,True
+Null B: Shuffle WT/MUT States,1574.3842801166847,40.44216638224725,True
+Null C: Shuffle Graph Edges/Features,1404.8056701003554,-129.13644363408207,True
+Null D: Randomize Interaction Energies,1549.5506754110652,15.608561676627687,True
+Null E: Shuffle PDB IDs,1399.1948421762872,-134.74727155815026,True
+Null F: Target Permutation,1584.8772198429467,50.93510610850922,True
+Null G: Random Representation,1601.9102300461097,67.96811631167225,True
+Null H: Reverse Mutation Direction,1404.8056701003554,-129.13644363408207,True
+Null I: Random Expert Gating (Dirichlet),1391.0850028590037,-142.85711087543382,True
+Null J: Random Thermodynamic Assignment,1506.440641782152,-27.501471952285556,True

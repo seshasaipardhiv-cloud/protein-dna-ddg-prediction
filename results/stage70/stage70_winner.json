@@ -1,0 +1,8 @@
+{
+  "winning_configuration": "Stage70_Combined",
+  "loco_r2": 0.2312,
+  "loco_sse": 1145.5831,
+  "delta_r2_vs_s66": -0.0043,
+  "selection_criteria": "Nested LOCO cross-validated non-negative constrained stacking",
+  "benchmark_status": "SEALED - Awaiting Cryptographic Freeze"
+}

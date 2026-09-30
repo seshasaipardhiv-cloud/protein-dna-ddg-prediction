@@ -1,0 +1,9 @@
+{
+  "winner_candidate_id": "G",
+  "decision": "PROCEED",
+  "n_outer_folds": 5,
+  "mean_delta_sse_vs_s41": -9.08610843194911,
+  "frac_folds_improved": 0.8,
+  "consistent_with_loso": true,
+  "mean_r2_ho": -0.051164862746323016
+}

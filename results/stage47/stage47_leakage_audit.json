@@ -1,0 +1,36 @@
+{
+  "benchmark_disjointness": {
+    "n_training_complexes": 258,
+    "n_benchmark_complexes": 93,
+    "n_overlapping": 0,
+    "passed": true
+  },
+  "official_pda_contact_assets": {
+    "pda_train_new_sha256": "9c24241e150b9f8a60a99a68ef8740b86b20558709d843b422309901777cb733",
+    "pda_properties_sha256": "d740cb040f1e36bad54a8d2ff2329fa08087eb7316e269347b26242aa6b89aea",
+    "features_verified": [
+      "CN_mut_1",
+      "NP_wild_1_diff",
+      "ON",
+      "SC_wild_diff"
+    ],
+    "passed": true
+  },
+  "frozen_baseline_champions": {
+    "stage41_predictions_sha256": "5e858a6a9bbd704b7cb6463bf43ca41d3b08d27c202bd572f9dbcde380f29ee1",
+    "stage46_predictions_sha256": "7e15ed63c5fe915e18269cd05face61c56fe3856c7bdd73af73dfd0dfffcba1a",
+    "stage41_r2": 0.27814254,
+    "stage41_sse": 1042.3707,
+    "stage46_r2": 0.280347,
+    "stage46_sse": 1039.188,
+    "passed": true
+  },
+  "target_free_pipeline_audit": {
+    "benchmark_targets_used_in_feature_scaling": false,
+    "benchmark_targets_used_in_channel_selection": false,
+    "benchmark_targets_used_in_nested_shrinkage": false,
+    "benchmark_targets_used_in_domain_weights": false,
+    "benchmark_targets_used_in_gating": false,
+    "passed": true
+  }
+}

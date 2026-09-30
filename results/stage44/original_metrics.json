@@ -1,0 +1,26 @@
+{
+  "double_stranded": {
+    "N": 2067,
+    "pearson_r": 0.749,
+    "p_value": 0.0,
+    "mae": 0.6774,
+    "rmse": 1.039,
+    "r2": 0.5487
+  },
+  "single_stranded": {
+    "N": 284,
+    "pearson_r": 0.7886,
+    "p_value": 1.6827640325396814e-61,
+    "mae": 0.5907,
+    "rmse": 0.9321,
+    "r2": 0.6185
+  },
+  "combined": {
+    "N": 2351,
+    "pearson_r": 0.7534,
+    "p_value": 0.0,
+    "mae": 0.6669,
+    "rmse": 1.0267,
+    "r2": 0.5568
+  }
+}

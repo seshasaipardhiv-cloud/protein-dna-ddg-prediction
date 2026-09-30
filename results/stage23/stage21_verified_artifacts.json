@@ -1,0 +1,7 @@
+{
+  "data/stage21/pairwise_predictions.npz": "296aa0bbc2c54e003dc8b8ba3a9716c9e396ffc4b03e3917a7b2ed28cb96ee79",
+  "data/stage21/champion_oof_residuals.npz": "4f58da855ac901bb25db4df442d7947a6a3a47e4483cf8a64e1f526f20f947f3",
+  "data/stage21/benchmark_champion.npz": "d6bfb1160d74dc36752e3b7b3cfbaade906bcfafd8d4908bb4a6387d259cc142",
+  "data/stage21/benchmark_corrections.npz": "82f17e2335be36760841b76a08866a1baa6b0b5c01258173477309a1bdff2a1d",
+  "results/stage21/STAGE21_RESULT.txt": "323caeae1635b571a9a873990080d362a6264de5ad85db215d4b672c49945b41"
+}

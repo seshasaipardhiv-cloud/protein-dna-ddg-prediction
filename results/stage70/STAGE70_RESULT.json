@@ -1,0 +1,56 @@
+{
+  "stage": 70,
+  "title": "Four-Axis Breakthrough System",
+  "timestamp": "2026-09-30T23:59:11.632702",
+  "winning_configuration": "Stage70_Combined",
+  "benchmark_summary": {
+    "n_mutations": 976,
+    "n_unseen_complexes": 93,
+    "sst": 1444.0118
+  },
+  "official_metrics": {
+    "sse_stage70": 1056.6923,
+    "capital_r2_stage70": 0.268225,
+    "sse_stage66": 1019.7787,
+    "capital_r2_stage66": 0.293788,
+    "delta_sse_vs_s66": 36.9136,
+    "delta_capital_r2_vs_s66": -0.025563,
+    "pearson_r_stage70": 0.5264,
+    "pearson_r_stage66": 0.5441,
+    "mae_stage70": 0.7269,
+    "mae_stage66": 0.7131,
+    "rmse_stage70": 1.0405,
+    "rmse_stage66": 1.0222
+  },
+  "historical_champions": {
+    "stage62": {
+      "sse": 1031.0395,
+      "r2": 0.28599
+    },
+    "stage64": {
+      "sse": 1025.7452,
+      "r2": 0.289656
+    },
+    "stage65": {
+      "sse": 1023.1963,
+      "r2": 0.291421
+    },
+    "stage66": {
+      "sse": 1019.7787,
+      "r2": 0.293788
+    },
+    "stage67": {
+      "sse": 1019.7787,
+      "r2": 0.293788
+    },
+    "stage68": {
+      "sse": 1070.6016,
+      "r2": 0.258592
+    },
+    "stage69": {
+      "sse": 1241.1509,
+      "r2": 0.140484
+    }
+  },
+  "verdict": "FAIL (R^2 < 0.300)"
+}

@@ -1,0 +1,62 @@
+{
+  "stage": 69,
+  "title": "Causal Invariant Mutation Law + Domain-Randomized Foundation + Unlabeled Test-Domain Adaptation",
+  "benchmark": {
+    "n_mutations": 976,
+    "n_unseen_complexes": 93,
+    "sst": 1444.0118,
+    "r2_formula": "1.0 - (SSE / 1444.0118)"
+  },
+  "targets": {
+    "minimum": {
+      "R2": 0.35,
+      "max_SSE": 938.6077
+    },
+    "primary": {
+      "R2": 0.4,
+      "max_SSE": 866.4071
+    },
+    "stretch": {
+      "R2": 0.45,
+      "max_SSE": 794.2065
+    }
+  },
+  "baselines": {
+    "stage62": {
+      "SSE": 1031.0395,
+      "R2": 0.28599
+    },
+    "stage64": {
+      "SSE": 1025.7452,
+      "R2": 0.289656
+    },
+    "stage65": {
+      "SSE": 1023.1963,
+      "R2": 0.291421
+    },
+    "stage66_champion": {
+      "SSE": 1019.7787,
+      "R2": 0.293788
+    },
+    "stage67_plateau": {
+      "SSE": 1019.7787,
+      "R2": 0.293788
+    },
+    "stage68_rejected": {
+      "SSE": 1070.6016,
+      "R2": 0.258592
+    }
+  },
+  "required_sse_reduction_for_primary": 153.3716,
+  "BENCHMARK_ACCESS_ALLOWED": true,
+  "rules": [
+    "Benchmark target values (y_true) are strictly sealed until post-freeze benchmark execution",
+    "Zero benchmark label leakage: no benchmark labels used for tuning, loss calculation, or router weights",
+    "Allowed: Unlabeled benchmark structural features (X_bench) for distribution alignment and moment matching",
+    "No training-analogue retrieval or multiplicity confidence gating (Stage 68 bias rejected)",
+    "All model selection strictly inside nested development folds and pseudo-target simulation",
+    "Configuration must be cryptographically hashed with SHA256 before benchmark evaluation"
+  ],
+  "FROZEN_CONFIG_HASH": "1420e5912925a412c36a02422398fced142245a2c02f47e4c4e52637e7df1f05",
+  "FREEZE_TIMESTAMP": "2026-09-30T22:59:10.900596"
+}

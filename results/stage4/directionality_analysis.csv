@@ -1,0 +1,7 @@
+Subset,N,Fraction,Model,Pearson_r,Spearman_rho,R2,MAE,RMSE
+Direct Forward Mutations,521,0.5338,Locked Equal Ensemble (C5a),0.371,0.4229,0.0999,0.7709,1.1915
+Direct Forward Mutations,521,0.5338,C2 (ESM + Physics XGBoost),0.3267,0.4096,0.0812,0.7781,1.2038
+Reverse Mutation Pairs,455,0.4662,Locked Equal Ensemble (C5a),-0.1023,-0.1491,-1.2955,0.9728,1.169
+Reverse Mutation Pairs,455,0.4662,C2 (ESM + Physics XGBoost),-0.2353,-0.249,-1.5443,1.0289,1.2307
+Full Benchmark Combined,976,1.0,Locked Equal Ensemble (C5a),0.319,0.2823,0.0572,0.865,1.1811
+Full Benchmark Combined,976,1.0,C2 (ESM + Physics XGBoost),0.2576,0.2277,-0.0001,0.895,1.2164

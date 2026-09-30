@@ -1,0 +1,23 @@
+{
+  "N": 976,
+  "sst": 1444.011962890625,
+  "historical_champion": {
+    "name": "Stage 14/15 Champion",
+    "capital_r2": 0.24965978677096767,
+    "sse": 1083.500244140625,
+    "pearson_r": 0.5235798839605129
+  },
+  "working_champion": {
+    "name": "Stage 21 alpha=0.15 Diagnostic Champion",
+    "alpha": 0.15,
+    "capital_r2": 0.2570093900372853,
+    "sse": 1072.8873291015625,
+    "pearson_r": 0.5240544639790444,
+    "mae": 0.7251559495925903,
+    "rmse": 1.048460602760315
+  },
+  "promotion_threshold": {
+    "required_r2": "> 0.2570",
+    "required_sse": "< 1072.8873"
+  }
+}

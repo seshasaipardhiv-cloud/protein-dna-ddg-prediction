@@ -1,0 +1,11 @@
+{
+  "benchmark_labels_used_in_direction_training": false,
+  "benchmark_labels_used_in_direction_calibration": false,
+  "benchmark_labels_used_in_magnitude_training": false,
+  "benchmark_labels_used_in_magnitude_binning": false,
+  "benchmark_labels_used_in_reliability_modeling": false,
+  "benchmark_labels_used_in_cap_derivation": false,
+  "mutation_id_overlap": 0,
+  "leakage_detected": false,
+  "zero_shot_isolation_strictly_preserved": true
+}

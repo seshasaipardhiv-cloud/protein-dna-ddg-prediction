@@ -1,0 +1,41 @@
+{
+  "stage": "Stage 13",
+  "champion_source": "Stage 10",
+  "frozen_benchmark": {
+    "n_samples": 976,
+    "sst": 1444.0118,
+    "manifest_path": "data/unified_2026/stage4/manifests/stage4_benchmark_dataset.parquet",
+    "manifest_sha256": "2fc0fd74bf851c017f69b3de687a2b4615f0a4029cb6cf88eccac4043a4e86f3",
+    "predictions_path": "results/stage10/stage10_predictions.parquet",
+    "predictions_sha256": "c4144ea0b2da54b8c16372ab3a90176ad79fce12c5d3cc82003d47d7dd21ae84",
+    "target_mean": -0.22221311475409836,
+    "target_std": 1.2163553374902902,
+    "target_min": -6.19,
+    "target_max": 3.03
+  },
+  "training_pool": {
+    "n_samples": 850,
+    "manifest_path": "data/unified_2026/stage4/manifests/stage4_train_dataset.parquet",
+    "manifest_sha256": "f8c0c9ab1ea67d6743066be8c9abd2798d951658e7b2094ef7d7c379e87379ee",
+    "oof_predictions_path": "results/stage10/stage10_oof_predictions.parquet",
+    "oof_predictions_sha256": "1271d829d41dd73317daa1ff92b4e16b026f047862abb43e1bb1f1db75cb4300"
+  },
+  "stage10_champion_metrics": {
+    "R2": 0.2454,
+    "r": 0.5113,
+    "mae": 0.7386,
+    "rmse": 1.0566,
+    "sse": 1089.6971,
+    "sst": 1444.0118,
+    "noise_ceiling_pct": 45.8
+  },
+  "success_thresholds": {
+    "FAIL": "<= 0.2454",
+    "PASS": "> 0.2454",
+    "STRONG": ">= 0.2700",
+    "BREAKTHROUGH": ">= 0.3000",
+    "MAJOR": ">= 0.3500",
+    "EXCEPTIONAL": ">= 0.4000"
+  },
+  "safety_fallback_rule": "final_pred = np.where(stage13_is_trusted, stage13_pred, stage10_pred). If Stage 13 benchmark SSE >= 1089.6971, revert strictly to Stage 10."
+}

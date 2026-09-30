@@ -1,0 +1,4 @@
+model_name,R2,Pearson_r,Pearson_r2,MAE,RMSE,SSE,SST,n
+Stage 4 MOE Baseline,0.2249,0.4936,0.2436,0.7567,1.0708,1119.2536,1444.0118,976
+Stage 6 Final Baseline,0.2433,0.5078,0.2579,0.7409,1.0581,1092.6837,1444.0118,976
+Stage 7 Static + Condition (Authoritative Baseline to Beat),0.2441,0.4994,0.2494,0.7428,1.0575,1091.5019,1444.0118,976

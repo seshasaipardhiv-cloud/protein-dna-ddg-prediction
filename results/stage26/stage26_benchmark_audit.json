@@ -1,0 +1,9 @@
+{
+  "benchmark_mutations": 976,
+  "benchmark_complexes": 93,
+  "benchmark_sst": 1444.0118196721312,
+  "train_mutations": 850,
+  "train_complexes": 232,
+  "pdb_overlap": 0,
+  "isolation_verified": true
+}

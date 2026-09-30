@@ -1,0 +1,7 @@
+{
+  "max_corr_with_r_pw": 0.9999999999999984,
+  "is_strictly_orthogonal": false,
+  "corr_with_r_21": 0.30021939893248595,
+  "pred_std": 0.1930619329214096,
+  "alpha_ridge": 50.0
+}

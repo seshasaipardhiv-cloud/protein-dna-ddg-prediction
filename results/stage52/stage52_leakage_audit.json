@@ -1,0 +1,25 @@
+{
+  "stage": "Stage52",
+  "benchmark_access_log_verified": true,
+  "n_allowed_accesses": 1,
+  "allowed_access_script": "20_final_benchmark.py",
+  "config_hash_verified": true,
+  "sha256_hash": "4f709ac8369d109c5c69c2521b72f2d188aa9a23547d0dd8b02ff08c89d156bd",
+  "forbidden_features_absent": true,
+  "active_expert_set": [
+    "expert_B",
+    "expert_C",
+    "expert_D",
+    "expert_E",
+    "expert_F",
+    "expert_G",
+    "expert_H",
+    "expert_I",
+    "expert_J",
+    "expert_K",
+    "expert_L",
+    "expert_M",
+    "expert_N"
+  ],
+  "leakage_audit_verdict": "PASSED_ZERO_LEAKAGE"
+}

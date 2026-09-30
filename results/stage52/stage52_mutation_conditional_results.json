@@ -1,0 +1,43 @@
+{
+  "charge_change_partition": {
+    "partition": "charge_change_partition",
+    "classes": [
+      "charge_changing",
+      "neutral_or_same"
+    ],
+    "selected_shrinkage_lambdas": [
+      0.0,
+      0.2,
+      0.0,
+      0.0,
+      0.2
+    ],
+    "mean_shrinkage": 0.08,
+    "oof_sse": 1399.1949713028139,
+    "delta_sse": -203.7500003880882,
+    "oof_mae": 0.7463245314688862,
+    "oof_rmse": 1.0889253648697057,
+    "oof_r": 0.24717145221578168
+  },
+  "polarity_partition": {
+    "partition": "polarity_partition",
+    "classes": [
+      "polar",
+      "nonpolar",
+      "aromatic"
+    ],
+    "selected_shrinkage_lambdas": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "mean_shrinkage": 0.0,
+    "oof_sse": 1399.4366364062553,
+    "delta_sse": -203.50833528464682,
+    "oof_mae": 0.7463239021490065,
+    "oof_rmse": 1.0890193989051535,
+    "oof_r": 0.246977452663777
+  }
+}

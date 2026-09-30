@@ -1,0 +1,4 @@
+metric,value,interpretation
+MMD (Raw PCA-40),0.11338275235208843,Baseline distribution distance
+Mean Shift ||mu_s - mu_t||,6.6297812407108525,First-order covariate displacement
+Covariance Shift ||C_s - C_t||_F,50.335899142206,Second-order covariance divergence

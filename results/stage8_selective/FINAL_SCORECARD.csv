@@ -1,0 +1,8 @@
+model,routing,feature_set,protocol,n,pearson_r,pearson_r2,R2,MAE,RMSE,spearman,R2_CI_low,R2_CI_high
+Stage 6 Final,None (Static),Static+Condition,Zero-Shot Forward Inference,976,0.5078,0.2579,0.2433,0.7409,1.0581,0.5586,0.2113,0.2753
+Stage 7 Static + Condition,None (Static),Static+Condition,Zero-Shot Forward Inference,976,0.4994,0.2494,0.2441,0.7428,1.0575,0.5493,0.2121,0.2761
+Stage 8 Selective Dynamic,Selective Flexibility Gating,Hydration+Electrostatics+Groove,Zero-Shot Forward Inference,976,0.481,0.2313,0.2212,0.7646,1.0734,0.5291,0.1892,0.2532
+Stage 8 + Hydration,Selective Flexibility Gating,Hydration+Electrostatics+Groove,Zero-Shot Forward Inference,976,0.472,0.2228,0.2142,0.7678,1.0782,0.5192,0.1822,0.2462
+Stage 8 + Electrostatics,Selective Flexibility Gating,Hydration+Electrostatics+Groove,Zero-Shot Forward Inference,976,0.4822,0.2325,0.2189,0.7666,1.075,0.5304,0.1869,0.2509
+Stage 8 + DNA Groove,Selective Flexibility Gating,Hydration+Electrostatics+Groove,Zero-Shot Forward Inference,976,0.477,0.2275,0.211,0.7734,1.0804,0.5247,0.179,0.243
+Stage 8 Full Selective MOE,Selective Flexibility Gating,Hydration+Electrostatics+Groove,Zero-Shot Forward Inference,976,0.5062,0.2562,0.2448,0.7433,1.057,0.5568,0.2128,0.2768

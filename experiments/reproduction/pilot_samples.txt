@@ -1,0 +1,13 @@
+# Pilot Sample Records for Phase 6A Feature Extraction Validation
+# Total: 10 records (5 DIRECT_MATCH, 3 ALANINE_SCAN_CONVENTION, 2 MUTANT_STRUCTURE)
+
+Entry_ID: mmCSM_DNA_0001 | PDB: 1A02 | Chain: F | Mutation: K148A | PDB_WT: K | ddG: -0.16 | Status: DIRECT_MATCH
+Entry_ID: mmCSM_DNA_0011 | PDB: 1A02 | Chain: F | Mutation: R158A | PDB_WT: R | ddG: -0.32 | Status: DIRECT_MATCH
+Entry_ID: mmCSM_DNA_0092 | PDB: 1EFA | Chain: B | Mutation: D278H | PDB_WT: D | ddG: 0.32 | Status: DIRECT_MATCH
+Entry_ID: mmCSM_DNA_0142 | PDB: 1H89 | Chain: C | Mutation: N139G | PDB_WT: N | ddG: -0.98 | Status: DIRECT_MATCH
+Entry_ID: mmCSM_DNA_0259 | PDB: 1QRV | Chain: A | Mutation: M13T | PDB_WT: M | ddG: -0.76 | Status: DIRECT_MATCH
+Entry_ID: mmCSM_DNA_0857 | PDB: 1A02 | Chain: F | Mutation: A148K | PDB_WT: K | ddG: 0.16 | Status: ALANINE_SCAN_CONVENTION
+Entry_ID: mmCSM_DNA_0867 | PDB: 1A02 | Chain: J | Mutation: A283K | PDB_WT: K | ddG: 0.16 | Status: ALANINE_SCAN_CONVENTION
+Entry_ID: mmCSM_DNA_0994 | PDB: 1HCQ | Chain: A | Mutation: A23S | PDB_WT: S | ddG: 0.55 | Status: ALANINE_SCAN_CONVENTION
+Entry_ID: mmCSM_DNA_0878 | PDB: 1AIS | Chain: A | Mutation: K12E | PDB_WT: E | ddG: 0.38 | Status: MUTANT_STRUCTURE
+Entry_ID: mmCSM_DNA_0911 | PDB: 1B72 | Chain: A | Mutation: T209N | PDB_WT: N | ddG: -0.18 | Status: MUTANT_STRUCTURE

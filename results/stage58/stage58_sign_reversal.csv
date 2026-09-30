@@ -1,0 +1,5 @@
+configuration,sse,delta_sse
+Stage 57 Baseline,1536.091552734375,0.0
+Forward Second-Order Policy,1535.6513671875,-0.440185546875
+Direct Negation (-c_fwd),1536.5341796875,0.442626953125
+Reversed Gated Policy,1535.7294921875,-0.362060546875

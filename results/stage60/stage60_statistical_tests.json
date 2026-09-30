@@ -1,0 +1,33 @@
+{
+  "observed_delta_sse": 147.7786975805469,
+  "observed_delta_r2": -0.10233898198099689,
+  "mutation_bootstrap_10k": {
+    "mean_delta_r2": -0.10257551240479802,
+    "ci_95_delta_r2": [
+      -0.1399261032576648,
+      -0.06750725308372833
+    ],
+    "ci_95_delta_sse": [
+      97.4812700384901,
+      202.0549442320864
+    ],
+    "p_value_improvement": 0.0
+  },
+  "pdb_clustered_bootstrap_10k": {
+    "mean_delta_r2": -0.10207816517163695,
+    "ci_95_delta_r2": [
+      -0.1714378269312596,
+      -0.04439266522158815
+    ],
+    "ci_95_delta_sse": [
+      64.10353241342288,
+      247.5582450550966
+    ],
+    "p_value_improvement": 0.0
+  },
+  "paired_permutations_20k": {
+    "p_value_two_sided": 0.0,
+    "p_value_one_sided_improvement": 1.0
+  },
+  "verdict": "Stage 60 did NOT improve over Stage 59 on benchmark. NO_IMPROVEMENT confirmed."
+}

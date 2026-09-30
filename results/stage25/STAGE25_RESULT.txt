@@ -1,0 +1,31 @@
+STAGE 25 FINAL RESULT
+======================
+Frozen benchmark:
+976 mutations
+93 complexes
+SST = 1444.0118
+
+Working champion baseline (Stage 21 alpha=0.15):
+R²  = 0.257009
+SSE = 1072.8873
+r   = 0.5241
+MAE = 0.7252
+RMSE = 1.0485
+
+Stage 25 Raw Candidate (Model E / J):
+R²  = 0.257947
+SSE = 1071.5330
+r   = 0.5248
+MAE = 0.7308
+RMSE = 1.0478
+
+Delta vs Working Champion:
+ΔR²  = +0.000938
+ΔSSE = -1.3544
+
+Safety-Gated Delivery:
+R²  = 0.257947
+SSE = 1071.5330
+
+MODEL DECISION:
+PROMOTE STAGE25

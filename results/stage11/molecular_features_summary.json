@@ -1,0 +1,16 @@
+{
+  "n_train": 850,
+  "n_bench": 976,
+  "n_features": 103,
+  "feature_categories": {
+    "physics_energy_terms": 14,
+    "protein_chemistry": 15,
+    "dna_parameters": 5,
+    "interface_rewiring_topology": 24,
+    "conformer_geometry_rmsd": 8,
+    "esm_embeddings": 37
+  },
+  "scaler_status": "Fitted strictly on training set (zero benchmark leakage)",
+  "nan_inf_count_train": 0,
+  "nan_inf_count_bench": 0
+}

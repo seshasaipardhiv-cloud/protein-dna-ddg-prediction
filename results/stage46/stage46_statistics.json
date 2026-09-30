@@ -1,0 +1,61 @@
+{
+  "benchmark_sample_size": 976,
+  "benchmark_sst": 1444.0118,
+  "stage41_baseline": {
+    "r2": 0.278143,
+    "sse": 1042.3707
+  },
+  "stage44_provisional_reference": {
+    "r2": 0.280252,
+    "sse": 1039.3252
+  },
+  "stage46_champion": {
+    "r2": 0.28034662615399086,
+    "sse": 1039.1879637434486,
+    "delta_r2_vs_s41": 0.002204083542824198,
+    "delta_sse_vs_s41": -3.1827226440238974,
+    "delta_r2_vs_s44": 9.462615399086216e-05,
+    "delta_sse_vs_s44": -0.13723625655143223,
+    "beats_s44_provisional": true
+  },
+  "paired_bootstrap_vs_s41": {
+    "n_replicates": 2000,
+    "delta_r2_point": 0.002204083542824198,
+    "delta_r2_ci95": [
+      -0.002860102104881093,
+      0.007605142136375251
+    ],
+    "delta_r2_se": 0.002658149920896765,
+    "delta_sse_point": -3.1827226440238974,
+    "delta_sse_ci95": [
+      -10.981914985603103,
+      4.130021188653131
+    ],
+    "delta_sse_se": 3.838399851943997,
+    "prob_r2_positive": 0.804
+  },
+  "paired_permutation_vs_s41": {
+    "n_permutations": 10000,
+    "observed_mean_err_diff": -0.003260986315598382,
+    "one_sided_p_val": 0.196,
+    "two_sided_p_val": 0.385
+  },
+  "complex_clustered_bootstrap_vs_s41": {
+    "n_replicates": 2000,
+    "n_complexes": 93,
+    "complex_delta_r2_ci95": [
+      -0.0022272078871895195,
+      0.007475596748203928
+    ],
+    "complex_delta_sse_ci95": [
+      -10.794849916448062,
+      3.2161144701547597
+    ],
+    "prob_complex_r2_positive": 0.8175
+  },
+  "validation_status": {
+    "is_new_provisional_best": true,
+    "is_statistically_validated": false,
+    "verdict": "NEW_PROVISIONAL_BEST_OBSERVED"
+  }
+}

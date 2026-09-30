@@ -1,0 +1,32 @@
+{
+  "observed": {
+    "delta_sse": -0.01613321701991606,
+    "delta_r2": 1.1172496665135326e-05
+  },
+  "paired_mutation_bootstrap_5000": {
+    "delta_sse_95ci": [
+      -0.07705498102610037,
+      0.034031346240521454
+    ],
+    "delta_r2_95ci": [
+      -2.3567221708660203e-05,
+      5.336173916729792e-05
+    ],
+    "p_value_strictly_improving": 0.7054
+  },
+  "pdb_clustered_bootstrap_5000": {
+    "delta_sse_95ci": [
+      -0.06379139199148245,
+      0.01661751226506755
+    ],
+    "delta_r2_95ci": [
+      -1.1507878443283877e-05,
+      4.4176503260902934e-05
+    ],
+    "p_value_strictly_improving": 0.7454
+  },
+  "paired_permutations_10000": {
+    "p_value": 0.305
+  },
+  "governance_classification": "NEW_BEST_OBSERVED"
+}

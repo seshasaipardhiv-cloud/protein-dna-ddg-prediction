@@ -1,0 +1,8 @@
+{
+  "n_train": 850,
+  "mean_correction": 0.5226377248764038,
+  "std_correction": 0.90378737449646,
+  "pearson_with_residual": 0.0903228084441768,
+  "spearman_with_residual": 0.07885078285880794,
+  "p_value": 0.02150079075046008
+}

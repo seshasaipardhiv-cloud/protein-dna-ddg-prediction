@@ -1,0 +1,6 @@
+control_name,description,r2,sse,delta_sse_vs_s35,verdict
+Candidate Reference (Stage 36),True Channel A and Channel B physical features,0.2692697401086409,1055.1831179001892,-3.241327869067163,PASSED (Target)
+Control 1: Shuffled H-Bond Features,Shuffled Channel B features break specific H-bond information,0.2691569464910172,1055.3459932150026,-3.078452554253772,PASSED (Degraded vs Candidate)
+Control 2: Shuffled Graph Features,Shuffled Channel A features destroy spatial shell geometry,0.2675034567997079,1057.7336518404315,-0.6907939288248599,PASSED (Degraded vs Candidate)
+Control 3: Shuffled Residual Targets,Target r35 shuffled across training mutations,0.26695570002537483,1058.5246190860985,0.1001733168420742,PASSED (Degraded vs Candidate)
+Control 4: Random Gaussian Channels,Pure Gaussian noise replacing Channel A and B predictions,0.2670694492381258,1058.3603638806453,-0.0640818886110992,PASSED (Degraded vs Candidate)

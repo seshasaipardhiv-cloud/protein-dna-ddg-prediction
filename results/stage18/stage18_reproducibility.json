@@ -1,0 +1,170 @@
+{
+  "stage": "Stage 18: Next-Generation Protein-DNA ddG Engine",
+  "python_version": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "artifacts": {
+    "results/stage18/stage18_champion_manifest.json": {
+      "size_bytes": 664,
+      "sha256": "94247b44db92606356d042b8c247ff78dea0ff3f05e1093f14b7ba56343a7812"
+    },
+    "results/stage18/stage18_benchmark_manifest.json": {
+      "size_bytes": 462,
+      "sha256": "f29f6489669f0c0c423599d7105bdf1b05b677fccee45a9d0441144e493a608d"
+    },
+    "results/stage18/stage18_pools_manifest.json": {
+      "size_bytes": 809,
+      "sha256": "70955e852768ced60da7997431a1e0180411dcbb02e908d890887b1687e8c42b"
+    },
+    "data/stage18/wt_mut_features_train.npz": {
+      "size_bytes": 46782,
+      "sha256": "4f91b6433d1c76cf5c23640206d406f90b1bcafd5ac7883053682b141f90ea31"
+    },
+    "data/stage18/wt_mut_features_bench.npz": {
+      "size_bytes": 48758,
+      "sha256": "a38eeefaf580b399554fb75757570dedd5162bf548c3a438231fc419f8cf6661"
+    },
+    "results/stage18/wt_mut_features_summary.json": {
+      "size_bytes": 322,
+      "sha256": "f6806b27e4c65cd36729a982045e10bc4f4bbef31304af39de40b071eaa12ae8"
+    },
+    "data/stage18/mechanism_features_train.npz": {
+      "size_bytes": 539559,
+      "sha256": "f450305c606e4fee7f2e5b9a927bde5f1091c5ef83341d5bbc8df38f0084923f"
+    },
+    "data/stage18/mechanism_features_bench.npz": {
+      "size_bytes": 571394,
+      "sha256": "041673b4b69670b0b2be3e501264a3a8c4306dc4c80f1508bb9805e87a9fba82"
+    },
+    "results/stage18/mechanism_features_summary.json": {
+      "size_bytes": 383,
+      "sha256": "ac328f0efdd529fe3ab757f517fa2fdea06ec583d3ea78ce2816ec3d40f76ca0"
+    },
+    "data/stage18/local_geometry_train.npz": {
+      "size_bytes": 59729,
+      "sha256": "b24b290f9c77e43c924c09a23da1415c279a5b0e354e12b353226ed7c55d6830"
+    },
+    "data/stage18/local_geometry_bench.npz": {
+      "size_bytes": 70321,
+      "sha256": "ed17f5903d1866e84964bbc1f4e516089c39b3979862ac593c163bea08692825"
+    },
+    "results/stage18/local_geometry_summary.json": {
+      "size_bytes": 328,
+      "sha256": "a8cc3da51c8f6f079508e8505f0a21367ca0247351ea76217f9c06837ec571ab"
+    },
+    "models/stage18/specialists_config.json": {
+      "size_bytes": 2844,
+      "sha256": "40262ab4e55e3fec28fb37294a9fd6e57c08e0f856012338cbe837f951706b7e"
+    },
+    "models/stage18/analog_indices.pkl": {
+      "size_bytes": 67782866,
+      "sha256": "62a665b586080c5f421150360d81e04f138c3cdd70207bd580301f7f63e28b9a"
+    },
+    "results/stage18/analog_index_summary.json": {
+      "size_bytes": 386,
+      "sha256": "90cb35e81a8841fecce541c3c9f4c9d69a5c5e6ae8cde4e73c5796e31ace1073"
+    },
+    "data/stage18/analog_features_train.npz": {
+      "size_bytes": 58669,
+      "sha256": "f651485234a70ba086318899cab3c703c82f5bb502039df97bda4a02446ae6fa"
+    },
+    "data/stage18/analog_features_bench.npz": {
+      "size_bytes": 64039,
+      "sha256": "3cef6ab199072a4f7f0907fbc37172149860e78092a7b5edb3afade2d4c3d2d4"
+    },
+    "results/stage18/analog_features_summary.json": {
+      "size_bytes": 597,
+      "sha256": "2ed0c178b2761d1b7d888bcf296ffa6dcbfbc106e7070c10bcaa07006410a41b"
+    },
+    "data/stage18/pairwise_dataset_train.parquet": {
+      "size_bytes": 145421,
+      "sha256": "5c31772a0e0fe6fe623a23d73e37dcc889761220fe117cff18b8de911688249c"
+    },
+    "models/stage18/pairwise_encoder.pt": {
+      "size_bytes": 266949,
+      "sha256": "92c0b959ba9f99e98062496d436e192144d8b25d107931bbb5e7e27ad443be79"
+    },
+    "results/stage18/pairwise_encoder_metrics.json": {
+      "size_bytes": 298,
+      "sha256": "4b12cffbddba28c0becf2599f542f98c0f8943a8d69fb69309fc0f815597a049"
+    },
+    "models/stage18/mechanism_specialists.pkl": {
+      "size_bytes": 6495545,
+      "sha256": "173b85294828c8f54c78d996657f8181713fe58e502febb1e1977c0e34fbec3d"
+    },
+    "results/stage18/mechanism_specialists_cv_results.csv": {
+      "size_bytes": 856,
+      "sha256": "bf26685d120d7a2d5457ec90cbbe16cbd5ac3aa3a4536faba0d815f25981f455"
+    },
+    "models/stage18/gating_network.pkl": {
+      "size_bytes": 6959,
+      "sha256": "657993672c467e2b3d8b7a603ec5b3811872155191e4a65877585ed54bd95e20"
+    },
+    "results/stage18/mechanism_mixture_summary.json": {
+      "size_bytes": 368,
+      "sha256": "2148cc1b73437b068e3f0b732471e53633b5ebac2827857a54bb60502678b80c"
+    },
+    "results/stage18/stage18_oof_predictions.parquet": {
+      "size_bytes": 78721,
+      "sha256": "2b98740267091ecd09a7ee9c6dab9de8d97a8a0377d2c652cfe0adef1ebb53b9"
+    },
+    "models/stage18/champion_fusion.pkl": {
+      "size_bytes": 662,
+      "sha256": "a42fbaa1b37c7845fc3cdbd8f215eb86d3cf3e7ea7eb1929d8aa4a34233b9b56"
+    },
+    "results/stage18/champion_fusion_summary.json": {
+      "size_bytes": 436,
+      "sha256": "877c88ea0a8f52e62b2aa62b454bc09ce40a34b478fabe6c7f434e874c65822e"
+    },
+    "results/stage18/stage18_predictions.csv": {
+      "size_bytes": 214741,
+      "sha256": "11bcb4fd1aa5bd1172c5a4f3152b52b1c7ffbc7318ec73fa163f67a42d61d8d1"
+    },
+    "results/stage18/stage18_benchmark_metrics.json": {
+      "size_bytes": 405,
+      "sha256": "d6f9087e20fd6d6c4993d1e13614d8bf5369f751d961bf8cfd690b9bd8b80773"
+    },
+    "results/stage18/stage18_ablation.csv": {
+      "size_bytes": 2342,
+      "sha256": "88a2f97bd64518a0ff6ca9791fd7c7a1f26c6da8ed3ec2eccaf30fe1f5e2da4d"
+    },
+    "results/stage18/STAGE18_ABLATION_MATRIX.md": {
+      "size_bytes": 3299,
+      "sha256": "1d9637aec6d8d89153418a97d7cc3a2ac95ff315478b73372697747b799f8ff3"
+    },
+    "results/stage18/stage18_bootstrap.csv": {
+      "size_bytes": 215185,
+      "sha256": "d067ba3a2cdfb617fe70fa45ec1864a0f42114a3baff0b8f82b5f1501f0f54d2"
+    },
+    "results/stage18/stage18_bootstrap.json": {
+      "size_bytes": 1572,
+      "sha256": "04fa5e2fe9ee4b1c8908b02882d0186f4febc0f85cd83d1ac9243e961e91dcb6"
+    },
+    "results/stage18/stage18_leakage_audit.csv": {
+      "size_bytes": 101575,
+      "sha256": "1dbfea65f71d6485c2a6f70feaddf44d814f04d62613505e786a7a12dbd69215"
+    },
+    "results/stage18/stage18_analog_audit.csv": {
+      "size_bytes": 207,
+      "sha256": "ab9a53f6eae7d8744c6ce2f2907f23dfecf2813c120d31a9f8b828f317014aae"
+    },
+    "results/stage18/stage18_failure_analysis.csv": {
+      "size_bytes": 913,
+      "sha256": "ea77662e7d3d943a3321c72c9339c23c616a067f86ea4ae835b6d9bfe0a20ea9"
+    },
+    "results/stage18/stage18_mechanism_weights.csv": {
+      "size_bytes": 121170,
+      "sha256": "3fbd6c3b4b96ef67d246425e6f63f0c3374eb27d2b7c55070f3ec4798abfa507"
+    },
+    "results/stage18/stage18_scientific_experiments.json": {
+      "size_bytes": 508,
+      "sha256": "9e209d08ed48eb11727020005bf1d468c400a9180d34eaab7c1e38d81689f481"
+    },
+    "reports/stage18/STAGE18_REPORT.md": {
+      "size_bytes": 4443,
+      "sha256": "80c1c580f326252a39774edd46465afe38a0ca6c64ef59453a7fbedee4270840"
+    },
+    "results/stage18/STAGE18_RESULT.txt": {
+      "size_bytes": 1067,
+      "sha256": "7b59eae0d5eeb111e71a49714a087243b4917f9f1009d7d6d482162515fabc61"
+    }
+  }
+}

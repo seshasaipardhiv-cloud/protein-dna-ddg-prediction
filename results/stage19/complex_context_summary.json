@@ -1,0 +1,8 @@
+{
+  "train_complexes": 232,
+  "bench_complexes": 93,
+  "context_dim": 16,
+  "response_field_dim": 6,
+  "zero_shot_rule": "NO_BENCHMARK_LABELS_OBSERVED",
+  "status": "COMPLEX_CONTEXT_EXTRACTED"
+}

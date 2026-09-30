@@ -1,0 +1,8 @@
+{
+  "status": "ALL_TARGETS_AND_ENERGIES_CANONICALIZED",
+  "canonical_unit": "kcal/mol",
+  "canonical_convention": "\u0394\u0394G = \u0394G_MUT - \u0394G_WT (positive = destabilizing)",
+  "train_samples_audited": 850,
+  "bench_samples_audited": 976,
+  "audit_sources_registered": 7
+}

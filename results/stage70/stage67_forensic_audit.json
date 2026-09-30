@@ -1,0 +1,13 @@
+{
+  "stage": 67,
+  "title": "SE(3)-Equivariant Energy Field",
+  "benchmark_sse": 1019.7787,
+  "benchmark_r2": 0.293788,
+  "failure_mode": "ROUTER_COLLAPSE_100_PERCENT_DEFERRAL",
+  "mechanisms": {
+    "router_exact_fallback_pct": 100.0,
+    "new_expert_utilization": 0.0,
+    "correction_norm": 0.0
+  },
+  "lesson_for_stage70": "Router must not use a zero-advantage threshold that forces 100% fallback when an expert has positive localized information."
+}

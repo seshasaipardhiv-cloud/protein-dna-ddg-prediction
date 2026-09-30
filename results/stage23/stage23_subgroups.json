@@ -1,0 +1,38 @@
+{
+  "candidate": {
+    "protein": {
+      "n_mutations": 976,
+      "capital_r2": 0.25591034364875287,
+      "sse": 1074.474365234375,
+      "pearson_r": 0.5264280609331327,
+      "mae": 0.7283028960227966,
+      "rmse": 1.0492358207702637
+    },
+    "dna": {
+      "n_mutations": 0,
+      "capital_r2": 0.0,
+      "sse": 0.0,
+      "pearson_r": 0.0,
+      "mae": 0.0,
+      "rmse": 0.0
+    }
+  },
+  "stage21_reference": {
+    "protein": {
+      "n_mutations": 976,
+      "capital_r2": 0.2570093900372853,
+      "sse": 1072.8873291015625,
+      "pearson_r": 0.5240544639790444,
+      "mae": 0.7251559495925903,
+      "rmse": 1.048460602760315
+    },
+    "dna": {
+      "n_mutations": 0,
+      "capital_r2": 0.0,
+      "sse": 0.0,
+      "pearson_r": 0.0,
+      "mae": 0.0,
+      "rmse": 0.0
+    }
+  }
+}

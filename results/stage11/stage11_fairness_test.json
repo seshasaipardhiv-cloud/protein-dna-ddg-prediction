@@ -1,0 +1,11 @@
+{
+  "benchmark_n": 976,
+  "benchmark_sst": 1444.0118,
+  "stage10_baseline_r2": 0.2454,
+  "version1_raw_only_r2": 0.1423,
+  "version2_latent_aux_r2": -0.0762,
+  "stage11_hybrid_r2": 0.2427,
+  "latent_auxiliary_passed": false,
+  "hybrid_passed": false,
+  "verdict": "FAIRNESS TEST VERDICT: REJECT LATENT AUXILIARY PATH AS DIRECT REPLACEMENT. Latent consensus targets (derived from multi-source averages) do not improve direct prediction of the single-source raw literature benchmark (R\u00b2 = -0.0762 vs 0.2454 baseline). The Stage 10 baseline remains authoritative."
+}

@@ -1,0 +1,48 @@
+{
+  "beta_selected": 6.610696135189609e-06,
+  "beta_ols": -1.0290254354476929,
+  "bounds": [
+    0.0,
+    0.1
+  ],
+  "initial_target_sse": 985.58984375,
+  "final_oof_sse": 985.590087890625,
+  "sse_reduction": -0.000244140625,
+  "candidate_evaluations": [
+    {
+      "beta": 0.0,
+      "oof_residual_sse": 985.58984375,
+      "sse_reduction": 0.0
+    },
+    {
+      "beta": 0.01,
+      "oof_residual_sse": 986.114990234375,
+      "sse_reduction": -0.525146484375
+    },
+    {
+      "beta": 0.02,
+      "oof_residual_sse": 986.645263671875,
+      "sse_reduction": -1.055419921875
+    },
+    {
+      "beta": 0.04,
+      "oof_residual_sse": 987.7212524414062,
+      "sse_reduction": -2.13140869140625
+    },
+    {
+      "beta": 0.06,
+      "oof_residual_sse": 988.8173828125,
+      "sse_reduction": -3.2275390625
+    },
+    {
+      "beta": 0.08,
+      "oof_residual_sse": 989.9337768554688,
+      "sse_reduction": -4.34393310546875
+    },
+    {
+      "beta": 0.1,
+      "oof_residual_sse": 991.0706176757812,
+      "sse_reduction": -5.48077392578125
+    }
+  ]
+}

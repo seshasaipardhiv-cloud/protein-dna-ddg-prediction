@@ -1,0 +1,5 @@
+Modality,N_Features,Mean_Cohen_d,Max_Cohen_d,Mean_Wasserstein,Max_Wasserstein,Significant_Shift_Pct_KS,Near_Zero_Var_Count
+"ESM Sequence (1,280d)",1280,0.1338,0.4979,0.0451,0.4125,78.67,0
+WT Graph Structure (64d),64,4.1266,15.1084,0.6069,2.7608,100.0,0
+Delta Graph Structure (448d),448,1.5176,18.5962,0.1993,2.7608,99.11,0
+Interface Physics (38d),38,0.6167,4.4466,2426.8181,91629.7109,84.21,1

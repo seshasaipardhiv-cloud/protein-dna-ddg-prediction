@@ -1,0 +1,2 @@
+condition_features_dim,condition_embedding_dim,mean_condition_shift_tr,max_condition_shift_tr,mean_condition_shift_bm,max_condition_shift_bm
+5,16,0.6797637343406677,0.6797637939453125,0.20630574226379395,0.20630574226379395

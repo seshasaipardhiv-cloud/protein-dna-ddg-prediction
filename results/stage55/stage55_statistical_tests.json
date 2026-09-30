@@ -1,0 +1,33 @@
+{
+  "timestamp_utc": "2026-09-29T16:48:52Z",
+  "benchmark_sample_size": 976,
+  "n_complexes": 93,
+  "point_estimates": {
+    "r2_stage54": 0.2808147862603674,
+    "sse_stage54": 1038.5119350255516,
+    "r2_stage55": 0.2809133622992993,
+    "sse_stage55": 1038.3695900621367,
+    "delta_r2_vs_54": 9.857603893193012e-05,
+    "delta_sse_vs_54": -0.14234496341487102
+  },
+  "paired_mutation_bootstrap": {
+    "n_replicates": 5000,
+    "ci_95": [
+      -2.188350878837429e-05,
+      0.00023179219442739048
+    ],
+    "p_value": 0.1136
+  },
+  "complex_clustered_bootstrap": {
+    "n_replicates": 5000,
+    "ci_95": [
+      -8.862858377556135e-06,
+      0.00022133178584641736
+    ],
+    "p_value": 0.0704
+  },
+  "paired_permutation_test": {
+    "n_permutations": 10000,
+    "p_value": 0.1323
+  }
+}

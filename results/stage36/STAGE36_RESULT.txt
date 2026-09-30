@@ -1,0 +1,35 @@
+======================================================================
+STAGE 36 BENCHMARK VERDICT: PROMOTE STAGE36
+======================================================================
+Benchmark Observations (N):    976
+Benchmark Complexes:           93
+Total Sum of Squares (SST):    1444.011800
+
+Frozen Champion (Stage 35):
+  Capital R²:                  0.267025
+  SSE:                         1058.424446
+  Pearson r:                   0.5303
+  MAE:                         0.7262
+  RMSE:                        1.0414
+
+Stage 36 Delivered Candidate (Two-Channel Residual Fusion):
+  Capital R²:                  0.269270
+  SSE:                         1055.183118
+  Pearson r:                   0.5317
+  MAE:                         0.7250
+  RMSE:                        1.0398
+  ΔR² vs Stage 35:             +0.002245
+  ΔSSE vs Stage 35:            -3.2413 kcal/mol²
+  ΔSSE vs Stage 26:            -16.3497 kcal/mol²
+
+Promotion Rule Decision:       PROMOTE STAGE36
+Key Scientific Findings:
+  1. Exact Reproduction: Stage 35 champion and Ablation S reproduce to < 1e-10.
+  2. Orthogonal Signal: Channel B (H-bond disruption) provides an independent,
+     partially orthogonal signal beyond Channel A (Graph shells + Physicochemistry).
+  3. Nested Calibration: Across 5 outer folds x 4 inner folds x 5 random seeds,
+     learned coefficients are strictly non-negative and highly stable.
+  4. Generalization: Performance improves across 57 of 93 unseen PDB complexes (61.3%).
+  5. Controls: Shuffled H-bond features, shuffled graph features, and random channels
+     all collapse, proving genuine biophysical signal.
+======================================================================

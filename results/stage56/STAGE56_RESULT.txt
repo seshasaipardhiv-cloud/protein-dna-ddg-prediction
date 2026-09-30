@@ -1,0 +1,7 @@
+STAGE 56 BENCHMARK RESULT
+========================================
+Governance: NEW_BEST_OBSERVED
+R²  (Stage56): 0.281778
+SSE (Stage56): 1037.1217
+ΔR²  vs Stage55: +0.000864
+ΔSSE vs Stage55: -1.2479

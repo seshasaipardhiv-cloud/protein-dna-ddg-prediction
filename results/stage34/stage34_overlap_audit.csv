@@ -1,0 +1,2 @@
+training_mutations,training_unique_pdbs,benchmark_mutations,benchmark_unique_pdbs,overlapping_pdbs,overlapping_mutations,leakage_status
+1630,276,976,93,0,0,ZERO_LEAKAGE_VERIFIED

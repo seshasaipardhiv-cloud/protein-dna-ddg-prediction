@@ -1,0 +1,22 @@
+[
+  {
+    "timestamp": "2026-09-29T15:21:52Z",
+    "script": "01_freeze_governance.py",
+    "purpose": "Governance freeze & benchmark sealing. Access is strictly forbidden until Step 20.",
+    "allowed": false,
+    "details": {
+      "status": "SEALED",
+      "gate_enforced": true
+    }
+  },
+  {
+    "timestamp": "2026-09-29T15:22:05Z",
+    "script": "20_final_benchmark.py",
+    "purpose": "Final frozen benchmark evaluation of pre-registered candidate.",
+    "allowed": true,
+    "details": {
+      "winner": "Ridge_full_expert_set",
+      "hash": "4f709ac8369d109c5c69c2521b72f2d188aa9a23547d0dd8b02ff08c89d156bd"
+    }
+  }
+]

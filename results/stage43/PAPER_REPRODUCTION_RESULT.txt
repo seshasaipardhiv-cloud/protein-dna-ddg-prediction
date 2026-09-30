@@ -1,0 +1,70 @@
+
+=========================================================================
+  STAGE 43 — OFFICIAL PDA-MUTPRED PARITY (FINAL)
+=========================================================================
+
+PLATFORM: Windows (PowerShell); Linux binaries NOT available
+
+DATASET:
+  Source:   ProNAB/PDA-MutPred (row-aligned audit + Stage42 features)
+  Training: 974 DS-strand mutations, |ddg| <= 7
+  Benchmark: 976 frozen mutations
+
+FEATURE AVAILABILITY (10 official DS features):
+  Feature              Source      Status
+  -------------------  ----------  -----------
+  37.2                 Gromiha     FALLBACK (KD hydrophobicity)
+  41                   Gromiha     FALLBACK (CF helix propensity)
+  CN_mut_1             contacts    APPROXIMATE (WT CN/total)
+  NP_wild_1_diff       contacts    APPROXIMATE (OO-NP fractions, WT)
+  ON                   contacts    APPROXIMATE (NO count, WT)
+  SC_wild_diff         contacts    FALLBACK (=0, no sulfur tracking)
+  StabilityGroup2_mut  FoldX       UNAVAILABLE
+  aa:aa_x              x3dna       APPROXIMATE (hb_sidechain_wt)
+  diff_donor           HBplus      APPROXIMATE (delta_donors)
+  helix dipole         FoldX       UNAVAILABLE
+
+  Computable: 8/10  Unavailable: 2/10 (FoldX required)
+
+SELF-CONSISTENCY (974 mutations):
+  r    = 0.3755  target >= 0.74  → FAIL
+  rho  = 0.3919
+  MAE  = 0.7684  target <= 0.68  → FAIL
+  RMSE = 1.1000
+  R²   = 0.124554
+
+LOCO CV — jack-knife (250 complexes):
+  r    = 0.1749  target >= 0.64  → FAIL
+  rho  = 0.1703
+  MAE  = 0.8557  target <= 0.82  → FAIL
+  RMSE = 1.1784
+  R²   = -0.004759
+
+BENCHMARK (976 mutations):
+  r    = 0.4669
+  MAE  = 0.7466
+  RMSE = 1.1177
+  SSE  = 1219.3521
+  R²   = 0.155580  (Stage41: 0.278143)
+  ΔR²  = -0.122562  (WORSE)
+
+REPRODUCTION GAP TABLE:
+  Evaluation                            r        MAE
+  ------------------------------------ -------- --------
+  Official README self-consistency     ≈0.74    ≈0.68
+  Official README jack-knife           ≈0.64    ≈0.82
+  Original-code reproduced             N/A (Linux only)
+  Stage43 self-consistency (8 feat)    0.3755   0.7684
+  Stage43 LOCO CV (8 feat)             0.1749   0.8557
+  Stage43 bench r                      0.4669
+  Stage42 paper CV                     0.5088   0.7828
+
+GAP vs OFFICIAL:
+  Self r gap:  0.3645  (2 FoldX features missing)
+  LOCO r gap:  0.4651
+
+VERDICT:
+  Parity status: PARTIAL_PARITY (8/10 computable, FoldX needed for full parity)
+  Champion remains: Stage41 (R² = 0.278143)
+  Stage43 benchmark R² = 0.155580 → BELOW champion
+=========================================================================

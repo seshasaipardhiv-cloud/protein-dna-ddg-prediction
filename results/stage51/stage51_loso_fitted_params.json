@@ -1,0 +1,172 @@
+{
+  "PNBACE_SAMPDI": {
+    "A": {},
+    "B": {
+      "beta": 0.05
+    },
+    "C": {
+      "beta": 0.05,
+      "clip_val": 0.5
+    },
+    "D": {
+      "type": "isotonic"
+    },
+    "E": {
+      "gamma": 0.1
+    },
+    "F": {
+      "beta": 0.0,
+      "med_e41": 0.13667285259374123,
+      "med_abs_c": 0.0
+    },
+    "G": {
+      "beta": -0.43847157404823334
+    },
+    "H": {
+      "coefs": [
+        0.25
+      ]
+    },
+    "I": {
+      "applied": false,
+      "beta": 0.0,
+      "frac_improving_folds": 0.2
+    }
+  },
+  "NABE_grp3": {
+    "A": {},
+    "B": {
+      "beta": 0.05
+    },
+    "C": {
+      "beta": 0.05,
+      "clip_val": 0.5
+    },
+    "D": {
+      "type": "isotonic"
+    },
+    "E": {
+      "gamma": 0.1
+    },
+    "F": {
+      "beta": 0.0,
+      "med_e41": 0.08576562347740438,
+      "med_abs_c": 0.0
+    },
+    "G": {
+      "beta": -0.8366717207424673
+    },
+    "H": {
+      "coefs": [
+        0.25
+      ]
+    },
+    "I": {
+      "applied": false,
+      "beta": 0.0,
+      "frac_improving_folds": 0.0
+    }
+  },
+  "NABE_grp2": {
+    "A": {},
+    "B": {
+      "beta": 0.05
+    },
+    "C": {
+      "beta": 0.05,
+      "clip_val": 0.5
+    },
+    "D": {
+      "type": "isotonic"
+    },
+    "E": {
+      "gamma": 0.1
+    },
+    "F": {
+      "beta": 0.0,
+      "med_e41": 0.08524383851362315,
+      "med_abs_c": 0.0
+    },
+    "G": {
+      "beta": -0.7796460189208003
+    },
+    "H": {
+      "coefs": [
+        0.25
+      ]
+    },
+    "I": {
+      "applied": false,
+      "beta": 0.0,
+      "frac_improving_folds": 0.0
+    }
+  },
+  "NABE_grp0": {
+    "A": {},
+    "B": {
+      "beta": 0.05
+    },
+    "C": {
+      "beta": 0.05,
+      "clip_val": 0.5
+    },
+    "D": {
+      "type": "isotonic"
+    },
+    "E": {
+      "gamma": 0.1
+    },
+    "F": {
+      "beta": 0.0,
+      "med_e41": 0.05856545075364239,
+      "med_abs_c": 0.0
+    },
+    "G": {
+      "beta": -0.9851271735180032
+    },
+    "H": {
+      "coefs": [
+        0.25
+      ]
+    },
+    "I": {
+      "applied": false,
+      "beta": 0.0,
+      "frac_improving_folds": 0.0
+    }
+  },
+  "NABE_grp1": {
+    "A": {},
+    "B": {
+      "beta": 0.05
+    },
+    "C": {
+      "beta": 0.05,
+      "clip_val": 0.5
+    },
+    "D": {
+      "type": "isotonic"
+    },
+    "E": {
+      "gamma": 0.1
+    },
+    "F": {
+      "beta": 0.0,
+      "med_e41": 0.07302233157994453,
+      "med_abs_c": 0.0
+    },
+    "G": {
+      "beta": -0.8804026244973049
+    },
+    "H": {
+      "coefs": [
+        0.25
+      ]
+    },
+    "I": {
+      "applied": false,
+      "beta": 0.0,
+      "frac_improving_folds": 0.0
+    }
+  }
+}

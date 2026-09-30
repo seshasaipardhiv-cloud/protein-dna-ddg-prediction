@@ -1,0 +1,6 @@
+{
+  "permutation_tests": 10000,
+  "observed_diff_mean": -0.00332103265273262,
+  "p_value": 0.0,
+  "statistically_significant": true
+}

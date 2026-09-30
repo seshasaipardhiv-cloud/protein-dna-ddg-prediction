@@ -1,0 +1,48 @@
+{
+  "stage": "Stage41",
+  "model_name": "Stage 41 Leakage-Safe Residual Stacking",
+  "baseline_champion": "Stage 36 Physics Fusion",
+  "stacking_method": "bounded_lbfgs",
+  "max_beta_bound": 0.1,
+  "candidate_channels": [
+    {
+      "name": "c_s37_unconstrained",
+      "source": "Stage 37 OOF unconstrained residual correction",
+      "learned_beta": 0.1,
+      "weight_formula": "beta * (0.907013 * p_A + 0.088879 * p_B)"
+    },
+    {
+      "name": "c_s40_complex_calibrated",
+      "source": "Stage 40 complex-calibrated sign-to-amplitude",
+      "learned_beta": 0.1,
+      "weight_formula": "beta * c_s40"
+    }
+  ],
+  "frozen_benchmark_results": {
+    "R2": 0.27814254261116667,
+    "SSE": 1042.3706863874725,
+    "MAE": 0.7203656711354841,
+    "RMSE": 1.0334421863104781,
+    "Pearson_r": 0.536575956648179,
+    "delta_R2_vs_stage36": 0.008872542611166656,
+    "delta_SSE_vs_stage36": -12.812413612527507
+  },
+  "stability_metrics": {
+    "max_abs_correction": 0.0924467169508334,
+    "p95_abs_correction": 0.05841168154948029,
+    "p99_abs_correction": 0.07138399657736799,
+    "mean_abs_correction": 0.03269115759394046,
+    "std_correction": 0.0363313694331039
+  },
+  "complex_summary": {
+    "n_complexes": 93,
+    "improved_complexes": 53,
+    "worsened_complexes": 40,
+    "unchanged_complexes": 0,
+    "pct_improved": 56.98924731182796,
+    "median_delta_sse": -0.06170325468376081,
+    "mean_delta_sse": -0.13776808078190222,
+    "min_delta_sse": -2.7333958063229034,
+    "max_delta_sse": 0.5526934319823749
+  }
+}

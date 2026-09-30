@@ -1,0 +1,60 @@
+{
+  "multi_seed_evaluation": {
+    "seeds": [
+      11,
+      22,
+      33,
+      44,
+      55
+    ],
+    "overall_mean_alpha": 0.11947048455476761,
+    "overall_std_alpha": 0.0,
+    "seed_records": [
+      {
+        "seed": 11,
+        "mean_alpha": 0.11947048455476761,
+        "std_alpha": 0.10969878733158112,
+        "min_alpha": 1.9371509552001953e-07,
+        "max_alpha": 0.30000001192092896
+      },
+      {
+        "seed": 22,
+        "mean_alpha": 0.11947048455476761,
+        "std_alpha": 0.10969878733158112,
+        "min_alpha": 1.9371509552001953e-07,
+        "max_alpha": 0.30000001192092896
+      },
+      {
+        "seed": 33,
+        "mean_alpha": 0.11947048455476761,
+        "std_alpha": 0.10969878733158112,
+        "min_alpha": 1.9371509552001953e-07,
+        "max_alpha": 0.30000001192092896
+      },
+      {
+        "seed": 44,
+        "mean_alpha": 0.11947048455476761,
+        "std_alpha": 0.10969878733158112,
+        "min_alpha": 1.9371509552001953e-07,
+        "max_alpha": 0.30000001192092896
+      },
+      {
+        "seed": 55,
+        "mean_alpha": 0.11947048455476761,
+        "std_alpha": 0.10969878733158112,
+        "min_alpha": 1.9371509552001953e-07,
+        "max_alpha": 0.30000001192092896
+      }
+    ]
+  },
+  "artifact_hashes": {
+    "results/stage22/STAGE22_FROZEN_CONFIG.json": "a124b82cdec40c5185adf1eace28b1b27cf8f6c66fdc669e0a3684d74bb7f71c",
+    "results/stage22/stage22_benchmark_results.json": "27b42f3fc23d0ffa42c2b62b10e6d0ea94fa9af403c3c055cb16e9855f5d9e52",
+    "results/stage22/stage22_bootstrap.json": "f847157d30bf717e2aa70d1c56355ace9f2d8ae44b49f95f6dbaf192f4ad116d",
+    "results/stage22/stage22_permutation.json": "bc07d15dd4b0459414c13d8f27eb569e0c95f47d736aaffbbc98916ab716325b",
+    "results/stage22/stage22_negative_controls.json": "fb775e0d3da0f9216e8e1394ad82defc24d1d8d1cf35e8b94e1eb6bbe3952c90",
+    "data/stage22/stage22_final_predictions.npz": "6821b46f4f1eb931361c9ac3396d612d77f7ba7e309b535ef653afa13af72a3d",
+    "models/stage22/contextual_alpha_gate.pt": "fecabcb52b0b2ca2e40cf58f5c43e7c95390450d44ea7aee7d8dab22b678df02"
+  },
+  "status": "VERIFIED"
+}

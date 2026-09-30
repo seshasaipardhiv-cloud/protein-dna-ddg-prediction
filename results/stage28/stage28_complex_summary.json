@@ -1,0 +1,58 @@
+{
+  "total_complexes": 93,
+  "improved_complexes": 0,
+  "worsened_complexes": 0,
+  "unchanged_complexes": 93,
+  "pct_improved": 0.0,
+  "median_complex_delta_sse": 0.0,
+  "best_complex": {
+    "pdb_id": "1A02",
+    "n_mutations": 32,
+    "sse_stage26": 4.345685040059864,
+    "sse_stage28": 4.345685040059864,
+    "delta_sse": 0.0,
+    "status": "UNCHANGED"
+  },
+  "worst_complex": {
+    "pdb_id": "6CRO",
+    "n_mutations": 4,
+    "sse_stage26": 8.69137954759894,
+    "sse_stage28": 8.69137954759894,
+    "delta_sse": 0.0,
+    "status": "UNCHANGED"
+  },
+  "subgroups": {
+    "protein_mutations": {
+      "n": 976,
+      "sse_cand": 1071.5328254694891,
+      "sse_base": 1071.5328254694891,
+      "delta_sse": 0.0,
+      "r2_cand": 0.25794733057463126,
+      "r2_base": 0.25794733057463126,
+      "delta_r2": 0.0,
+      "mae_cand": 0.7307723603348276,
+      "rmse_cand": 1.0477986415857308,
+      "r_cand": 0.5248351199011742
+    },
+    "dna_mutations": {
+      "n": 0,
+      "sse_cand": 0.0,
+      "sse_base": 0.0,
+      "delta_sse": 0.0,
+      "r2_cand": 0.0,
+      "r2_base": 0.0,
+      "delta_r2": 0.0,
+      "mae_cand": 0.0,
+      "rmse_cand": 0.0,
+      "r_cand": 0.0
+    }
+  },
+  "error_concentration": {
+    "total_sse_gain": 0.0,
+    "gain_top_1pct": 0.0,
+    "gain_top_5pct": 0.0,
+    "gain_top_10pct": 0.0,
+    "gain_top_25pct": 0.0,
+    "gain_remaining_75pct": 0.0
+  }
+}

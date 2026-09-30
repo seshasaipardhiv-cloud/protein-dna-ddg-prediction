@@ -1,0 +1,67 @@
+STAGE 17 FINAL RESULT
+
+External pretraining pool:
+2,639 mutations
+
+Stage 16 filtered pool:
+2,263 mutations
+
+Stage 16 excluded:
+376 mutations
+
+Stage 14/15 champion:
+R² = 0.2497
+SSE = 1083.5003
+
+Full 2,639 residual-transfer system:
+R² = 0.2500
+
+Filtered 2,263 residual-transfer system:
+R² = 0.2497
+
+Best Stage 17 candidate:
+Gated_Specialist_Mixture (R² = 0.2497, SSE = 1083.4773, r = 0.5236)
+
+Final benchmark:
+R² = 0.2497
+
+ΔR² vs champion:
++0.0000
+
+Pearson r:
+0.5236
+
+Pearson r²:
+0.2741
+
+MAE:
+0.7365
+
+RMSE:
+1.0536
+
+SSE:
+1083.4773
+
+SST:
+1444.0118
+
+Bootstrap:
+ΔR² = +0.0000
+95% CI = [0.0000, 0.0000]
+p = 0.0000
+
+Cases improved:
+277
+
+Cases worsened:
+215
+
+Cases unchanged:
+484
+
+Benchmark leakage:
+0
+
+Regression tests:
+ALL PASS

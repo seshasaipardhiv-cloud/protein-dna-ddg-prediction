@@ -1,0 +1,26 @@
+{
+  "point_delta_sse_vs_s64": -5.966536910710943,
+  "point_delta_r2_vs_s64": 0.004131917004217655,
+  "point_delta_sse_vs_s66": 7.644791821803665e-08,
+  "point_delta_r2_vs_s66": -5.294133899600865e-11,
+  "mutation_bootstrap_95ci_sse_vs_s64": [
+    -11.035054141658614,
+    -0.8419811023064018
+  ],
+  "mutation_bootstrap_95ci_r2_vs_s64": [
+    0.0005830846412102723,
+    0.007641941805225283
+  ],
+  "complex_bootstrap_95ci_sse_vs_s64": [
+    -12.373866483511641,
+    0.6928608623363082
+  ],
+  "complex_bootstrap_95ci_r2_vs_s64": [
+    -0.00047981662084500826,
+    0.008569089590203924
+  ],
+  "paired_permutation_p_vs_s64": 0.01226,
+  "complex_sign_test_improved_vs_s64": 58,
+  "complex_sign_test_improved_vs_s66": 11,
+  "total_unseen_complexes": 93
+}

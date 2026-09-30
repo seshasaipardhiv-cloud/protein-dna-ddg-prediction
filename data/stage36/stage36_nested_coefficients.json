@@ -1,0 +1,112 @@
+{
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "seed_summaries": [
+    {
+      "seed": 11,
+      "alpha_A_mean": 0.1,
+      "alpha_A_std": 0.0,
+      "alpha_A_median": 0.1,
+      "alpha_A_range": [
+        0.1,
+        0.1
+      ],
+      "alpha_B_mean": 0.1,
+      "alpha_B_std": 0.0,
+      "alpha_B_median": 0.1,
+      "alpha_B_range": [
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "seed": 22,
+      "alpha_A_mean": 0.1,
+      "alpha_A_std": 0.0,
+      "alpha_A_median": 0.1,
+      "alpha_A_range": [
+        0.1,
+        0.1
+      ],
+      "alpha_B_mean": 0.1,
+      "alpha_B_std": 0.0,
+      "alpha_B_median": 0.1,
+      "alpha_B_range": [
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "seed": 33,
+      "alpha_A_mean": 0.1,
+      "alpha_A_std": 0.0,
+      "alpha_A_median": 0.1,
+      "alpha_A_range": [
+        0.1,
+        0.1
+      ],
+      "alpha_B_mean": 0.1,
+      "alpha_B_std": 0.0,
+      "alpha_B_median": 0.1,
+      "alpha_B_range": [
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "seed": 44,
+      "alpha_A_mean": 0.1,
+      "alpha_A_std": 0.0,
+      "alpha_A_median": 0.1,
+      "alpha_A_range": [
+        0.1,
+        0.1
+      ],
+      "alpha_B_mean": 0.1,
+      "alpha_B_std": 0.0,
+      "alpha_B_median": 0.1,
+      "alpha_B_range": [
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "seed": 55,
+      "alpha_A_mean": 0.1,
+      "alpha_A_std": 0.0,
+      "alpha_A_median": 0.1,
+      "alpha_A_range": [
+        0.1,
+        0.1
+      ],
+      "alpha_B_mean": 0.1,
+      "alpha_B_std": 0.0,
+      "alpha_B_median": 0.1,
+      "alpha_B_range": [
+        0.1,
+        0.1
+      ]
+    }
+  ],
+  "global_alpha_A": {
+    "mean": 0.10000000000000002,
+    "std": 1.3877787807814457e-17,
+    "median": 0.1,
+    "min": 0.1,
+    "max": 0.1
+  },
+  "global_alpha_B": {
+    "mean": 0.10000000000000002,
+    "std": 1.3877787807814457e-17,
+    "median": 0.1,
+    "min": 0.1,
+    "max": 0.1
+  },
+  "recommended_deliverable_alpha_A": 0.1,
+  "recommended_deliverable_alpha_B": 0.1
+}

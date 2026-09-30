@@ -1,0 +1,8 @@
+{
+  "n_perm": 10000,
+  "observed_stat_delta_sse": -8.100269081936571e-05,
+  "mean_perm_stat": 6.384117736065946e-07,
+  "std_perm_stat": 6.673231359991425e-05,
+  "permutation_p_value": 0.2239,
+  "permutation_p_str": "0.2239"
+}

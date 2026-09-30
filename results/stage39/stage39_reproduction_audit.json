@@ -1,0 +1,12 @@
+{
+  "max_diff": 1.9522514715930583e-09,
+  "stage36_r2_reproduced": 0.2692697401086409,
+  "stage36_sse_reproduced": 1055.1831179001892,
+  "stage35_r2_reproduced": 0.2670250715615645,
+  "stage35_sse_reproduced": 1058.4244457692564,
+  "stage36_r2_official": 0.26927,
+  "stage36_sse_official": 1055.1831,
+  "reproduction_passed": true,
+  "alpha_A_stored": 0.02,
+  "alpha_B_stored": 0.01
+}

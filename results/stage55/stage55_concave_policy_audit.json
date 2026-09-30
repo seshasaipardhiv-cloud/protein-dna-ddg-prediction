@@ -1,0 +1,19 @@
+{
+  "concave_fraction": 1.0,
+  "oscillatory_curves": 0,
+  "n_mutations": 1180,
+  "action_grid_sorted": [
+    -0.05,
+    -0.03,
+    -0.02,
+    -0.01,
+    -0.005,
+    0.0,
+    0.005,
+    0.01,
+    0.02,
+    0.03,
+    0.05
+  ],
+  "status": "PASS"
+}

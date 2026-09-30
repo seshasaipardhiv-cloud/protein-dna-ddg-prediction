@@ -1,0 +1,12 @@
+{
+  "linear_slope": 0.5596981806755628,
+  "linear_intercept": -0.4188604184920238,
+  "optimal_oof_alpha": 0.0,
+  "best_oof_sse": 985.5901380352974,
+  "baseline_oof_sse": 985.5901380352974,
+  "mean_benchmark_sigma": 1.0321383556648531,
+  "ece": 0.045058823529411735,
+  "p33_cutoff": 3.4814423812644626,
+  "p66_cutoff": 5.190266546440046,
+  "p95_cutoff": 8.83891777152569
+}

@@ -1,0 +1,26 @@
+{
+  "stage": 50,
+  "title": "STAGE 50 FORENSIC LEAKAGE AUDIT",
+  "complex_disjointness": {
+    "n_training_complexes": 258,
+    "n_benchmark_complexes": 93,
+    "n_overlapping_complexes": 0,
+    "status": "PASSED_STRICTLY_DISJOINT"
+  },
+  "target_separation": {
+    "benchmark_labels_used_in_domain_classifier": false,
+    "benchmark_labels_used_in_density_ratio_estimation": false,
+    "benchmark_labels_used_in_clipping_selection": false,
+    "benchmark_labels_used_in_quantile_mapping": false,
+    "benchmark_labels_used_in_candidate_competition": false,
+    "benchmark_labels_used_in_stopping": false,
+    "status": "PASSED_ZERO_LEAKAGE"
+  },
+  "governance_integrity": {
+    "benchmark_frozen_flag": true,
+    "pipeline_sha256_hash": "1e06681b4a9dc5561b98410337aa5e15251948015826ccee104237606bf6de3c",
+    "evaluated_strictly_once": true,
+    "status": "PASSED_PRE_REGISTERED_FROZEN"
+  },
+  "final_audit_verdict": "VERIFIED_LEAKAGE_FREE"
+}

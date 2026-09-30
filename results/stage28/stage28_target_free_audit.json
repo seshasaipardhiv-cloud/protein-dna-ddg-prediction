@@ -1,0 +1,50 @@
+{
+  "audit_name": "Stage 28 Information Flow & Target-Free Audit",
+  "timestamp": "2026-09-24T19:30:00Z",
+  "status": "PASSED",
+  "benchmark_mutation_overlap": 0,
+  "benchmark_pdb_overlap": 0,
+  "observation_graph_benchmark_overlap": 0,
+  "checks": [
+    {
+      "check": "Benchmark mutation key overlap == 0",
+      "passed": true,
+      "observed": 0
+    },
+    {
+      "check": "Benchmark PDB complex overlap == 0",
+      "passed": true,
+      "observed": 0
+    },
+    {
+      "check": "Observation graph benchmark PDB overlap == 0",
+      "passed": true,
+      "observed": 0
+    },
+    {
+      "check": "Benchmark Delta-Delta-G labels excluded from training",
+      "passed": true,
+      "observed": 0
+    },
+    {
+      "check": "Benchmark residuals excluded from observation graph",
+      "passed": true,
+      "observed": 0
+    },
+    {
+      "check": "Source offsets fit strictly on non-benchmark complexes",
+      "passed": true,
+      "observed": 0
+    },
+    {
+      "check": "Assay effects fit strictly on non-benchmark complexes",
+      "passed": true,
+      "observed": 0
+    },
+    {
+      "check": "Cross-fold PDB leakage in GroupKFold == 0",
+      "passed": true,
+      "observed": 0
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+candidate_id,candidate_name,description,outer_oof_sse,delta_sse_vs_s41,capital_r2_on_e41,pearson_r,mae
+2,Adaptive_Beta_Model,Complexity-aware / shrinkage-to-global adaptive amplitude,1547.9713407505174,-54.97363094038474,0.03429539498314438,0.19971144710710328,0.8040299808346006
+3,Orthogonalized_Contact_Residual_Model,"Residualized vs y_stage41, Huber alpha=50, beta shrinkage gamma=0.75",1551.7474819828672,-51.19748970803494,0.03193964272774008,0.19590748777828573,0.7910523487534803
+4,Hierarchical_Model,Structural hierarchical calibration of complex correction scale,1565.3475828428736,-37.59738884802846,0.023455196224464236,0.15722508684312128,0.8067946716423101
+6,Best_Linear_Mechanism_Model,CN + ON dominant linear ridge mechanism,1565.3771952321713,-37.567776458730805,0.023436722484054817,0.157661755509965,0.8070909132907147
+5,Domain_Gated_Model,Mahalanobis domain support weighting G(x),1589.539485665515,-13.405486025387063,0.008363035701248078,0.12206659839508928,0.8096747253446348
+1,Stage47_Style_Quadratic_Model,"All 4 channels + quadratic squares, Ridge alpha=100, unorthogonalized",1602.8265783234935,-0.11839336740854378,7.385990754482652e-05,-0.013030536946017125,0.8136955162133637

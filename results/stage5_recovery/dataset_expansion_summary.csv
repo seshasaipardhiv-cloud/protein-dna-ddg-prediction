@@ -1,0 +1,2 @@
+total_training_mutations,protein_mutations_gold,dna_mutations_gold,mutations_silver,independent_complexes,small_effect_count,extreme_effect_count,dna_single_base_status
+1300,850,450,0,249,589,168,unavailable

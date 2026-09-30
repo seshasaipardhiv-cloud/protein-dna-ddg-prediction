@@ -1,0 +1,10 @@
+{
+  "num_samples": 1180,
+  "type1_same_env_diff_mut_count": 282,
+  "type1_mean_similarity": 0.48026052347045933,
+  "type2_same_mut_diff_env_count": 1098,
+  "type2_mean_similarity": 0.8580875921730515,
+  "type3_opposite_transformation_count": 690,
+  "type3_mean_similarity": 0.23617846431368966,
+  "hard_negative_discrimination_margin": 0.3778270687025922
+}

@@ -1,0 +1,3060 @@
+{
+  "num_complexes": 258,
+  "multi_mutation_complexes": 192,
+  "single_mutation_complexes": 66,
+  "total_mutations": 1180,
+  "meta_tasks": {
+    "10MH": {
+      "n_total": 6,
+      "support_indices": [
+        0,
+        1,
+        5
+      ],
+      "query_indices": [
+        2,
+        4,
+        3
+      ]
+    },
+    "1AZQ": {
+      "n_total": 2,
+      "support_indices": [
+        7
+      ],
+      "query_indices": [
+        6
+      ]
+    },
+    "1B94": {
+      "n_total": 2,
+      "support_indices": [
+        9
+      ],
+      "query_indices": [
+        8
+      ]
+    },
+    "1BDT": {
+      "n_total": 1,
+      "support_indices": [
+        10
+      ],
+      "query_indices": [
+        10
+      ]
+    },
+    "1BF5": {
+      "n_total": 1,
+      "support_indices": [
+        11
+      ],
+      "query_indices": [
+        11
+      ]
+    },
+    "1BP7": {
+      "n_total": 4,
+      "support_indices": [
+        15,
+        12
+      ],
+      "query_indices": [
+        13,
+        14
+      ]
+    },
+    "1BPX": {
+      "n_total": 12,
+      "support_indices": [
+        16,
+        27,
+        25,
+        17,
+        24,
+        21
+      ],
+      "query_indices": [
+        18,
+        19,
+        20,
+        23,
+        26,
+        22
+      ]
+    },
+    "1BPY": {
+      "n_total": 1,
+      "support_indices": [
+        28
+      ],
+      "query_indices": [
+        28
+      ]
+    },
+    "1CKT": {
+      "n_total": 4,
+      "support_indices": [
+        32,
+        31
+      ],
+      "query_indices": [
+        29,
+        30
+      ]
+    },
+    "1CLQ": {
+      "n_total": 2,
+      "support_indices": [
+        33
+      ],
+      "query_indices": [
+        34
+      ]
+    },
+    "1CMA": {
+      "n_total": 4,
+      "support_indices": [
+        37,
+        35
+      ],
+      "query_indices": [
+        38,
+        36
+      ]
+    },
+    "1CRX": {
+      "n_total": 4,
+      "support_indices": [
+        40,
+        41
+      ],
+      "query_indices": [
+        39,
+        42
+      ]
+    },
+    "1EBM": {
+      "n_total": 2,
+      "support_indices": [
+        44
+      ],
+      "query_indices": [
+        43
+      ]
+    },
+    "1ECR": {
+      "n_total": 3,
+      "support_indices": [
+        46
+      ],
+      "query_indices": [
+        45,
+        47
+      ]
+    },
+    "1FOS": {
+      "n_total": 18,
+      "support_indices": [
+        65,
+        49,
+        53,
+        48,
+        58,
+        55,
+        52,
+        60,
+        56
+      ],
+      "query_indices": [
+        51,
+        54,
+        59,
+        50,
+        64,
+        61,
+        62,
+        63,
+        57
+      ]
+    },
+    "1G9Z": {
+      "n_total": 4,
+      "support_indices": [
+        68,
+        67
+      ],
+      "query_indices": [
+        66,
+        69
+      ]
+    },
+    "1GXP": {
+      "n_total": 4,
+      "support_indices": [
+        70,
+        72
+      ],
+      "query_indices": [
+        73,
+        71
+      ]
+    },
+    "1H88": {
+      "n_total": 3,
+      "support_indices": [
+        76
+      ],
+      "query_indices": [
+        75,
+        74
+      ]
+    },
+    "1HJB": {
+      "n_total": 11,
+      "support_indices": [
+        86,
+        87,
+        79,
+        77,
+        82
+      ],
+      "query_indices": [
+        84,
+        83,
+        85,
+        80,
+        78,
+        81
+      ]
+    },
+    "1HJC": {
+      "n_total": 16,
+      "support_indices": [
+        102,
+        99,
+        94,
+        90,
+        92,
+        98,
+        97,
+        96
+      ],
+      "query_indices": [
+        93,
+        100,
+        103,
+        95,
+        89,
+        91,
+        88,
+        101
+      ]
+    },
+    "1IG9": {
+      "n_total": 11,
+      "support_indices": [
+        108,
+        106,
+        114,
+        104,
+        112
+      ],
+      "query_indices": [
+        111,
+        110,
+        109,
+        107,
+        113,
+        105
+      ]
+    },
+    "1IO4": {
+      "n_total": 10,
+      "support_indices": [
+        120,
+        117,
+        122,
+        118,
+        115
+      ],
+      "query_indices": [
+        123,
+        124,
+        121,
+        116,
+        119
+      ]
+    },
+    "1JK1": {
+      "n_total": 1,
+      "support_indices": [
+        125
+      ],
+      "query_indices": [
+        125
+      ]
+    },
+    "1K82": {
+      "n_total": 10,
+      "support_indices": [
+        127,
+        131,
+        128,
+        130,
+        129
+      ],
+      "query_indices": [
+        133,
+        135,
+        132,
+        134,
+        126
+      ]
+    },
+    "1KBU": {
+      "n_total": 2,
+      "support_indices": [
+        137
+      ],
+      "query_indices": [
+        136
+      ]
+    },
+    "1KFS": {
+      "n_total": 7,
+      "support_indices": [
+        139,
+        141,
+        142
+      ],
+      "query_indices": [
+        144,
+        143,
+        140,
+        138
+      ]
+    },
+    "1L5U": {
+      "n_total": 3,
+      "support_indices": [
+        147
+      ],
+      "query_indices": [
+        145,
+        146
+      ]
+    },
+    "1LBG": {
+      "n_total": 6,
+      "support_indices": [
+        153,
+        152,
+        150
+      ],
+      "query_indices": [
+        151,
+        148,
+        149
+      ]
+    },
+    "1MSE": {
+      "n_total": 15,
+      "support_indices": [
+        166,
+        159,
+        167,
+        162,
+        163,
+        157,
+        156
+      ],
+      "query_indices": [
+        158,
+        168,
+        164,
+        160,
+        154,
+        155,
+        165,
+        161
+      ]
+    },
+    "1MWJ": {
+      "n_total": 4,
+      "support_indices": [
+        172,
+        170
+      ],
+      "query_indices": [
+        171,
+        169
+      ]
+    },
+    "1N6Q": {
+      "n_total": 4,
+      "support_indices": [
+        174,
+        176
+      ],
+      "query_indices": [
+        173,
+        175
+      ]
+    },
+    "1NJZ": {
+      "n_total": 1,
+      "support_indices": [
+        177
+      ],
+      "query_indices": [
+        177
+      ]
+    },
+    "1NK0": {
+      "n_total": 1,
+      "support_indices": [
+        178
+      ],
+      "query_indices": [
+        178
+      ]
+    },
+    "1NNE": {
+      "n_total": 4,
+      "support_indices": [
+        182,
+        179
+      ],
+      "query_indices": [
+        181,
+        180
+      ]
+    },
+    "1NOY": {
+      "n_total": 1,
+      "support_indices": [
+        183
+      ],
+      "query_indices": [
+        183
+      ]
+    },
+    "1NWQ": {
+      "n_total": 4,
+      "support_indices": [
+        187,
+        184
+      ],
+      "query_indices": [
+        186,
+        185
+      ]
+    },
+    "1OH6": {
+      "n_total": 1,
+      "support_indices": [
+        188
+      ],
+      "query_indices": [
+        188
+      ]
+    },
+    "1OUQ": {
+      "n_total": 2,
+      "support_indices": [
+        190
+      ],
+      "query_indices": [
+        189
+      ]
+    },
+    "1PVI": {
+      "n_total": 8,
+      "support_indices": [
+        195,
+        193,
+        191,
+        194
+      ],
+      "query_indices": [
+        196,
+        192,
+        198,
+        197
+      ]
+    },
+    "1QBJ": {
+      "n_total": 4,
+      "support_indices": [
+        200,
+        199
+      ],
+      "query_indices": [
+        202,
+        201
+      ]
+    },
+    "1QP9": {
+      "n_total": 1,
+      "support_indices": [
+        203
+      ],
+      "query_indices": [
+        203
+      ]
+    },
+    "1QPZ": {
+      "n_total": 1,
+      "support_indices": [
+        204
+      ],
+      "query_indices": [
+        204
+      ]
+    },
+    "1QSS": {
+      "n_total": 1,
+      "support_indices": [
+        205
+      ],
+      "query_indices": [
+        205
+      ]
+    },
+    "1QSY": {
+      "n_total": 3,
+      "support_indices": [
+        208
+      ],
+      "query_indices": [
+        207,
+        206
+      ]
+    },
+    "1QTM": {
+      "n_total": 2,
+      "support_indices": [
+        209
+      ],
+      "query_indices": [
+        210
+      ]
+    },
+    "1R0A": {
+      "n_total": 3,
+      "support_indices": [
+        213
+      ],
+      "query_indices": [
+        211,
+        212
+      ]
+    },
+    "1R7M": {
+      "n_total": 2,
+      "support_indices": [
+        215
+      ],
+      "query_indices": [
+        214
+      ]
+    },
+    "1RTD": {
+      "n_total": 30,
+      "support_indices": [
+        243,
+        220,
+        236,
+        218,
+        223,
+        231,
+        216,
+        233,
+        238,
+        224,
+        239,
+        235,
+        242,
+        229,
+        241
+      ],
+      "query_indices": [
+        232,
+        227,
+        221,
+        240,
+        225,
+        217,
+        237,
+        234,
+        245,
+        244,
+        219,
+        226,
+        230,
+        228,
+        222
+      ]
+    },
+    "1S40": {
+      "n_total": 8,
+      "support_indices": [
+        251,
+        253,
+        247,
+        252
+      ],
+      "query_indices": [
+        248,
+        246,
+        250,
+        249
+      ]
+    },
+    "1SKM": {
+      "n_total": 1,
+      "support_indices": [
+        254
+      ],
+      "query_indices": [
+        254
+      ]
+    },
+    "1T05": {
+      "n_total": 1,
+      "support_indices": [
+        255
+      ],
+      "query_indices": [
+        255
+      ]
+    },
+    "1T8E": {
+      "n_total": 4,
+      "support_indices": [
+        259,
+        257
+      ],
+      "query_indices": [
+        256,
+        258
+      ]
+    },
+    "1TK5": {
+      "n_total": 4,
+      "support_indices": [
+        261,
+        262
+      ],
+      "query_indices": [
+        263,
+        260
+      ]
+    },
+    "1TW8": {
+      "n_total": 1,
+      "support_indices": [
+        264
+      ],
+      "query_indices": [
+        264
+      ]
+    },
+    "1VFC": {
+      "n_total": 4,
+      "support_indices": [
+        268,
+        265
+      ],
+      "query_indices": [
+        267,
+        266
+      ]
+    },
+    "1W7A": {
+      "n_total": 5,
+      "support_indices": [
+        271,
+        270
+      ],
+      "query_indices": [
+        273,
+        272,
+        269
+      ]
+    },
+    "1XNS": {
+      "n_total": 2,
+      "support_indices": [
+        275
+      ],
+      "query_indices": [
+        274
+      ]
+    },
+    "1XO0": {
+      "n_total": 2,
+      "support_indices": [
+        276
+      ],
+      "query_indices": [
+        277
+      ]
+    },
+    "1XSL": {
+      "n_total": 2,
+      "support_indices": [
+        278
+      ],
+      "query_indices": [
+        279
+      ]
+    },
+    "1XSN": {
+      "n_total": 11,
+      "support_indices": [
+        283,
+        289,
+        290,
+        288,
+        285
+      ],
+      "query_indices": [
+        287,
+        284,
+        280,
+        282,
+        281,
+        286
+      ]
+    },
+    "2ASD": {
+      "n_total": 1,
+      "support_indices": [
+        291
+      ],
+      "query_indices": [
+        291
+      ]
+    },
+    "2C7A": {
+      "n_total": 1,
+      "support_indices": [
+        292
+      ],
+      "query_indices": [
+        292
+      ]
+    },
+    "2CCZ": {
+      "n_total": 12,
+      "support_indices": [
+        301,
+        303,
+        296,
+        304,
+        295,
+        302
+      ],
+      "query_indices": [
+        293,
+        300,
+        297,
+        299,
+        298,
+        294
+      ]
+    },
+    "2ER8": {
+      "n_total": 9,
+      "support_indices": [
+        306,
+        305,
+        309,
+        313
+      ],
+      "query_indices": [
+        307,
+        308,
+        311,
+        312,
+        310
+      ]
+    },
+    "2ERE": {
+      "n_total": 18,
+      "support_indices": [
+        325,
+        328,
+        323,
+        320,
+        329,
+        316,
+        330,
+        321,
+        326
+      ],
+      "query_indices": [
+        322,
+        314,
+        324,
+        327,
+        331,
+        315,
+        317,
+        318,
+        319
+      ]
+    },
+    "2FD8": {
+      "n_total": 4,
+      "support_indices": [
+        335,
+        332
+      ],
+      "query_indices": [
+        333,
+        334
+      ]
+    },
+    "2FMP": {
+      "n_total": 12,
+      "support_indices": [
+        341,
+        344,
+        340,
+        347,
+        345,
+        337
+      ],
+      "query_indices": [
+        343,
+        336,
+        346,
+        342,
+        339,
+        338
+      ]
+    },
+    "2FMS": {
+      "n_total": 5,
+      "support_indices": [
+        348,
+        352
+      ],
+      "query_indices": [
+        351,
+        350,
+        349
+      ]
+    },
+    "2FQZ": {
+      "n_total": 5,
+      "support_indices": [
+        353,
+        357
+      ],
+      "query_indices": [
+        356,
+        355,
+        354
+      ]
+    },
+    "2GIE": {
+      "n_total": 1,
+      "support_indices": [
+        358
+      ],
+      "query_indices": [
+        358
+      ]
+    },
+    "2GIG": {
+      "n_total": 1,
+      "support_indices": [
+        359
+      ],
+      "query_indices": [
+        359
+      ]
+    },
+    "2HAX": {
+      "n_total": 2,
+      "support_indices": [
+        360
+      ],
+      "query_indices": [
+        361
+      ]
+    },
+    "2HDD": {
+      "n_total": 10,
+      "support_indices": [
+        368,
+        364,
+        366,
+        367,
+        363
+      ],
+      "query_indices": [
+        362,
+        369,
+        365,
+        370,
+        371
+      ]
+    },
+    "2HMI": {
+      "n_total": 22,
+      "support_indices": [
+        378,
+        383,
+        392,
+        373,
+        390,
+        381,
+        386,
+        385,
+        382,
+        372,
+        384
+      ],
+      "query_indices": [
+        377,
+        379,
+        375,
+        389,
+        388,
+        387,
+        374,
+        391,
+        380,
+        393,
+        376
+      ]
+    },
+    "2HR1": {
+      "n_total": 2,
+      "support_indices": [
+        394
+      ],
+      "query_indices": [
+        395
+      ]
+    },
+    "2HVI": {
+      "n_total": 1,
+      "support_indices": [
+        396
+      ],
+      "query_indices": [
+        396
+      ]
+    },
+    "2ISO": {
+      "n_total": 7,
+      "support_indices": [
+        401,
+        398,
+        400
+      ],
+      "query_indices": [
+        403,
+        399,
+        397,
+        402
+      ]
+    },
+    "2ISP": {
+      "n_total": 6,
+      "support_indices": [
+        406,
+        404,
+        407
+      ],
+      "query_indices": [
+        408,
+        405,
+        409
+      ]
+    },
+    "2KKF": {
+      "n_total": 8,
+      "support_indices": [
+        412,
+        411,
+        416,
+        415
+      ],
+      "query_indices": [
+        413,
+        410,
+        414,
+        417
+      ]
+    },
+    "2KO0": {
+      "n_total": 9,
+      "support_indices": [
+        423,
+        419,
+        426,
+        424
+      ],
+      "query_indices": [
+        418,
+        420,
+        421,
+        425,
+        422
+      ]
+    },
+    "2KTQ": {
+      "n_total": 2,
+      "support_indices": [
+        427
+      ],
+      "query_indices": [
+        428
+      ]
+    },
+    "2LD5": {
+      "n_total": 4,
+      "support_indices": [
+        429,
+        430
+      ],
+      "query_indices": [
+        432,
+        431
+      ]
+    },
+    "2LKX": {
+      "n_total": 1,
+      "support_indices": [
+        433
+      ],
+      "query_indices": [
+        433
+      ]
+    },
+    "2M2W": {
+      "n_total": 2,
+      "support_indices": [
+        435
+      ],
+      "query_indices": [
+        434
+      ]
+    },
+    "2MNA": {
+      "n_total": 8,
+      "support_indices": [
+        436,
+        439,
+        437,
+        438
+      ],
+      "query_indices": [
+        440,
+        442,
+        443,
+        441
+      ]
+    },
+    "2MOE": {
+      "n_total": 1,
+      "support_indices": [
+        444
+      ],
+      "query_indices": [
+        444
+      ]
+    },
+    "2NNY": {
+      "n_total": 1,
+      "support_indices": [
+        445
+      ],
+      "query_indices": [
+        445
+      ]
+    },
+    "2NOE": {
+      "n_total": 1,
+      "support_indices": [
+        446
+      ],
+      "query_indices": [
+        446
+      ]
+    },
+    "2NOF": {
+      "n_total": 1,
+      "support_indices": [
+        447
+      ],
+      "query_indices": [
+        447
+      ]
+    },
+    "2NOZ": {
+      "n_total": 1,
+      "support_indices": [
+        448
+      ],
+      "query_indices": [
+        448
+      ]
+    },
+    "2NTZ": {
+      "n_total": 3,
+      "support_indices": [
+        450
+      ],
+      "query_indices": [
+        449,
+        451
+      ]
+    },
+    "2PXI": {
+      "n_total": 1,
+      "support_indices": [
+        452
+      ],
+      "query_indices": [
+        452
+      ]
+    },
+    "2QBY": {
+      "n_total": 7,
+      "support_indices": [
+        458,
+        459,
+        455
+      ],
+      "query_indices": [
+        456,
+        453,
+        457,
+        454
+      ]
+    },
+    "2QFJ": {
+      "n_total": 3,
+      "support_indices": [
+        461
+      ],
+      "query_indices": [
+        462,
+        460
+      ]
+    },
+    "2UZK": {
+      "n_total": 3,
+      "support_indices": [
+        465
+      ],
+      "query_indices": [
+        464,
+        463
+      ]
+    },
+    "2VLA": {
+      "n_total": 4,
+      "support_indices": [
+        466,
+        467
+      ],
+      "query_indices": [
+        469,
+        468
+      ]
+    },
+    "2VS8": {
+      "n_total": 3,
+      "support_indices": [
+        472
+      ],
+      "query_indices": [
+        471,
+        470
+      ]
+    },
+    "2VWJ": {
+      "n_total": 10,
+      "support_indices": [
+        474,
+        479,
+        480,
+        481,
+        482
+      ],
+      "query_indices": [
+        476,
+        475,
+        478,
+        477,
+        473
+      ]
+    },
+    "2VY1": {
+      "n_total": 2,
+      "support_indices": [
+        483
+      ],
+      "query_indices": [
+        484
+      ]
+    },
+    "2WTU": {
+      "n_total": 2,
+      "support_indices": [
+        486
+      ],
+      "query_indices": [
+        485
+      ]
+    },
+    "2WWY": {
+      "n_total": 2,
+      "support_indices": [
+        488
+      ],
+      "query_indices": [
+        487
+      ]
+    },
+    "2XHB": {
+      "n_total": 2,
+      "support_indices": [
+        490
+      ],
+      "query_indices": [
+        489
+      ]
+    },
+    "3AU6": {
+      "n_total": 2,
+      "support_indices": [
+        491
+      ],
+      "query_indices": [
+        492
+      ]
+    },
+    "3BDN": {
+      "n_total": 4,
+      "support_indices": [
+        494,
+        496
+      ],
+      "query_indices": [
+        495,
+        493
+      ]
+    },
+    "3BS1": {
+      "n_total": 4,
+      "support_indices": [
+        498,
+        500
+      ],
+      "query_indices": [
+        499,
+        497
+      ]
+    },
+    "3C2I": {
+      "n_total": 12,
+      "support_indices": [
+        501,
+        505,
+        507,
+        504,
+        508,
+        510
+      ],
+      "query_indices": [
+        512,
+        511,
+        506,
+        509,
+        502,
+        503
+      ]
+    },
+    "3C2M": {
+      "n_total": 6,
+      "support_indices": [
+        513,
+        517,
+        516
+      ],
+      "query_indices": [
+        518,
+        515,
+        514
+      ]
+    },
+    "3CLC": {
+      "n_total": 4,
+      "support_indices": [
+        520,
+        521
+      ],
+      "query_indices": [
+        522,
+        519
+      ]
+    },
+    "3DVO": {
+      "n_total": 8,
+      "support_indices": [
+        526,
+        523,
+        529,
+        530
+      ],
+      "query_indices": [
+        524,
+        527,
+        528,
+        525
+      ]
+    },
+    "3GQC": {
+      "n_total": 16,
+      "support_indices": [
+        541,
+        533,
+        546,
+        536,
+        531,
+        544,
+        535,
+        534
+      ],
+      "query_indices": [
+        545,
+        537,
+        540,
+        542,
+        543,
+        538,
+        539,
+        532
+      ]
+    },
+    "3HDD": {
+      "n_total": 2,
+      "support_indices": [
+        547
+      ],
+      "query_indices": [
+        548
+      ]
+    },
+    "3IMB": {
+      "n_total": 4,
+      "support_indices": [
+        550,
+        549
+      ],
+      "query_indices": [
+        551,
+        552
+      ]
+    },
+    "3ISB": {
+      "n_total": 2,
+      "support_indices": [
+        554
+      ],
+      "query_indices": [
+        553
+      ]
+    },
+    "3IV5": {
+      "n_total": 3,
+      "support_indices": [
+        555
+      ],
+      "query_indices": [
+        557,
+        556
+      ]
+    },
+    "3K4X": {
+      "n_total": 1,
+      "support_indices": [
+        558
+      ],
+      "query_indices": [
+        558
+      ]
+    },
+    "3KDE": {
+      "n_total": 4,
+      "support_indices": [
+        560,
+        559
+      ],
+      "query_indices": [
+        561,
+        562
+      ]
+    },
+    "3KK1": {
+      "n_total": 1,
+      "support_indices": [
+        563
+      ],
+      "query_indices": [
+        563
+      ]
+    },
+    "3KLF": {
+      "n_total": 3,
+      "support_indices": [
+        566
+      ],
+      "query_indices": [
+        564,
+        565
+      ]
+    },
+    "3KMD": {
+      "n_total": 8,
+      "support_indices": [
+        574,
+        569,
+        570,
+        573
+      ],
+      "query_indices": [
+        571,
+        572,
+        568,
+        567
+      ]
+    },
+    "3KTQ": {
+      "n_total": 3,
+      "support_indices": [
+        577
+      ],
+      "query_indices": [
+        575,
+        576
+      ]
+    },
+    "3LSP": {
+      "n_total": 5,
+      "support_indices": [
+        580,
+        578
+      ],
+      "query_indices": [
+        582,
+        579,
+        581
+      ]
+    },
+    "3LSR": {
+      "n_total": 4,
+      "support_indices": [
+        583,
+        586
+      ],
+      "query_indices": [
+        585,
+        584
+      ]
+    },
+    "3LWH": {
+      "n_total": 12,
+      "support_indices": [
+        592,
+        597,
+        588,
+        589,
+        595,
+        593
+      ],
+      "query_indices": [
+        596,
+        590,
+        598,
+        594,
+        587,
+        591
+      ]
+    },
+    "3LWI": {
+      "n_total": 11,
+      "support_indices": [
+        599,
+        608,
+        604,
+        607,
+        600
+      ],
+      "query_indices": [
+        603,
+        609,
+        606,
+        605,
+        601,
+        602
+      ]
+    },
+    "3LWL": {
+      "n_total": 2,
+      "support_indices": [
+        611
+      ],
+      "query_indices": [
+        610
+      ]
+    },
+    "3MHT": {
+      "n_total": 8,
+      "support_indices": [
+        619,
+        616,
+        617,
+        613
+      ],
+      "query_indices": [
+        615,
+        614,
+        618,
+        612
+      ]
+    },
+    "3MQ6": {
+      "n_total": 4,
+      "support_indices": [
+        622,
+        623
+      ],
+      "query_indices": [
+        621,
+        620
+      ]
+    },
+    "3MQY": {
+      "n_total": 4,
+      "support_indices": [
+        627,
+        624
+      ],
+      "query_indices": [
+        626,
+        625
+      ]
+    },
+    "3MVA": {
+      "n_total": 5,
+      "support_indices": [
+        629,
+        630
+      ],
+      "query_indices": [
+        632,
+        631,
+        628
+      ]
+    },
+    "3MX9": {
+      "n_total": 1,
+      "support_indices": [
+        633
+      ],
+      "query_indices": [
+        633
+      ]
+    },
+    "3NGI": {
+      "n_total": 1,
+      "support_indices": [
+        634
+      ],
+      "query_indices": [
+        634
+      ]
+    },
+    "3NGZ": {
+      "n_total": 5,
+      "support_indices": [
+        638,
+        637
+      ],
+      "query_indices": [
+        635,
+        639,
+        636
+      ]
+    },
+    "3OD8": {
+      "n_total": 9,
+      "support_indices": [
+        648,
+        642,
+        644,
+        643
+      ],
+      "query_indices": [
+        640,
+        646,
+        645,
+        647,
+        641
+      ]
+    },
+    "3ODE": {
+      "n_total": 4,
+      "support_indices": [
+        650,
+        651
+      ],
+      "query_indices": [
+        652,
+        649
+      ]
+    },
+    "3OOL": {
+      "n_total": 5,
+      "support_indices": [
+        656,
+        655
+      ],
+      "query_indices": [
+        653,
+        654,
+        657
+      ]
+    },
+    "3OSF": {
+      "n_total": 14,
+      "support_indices": [
+        659,
+        664,
+        668,
+        665,
+        661,
+        666,
+        670
+      ],
+      "query_indices": [
+        658,
+        663,
+        662,
+        671,
+        667,
+        669,
+        660
+      ]
+    },
+    "3Q8L": {
+      "n_total": 4,
+      "support_indices": [
+        672,
+        674
+      ],
+      "query_indices": [
+        675,
+        673
+      ]
+    },
+    "3QFQ": {
+      "n_total": 4,
+      "support_indices": [
+        678,
+        677
+      ],
+      "query_indices": [
+        676,
+        679
+      ]
+    },
+    "3QI5": {
+      "n_total": 4,
+      "support_indices": [
+        680,
+        682
+      ],
+      "query_indices": [
+        681,
+        683
+      ]
+    },
+    "3RN2": {
+      "n_total": 18,
+      "support_indices": [
+        698,
+        691,
+        692,
+        686,
+        695,
+        685,
+        701,
+        696,
+        689
+      ],
+      "query_indices": [
+        694,
+        693,
+        700,
+        688,
+        697,
+        684,
+        687,
+        690,
+        699
+      ]
+    },
+    "3S6I": {
+      "n_total": 2,
+      "support_indices": [
+        703
+      ],
+      "query_indices": [
+        702
+      ]
+    },
+    "3SLP": {
+      "n_total": 11,
+      "support_indices": [
+        709,
+        710,
+        706,
+        714,
+        705
+      ],
+      "query_indices": [
+        707,
+        712,
+        708,
+        711,
+        704,
+        713
+      ]
+    },
+    "3SM4": {
+      "n_total": 10,
+      "support_indices": [
+        723,
+        721,
+        724,
+        719,
+        720
+      ],
+      "query_indices": [
+        715,
+        718,
+        717,
+        716,
+        722
+      ]
+    },
+    "3SPD": {
+      "n_total": 4,
+      "support_indices": [
+        726,
+        728
+      ],
+      "query_indices": [
+        727,
+        725
+      ]
+    },
+    "3SQ2": {
+      "n_total": 1,
+      "support_indices": [
+        729
+      ],
+      "query_indices": [
+        729
+      ]
+    },
+    "3U3W": {
+      "n_total": 1,
+      "support_indices": [
+        730
+      ],
+      "query_indices": [
+        730
+      ]
+    },
+    "3UIQ": {
+      "n_total": 1,
+      "support_indices": [
+        731
+      ],
+      "query_indices": [
+        731
+      ]
+    },
+    "3UPU": {
+      "n_total": 6,
+      "support_indices": [
+        736,
+        735,
+        737
+      ],
+      "query_indices": [
+        734,
+        733,
+        732
+      ]
+    },
+    "3VAK": {
+      "n_total": 1,
+      "support_indices": [
+        738
+      ],
+      "query_indices": [
+        738
+      ]
+    },
+    "3WPD": {
+      "n_total": 3,
+      "support_indices": [
+        739
+      ],
+      "query_indices": [
+        740,
+        741
+      ]
+    },
+    "4ATI": {
+      "n_total": 1,
+      "support_indices": [
+        742
+      ],
+      "query_indices": [
+        742
+      ]
+    },
+    "4B5F": {
+      "n_total": 2,
+      "support_indices": [
+        743
+      ],
+      "query_indices": [
+        744
+      ]
+    },
+    "4CH1": {
+      "n_total": 18,
+      "support_indices": [
+        757,
+        750,
+        749,
+        760,
+        753,
+        748,
+        759,
+        761,
+        746
+      ],
+      "query_indices": [
+        755,
+        756,
+        758,
+        752,
+        754,
+        745,
+        751,
+        747,
+        762
+      ]
+    },
+    "4DQP": {
+      "n_total": 1,
+      "support_indices": [
+        763
+      ],
+      "query_indices": [
+        763
+      ]
+    },
+    "4DS5": {
+      "n_total": 2,
+      "support_indices": [
+        765
+      ],
+      "query_indices": [
+        764
+      ]
+    },
+    "4DU1": {
+      "n_total": 1,
+      "support_indices": [
+        766
+      ],
+      "query_indices": [
+        766
+      ]
+    },
+    "4DU3": {
+      "n_total": 1,
+      "support_indices": [
+        767
+      ],
+      "query_indices": [
+        767
+      ]
+    },
+    "4FJI": {
+      "n_total": 2,
+      "support_indices": [
+        769
+      ],
+      "query_indices": [
+        768
+      ]
+    },
+    "4FK0": {
+      "n_total": 2,
+      "support_indices": [
+        770
+      ],
+      "query_indices": [
+        771
+      ]
+    },
+    "4FLW": {
+      "n_total": 2,
+      "support_indices": [
+        772
+      ],
+      "query_indices": [
+        773
+      ]
+    },
+    "4G4O": {
+      "n_total": 1,
+      "support_indices": [
+        774
+      ],
+      "query_indices": [
+        774
+      ]
+    },
+    "4G4R": {
+      "n_total": 1,
+      "support_indices": [
+        775
+      ],
+      "query_indices": [
+        775
+      ]
+    },
+    "4GAT": {
+      "n_total": 1,
+      "support_indices": [
+        776
+      ],
+      "query_indices": [
+        776
+      ]
+    },
+    "4GZN": {
+      "n_total": 10,
+      "support_indices": [
+        779,
+        784,
+        782,
+        783,
+        778
+      ],
+      "query_indices": [
+        780,
+        777,
+        786,
+        781,
+        785
+      ]
+    },
+    "4HJE": {
+      "n_total": 8,
+      "support_indices": [
+        791,
+        792,
+        788,
+        790
+      ],
+      "query_indices": [
+        793,
+        787,
+        789,
+        794
+      ]
+    },
+    "4IQR": {
+      "n_total": 11,
+      "support_indices": [
+        796,
+        804,
+        803,
+        797,
+        795
+      ],
+      "query_indices": [
+        798,
+        799,
+        800,
+        805,
+        802,
+        801
+      ]
+    },
+    "4IUF": {
+      "n_total": 8,
+      "support_indices": [
+        809,
+        812,
+        807,
+        810
+      ],
+      "query_indices": [
+        811,
+        813,
+        808,
+        806
+      ]
+    },
+    "4J2X": {
+      "n_total": 4,
+      "support_indices": [
+        816,
+        815
+      ],
+      "query_indices": [
+        814,
+        817
+      ]
+    },
+    "4K4G": {
+      "n_total": 1,
+      "support_indices": [
+        818
+      ],
+      "query_indices": [
+        818
+      ]
+    },
+    "4KIS": {
+      "n_total": 2,
+      "support_indices": [
+        820
+      ],
+      "query_indices": [
+        819
+      ]
+    },
+    "4KLD": {
+      "n_total": 1,
+      "support_indices": [
+        821
+      ],
+      "query_indices": [
+        821
+      ]
+    },
+    "4KLQ": {
+      "n_total": 1,
+      "support_indices": [
+        822
+      ],
+      "query_indices": [
+        822
+      ]
+    },
+    "4KMF": {
+      "n_total": 2,
+      "support_indices": [
+        824
+      ],
+      "query_indices": [
+        823
+      ]
+    },
+    "4KTQ": {
+      "n_total": 1,
+      "support_indices": [
+        825
+      ],
+      "query_indices": [
+        825
+      ]
+    },
+    "4L5S": {
+      "n_total": 4,
+      "support_indices": [
+        829,
+        827
+      ],
+      "query_indices": [
+        826,
+        828
+      ]
+    },
+    "4LD9": {
+      "n_total": 5,
+      "support_indices": [
+        831,
+        832
+      ],
+      "query_indices": [
+        834,
+        830,
+        833
+      ]
+    },
+    "4LJR": {
+      "n_total": 7,
+      "support_indices": [
+        840,
+        839,
+        837
+      ],
+      "query_indices": [
+        836,
+        841,
+        835,
+        838
+      ]
+    },
+    "4LLL": {
+      "n_total": 6,
+      "support_indices": [
+        842,
+        847,
+        846
+      ],
+      "query_indices": [
+        843,
+        844,
+        845
+      ]
+    },
+    "4LLN": {
+      "n_total": 4,
+      "support_indices": [
+        849,
+        850
+      ],
+      "query_indices": [
+        851,
+        848
+      ]
+    },
+    "4M9E": {
+      "n_total": 1,
+      "support_indices": [
+        852
+      ],
+      "query_indices": [
+        852
+      ]
+    },
+    "4MHG": {
+      "n_total": 1,
+      "support_indices": [
+        853
+      ],
+      "query_indices": [
+        853
+      ]
+    },
+    "4QGU": {
+      "n_total": 13,
+      "support_indices": [
+        866,
+        856,
+        855,
+        859,
+        861,
+        854
+      ],
+      "query_indices": [
+        860,
+        863,
+        864,
+        858,
+        857,
+        862,
+        865
+      ]
+    },
+    "4QTK": {
+      "n_total": 9,
+      "support_indices": [
+        874,
+        867,
+        870,
+        869
+      ],
+      "query_indices": [
+        871,
+        868,
+        875,
+        872,
+        873
+      ]
+    },
+    "4R64": {
+      "n_total": 1,
+      "support_indices": [
+        876
+      ],
+      "query_indices": [
+        876
+      ]
+    },
+    "4R65": {
+      "n_total": 1,
+      "support_indices": [
+        877
+      ],
+      "query_indices": [
+        877
+      ]
+    },
+    "4R66": {
+      "n_total": 1,
+      "support_indices": [
+        878
+      ],
+      "query_indices": [
+        878
+      ]
+    },
+    "4RBO": {
+      "n_total": 9,
+      "support_indices": [
+        886,
+        881,
+        884,
+        883
+      ],
+      "query_indices": [
+        887,
+        879,
+        882,
+        885,
+        880
+      ]
+    },
+    "4RKH": {
+      "n_total": 3,
+      "support_indices": [
+        890
+      ],
+      "query_indices": [
+        888,
+        889
+      ]
+    },
+    "4S04": {
+      "n_total": 8,
+      "support_indices": [
+        897,
+        894,
+        893,
+        898
+      ],
+      "query_indices": [
+        891,
+        892,
+        895,
+        896
+      ]
+    },
+    "4S05": {
+      "n_total": 8,
+      "support_indices": [
+        899,
+        902,
+        901,
+        906
+      ],
+      "query_indices": [
+        904,
+        905,
+        903,
+        900
+      ]
+    },
+    "4UUV": {
+      "n_total": 1,
+      "support_indices": [
+        907
+      ],
+      "query_indices": [
+        907
+      ]
+    },
+    "4WB2": {
+      "n_total": 3,
+      "support_indices": [
+        909
+      ],
+      "query_indices": [
+        910,
+        908
+      ]
+    },
+    "4WCG": {
+      "n_total": 3,
+      "support_indices": [
+        911
+      ],
+      "query_indices": [
+        913,
+        912
+      ]
+    },
+    "4WUZ": {
+      "n_total": 12,
+      "support_indices": [
+        918,
+        924,
+        915,
+        925,
+        916,
+        921
+      ],
+      "query_indices": [
+        919,
+        923,
+        917,
+        922,
+        920,
+        914
+      ]
+    },
+    "4X0Q": {
+      "n_total": 1,
+      "support_indices": [
+        926
+      ],
+      "query_indices": [
+        926
+      ]
+    },
+    "4X23": {
+      "n_total": 13,
+      "support_indices": [
+        927,
+        935,
+        930,
+        928,
+        934,
+        931
+      ],
+      "query_indices": [
+        939,
+        932,
+        933,
+        929,
+        938,
+        936,
+        937
+      ]
+    },
+    "4XQ8": {
+      "n_total": 3,
+      "support_indices": [
+        941
+      ],
+      "query_indices": [
+        942,
+        940
+      ]
+    },
+    "4XR0": {
+      "n_total": 2,
+      "support_indices": [
+        944
+      ],
+      "query_indices": [
+        943
+      ]
+    },
+    "4XRH": {
+      "n_total": 2,
+      "support_indices": [
+        946
+      ],
+      "query_indices": [
+        945
+      ]
+    },
+    "4Y5W": {
+      "n_total": 3,
+      "support_indices": [
+        948
+      ],
+      "query_indices": [
+        949,
+        947
+      ]
+    },
+    "4YG4": {
+      "n_total": 1,
+      "support_indices": [
+        950
+      ],
+      "query_indices": [
+        950
+      ]
+    },
+    "4YG7": {
+      "n_total": 3,
+      "support_indices": [
+        953
+      ],
+      "query_indices": [
+        952,
+        951
+      ]
+    },
+    "5AK9": {
+      "n_total": 1,
+      "support_indices": [
+        954
+      ],
+      "query_indices": [
+        954
+      ]
+    },
+    "5AKF": {
+      "n_total": 1,
+      "support_indices": [
+        955
+      ],
+      "query_indices": [
+        955
+      ]
+    },
+    "5AKM": {
+      "n_total": 2,
+      "support_indices": [
+        956
+      ],
+      "query_indices": [
+        957
+      ]
+    },
+    "5CA7": {
+      "n_total": 2,
+      "support_indices": [
+        959
+      ],
+      "query_indices": [
+        958
+      ]
+    },
+    "5D39": {
+      "n_total": 2,
+      "support_indices": [
+        961
+      ],
+      "query_indices": [
+        960
+      ]
+    },
+    "5DDM": {
+      "n_total": 3,
+      "support_indices": [
+        963
+      ],
+      "query_indices": [
+        964,
+        962
+      ]
+    },
+    "5E3L": {
+      "n_total": 2,
+      "support_indices": [
+        965
+      ],
+      "query_indices": [
+        966
+      ]
+    },
+    "5E8I": {
+      "n_total": 1,
+      "support_indices": [
+        967
+      ],
+      "query_indices": [
+        967
+      ]
+    },
+    "5EYO": {
+      "n_total": 2,
+      "support_indices": [
+        969
+      ],
+      "query_indices": [
+        968
+      ]
+    },
+    "5HR9": {
+      "n_total": 2,
+      "support_indices": [
+        970
+      ],
+      "query_indices": [
+        971
+      ]
+    },
+    "5HRI": {
+      "n_total": 2,
+      "support_indices": [
+        973
+      ],
+      "query_indices": [
+        972
+      ]
+    },
+    "5HRL": {
+      "n_total": 2,
+      "support_indices": [
+        974
+      ],
+      "query_indices": [
+        975
+      ]
+    },
+    "5IIN": {
+      "n_total": 1,
+      "support_indices": [
+        976
+      ],
+      "query_indices": [
+        976
+      ]
+    },
+    "5KE6": {
+      "n_total": 2,
+      "support_indices": [
+        977
+      ],
+      "query_indices": [
+        978
+      ]
+    },
+    "5KL2": {
+      "n_total": 2,
+      "support_indices": [
+        979
+      ],
+      "query_indices": [
+        980
+      ]
+    },
+    "5N8O": {
+      "n_total": 4,
+      "support_indices": [
+        982,
+        983
+      ],
+      "query_indices": [
+        984,
+        981
+      ]
+    },
+    "5SZX": {
+      "n_total": 1,
+      "support_indices": [
+        985
+      ],
+      "query_indices": [
+        985
+      ]
+    },
+    "5U8G": {
+      "n_total": 1,
+      "support_indices": [
+        986
+      ],
+      "query_indices": [
+        986
+      ]
+    },
+    "5UM9": {
+      "n_total": 5,
+      "support_indices": [
+        989,
+        987
+      ],
+      "query_indices": [
+        988,
+        990,
+        991
+      ]
+    },
+    "5VMV": {
+      "n_total": 4,
+      "support_indices": [
+        995,
+        993
+      ],
+      "query_indices": [
+        992,
+        994
+      ]
+    },
+    "5VMW": {
+      "n_total": 2,
+      "support_indices": [
+        997
+      ],
+      "query_indices": [
+        996
+      ]
+    },
+    "5W2M": {
+      "n_total": 1,
+      "support_indices": [
+        998
+      ],
+      "query_indices": [
+        998
+      ]
+    },
+    "5X11": {
+      "n_total": 17,
+      "support_indices": [
+        1008,
+        1010,
+        1000,
+        1002,
+        1014,
+        1011,
+        1005,
+        1006
+      ],
+      "query_indices": [
+        1001,
+        1009,
+        1004,
+        1003,
+        1015,
+        1012,
+        999,
+        1007,
+        1013
+      ]
+    },
+    "5XRZ": {
+      "n_total": 1,
+      "support_indices": [
+        1016
+      ],
+      "query_indices": [
+        1016
+      ]
+    },
+    "5XS0": {
+      "n_total": 2,
+      "support_indices": [
+        1017
+      ],
+      "query_indices": [
+        1018
+      ]
+    },
+    "5YEJ": {
+      "n_total": 6,
+      "support_indices": [
+        1021,
+        1020,
+        1019
+      ],
+      "query_indices": [
+        1023,
+        1022,
+        1024
+      ]
+    },
+    "5YJ3": {
+      "n_total": 6,
+      "support_indices": [
+        1025,
+        1027,
+        1030
+      ],
+      "query_indices": [
+        1029,
+        1028,
+        1026
+      ]
+    },
+    "5Z2T": {
+      "n_total": 3,
+      "support_indices": [
+        1031
+      ],
+      "query_indices": [
+        1033,
+        1032
+      ]
+    },
+    "5Z6Z": {
+      "n_total": 8,
+      "support_indices": [
+        1039,
+        1041,
+        1036,
+        1034
+      ],
+      "query_indices": [
+        1038,
+        1040,
+        1037,
+        1035
+      ]
+    },
+    "5ZKO": {
+      "n_total": 6,
+      "support_indices": [
+        1044,
+        1043,
+        1045
+      ],
+      "query_indices": [
+        1046,
+        1047,
+        1042
+      ]
+    },
+    "5ZMO": {
+      "n_total": 2,
+      "support_indices": [
+        1049
+      ],
+      "query_indices": [
+        1048
+      ]
+    },
+    "5ZUX": {
+      "n_total": 7,
+      "support_indices": [
+        1056,
+        1050,
+        1052
+      ],
+      "query_indices": [
+        1051,
+        1055,
+        1054,
+        1053
+      ]
+    },
+    "5ZVA": {
+      "n_total": 16,
+      "support_indices": [
+        1060,
+        1063,
+        1068,
+        1057,
+        1069,
+        1070,
+        1067,
+        1072
+      ],
+      "query_indices": [
+        1064,
+        1066,
+        1071,
+        1065,
+        1061,
+        1059,
+        1058,
+        1062
+      ]
+    },
+    "5ZVB": {
+      "n_total": 16,
+      "support_indices": [
+        1080,
+        1085,
+        1076,
+        1082,
+        1084,
+        1079,
+        1075,
+        1087
+      ],
+      "query_indices": [
+        1081,
+        1077,
+        1083,
+        1086,
+        1074,
+        1088,
+        1078,
+        1073
+      ]
+    },
+    "6A57": {
+      "n_total": 7,
+      "support_indices": [
+        1092,
+        1090,
+        1094
+      ],
+      "query_indices": [
+        1093,
+        1095,
+        1091,
+        1089
+      ]
+    },
+    "6B0O": {
+      "n_total": 1,
+      "support_indices": [
+        1096
+      ],
+      "query_indices": [
+        1096
+      ]
+    },
+    "6BLW": {
+      "n_total": 1,
+      "support_indices": [
+        1097
+      ],
+      "query_indices": [
+        1097
+      ]
+    },
+    "6C1A": {
+      "n_total": 1,
+      "support_indices": [
+        1098
+      ],
+      "query_indices": [
+        1098
+      ]
+    },
+    "6CRM": {
+      "n_total": 1,
+      "support_indices": [
+        1099
+      ],
+      "query_indices": [
+        1099
+      ]
+    },
+    "6FQP": {
+      "n_total": 2,
+      "support_indices": [
+        1100
+      ],
+      "query_indices": [
+        1101
+      ]
+    },
+    "6FWR": {
+      "n_total": 2,
+      "support_indices": [
+        1103
+      ],
+      "query_indices": [
+        1102
+      ]
+    },
+    "6GAT": {
+      "n_total": 1,
+      "support_indices": [
+        1104
+      ],
+      "query_indices": [
+        1104
+      ]
+    },
+    "6IIQ": {
+      "n_total": 2,
+      "support_indices": [
+        1106
+      ],
+      "query_indices": [
+        1105
+      ]
+    },
+    "6J5B": {
+      "n_total": 5,
+      "support_indices": [
+        1110,
+        1107
+      ],
+      "query_indices": [
+        1109,
+        1108,
+        1111
+      ]
+    },
+    "6KBS": {
+      "n_total": 12,
+      "support_indices": [
+        1117,
+        1115,
+        1123,
+        1120,
+        1112,
+        1114
+      ],
+      "query_indices": [
+        1119,
+        1113,
+        1121,
+        1122,
+        1116,
+        1118
+      ]
+    },
+    "6KI6": {
+      "n_total": 7,
+      "support_indices": [
+        1128,
+        1125,
+        1127
+      ],
+      "query_indices": [
+        1130,
+        1126,
+        1124,
+        1129
+      ]
+    },
+    "6KKS": {
+      "n_total": 5,
+      "support_indices": [
+        1134,
+        1133
+      ],
+      "query_indices": [
+        1132,
+        1135,
+        1131
+      ]
+    },
+    "6LQF": {
+      "n_total": 3,
+      "support_indices": [
+        1136
+      ],
+      "query_indices": [
+        1137,
+        1138
+      ]
+    },
+    "6MHT": {
+      "n_total": 10,
+      "support_indices": [
+        1143,
+        1142,
+        1139,
+        1147,
+        1148
+      ],
+      "query_indices": [
+        1141,
+        1146,
+        1144,
+        1140,
+        1145
+      ]
+    },
+    "6O6P": {
+      "n_total": 2,
+      "support_indices": [
+        1149
+      ],
+      "query_indices": [
+        1150
+      ]
+    },
+    "6R64": {
+      "n_total": 3,
+      "support_indices": [
+        1153
+      ],
+      "query_indices": [
+        1152,
+        1151
+      ]
+    },
+    "6S6H": {
+      "n_total": 2,
+      "support_indices": [
+        1154
+      ],
+      "query_indices": [
+        1155
+      ]
+    },
+    "6YCS": {
+      "n_total": 8,
+      "support_indices": [
+        1159,
+        1163,
+        1157,
+        1161
+      ],
+      "query_indices": [
+        1160,
+        1162,
+        1156,
+        1158
+      ]
+    },
+    "7CBY": {
+      "n_total": 6,
+      "support_indices": [
+        1164,
+        1167,
+        1165
+      ],
+      "query_indices": [
+        1168,
+        1169,
+        1166
+      ]
+    },
+    "7CC9": {
+      "n_total": 4,
+      "support_indices": [
+        1170,
+        1172
+      ],
+      "query_indices": [
+        1171,
+        1173
+      ]
+    },
+    "7JK5": {
+      "n_total": 6,
+      "support_indices": [
+        1176,
+        1174,
+        1177
+      ],
+      "query_indices": [
+        1178,
+        1179,
+        1175
+      ]
+    }
+  }
+}

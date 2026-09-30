@@ -1,0 +1,15 @@
+{
+  "stage": 69,
+  "title": "Causal Invariant + Test-Domain Adaptation",
+  "benchmark_sse": 1241.1509,
+  "benchmark_r2": 0.140484,
+  "development_loco_sse": 1138.3017,
+  "failure_mode": "VARIANCE_INJECTION_FROM_WEAK_STANDALONE_HEADS",
+  "diagnostics": {
+    "mechanism_heads_standalone_mse": -0.55,
+    "stage66_standalone_mse": 0.9654,
+    "router_weight_on_weak_heads_pct": 21.47,
+    "injected_variance": true
+  },
+  "lesson_for_stage70": "Do not softmin-route or convex-blend weaker standalone heads into Stage 66. Every candidate must independently beat or match Stage 66, and Bayesian shrinkage must shrink to Stage 66 when new expert uncertainty is high."
+}

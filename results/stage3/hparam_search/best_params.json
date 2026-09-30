@@ -1,0 +1,21 @@
+{
+  "R2": 0.03047492600500612,
+  "model_family": "xgb",
+  "params": {
+    "n_estimators": 300,
+    "max_depth": 3,
+    "learning_rate": 0.010421891842678204,
+    "subsample": 0.6513653428638602,
+    "colsample_bytree": 0.7621101606833758,
+    "min_child_weight": 1,
+    "reg_alpha": 0.003817788092968496,
+    "reg_lambda": 0.00013972900136069544
+  },
+  "bench_R2": 0.180370735675782,
+  "bench_r": 0.4531821511211678,
+  "bench_mae": 0.7641840872986119,
+  "bench_rmse": 1.1012075829800905,
+  "tuned_ensemble_R2": 0.16715700183436444,
+  "tuned_ensemble_r": 0.45953178133027806,
+  "tuned_ensemble_mae": 0.7723989253770482
+}

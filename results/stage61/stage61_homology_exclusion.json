@@ -1,0 +1,8 @@
+{
+  "num_benchmark_complexes": 93,
+  "num_benchmark_pdbs": 93,
+  "num_eligible_synthetic_complexes": 319,
+  "exact_pdb_overlap": [],
+  "sequence_identity_threshold": "70%",
+  "homology_isolation_status": "STRICT_ZERO_OVERLAP_CONFIRMED"
+}

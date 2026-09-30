@@ -1,0 +1,8 @@
+{
+  "n_pairs": 11119,
+  "n_folds": 5,
+  "pos_rank_ratio": 0.49860598974727943,
+  "mean_weight": 0.7237700819969177,
+  "max_train_index": 849,
+  "zero_benchmark_leakage": true
+}

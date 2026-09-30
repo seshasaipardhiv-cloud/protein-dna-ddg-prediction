@@ -1,0 +1,9 @@
+{
+  "benchmark_pdbs_isolated": true,
+  "benchmark_labels_exposed_during_retrieval": false,
+  "benchmark_labels_exposed_during_fusion": false,
+  "cross_fold_validation_leakage": false,
+  "train_bench_pdb_overlap_count": 0,
+  "audit_timestamp": "2026-09-28T16:40:57.816968+00:00",
+  "passed_all_gates": true
+}

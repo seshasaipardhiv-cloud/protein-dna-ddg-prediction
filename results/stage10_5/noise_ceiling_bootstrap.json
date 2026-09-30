@@ -1,0 +1,47 @@
+{
+  "n_bootstrap": 2000,
+  "mean_noise_variance": {
+    "point_estimate": 1.6243,
+    "ci_95": [
+      1.357,
+      1.9305
+    ]
+  },
+  "median_noise_variance": {
+    "point_estimate": 0.0217,
+    "ci_95": [
+      0.0074,
+      0.0385
+    ]
+  },
+  "conservative_r2_ceiling_single_obs": {
+    "point_estimate": 0.0,
+    "ci_95": [
+      0.0,
+      0.0838
+    ]
+  },
+  "median_noise_r2_ceiling_single_obs": {
+    "point_estimate": 0.9853,
+    "ci_95": [
+      0.974,
+      0.995
+    ]
+  },
+  "consensus_r2_ceiling_k5": {
+    "conservative_noise": 0.7807,
+    "median_noise": 0.9971
+  },
+  "reliability_ratio": {
+    "conservative_point_estimate": 0.0,
+    "conservative_ci_95": [
+      0.0001,
+      0.0838
+    ],
+    "median_point_estimate": 0.9853,
+    "median_ci_95": [
+      0.974,
+      0.995
+    ]
+  }
+}

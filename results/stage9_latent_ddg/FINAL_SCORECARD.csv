@@ -1,0 +1,11 @@
+generation,model,routing,feature_set,protocol,n,pearson_r,pearson_r2,R2,MAE,RMSE,status_vs_gate
+Stage 6,Stage 6 Final,None,Selective Multi-Physical,Zero-Shot Forward Inference,976,0.5078,0.2579,0.2433,0.7409,1.0581,EXPLORATORY
+Stage 7,Stage 7 Static + Condition,None,Selective Multi-Physical,Zero-Shot Forward Inference,976,0.4994,0.2494,0.2441,0.7428,1.0575,EXPLORATORY
+Stage 8,Stage 8 Full Selective MOE,Selective Dynamic,Selective Multi-Physical,Zero-Shot Forward Inference,976,0.5062,0.2562,0.2448,0.7433,1.057,AUTHORITATIVE BASELINE
+Stage 9,Stage 9 Latent Target Model,Selective Flexibility + Atomic Routing,Microscopic Atomic H-Bond + MPNN Graph + Latent Target,Zero-Shot Forward Inference,976,0.3964,0.1572,0.1159,0.7782,1.1437,EXPLORATORY
+Stage 9,Stage 9 + Atomic H-Bond Geometry,Selective Flexibility + Atomic Routing,Microscopic Atomic H-Bond + MPNN Graph + Latent Target,Zero-Shot Forward Inference,976,0.49,0.2401,0.2235,0.759,1.0718,EXPLORATORY
+Stage 9,Stage 9 + Water-Mediated Network,Selective Flexibility + Atomic Routing,Microscopic Atomic H-Bond + MPNN Graph + Latent Target,Zero-Shot Forward Inference,976,0.4426,0.1959,0.1792,0.7894,1.102,EXPLORATORY
+Stage 9,Stage 9 + Atomic Interaction Graph,Selective Flexibility + Atomic Routing,Microscopic Atomic H-Bond + MPNN Graph + Latent Target,Zero-Shot Forward Inference,976,0.483,0.2333,0.2199,0.7696,1.0743,EXPLORATORY
+Stage 9,Stage 9 + Auxiliary Physical Heads,Selective Flexibility + Atomic Routing,Microscopic Atomic H-Bond + MPNN Graph + Latent Target,Zero-Shot Forward Inference,976,0.4732,0.2239,0.2088,0.7725,1.0819,EXPLORATORY
+Stage 9,Stage 9 Full Latent-Atomic Fusion,Selective Flexibility + Atomic Routing,Microscopic Atomic H-Bond + MPNN Graph + Latent Target,Zero-Shot Forward Inference,976,0.4783,0.2288,0.191,0.7902,1.0941,EXPLORATORY
+Stage 9,Stage 9 Static-Dynamic-Atomic MOE,Selective Flexibility + Atomic Routing,Microscopic Atomic H-Bond + MPNN Graph + Latent Target,Zero-Shot Forward Inference,976,0.5108,0.2609,0.2451,0.7395,1.0568,BEATS BASELINE

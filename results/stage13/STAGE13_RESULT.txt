@@ -1,0 +1,66 @@
+STAGE 13 FINAL RESULT
+
+Frozen benchmark:
+976 mutations
+
+Stage 10 champion:
+R² = 0.2454
+
+Stage 13:
+R² = 0.2487
+
+ΔR²:
++0.0033
+
+Pearson r:
+0.5200
+
+Pearson r²:
+0.2704
+
+MAE:
+0.7360
+
+RMSE:
+1.0543
+
+SSE:
+1084.8805
+
+SST:
+1444.0118
+
+Structural coverage:
+976 / 976 (100.0%)
+
+Protein structural coverage:
+976 / 976 (100.0%)
+
+DNA structural coverage:
+976 / 976 (100.0%)
+
+Interface structural coverage:
+976 / 976 (100.0%)
+
+Best structural component:
+Protein Structural Delta (R² = 0.1882, r = 0.4439)
+
+Best expert:
+ProteinStructuralExpert (R² = 0.1882, r = 0.4439)
+
+Bootstrap:
+ΔR² = +0.0033
+95% CI = [-0.0048, +0.0109]
+p = 0.2060
+
+Benchmark leakage:
+0
+
+Stage 13 tests:
+50/50 PASS
+
+Full regression:
+383/383 PASS
+
+MODEL DECISION
+PROMOTE STAGE 13

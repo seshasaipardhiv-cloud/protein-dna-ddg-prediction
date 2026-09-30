@@ -1,0 +1,2 @@
+Comparison,Unrelaxed_Pearson_r,Relaxed_Pearson_r,Delta_Pearson_r,Unrelaxed_R2,Relaxed_R2,Delta_R2,Unrelaxed_MAE,Relaxed_MAE,Delta_MAE,Paired_t_pvalue,Wilcoxon_pvalue,Statistically_Significant
+Unrelaxed vs Relaxed Graph (GroupKFold),0.5322,0.5458,0.0136,0.281,0.2974,0.0164,0.7335,0.7204,-0.0131,0.06253230097993324,0.17957520847999764,False

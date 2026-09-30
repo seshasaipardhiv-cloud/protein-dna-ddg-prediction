@@ -1,0 +1,63 @@
+{
+  "stage": 51,
+  "scientific_objective": "Source-Held-Out Residual Transport: Determine whether the contact residual can be transported to a genuinely unseen measurement/source cohort without using any benchmark information. Transport operators are selected exclusively via source-held-out pseudo-benchmarks inside the development pool.",
+  "benchmark_constants": {
+    "n_mutations": 976,
+    "n_complexes": 93,
+    "sst": 1444.0118
+  },
+  "target_thresholds": {
+    "target_r2_to_beat": 0.280716,
+    "target_sse_to_beat": 1038.6539
+  },
+  "baselines": {
+    "stage41_validated_champion": {
+      "sse": 1042.3706863874725,
+      "r2": 0.27814254261116667,
+      "mae": 0.7203656711354841,
+      "rmse": 1.0334421863104781,
+      "pearson_r": 0.5365759566481791,
+      "n_samples": 976
+    },
+    "stage47_provisional_champion": {
+      "sse": 1038.6539422817368,
+      "r2": 0.28071644408879703,
+      "mae": 0.7201196854634372,
+      "rmse": 1.031598086947423,
+      "pearson_r": 0.5379270858576283,
+      "n_samples": 976
+    },
+    "stage48_audit_reference": {
+      "sse": 1053.3704279475162,
+      "r2": 0.2705250553025147,
+      "mae": 0.7335298634790117,
+      "rmse": 1.0388806377319881,
+      "pearson_r": 0.5273387029388108,
+      "n_samples": 976
+    },
+    "stage49_audit_reference": {
+      "sse": 1064.1793161259486,
+      "r2": 0.2630397368456763,
+      "mae": 0.737208410851535,
+      "rmse": 1.0441971365432445,
+      "pearson_r": 0.5293153008172752,
+      "n_samples": 976
+    },
+    "stage50_audit_reference": {
+      "sse": 1163.5057397202197,
+      "r2": 0.19425468703218374,
+      "mae": 0.7809194517679843,
+      "rmse": 1.0918408934449129,
+      "pearson_r": 0.45459115456631544,
+      "n_samples": 976
+    }
+  },
+  "governance_status": {
+    "stage41": "VALIDATED_ZERO_SHOT_BASELINE_CHAMPION",
+    "stage47": "CURRENT_WORKING_PROVISIONAL_CHAMPION",
+    "stage48": "NO_IMPROVEMENT",
+    "stage49": "NO_IMPROVEMENT",
+    "stage50": "NO_IMPROVEMENT"
+  },
+  "critical_protocol_note": "NO benchmark data may be accessed until Step 18 (final_benchmark.py). All candidate selection, coefficient selection, and stopping decisions are made exclusively from source-held-out development CV."
+}

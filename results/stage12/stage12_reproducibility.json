@@ -1,0 +1,23 @@
+{
+  "stage": "Stage 12",
+  "decision": "KEEP STAGE 10",
+  "tier": "FAIL",
+  "benchmark_n": 976,
+  "SST": 1444.0118,
+  "SSE_stage10": 1089.6971,
+  "SSE_stage12": 1089.6971,
+  "R2_stage10": 0.2454,
+  "R2_stage12": 0.2454,
+  "delta_R2": 0.0,
+  "pearson_r": 0.5113,
+  "pearson_r2": 0.2614,
+  "MAE": 0.7386,
+  "RMSE": 1.0566,
+  "benchmark_label_leakage": false,
+  "latent_target_supervision": false,
+  "artifact_hashes": {
+    "final_benchmark_predictions": "2cd2b45c64c8aaf926d5ffa92bc997d3c9fad28eadbec30c9966318bf4349579",
+    "ablation_csv": "e933fe6c2cad19cf2b9227a53610b52170fee41f7876477419586c45b5e455be",
+    "bootstrap_json": "1c3d0123bad9619a3334bb0bf5d6b50296c90db5cd610fe33a12b800650cb9a3"
+  }
+}

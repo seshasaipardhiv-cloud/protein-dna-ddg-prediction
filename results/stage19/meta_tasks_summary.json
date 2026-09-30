@@ -1,0 +1,7 @@
+{
+  "n_tasks": 127,
+  "total_training_complexes": 232,
+  "mean_support_size": 2.1181102362204722,
+  "mean_query_size": 3.748031496062992,
+  "status": "TASKS_CONSTRUCTED"
+}

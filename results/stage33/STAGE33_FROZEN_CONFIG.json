@@ -1,0 +1,23 @@
+{
+  "stage": 33,
+  "name": "Uncertainty-Gated Thermodynamic Landscape (G-TML)",
+  "target_metric": "R2 = 1.0 - SSE / 1444.0118",
+  "frozen_baseline": {
+    "stage": 26,
+    "r2": 0.257947,
+    "sse": 1071.532825,
+    "pearson_r": 0.5248,
+    "mae": 0.7308,
+    "rmse": 1.0478
+  },
+  "state_dimension": 112,
+  "latent_dimension": 32,
+  "novelty_gate": "sigmoid((tau_nov - d_nov) / T)",
+  "uncertainty_gate": "1 / (1 + beta * sigma^2)",
+  "hard_physical_clip": 1.25,
+  "interface_area_fraction_bound": [
+    0.0,
+    1.0
+  ],
+  "cross_validation": "5-fold GroupKFold by PDB complex"
+}

@@ -1,0 +1,9 @@
+{
+  "training_features_source": "mcsm_features_train.parquet (derived from training complexes only)",
+  "benchmark_features_source": "mcsm_features_bench.parquet (derived from benchmark complexes without labels)",
+  "alpha_selection_protocol": "Selected via 5-fold PDB GroupKFold cross-validation on non-benchmark training set",
+  "benchmark_label_visibility_during_training": false,
+  "benchmark_residual_visibility_during_selection": false,
+  "reverse_augmentation_protocol": "Created strictly within training folds, never across validation boundaries",
+  "safety_gate_enforcement": "Non-Negative Least Squares / Strict Threshold Gate active"
+}

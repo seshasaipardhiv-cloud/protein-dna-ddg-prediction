@@ -1,0 +1,30 @@
+{
+  "stage": 37,
+  "stage_type": "FORENSIC_VALIDATION",
+  "subject": "Stage36",
+  "verdict": "CONDITIONALLY_VALIDATED",
+  "stage36_r2": 0.26927,
+  "stage36_sse": 1055.1831,
+  "stage35_r2": 0.267025,
+  "stage35_sse": 1058.4244,
+  "delta_r2": 0.002245,
+  "delta_sse": -3.2413,
+  "bootstrap_ci_r2": [
+    0.001616,
+    0.002907
+  ],
+  "bootstrap_improved_frac": 1.0,
+  "permutation_p": "< 0.0001",
+  "channel_A_partial_r": 0.1438,
+  "channel_A_ftest_p": "6e-06",
+  "channel_B_partial_r": 0.0237,
+  "channel_B_ftest_p": 0.459,
+  "leakage_detected": false,
+  "coefficient_provenance": "MANUAL_OVERRIDE_OOF_SATURATED",
+  "sign_shuffle_fraction_retained": 0.88,
+  "oof_unconstrained_alpha_A": 0.9494,
+  "oof_unconstrained_alpha_B": 0.096,
+  "benchmark_optimal_r2": 0.296,
+  "recoverable_delta_r2": 0.029,
+  "stage38_recommendation": "Retrain Channel A with unconstrained alpha [0, 2.0]; drop Channel B; revalidate"
+}

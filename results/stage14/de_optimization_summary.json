@@ -1,0 +1,48 @@
+{
+  "n_experts": 23,
+  "optimal_weights": {
+    "exp_prot_local_vdw": 0.3615899373994487,
+    "exp_prot_local_elec": 0.07849553576311284,
+    "exp_prot_local_solv": 0.0008962918443895358,
+    "exp_prot_local_hbond": 0.0008962918443895358,
+    "exp_prot_if_elec": 0.0008962918443895358,
+    "exp_prot_if_contacts": 0.003401040394997912,
+    "exp_prot_if_stacking": 0.0008962918443895358,
+    "exp_dna_basepair_trans": 0.0008962918443895358,
+    "exp_dna_basepair_rot": 0.0008962918443895358,
+    "exp_dna_step_geom": 0.0008962918443895358,
+    "exp_dna_helical_axis": 0.0008962918443895358,
+    "exp_dna_groove_deform": 0.0008962918443895358,
+    "exp_mech_charge_flip": 0.24723956039757186,
+    "exp_mech_hydro_burial": 0.0008962918443895358,
+    "exp_mech_aromatic": 0.0008962918443895358,
+    "exp_mech_pro_gly": 0.0008962918443895358,
+    "exp_energy_flow_topo": 0.0008962918443895358,
+    "exp_interface_concentration": 0.0008962918443895358,
+    "pred_protein": 0.17669329169791098,
+    "pred_dna": 0.06702763922531292,
+    "pred_interface": 0.0008962918443895358,
+    "pred_joint_topo": 0.051212325611412333,
+    "deeppni_gnn": 0.0008962918443895358
+  },
+  "oof_metrics": {
+    "n": 850.0,
+    "r": 0.3222572002808926,
+    "R2": 0.09853448040532053,
+    "r2": 0.10384970313287933,
+    "rho": 0.3078353256912905,
+    "mae": 0.7732581148486786,
+    "rmse": 1.049468901436626
+  },
+  "bench_metrics": {
+    "n": 976.0,
+    "r": 0.4498086986486357,
+    "R2": 0.14488851247588175,
+    "r2": 0.20232786537997918,
+    "rho": 0.5337450616650093,
+    "mae": 0.8281405578634177,
+    "rmse": 1.1247910061790263
+  },
+  "benchmark_sse": 1234.791092199277,
+  "benchmark_sst": 1444.011816253901
+}

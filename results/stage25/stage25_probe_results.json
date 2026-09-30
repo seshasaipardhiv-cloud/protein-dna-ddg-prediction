@@ -1,0 +1,22 @@
+{
+  "probe_a_complex_id": {
+    "accuracy_before": 0.2411764705882353,
+    "accuracy_after": 0.2541176470588235,
+    "chance_level": 0.004310344827586207,
+    "accuracy_reduction": -0.012941176470588206,
+    "ratio_to_chance_before": 55.95294117647059,
+    "ratio_to_chance_after": 58.95529411764706
+  },
+  "probe_b_residual": {
+    "r2_before": 0.09160041809082031,
+    "r2_after": 0.053186118602752686,
+    "corr_before": 0.30293069656249577,
+    "corr_after": 0.23062671096908
+  },
+  "orthogonality": {
+    "corr_pc1_pairwise": 0.012383356597099202,
+    "corr_pc1_residual": -0.07621761676648693,
+    "mean_abs_corr_pairwise": 0.11097413101826538,
+    "mean_abs_corr_residual": 0.04025875070257296
+  }
+}

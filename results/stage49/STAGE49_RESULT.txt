@@ -1,0 +1,58 @@
+================================================================================
+STAGE 49 RESULT SUMMARY: COMPLEX-CONDITIONAL AMPLITUDE META-TRANSPORT
+================================================================================
+
+EXECUTIVE VERDICT: NO_IMPROVEMENT
+
+CHAMPION GOVERNANCE:
+  - Validated Baseline Champion:       Stage 41 (R2 = 0.278143, SSE = 1042.3707)
+  - Working Provisional Reference:     Stage 47 (R2 = 0.280716, SSE = 1038.6539)
+  - Stage 48 Reference:                Stage 48 (R2 = 0.270525, SSE = 1053.3704, NO_IMPROVEMENT)
+
+BENCHMARK PERFORMANCE (N=976, SST=1444.0118, 93 unseen complexes):
+  - Stage 49 Capital R2:               0.263040
+  - Stage 49 SSE:                      1064.1793
+  - Stage 49 MAE:                      0.7372
+  - Stage 49 RMSE:                     1.0442
+  - Stage 49 Pearson r:                0.5293
+
+DELTAS AGAINST BENCHMARK REFERENCES:
+  - vs Stage 41 (Validated Champion):  Delta R2 = -0.015103, Delta SSE = +21.8086
+  - vs Stage 47 (Provisional Best):    Delta R2 = -0.017677, Delta SSE = +25.5254
+  - vs Stage 48 (NO_IMPROVEMENT Ref):  Delta R2 = -0.007485, Delta SSE = +10.8089
+
+STATISTICAL AUDIT (Paired Mutation Bootstrap N=5000, Clustered N=5000):
+  - vs Stage 41 Delta R2 95% CI:       [-0.029020, -0.001287]
+  - vs Stage 41 Clustered 95% CI:      [-0.032486, 0.004627]
+  - vs Stage 41 Permutation p-value:   0.0319
+  - vs Stage 47 Permutation p-value:   0.0000
+
+DEVELOPMENT POOL VALIDATION (258 complexes, 1180 mutations):
+  - GroupKFold Outer OOF Delta SSE:    -70.6232 (R2 improved from -0.0758 to -0.0284)
+  - LOCO Delta SSE:                    -75.1913 (161/258 complexes improved, 62.4%)
+  - LOCO 95% Bootstrap Delta SSE CI:   [-109.50, -41.37]
+  - Amplitude Transfer Calibration r:  0.6168 (Calibration Slope: 1.0143)
+
+NEGATIVE CONTROL FINDING (Section 11):
+  - Randomized Noise Descriptors:      Delta SSE = -79.9596 (Outperformed Genuine Descriptors!)
+  - Cross-Complex Shuffled:            Delta SSE = -78.2887
+  - Complex-ID Only:                   Delta SSE = -78.6286
+  - Genuine Descriptors:               Delta SSE = -70.6232
+  Forensic Diagnosis: The amplitude meta-model acted primarily as a regularized
+  mean-shrunk global prior (beta ~ 2.1) on development data rather than learning
+  a genuine target-free structural scaling law.
+
+CORE SCIENTIFIC CONCLUSION FOR STAGE 49:
+  Target-free structural and contact descriptors of unseen complexes CANNOT reliably
+  predict the 10x amplitude discrepancy between the development pool (optimal beta ~ 2.1)
+  and the frozen benchmark (optimal beta ~ 0.25).
+  When applied zero-shot to the benchmark, predicted amplitudes (mean beta = 1.095)
+  over-correct the residuals, resulting in benchmark Capital R2 = 0.263040 (SSE = 1064.1793).
+  This confirms that contact residual amplitude is fundamentally not zero-shot transportable
+  via low-capacity target-free meta-models.
+
+GOVERNANCE RECOMMENDATION:
+  Stage 49 is officially classified as NO_IMPROVEMENT.
+  Retain Stage 41 as the validated baseline champion.
+  Retain Stage 47 as the provisional working reference.
+================================================================================

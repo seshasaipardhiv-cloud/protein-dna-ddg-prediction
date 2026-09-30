@@ -1,0 +1,7 @@
+candidate_id,candidate_name,description,outer_oof_sse,delta_sse_vs_s41,outer_oof_r,selection_status
+1,Complex_Ridge_MetaModel_CN_ON_NP_Orthogonalized,Ridge(alpha=500) meta-model predicting complex amplitude with CN+ON+NP orthogonalized specialist,1532.3218,-70.6232,0.2395,PRE_REGISTERED_WINNER
+2,Complex_Ridge_MetaModel_CN_ON_Orthogonalized,Ridge(alpha=500) meta-model with CN+ON orthogonalized specialist,1532.4113,-70.5337,0.2393,RUNNER_UP
+3,Complex_Ridge_MetaModel_All_4_Orthogonalized,Ridge(alpha=500) meta-model with All 4 channels orthogonalized specialist,1553.3234,-49.6216,0.1772,ELIMINATED
+4,Global_Constant_Beta_Baseline,Constant global beta baseline without complex adaptation,1567.3279,-35.6171,0.1572,ELIMINATED
+5,Mutation_Conditioned_Amplitude_Model,Ridge model predicting mutation-level amplitude from complex + mutation features,1575.5406,-27.4044,0.1511,ELIMINATED
+6,Quadratic_All_4_Orthogonalized,Quadratic interaction expansion on all 4 channels,1664.7491,61.8041,0.023,OVERFITTED_ELIMINATED

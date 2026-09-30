@@ -1,0 +1,13 @@
+{
+  "data/processed/mutation_structure_mapping_v2.csv": "30fe524fa36142647a2d12c659d39be82087453042172c8455ebebaa74c8343f",
+  "data/processed/pronab_derived_protein_dna_mutations.csv": "596b6400a2c62ec0b8203e5e8af24be096f653c74c98ea0d5b4c91cfe1c8113a",
+  "data/processed/evolutionary_features.csv": "10d4e6b299eca44852b488328ab15eb4c3ad2c8fb20a4ef24b3b89a723ccf83e",
+  "data/processed/physics_features.csv": "6921e2a93f56b2f94747dd1dca644112730eb038538a170286c9469205d79691",
+  "data/processed/esm_embeddings.npz": "c47791226f0234d8a01fd0f1e371cd70a47bd741dfc6d7a5e685074396aa2e03",
+  "results/frozen_baseline/frozen_baseline_predictions_groupkfold.csv": "1c11660bb83bd679cbf33f81c24d222fcd81c1d1eea4a10a3f24c76c3f1a6308",
+  "results/frozen_baseline/frozen_baseline_predictions_10fold.csv": "6d5e6b4f0fcb1b44f65fc435b750e4a764dca4a698f48874f5401423ed5de1f2",
+  "results/frozen_baseline/frozen_baseline_scorecard.csv": "58266b0679164566e7aad33b187a0d2851d42e2d77a1d91fb396378ad2608cbe",
+  "results/final_benchmark/MASTER_SYSTEM_SCORECARD.csv": "cfe276148f6eb565505ad81febb136b120f909f44ca690f71364c9dcb5ce0357",
+  "results/final_benchmark/master_oof_predictions_groupkfold.csv": "6771d5f3f1da5ba59b89411788c4e38bcd8c16a19daa3ead07acf9bcfd53002b",
+  "results/final_benchmark/master_oof_predictions_10fold.csv": "6f11a1e1986a9e5d45eaca418958af12a041cd886294f3a71f0b7c45f2ca01cd"
+}

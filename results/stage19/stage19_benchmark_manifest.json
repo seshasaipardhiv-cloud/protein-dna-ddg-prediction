@@ -1,0 +1,8 @@
+{
+  "benchmark_path": "data/unified_2026/stage4/manifests/stage4_benchmark_dataset.parquet",
+  "sha256": "2fc0fd74bf851c017f69b3de687a2b4615f0a4029cb6cf88eccac4043a4e86f3",
+  "mutation_count": 976,
+  "complex_count": 93,
+  "sst": 1444.0118196721312,
+  "status": "FROZEN_VERIFIED"
+}

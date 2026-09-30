@@ -1,0 +1,45 @@
+{
+  "total_violations": 0,
+  "channels": [
+    {
+      "channel": "1_pdb_overlap",
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "channel": "2_complex_overlap",
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "channel": "3_mutation_key_overlap",
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "channel": "4_sequence_context_overlap",
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "channel": "5_pairwise_training_isolation",
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "channel": "6_triplet_training_isolation",
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "channel": "7_neighborhood_support_isolation",
+      "violations": 0,
+      "status": "PASS"
+    },
+    {
+      "channel": "8_calibrator_target_isolation",
+      "violations": 0,
+      "status": "PASS"
+    }
+  ]
+}

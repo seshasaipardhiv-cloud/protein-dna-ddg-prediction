@@ -1,0 +1,10 @@
+{
+  "model": "Stage 21 alpha=0.15 diagnostic",
+  "alpha": 0.15,
+  "sse": 1072.8872585598283,
+  "capital_r2": 0.2570093550760262,
+  "pearson_r": 0.5240544626728381,
+  "mae": 0.7251559318553059,
+  "rmse": 1.0484606488232984,
+  "status": "VERIFIED_HISTORICAL_DIAGNOSTIC"
+}

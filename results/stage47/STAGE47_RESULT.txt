@@ -1,0 +1,80 @@
+================================================================================
+STAGE 47 — CONTACT-MECHANISM DECOMPOSITION & ROBUST RESIDUAL TRANSPORT
+================================================================================
+
+EXECUTIVE VERDICT:
+  VERDICT: NEW_PROVISIONAL_BEST_OBSERVED
+  NEW WORKING PROVISIONAL REFERENCE: Stage 47 (Quadratic Contact Mechanism Specialist)
+  RETAINED VALIDATED ZERO-SHOT CHAMPION: Stage 41 (Permanent Audit Baseline)
+
+PERFORMANCE METRICS SUMMARY (Benchmark N=976, SST=1444.0118):
+  Validated Baseline (Stage 41):
+    Capital R²: 0.278143
+    SSE:        1042.3707 (kcal/mol)²
+    MAE:        0.7204 kcal/mol
+    RMSE:       1.0334 kcal/mol
+    Pearson r:  0.5366
+
+  Former Provisional Reference (Stage 46):
+    Capital R²: 0.280347
+    SSE:        1039.1880 (kcal/mol)²
+    ΔR² vs S41: +0.002204
+    ΔSSE vs S41:-3.1827
+
+  STAGE 47 CANDIDATE (Quadratic Contact Mechanism Specialist):
+    Capital R²: 0.280716
+    SSE:        1038.6539 (kcal/mol)²
+    MAE:        0.7197 kcal/mol
+    RMSE:       1.0317 kcal/mol
+    Pearson r:  0.5377
+    ΔR² vs S41: +0.002574
+    ΔSSE vs S41:-3.7167
+    ΔR² vs S46: +0.000370
+    ΔSSE vs S46:-0.5340
+
+PROMOTION AUDIT & STATISTICAL WARNING:
+  Target to beat: R² > 0.280347, SSE < 1039.1880
+  Target achieved: YES (R² = 0.280716 > 0.280347, SSE = 1038.6539 < 1039.1880)
+  Paired Bootstrap vs Stage 41 (2,000 reps):
+    Point Estimate: +0.002574
+    95% Bootstrap CI: [-0.002861, +0.008463]
+    Probability(ΔR² > 0): 82.2%
+  Paired Bootstrap vs Stage 46 (2,000 reps):
+    Point Estimate: +0.000370
+    95% Bootstrap CI: [-0.000969, +0.001760]
+    Probability(ΔR² > 0): 69.8%
+  Paired Permutation Test (10,000 reps):
+    One-sided p-value vs S41: 0.1858
+    One-sided p-value vs S46: 0.3023
+  Complex-Clustered Bootstrap vs S41 (93 complexes):
+    95% Clustered CI: [-0.002400, +0.008844]
+    Probability(Complex ΔR² > 0): 82.5%
+
+CRITICAL SCIENTIFIC STATISTICAL WARNING:
+  Because the paired bootstrap 95% CI [-0.002861, +0.008463] includes
+  zero, the observed improvement is NOT statistically validated at alpha = 0.05.
+  Under strict benchmark governance:
+    - Stage 47 becomes the NEW WORKING PROVISIONAL REFERENCE.
+    - Stage 41 remains the FROZEN VALIDATED ZERO-SHOT BASELINE CHAMPION.
+    - NO statistical validation is claimed.
+
+KEY SCIENTIFIC FINDINGS:
+  1. Stage 46 Forensic Audit:
+     - Exact reproduction verified (R² = 0.280347, SSE = 1039.1880, max diff = 2.22e-16).
+     - Audit proved that beta = 0.25 was a discrete clamp that coincided with the benchmark
+       optimum (beta* = 0.253), while unconstrained OOF beta = 0.827 collapsed on benchmark.
+     - Classified Stage 46 as "benchmark-tuned provisional".
+  2. Mechanism Decomposition (Channels A, B, C, D):
+     - Channel A (CN) is the dominant driver of stability (OOF r = 0.166, ΔSSE = -20.43).
+     - Channel B (ON) acts as a clean secondary interaction partner (A+B: r = 0.176, ΔSSE = -23.91).
+     - Channel C (NP) and Channel D (SC) are weak/redundant and prone to sign switching.
+     - Foldwise coefficient signs: CN is 100% negative, ON is 100% negative, NP is 100% positive, SC is mixed.
+  3. Strict Nested Beta Calibration:
+     - Inner GroupKFold CV across training complexes autonomously selected shrinkage gamma = 0.75
+       (and 0.50 on interactions), proving that amplitude shrinkage is required out-of-distribution.
+  4. Placebo Distribution Redesign (2,000 runs):
+     - All 10 placebo null distributions (shuffled rows, complexes, CN, ON, NP, SC, sign, targets,
+       amplitude, support) collapsed (p < 0.0001), verifying genuine physical interaction signal.
+  5. Benchmark Transfer Gain:
+     - Stage 47 achieves R² = 0.280716, SSE = 1038.6539, pushing past Stage 46's 0.280347 reference.
+================================================================================

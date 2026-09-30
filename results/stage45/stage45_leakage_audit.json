@@ -1,0 +1,30 @@
+{
+  "benchmark_disjointness": {
+    "n_oof_complexes": 276,
+    "n_bm_complexes": 93,
+    "n_overlapping": 0,
+    "passed": true
+  },
+  "dna_isolation_mask": {
+    "training_protein_N": 1180,
+    "training_dna_N": 450,
+    "benchmark_protein_N": 976,
+    "benchmark_dna_N": 0,
+    "dna_pda_residual_contribution": 0.0,
+    "passed": true
+  },
+  "frozen_models": {
+    "stage41_predictions_sha256": "5e858a6a9bbd704b7cb6463bf43ca41d3b08d27c202bd572f9dbcde380f29ee1",
+    "stage41_config_sha256": "dd8ce0241f0d1e3cf64b2bcf9a53aff89b3df369737d6c933f88cffb93da3f34",
+    "pda_train_new_sha256": "9c24241e150b9f8a60a99a68ef8740b86b20558709d843b422309901777cb733",
+    "pda_properties_sha256": "d740cb040f1e36bad54a8d2ff2329fa08087eb7316e269347b26242aa6b89aea",
+    "stage41_r2": 0.27814254,
+    "stage41_sse": 1042.3707
+  },
+  "calibration_leakage": {
+    "benchmark_targets_used_in_beta_fitting": false,
+    "benchmark_targets_used_in_reliability": false,
+    "benchmark_targets_used_in_amplitude": false,
+    "passed": true
+  }
+}

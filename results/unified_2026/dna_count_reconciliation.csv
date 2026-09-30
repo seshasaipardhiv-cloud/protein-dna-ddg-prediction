@@ -1,0 +1,6 @@
+stage,raw_count,clean_count,duplicate_count,benchmark_overlap_count,pdb_overlap_count,quarantine_count,gold_count,silver_count,unique_mutation_count,unique_complex_count,notes
+1_raw_source_ingestion,1004,1004,0,0,0,0,0,0,0,0,Raw ingestion of SAMPDI-3Dv2 D502 (502 records) and PNBACE DNA T298/T206/T227 (502 records)
+2_dna_qc_taxonomy_classification,1004,1004,0,0,0,0,1000,4,0,37,"All 1004 records represent double-stranded base-pair substitutions (dna_single_base_pair); 1000 standard WC base-pair observations, 4 non-WC WT observations (5GKF pos 8)"
+3_observation_deduplication,1004,1004,502,0,0,0,500,2,502,37,1004 observations deduplicated into 502 unique biological base-pair mutations (500 Gold + 2 Silver) across 37 PDB complexes
+4_benchmark_leakage_partition,502,450,0,52,8,0,448,2,450,29,"Excluded 52 Gold DNA mutations located in 8 benchmark PDBs (1AAY, 1LMB, 1TN9, 1TRO, 3PVV, 3QMG, 3WPC, 5D8C) to ensure PDB_COMPLEX_OVERLAP = 0"
+5_canonical_clean_train_pool,450,450,0,0,0,0,448,2,450,29,Final clean training pool contains exactly 450 DNA mutations (448 Gold + 2 Silver) across 29 clean PDB complexes

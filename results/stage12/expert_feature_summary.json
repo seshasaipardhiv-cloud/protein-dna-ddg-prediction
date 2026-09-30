@@ -1,0 +1,95 @@
+{
+  "protein": {
+    "n_features": 20,
+    "columns": [
+      "prot_delta_charge",
+      "prot_delta_volume",
+      "prot_delta_hydro",
+      "prot_delta_hbond_donors",
+      "prot_delta_hbond_acceptors",
+      "prot_delta_polar",
+      "prot_delta_aromatic",
+      "prot_wt_is_proline",
+      "prot_mut_is_proline",
+      "prot_wt_is_glycine",
+      "prot_mut_is_glycine",
+      "prot_blosum_wt_self",
+      "prot_blosum_mut_self",
+      "prot_blosum_delta",
+      "prot_charge_change_binary",
+      "prot_sign_charge_wt",
+      "prot_sign_charge_mut",
+      "prot_charge_reversal",
+      "prot_size_increase",
+      "prot_size_decrease"
+    ],
+    "scaler_path": "models/stage12\\scalers\\scaler_protein.pkl"
+  },
+  "dna": {
+    "n_features": 12,
+    "columns": [
+      "dna_is_dna_mutation",
+      "dna_wt_is_purine",
+      "dna_mut_is_purine",
+      "dna_transition",
+      "dna_transversion",
+      "dna_wt_gc",
+      "dna_mut_gc",
+      "dna_delta_gc",
+      "dna_delta_mw",
+      "dna_delta_stacking",
+      "dna_gc_to_at",
+      "dna_at_to_gc"
+    ],
+    "scaler_path": "models/stage12\\scalers\\scaler_dna.pkl"
+  },
+  "sequence": {
+    "n_features": 11,
+    "columns": [
+      "seq_residue_position",
+      "seq_log1p_position",
+      "seq_wt_blosum_self",
+      "seq_mut_blosum_self",
+      "seq_wt_freq",
+      "seq_mut_freq",
+      "seq_delta_freq",
+      "seq_substitution_rarity",
+      "seq_wt_entropy_proxy",
+      "seq_chain_is_protein",
+      "seq_n_sources"
+    ],
+    "scaler_path": "models/stage12\\scalers\\scaler_sequence.pkl"
+  },
+  "interface": {
+    "n_features": 4,
+    "columns": [
+      "int_delta_contacts",
+      "int_delta_hbond",
+      "int_pdb_group_id",
+      "int_is_dna_interface"
+    ],
+    "scaler_path": "models/stage12\\scalers\\scaler_interface.pkl"
+  },
+  "physics": {
+    "n_features": 8,
+    "columns": [
+      "phys_proxy_delta_elec",
+      "phys_proxy_elec_magnitude",
+      "phys_proxy_charge_burial",
+      "phys_proxy_delta_vdw",
+      "phys_proxy_vdw_strain",
+      "phys_proxy_delta_hbond",
+      "phys_proxy_delta_solv",
+      "phys_proxy_burial_change"
+    ],
+    "scaler_path": "models/stage12\\scalers\\scaler_physics.pkl"
+  },
+  "structural_fingerprint": {
+    "n_features": 7,
+    "shape_train": [
+      850,
+      7
+    ]
+  },
+  "total_features": 55
+}

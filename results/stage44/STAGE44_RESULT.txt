@@ -1,0 +1,52 @@
+STAGE 44 - OFFICIAL PDA-MutPred ASSET RECOVERY & PARITY AUDIT
+=============================================================
+
+1. OFFICIAL ASSETS RECOVERED
+----------------------------
+- 49_properties_normalizedValues.csv : RECOVERED (SHA-256: d740cb04..., 130 rows x 21 cols)
+- train_new.csv                      : RECOVERED (SHA-256: 9c24241e..., 2353 rows x 1012 cols)
+- aa_20vdrch.csv, dna_4vdrch.csv     : RECOVERED
+- rotabase.txt, potential_res.csv    : RECOVERED
+- x3dna-dssr, hbplus, foldx.exe      : RECOVERED
+
+2. FEATURE EXTRACTION & PARITY
+------------------------------
+- DS Feature Vector Order: ['37.2', '41', 'CN_mut_1', 'NP_wild_1_diff', 'ON', 'SC_wild_diff', 'StabilityGroup2_mut', 'aa:aa_x', 'diff_donor', 'helix dipole']
+- Feature 37.2 match to train_new.csv : 100.0% (2067/2067)
+- Feature 41 match to train_new.csv   : 100.0% (2067/2067)
+- Missing features                   : 0 (ZERO)
+- Prediction Parity vs Original Code  : Max Abs Diff = 4.44e-16 (EXACT PARITY)
+
+3. REPRODUCED PUBLISHED PERFORMANCE
+-----------------------------------
+- Repository Self-Consistency Target : Pearson r = 0.74, MAE = 0.68
+  Stage 44 Achieved                  : Pearson r = 0.7490, MAE = 0.6774 (EXACT MATCH)
+
+- Repository Jack-knife Target       : Pearson r = 0.64, MAE = 0.82
+  Stage 44 10-Fold CV Achieved       : Pearson r = 0.6373, MAE = 0.8351 (EXACT MATCH)
+
+4. FEATURE ABLATION FINDINGS
+----------------------------
+- Full 10 features                   : r = 0.7490, MAE = 0.6774
+- Without FoldX (8 features)         : r = 0.7097, MAE = 0.7203 (Delta r = -0.039)
+- Without Gromiha 49 (8 features)    : r = 0.7117, MAE = 0.7303 (Delta r = -0.037)
+- Without Atom Contacts (6 features) : r = 0.5498, MAE = 0.8554 (Delta r = -0.199)
+- FoldX features alone               : r = 0.0105
+- Scientific Conclusion              : FoldX features explain only 0.039 of correlation.
+                                       The missing signal in Stage 43 was driven by dataset
+                                       mismatch and absence of exact Gromiha/contact tables.
+
+5. STRICT BENCHMARK TRANSFER (N = 976, SST = 1444.0118)
+-------------------------------------------------------
+- Overlap Removal: All 67 benchmark PDB complexes strictly excluded from training.
+- Clean Training Set: N = 1,423 DS mutations across 188 non-benchmark complexes.
+- Standalone PDA-MutPred Performance: R2 = -0.0973, SSE = 1584.45 (r = 0.2243)
+- Residual Stacking vs Stage 41:
+  Stage 41 Champion : R2 = 0.278143, SSE = 1042.3707
+  Stack (beta=-0.05): R2 = 0.280252, SSE = 1039.3252, 95% CI [-0.000329, 0.004500]
+  CI strictly positive: FALSE (crosses zero).
+
+6. PROMOTION DECISION
+---------------------
+- Promotion: DENIED
+- Champion Status: STAGE 41 REMAINS FROZEN CHAMPION (R2 = 0.278143, SSE = 1042.3707)

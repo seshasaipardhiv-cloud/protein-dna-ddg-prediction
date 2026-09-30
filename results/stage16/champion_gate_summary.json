@@ -1,0 +1,26 @@
+{
+  "gate_status": "CHAMPION_PRESERVED_SAFETY_CIRCUIT_ENGAGED",
+  "decision": "KEEP STAGE 15 CHAMPION",
+  "gate_weight": 0.0,
+  "champion_metrics": {
+    "name": "Stage 14/15 Champion",
+    "capital_R2": 0.2497,
+    "pearson_r": 0.5236,
+    "sse": 1083.5003
+  },
+  "candidate_metrics": {
+    "name": "Model D: High-Confidence Filtered GBDT",
+    "capital_R2": 0.0845,
+    "pearson_r": 0.4336,
+    "sse": 1321.9953
+  },
+  "final_delivery_metrics": {
+    "capital_R2": 0.2497,
+    "pearson_r": 0.5236,
+    "pearson_r2": 0.2741,
+    "mae": 0.7366,
+    "rmse": 1.0536,
+    "sse": 1083.5003,
+    "sst": 1444.0118
+  }
+}

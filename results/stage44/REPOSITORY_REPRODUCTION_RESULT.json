@@ -1,0 +1,36 @@
+{
+  "target_self_consistency": {
+    "published_pearson_r": 0.74,
+    "published_mae": 0.68
+  },
+  "reproduced_double_stranded": {
+    "N": 2067,
+    "n_pdb": 244,
+    "pearson_r": 0.749,
+    "spearman_rho": 0.7587,
+    "mae": 0.6774,
+    "rmse": 1.039,
+    "r2": 0.5487,
+    "delta_r_from_target": 0.009,
+    "delta_mae_from_target": -0.0026,
+    "reproduction_status": "EXACT_MATCH"
+  },
+  "reproduced_single_stranded": {
+    "N": 284,
+    "n_pdb": 46,
+    "pearson_r": 0.7886,
+    "spearman_rho": 0.7844,
+    "mae": 0.5907,
+    "rmse": 0.9321,
+    "r2": 0.6185
+  },
+  "reproduced_combined": {
+    "N": 2351,
+    "pearson_r": 0.7534,
+    "spearman_rho": 0.7629,
+    "mae": 0.6669,
+    "rmse": 1.0267,
+    "r2": 0.5568,
+    "reproduction_status": "EXACT_MATCH"
+  }
+}

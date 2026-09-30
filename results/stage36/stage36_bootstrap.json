@@ -1,0 +1,19 @@
+{
+  "replicates": 2000,
+  "observed_delta_r2": 0.0022446685470763894,
+  "mean_delta_r2": 0.0022557889482720606,
+  "median_delta_r2": 0.0022515848137737438,
+  "ci95_delta_r2": [
+    0.0016162841555369344,
+    0.0029065469999406566
+  ],
+  "observed_delta_sse": -3.241327869067163,
+  "mean_delta_sse": -3.2473909383069235,
+  "median_delta_sse": -3.243725625093134,
+  "ci95_delta_sse": [
+    -4.272973914232625,
+    -2.2756539697087566
+  ],
+  "improved_fraction": 1.0,
+  "excludes_zero": true
+}

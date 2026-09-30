@@ -1,0 +1,10 @@
+signal_i,signal_j,pearson_r
+b_hat (A),b_hat (A),0.9999999999999999
+b_hat (A),delta_hat (B),0.04379880315820095
+b_hat (A),r_hat (C),0.03363482536483043
+delta_hat (B),b_hat (A),0.04379880315820094
+delta_hat (B),delta_hat (B),1.0
+delta_hat (B),r_hat (C),0.3566142805617942
+r_hat (C),b_hat (A),0.03363482536483043
+r_hat (C),delta_hat (B),0.3566142805617941
+r_hat (C),r_hat (C),1.0

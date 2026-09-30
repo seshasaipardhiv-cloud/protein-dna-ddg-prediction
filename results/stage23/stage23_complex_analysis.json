@@ -1,0 +1,754 @@
+{
+  "n_complexes": 93,
+  "complexes_improved": 32,
+  "complexes_worsened": 61,
+  "complexes_unchanged": 0,
+  "fraction_complexes_improved": 0.34408602150537637,
+  "sign_test_p_value": 0.9991436177887999,
+  "complex_records": [
+    {
+      "complex": "1A02",
+      "n_mutations": 32,
+      "sse_cand": 4.422974586486816,
+      "sse_ref": 4.328056335449219,
+      "delta_sse": 0.09491825103759766,
+      "status": "worsened"
+    },
+    {
+      "complex": "1A73",
+      "n_mutations": 1,
+      "sse_cand": 17.735637664794922,
+      "sse_ref": 17.881065368652344,
+      "delta_sse": -0.14542770385742188,
+      "status": "improved"
+    },
+    {
+      "complex": "1AAY",
+      "n_mutations": 6,
+      "sse_cand": 8.375959396362305,
+      "sse_ref": 8.612283706665039,
+      "delta_sse": -0.23632431030273438,
+      "status": "improved"
+    },
+    {
+      "complex": "1AIS",
+      "n_mutations": 14,
+      "sse_cand": 8.502809524536133,
+      "sse_ref": 8.216285705566406,
+      "delta_sse": 0.28652381896972656,
+      "status": "worsened"
+    },
+    {
+      "complex": "1AZ0",
+      "n_mutations": 4,
+      "sse_cand": 14.654172897338867,
+      "sse_ref": 14.639852523803711,
+      "delta_sse": 0.01432037353515625,
+      "status": "worsened"
+    },
+    {
+      "complex": "1B3T",
+      "n_mutations": 3,
+      "sse_cand": 19.32403564453125,
+      "sse_ref": 19.499500274658203,
+      "delta_sse": -0.17546463012695312,
+      "status": "improved"
+    },
+    {
+      "complex": "1B72",
+      "n_mutations": 6,
+      "sse_cand": 0.724469780921936,
+      "sse_ref": 0.6510382890701294,
+      "delta_sse": 0.07343149185180664,
+      "status": "worsened"
+    },
+    {
+      "complex": "1BHM",
+      "n_mutations": 4,
+      "sse_cand": 23.256303787231445,
+      "sse_ref": 22.913040161132812,
+      "delta_sse": 0.3432636260986328,
+      "status": "worsened"
+    },
+    {
+      "complex": "1CKQ",
+      "n_mutations": 6,
+      "sse_cand": 16.82598876953125,
+      "sse_ref": 16.13357925415039,
+      "delta_sse": 0.6924095153808594,
+      "status": "worsened"
+    },
+    {
+      "complex": "1EFA",
+      "n_mutations": 71,
+      "sse_cand": 67.89925384521484,
+      "sse_ref": 67.02886962890625,
+      "delta_sse": 0.8703842163085938,
+      "status": "worsened"
+    },
+    {
+      "complex": "1EMH",
+      "n_mutations": 16,
+      "sse_cand": 6.697211265563965,
+      "sse_ref": 6.281951904296875,
+      "delta_sse": 0.41525936126708984,
+      "status": "worsened"
+    },
+    {
+      "complex": "1EWQ",
+      "n_mutations": 2,
+      "sse_cand": 0.32759889960289,
+      "sse_ref": 0.2871667146682739,
+      "delta_sse": 0.04043218493461609,
+      "status": "worsened"
+    },
+    {
+      "complex": "1FEU",
+      "n_mutations": 14,
+      "sse_cand": 9.982229232788086,
+      "sse_ref": 10.05036735534668,
+      "delta_sse": -0.06813812255859375,
+      "status": "improved"
+    },
+    {
+      "complex": "1H89",
+      "n_mutations": 30,
+      "sse_cand": 11.411113739013672,
+      "sse_ref": 11.405441284179688,
+      "delta_sse": 0.005672454833984375,
+      "status": "worsened"
+    },
+    {
+      "complex": "1HCQ",
+      "n_mutations": 18,
+      "sse_cand": 4.9414963722229,
+      "sse_ref": 4.854827880859375,
+      "delta_sse": 0.08666849136352539,
+      "status": "worsened"
+    },
+    {
+      "complex": "1J5N",
+      "n_mutations": 40,
+      "sse_cand": 11.969365119934082,
+      "sse_ref": 11.676393508911133,
+      "delta_sse": 0.2929716110229492,
+      "status": "worsened"
+    },
+    {
+      "complex": "1JMC",
+      "n_mutations": 12,
+      "sse_cand": 10.012957572937012,
+      "sse_ref": 9.770088195800781,
+      "delta_sse": 0.24286937713623047,
+      "status": "worsened"
+    },
+    {
+      "complex": "1LAU",
+      "n_mutations": 4,
+      "sse_cand": 2.3701913356781006,
+      "sse_ref": 2.250540018081665,
+      "delta_sse": 0.11965131759643555,
+      "status": "worsened"
+    },
+    {
+      "complex": "1LMB",
+      "n_mutations": 12,
+      "sse_cand": 193.77110290527344,
+      "sse_ref": 197.6208038330078,
+      "delta_sse": -3.849700927734375,
+      "status": "improved"
+    },
+    {
+      "complex": "1MHT",
+      "n_mutations": 53,
+      "sse_cand": 79.62686920166016,
+      "sse_ref": 80.69120788574219,
+      "delta_sse": -1.0643386840820312,
+      "status": "improved"
+    },
+    {
+      "complex": "1PAR",
+      "n_mutations": 2,
+      "sse_cand": 0.29493868350982666,
+      "sse_ref": 0.2872522473335266,
+      "delta_sse": 0.007686436176300049,
+      "status": "worsened"
+    },
+    {
+      "complex": "1PNR",
+      "n_mutations": 1,
+      "sse_cand": 5.932887554168701,
+      "sse_ref": 5.751345157623291,
+      "delta_sse": 0.18154239654541016,
+      "status": "worsened"
+    },
+    {
+      "complex": "1PUF",
+      "n_mutations": 8,
+      "sse_cand": 3.0683350563049316,
+      "sse_ref": 3.2254042625427246,
+      "delta_sse": -0.15706920623779297,
+      "status": "improved"
+    },
+    {
+      "complex": "1QRV",
+      "n_mutations": 26,
+      "sse_cand": 10.297849655151367,
+      "sse_ref": 10.406386375427246,
+      "delta_sse": -0.1085367202758789,
+      "status": "improved"
+    },
+    {
+      "complex": "1QZG",
+      "n_mutations": 14,
+      "sse_cand": 30.077289581298828,
+      "sse_ref": 29.560182571411133,
+      "delta_sse": 0.5171070098876953,
+      "status": "worsened"
+    },
+    {
+      "complex": "1RPE",
+      "n_mutations": 1,
+      "sse_cand": 5.926788806915283,
+      "sse_ref": 5.933231353759766,
+      "delta_sse": -0.006442546844482422,
+      "status": "improved"
+    },
+    {
+      "complex": "1RUN",
+      "n_mutations": 41,
+      "sse_cand": 61.005027770996094,
+      "sse_ref": 60.61174011230469,
+      "delta_sse": 0.39328765869140625,
+      "status": "worsened"
+    },
+    {
+      "complex": "1T9I",
+      "n_mutations": 9,
+      "sse_cand": 7.830850601196289,
+      "sse_ref": 7.7424163818359375,
+      "delta_sse": 0.08843421936035156,
+      "status": "worsened"
+    },
+    {
+      "complex": "1TN9",
+      "n_mutations": 26,
+      "sse_cand": 8.225089073181152,
+      "sse_ref": 8.005511283874512,
+      "delta_sse": 0.21957778930664062,
+      "status": "worsened"
+    },
+    {
+      "complex": "1TRO",
+      "n_mutations": 4,
+      "sse_cand": 11.478821754455566,
+      "sse_ref": 11.119913101196289,
+      "delta_sse": 0.35890865325927734,
+      "status": "worsened"
+    },
+    {
+      "complex": "1YQR",
+      "n_mutations": 2,
+      "sse_cand": 0.09108506888151169,
+      "sse_ref": 0.058458223938941956,
+      "delta_sse": 0.03262684494256973,
+      "status": "worsened"
+    },
+    {
+      "complex": "2A0I",
+      "n_mutations": 32,
+      "sse_cand": 82.74359130859375,
+      "sse_ref": 83.05789184570312,
+      "delta_sse": -0.314300537109375,
+      "status": "improved"
+    },
+    {
+      "complex": "2BPF",
+      "n_mutations": 40,
+      "sse_cand": 28.172576904296875,
+      "sse_ref": 28.005176544189453,
+      "delta_sse": 0.16740036010742188,
+      "status": "worsened"
+    },
+    {
+      "complex": "2G1P",
+      "n_mutations": 4,
+      "sse_cand": 0.90263432264328,
+      "sse_ref": 0.7623140215873718,
+      "delta_sse": 0.1403203010559082,
+      "status": "worsened"
+    },
+    {
+      "complex": "2I05",
+      "n_mutations": 9,
+      "sse_cand": 8.967769622802734,
+      "sse_ref": 8.69483757019043,
+      "delta_sse": 0.2729320526123047,
+      "status": "worsened"
+    },
+    {
+      "complex": "2MXF",
+      "n_mutations": 14,
+      "sse_cand": 4.1973443031311035,
+      "sse_ref": 4.0232014656066895,
+      "delta_sse": 0.17414283752441406,
+      "status": "worsened"
+    },
+    {
+      "complex": "2VS7",
+      "n_mutations": 4,
+      "sse_cand": 3.010706663131714,
+      "sse_ref": 2.9576900005340576,
+      "delta_sse": 0.05301666259765625,
+      "status": "worsened"
+    },
+    {
+      "complex": "2VYE",
+      "n_mutations": 11,
+      "sse_cand": 30.524051666259766,
+      "sse_ref": 29.897083282470703,
+      "delta_sse": 0.6269683837890625,
+      "status": "worsened"
+    },
+    {
+      "complex": "2XRO",
+      "n_mutations": 13,
+      "sse_cand": 5.548801898956299,
+      "sse_ref": 5.681458950042725,
+      "delta_sse": -0.13265705108642578,
+      "status": "improved"
+    },
+    {
+      "complex": "3GPX",
+      "n_mutations": 4,
+      "sse_cand": 1.7387986183166504,
+      "sse_ref": 1.705047845840454,
+      "delta_sse": 0.03375077247619629,
+      "status": "worsened"
+    },
+    {
+      "complex": "3NCI",
+      "n_mutations": 8,
+      "sse_cand": 17.321849822998047,
+      "sse_ref": 17.257902145385742,
+      "delta_sse": 0.06394767761230469,
+      "status": "worsened"
+    },
+    {
+      "complex": "3NH0",
+      "n_mutations": 2,
+      "sse_cand": 0.21702077984809875,
+      "sse_ref": 0.1962350755929947,
+      "delta_sse": 0.020785704255104065,
+      "status": "worsened"
+    },
+    {
+      "complex": "3ODA",
+      "n_mutations": 12,
+      "sse_cand": 6.152966499328613,
+      "sse_ref": 5.947368621826172,
+      "delta_sse": 0.2055978775024414,
+      "status": "worsened"
+    },
+    {
+      "complex": "3ODC",
+      "n_mutations": 6,
+      "sse_cand": 9.612388610839844,
+      "sse_ref": 9.79960823059082,
+      "delta_sse": -0.18721961975097656,
+      "status": "improved"
+    },
+    {
+      "complex": "3OSG",
+      "n_mutations": 8,
+      "sse_cand": 14.50771713256836,
+      "sse_ref": 14.781697273254395,
+      "delta_sse": -0.27398014068603516,
+      "status": "improved"
+    },
+    {
+      "complex": "3PVV",
+      "n_mutations": 1,
+      "sse_cand": 3.3154821395874023,
+      "sse_ref": 3.4233012199401855,
+      "delta_sse": -0.1078190803527832,
+      "status": "improved"
+    },
+    {
+      "complex": "3QMG",
+      "n_mutations": 5,
+      "sse_cand": 2.4246432781219482,
+      "sse_ref": 2.527315139770508,
+      "delta_sse": -0.10267186164855957,
+      "status": "improved"
+    },
+    {
+      "complex": "3RN5",
+      "n_mutations": 18,
+      "sse_cand": 3.125326156616211,
+      "sse_ref": 3.6609067916870117,
+      "delta_sse": -0.5355806350708008,
+      "status": "improved"
+    },
+    {
+      "complex": "3RNU",
+      "n_mutations": 2,
+      "sse_cand": 3.4659266471862793,
+      "sse_ref": 3.6053144931793213,
+      "delta_sse": -0.139387845993042,
+      "status": "improved"
+    },
+    {
+      "complex": "3SZQ",
+      "n_mutations": 8,
+      "sse_cand": 3.274475336074829,
+      "sse_ref": 3.257563829421997,
+      "delta_sse": 0.01691150665283203,
+      "status": "worsened"
+    },
+    {
+      "complex": "3TMM",
+      "n_mutations": 4,
+      "sse_cand": 0.7712091207504272,
+      "sse_ref": 0.8653209209442139,
+      "delta_sse": -0.09411180019378662,
+      "status": "improved"
+    },
+    {
+      "complex": "3UFD",
+      "n_mutations": 8,
+      "sse_cand": 7.0583319664001465,
+      "sse_ref": 6.67248010635376,
+      "delta_sse": 0.3858518600463867,
+      "status": "worsened"
+    },
+    {
+      "complex": "3VOK",
+      "n_mutations": 2,
+      "sse_cand": 0.05036168545484543,
+      "sse_ref": 0.01988319493830204,
+      "delta_sse": 0.03047849051654339,
+      "status": "worsened"
+    },
+    {
+      "complex": "3WPC",
+      "n_mutations": 5,
+      "sse_cand": 14.582292556762695,
+      "sse_ref": 14.950698852539062,
+      "delta_sse": -0.3684062957763672,
+      "status": "improved"
+    },
+    {
+      "complex": "3WTS",
+      "n_mutations": 4,
+      "sse_cand": 0.2801089882850647,
+      "sse_ref": 0.249883770942688,
+      "delta_sse": 0.03022521734237671,
+      "status": "worsened"
+    },
+    {
+      "complex": "4A15",
+      "n_mutations": 12,
+      "sse_cand": 8.073132514953613,
+      "sse_ref": 7.652247428894043,
+      "delta_sse": 0.4208850860595703,
+      "status": "worsened"
+    },
+    {
+      "complex": "4ATK",
+      "n_mutations": 10,
+      "sse_cand": 2.327285051345825,
+      "sse_ref": 2.3264665603637695,
+      "delta_sse": 0.0008184909820556641,
+      "status": "worsened"
+    },
+    {
+      "complex": "4BNC",
+      "n_mutations": 6,
+      "sse_cand": 7.731597900390625,
+      "sse_ref": 7.557666301727295,
+      "delta_sse": 0.17393159866333008,
+      "status": "worsened"
+    },
+    {
+      "complex": "4BXO",
+      "n_mutations": 4,
+      "sse_cand": 2.493539571762085,
+      "sse_ref": 2.3746824264526367,
+      "delta_sse": 0.11885714530944824,
+      "status": "worsened"
+    },
+    {
+      "complex": "4DQI",
+      "n_mutations": 2,
+      "sse_cand": 0.3839155435562134,
+      "sse_ref": 0.3405851125717163,
+      "delta_sse": 0.04333043098449707,
+      "status": "worsened"
+    },
+    {
+      "complex": "4HF1",
+      "n_mutations": 10,
+      "sse_cand": 7.5426177978515625,
+      "sse_ref": 7.457178115844727,
+      "delta_sse": 0.08543968200683594,
+      "status": "worsened"
+    },
+    {
+      "complex": "4HN5",
+      "n_mutations": 2,
+      "sse_cand": 1.5438075065612793,
+      "sse_ref": 1.3501930236816406,
+      "delta_sse": 0.19361448287963867,
+      "status": "worsened"
+    },
+    {
+      "complex": "4HQB",
+      "n_mutations": 2,
+      "sse_cand": 2.204103946685791,
+      "sse_ref": 2.346660852432251,
+      "delta_sse": -0.14255690574645996,
+      "status": "improved"
+    },
+    {
+      "complex": "4L0Z",
+      "n_mutations": 6,
+      "sse_cand": 5.058894157409668,
+      "sse_ref": 5.1727070808410645,
+      "delta_sse": -0.11381292343139648,
+      "status": "improved"
+    },
+    {
+      "complex": "4L5R",
+      "n_mutations": 6,
+      "sse_cand": 1.2223968505859375,
+      "sse_ref": 1.4972774982452393,
+      "delta_sse": -0.27488064765930176,
+      "status": "improved"
+    },
+    {
+      "complex": "4NM6",
+      "n_mutations": 4,
+      "sse_cand": 0.7203431129455566,
+      "sse_ref": 0.7606410980224609,
+      "delta_sse": -0.0402979850769043,
+      "status": "improved"
+    },
+    {
+      "complex": "4QJU",
+      "n_mutations": 6,
+      "sse_cand": 2.1071889400482178,
+      "sse_ref": 2.087865114212036,
+      "delta_sse": 0.01932382583618164,
+      "status": "worsened"
+    },
+    {
+      "complex": "4QTJ",
+      "n_mutations": 18,
+      "sse_cand": 6.5186238288879395,
+      "sse_ref": 5.817163467407227,
+      "delta_sse": 0.7014603614807129,
+      "status": "worsened"
+    },
+    {
+      "complex": "4R56",
+      "n_mutations": 9,
+      "sse_cand": 4.82636833190918,
+      "sse_ref": 4.726192951202393,
+      "delta_sse": 0.10017538070678711,
+      "status": "worsened"
+    },
+    {
+      "complex": "4RDU",
+      "n_mutations": 4,
+      "sse_cand": 3.85239315032959,
+      "sse_ref": 3.721292734146118,
+      "delta_sse": 0.13110041618347168,
+      "status": "worsened"
+    },
+    {
+      "complex": "4RKG",
+      "n_mutations": 4,
+      "sse_cand": 0.10744891315698624,
+      "sse_ref": 0.12990567088127136,
+      "delta_sse": -0.022456757724285126,
+      "status": "improved"
+    },
+    {
+      "complex": "4TMU",
+      "n_mutations": 16,
+      "sse_cand": 7.667060852050781,
+      "sse_ref": 7.437310218811035,
+      "delta_sse": 0.2297506332397461,
+      "status": "worsened"
+    },
+    {
+      "complex": "4WUL",
+      "n_mutations": 2,
+      "sse_cand": 0.6179668307304382,
+      "sse_ref": 0.5501270890235901,
+      "delta_sse": 0.06783974170684814,
+      "status": "worsened"
+    },
+    {
+      "complex": "4X5V",
+      "n_mutations": 7,
+      "sse_cand": 6.764736175537109,
+      "sse_ref": 6.780925273895264,
+      "delta_sse": -0.016189098358154297,
+      "status": "improved"
+    },
+    {
+      "complex": "4ZSF",
+      "n_mutations": 13,
+      "sse_cand": 6.555370330810547,
+      "sse_ref": 6.679541110992432,
+      "delta_sse": -0.12417078018188477,
+      "status": "improved"
+    },
+    {
+      "complex": "5AWH",
+      "n_mutations": 1,
+      "sse_cand": 8.730119705200195,
+      "sse_ref": 9.064051628112793,
+      "delta_sse": -0.33393192291259766,
+      "status": "improved"
+    },
+    {
+      "complex": "5CO8",
+      "n_mutations": 12,
+      "sse_cand": 0.9920856952667236,
+      "sse_ref": 0.9157372117042542,
+      "delta_sse": 0.07634848356246948,
+      "status": "worsened"
+    },
+    {
+      "complex": "5D8C",
+      "n_mutations": 2,
+      "sse_cand": 0.6209890842437744,
+      "sse_ref": 0.6367665529251099,
+      "delta_sse": -0.01577746868133545,
+      "status": "improved"
+    },
+    {
+      "complex": "5DFF",
+      "n_mutations": 2,
+      "sse_cand": 0.015506802126765251,
+      "sse_ref": 0.01255098544061184,
+      "delta_sse": 0.002955816686153412,
+      "status": "worsened"
+    },
+    {
+      "complex": "5DWB",
+      "n_mutations": 12,
+      "sse_cand": 6.511907577514648,
+      "sse_ref": 6.477944850921631,
+      "delta_sse": 0.03396272659301758,
+      "status": "worsened"
+    },
+    {
+      "complex": "5E24",
+      "n_mutations": 25,
+      "sse_cand": 19.856178283691406,
+      "sse_ref": 20.049394607543945,
+      "delta_sse": -0.19321632385253906,
+      "status": "improved"
+    },
+    {
+      "complex": "5ED4",
+      "n_mutations": 2,
+      "sse_cand": 0.2591437101364136,
+      "sse_ref": 0.23612016439437866,
+      "delta_sse": 0.023023545742034912,
+      "status": "worsened"
+    },
+    {
+      "complex": "5EXH",
+      "n_mutations": 8,
+      "sse_cand": 0.6016712188720703,
+      "sse_ref": 0.6521165370941162,
+      "delta_sse": -0.0504453182220459,
+      "status": "improved"
+    },
+    {
+      "complex": "5F55",
+      "n_mutations": 14,
+      "sse_cand": 4.0312113761901855,
+      "sse_ref": 3.8775806427001953,
+      "delta_sse": 0.15363073348999023,
+      "status": "worsened"
+    },
+    {
+      "complex": "5FD3",
+      "n_mutations": 4,
+      "sse_cand": 0.7107686996459961,
+      "sse_ref": 0.7002357244491577,
+      "delta_sse": 0.010532975196838379,
+      "status": "worsened"
+    },
+    {
+      "complex": "5III",
+      "n_mutations": 2,
+      "sse_cand": 0.5902799367904663,
+      "sse_ref": 0.5755784511566162,
+      "delta_sse": 0.014701485633850098,
+      "status": "worsened"
+    },
+    {
+      "complex": "5KUB",
+      "n_mutations": 6,
+      "sse_cand": 1.8125418424606323,
+      "sse_ref": 1.7591676712036133,
+      "delta_sse": 0.05337417125701904,
+      "status": "worsened"
+    },
+    {
+      "complex": "5T5C",
+      "n_mutations": 2,
+      "sse_cand": 5.482893466949463,
+      "sse_ref": 5.540102481842041,
+      "delta_sse": -0.057209014892578125,
+      "status": "improved"
+    },
+    {
+      "complex": "5TWP",
+      "n_mutations": 6,
+      "sse_cand": 1.417143702507019,
+      "sse_ref": 1.350814700126648,
+      "delta_sse": 0.0663290023803711,
+      "status": "worsened"
+    },
+    {
+      "complex": "5U2R",
+      "n_mutations": 21,
+      "sse_cand": 22.90650177001953,
+      "sse_ref": 22.20322608947754,
+      "delta_sse": 0.7032756805419922,
+      "status": "worsened"
+    },
+    {
+      "complex": "5XFQ",
+      "n_mutations": 2,
+      "sse_cand": 0.685508131980896,
+      "sse_ref": 0.6482602953910828,
+      "delta_sse": 0.03724783658981323,
+      "status": "worsened"
+    },
+    {
+      "complex": "5XFR",
+      "n_mutations": 2,
+      "sse_cand": 3.1309125423431396,
+      "sse_ref": 3.1289682388305664,
+      "delta_sse": 0.0019443035125732422,
+      "status": "worsened"
+    },
+    {
+      "complex": "6CRO",
+      "n_mutations": 4,
+      "sse_cand": 8.773118019104004,
+      "sse_ref": 8.797652244567871,
+      "delta_sse": -0.024534225463867188,
+      "status": "improved"
+    }
+  ]
+}

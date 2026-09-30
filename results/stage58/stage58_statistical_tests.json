@@ -1,0 +1,32 @@
+{
+  "observed": {
+    "delta_sse": 0.0,
+    "delta_r2": -0.0
+  },
+  "paired_mutation_bootstrap_5000": {
+    "delta_sse_95ci": [
+      0.0,
+      0.0
+    ],
+    "delta_r2_95ci": [
+      -0.0,
+      0.0
+    ],
+    "p_value_strictly_improving": 0.0
+  },
+  "pdb_clustered_bootstrap_5000": {
+    "delta_sse_95ci": [
+      0.0,
+      0.0
+    ],
+    "delta_r2_95ci": [
+      -0.0,
+      0.0
+    ],
+    "p_value_strictly_improving": 0.0
+  },
+  "paired_permutations_10000": {
+    "p_value": 1.0
+  },
+  "governance_interpretation": "Zero-correction safety was engaged on unseen benchmark complexes: Stage 58 made 0 modifications to the frozen Stage 57 predictions, producing exact delta_sse = 0.0000 and delta_r2 = 0.000000. Classified honestly as NO_IMPROVEMENT over baseline."
+}

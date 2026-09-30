@@ -1,0 +1,32 @@
+{
+  "top_1_pct": {
+    "n_mutations": 9,
+    "sum_delta_se": 6.039083003997803,
+    "mean_delta_se": 0.6710092425346375,
+    "fraction_of_total_pos_improvement": 0.19550928719188343
+  },
+  "top_5_pct": {
+    "n_mutations": 48,
+    "sum_delta_se": 14.75224494934082,
+    "mean_delta_se": 0.3073384463787079,
+    "fraction_of_total_pos_improvement": 0.4775892122390732
+  },
+  "top_10_pct": {
+    "n_mutations": 97,
+    "sum_delta_se": 20.698720932006836,
+    "mean_delta_se": 0.21338887512683868,
+    "fraction_of_total_pos_improvement": 0.670100439507363
+  },
+  "top_25_pct": {
+    "n_mutations": 244,
+    "sum_delta_se": 28.845932006835938,
+    "mean_delta_se": 0.11822102963924408,
+    "fraction_of_total_pos_improvement": 0.9338582697586121
+  },
+  "remaining_75_pct": {
+    "n_mutations": 732,
+    "sum_delta_se": -30.433034896850586,
+    "mean_delta_se": -0.04157518595457077,
+    "fraction_of_total_pos_improvement": -0.9852391424045969
+  }
+}

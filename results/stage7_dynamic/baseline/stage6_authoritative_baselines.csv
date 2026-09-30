@@ -1,0 +1,6 @@
+model_name,prediction_column,n,SSE,SST,Pearson_r,Pearson_r2,R2,MAE,RMSE,notes
+Stage 6 Final Multimodal Ensemble,pred_s6_final_ensemble,976,1092.6732,1444.0118,0.5078,0.2578,0.2433,0.7409,1.0581,Official Stage 6 Target Baseline
+Stage 6 Physics Residual Specialist,pred_s6_physics_residual,976,1095.9691,1444.0118,0.4978,0.2478,0.241,0.7413,1.0597,Regularized residual on Stage 4 MOE
+Stage 6 Condition-Aware Model,pred_s6_cond,976,1123.5822,1444.0118,0.4805,0.2309,0.2219,0.7637,1.0729,16-dim neural condition encoder
+Stage 6 Domain-Generalized Model,pred_s6_domain,976,1153.2639,1444.0118,0.494,0.2441,0.2013,0.7851,1.087,Hard-negative contrastive representations
+Stage 6 Data-Expanded Model,pred_s6_data,976,1164.2194,1444.0118,0.4801,0.2305,0.1938,0.7851,1.0922,"2,175-mutation trained pool"

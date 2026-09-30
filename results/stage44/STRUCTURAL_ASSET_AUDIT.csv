@@ -1,0 +1,13 @@
+asset,official_script_location,required,training_used,inference_used,source,exact_available,replacement_allowed
+train_new.csv,pdpredict_new_github.py:1092,True,True,True,Official web server (https://web.iitm.ac.in/bioinfo2/cgi-bin/pdamutpred/train_new.csv),True,False
+49_properties_normalizedValues.csv,pdpredict_new_github.py:738,True,True,True,Official web server (https://web.iitm.ac.in/bioinfo2/cgi-bin/pdamutpred/49_properties_normalizedValues.csv),True,False
+aa_20vdrch.csv,pdpredict_new_github.py:861,True,True,True,GitHub repo (Harinikannan98/PDA-Mut-Pred/aa_20vdrch.csv),True,False
+dna_4vdrch.csv,pdpredict_new_github.py:862,True,True,True,GitHub repo (Harinikannan98/PDA-Mut-Pred/dna_4vdrch.csv),True,False
+potential_res.csv,pdpredict_new_github.py (repo asset),False,False,False,GitHub repo (Harinikannan98/PDA-Mut-Pred/potential_res.csv),True,False
+rotabase.txt,FoldX dependency,True,True,True,GitHub repo (Harinikannan98/PDA-Mut-Pred/rotabase.txt),True,False
+x3dna-dssr,pdpredict_new_github.py:762,True,True,True,GitHub repo (Harinikannan98/PDA-Mut-Pred/x3dna-dssr),True,False
+hbplus,pdpredict_new_github.py:928,True,True,True,GitHub repo (Harinikannan98/PRA-Pred/hbplus),True,False
+FoldX executable,"pdpredict_new_github.py:979,1026",True,True,True,Official server & GitHub repo (foldx.exe / foldx Linux),True,False
+PyMOL (mutagenesis wizard),pdpredict_new_github.py:281-300,True,True,True,PyMOL executable / pymol python package,True,False
+PDB coordinate files (RCSB .pdb1/.pdb),pdpredict_new_github.py:126,True,True,True,RCSB Protein Data Bank,True,False
+NetworkX (graph closeness),pdpredict_new_github.py:642 (SS branch),True,True,True,networkx python package,True,False

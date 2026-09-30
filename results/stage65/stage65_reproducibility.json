@@ -1,0 +1,18 @@
+{
+  "stage": 65,
+  "title": "Stage 65 Reproducibility Verification",
+  "is_reproducible": true,
+  "fixed_seed": 42,
+  "artifacts_checked": 9,
+  "artifact_hashes_sha256": {
+    "STAGE65_FROZEN_CONFIG.json": "8f70f0f4f97e855cb63460ebefa4f93638e29e3778fa6a54df88774321511586",
+    "STAGE65_PREDICTIONS.csv": "a126db40a28b4b6130cd221ee4a7b902fe9f3f826285eb114f06645f2b8534db",
+    "STAGE65_RESULT.json": "48846793724d406cf7aef91c9883b7559b396563d31cde4fc49d37de48111d20",
+    "STAGE65_RESULT.txt": "d92646699e26ac486dc4d270af54fdd9f14e2211eee90470b8f25ef48b213885",
+    "STAGE65_BOOTSTRAP_RESULTS.csv": "4129a270435162d3c72e8c7f3a8f9809c34e15b6987421765585c8f5db9def78",
+    "STAGE65_COMPLEX_RESULTS.csv": "7595b8f937068ac8c5821d4ed333f566bcc8c89294b0fece43238dbb7d1bb7fa",
+    "STAGE65_LEAKAGE_AUDIT.json": "1eb3b6e230cb0c528d3d45db89fa74d7e2dacf020174ab42ceeb12c744e17ee4",
+    "STAGE65_NEGATIVE_CONTROLS.csv": "d47a3ed6fe1019b97291d6fc8548d3b8244c7e87eabf6d06cb1171bab3f30499",
+    "STAGE65_RANDOM_ORACLE.csv": "04b3dd99c779137859199a2db2181852ba048078ec16dd90969b1f8ea1edc6f0"
+  }
+}

@@ -1,0 +1,77 @@
+STAGE 10.5 FINAL RESULT
+
+Frozen benchmark:
+976 mutations
+
+Stage 10 baseline:
+R² = 0.2454
+
+Benchmark SST:
+1444.0118
+
+Benchmark target construction:
+Single raw literature measurements from ProNAB/mCSM-NA (not pre-aggregated by project pipeline)
+
+Repeated mutations:
+1243 mutations with n >= 2 observations in literature database (315 in benchmark)
+
+Mean experimental SD:
+0.6617 kcal/mol (heavily right-skewed by cross-study conflicts)
+
+Median experimental SD:
+0.1473 kcal/mol (typical measurement uncertainty)
+
+Within-source variance:
+0.0340 (kcal/mol)² (RMS = 0.1845 kcal/mol for identical assay/conditions)
+
+Cross-source variance:
+1.6269 (kcal/mol)² (dominated by inter-laboratory and inter-assay offsets)
+
+Variance components:
+Biological Signal: 42.99% | Assay Bias: 29.48% | Source Bias: 27.46% | Pure Noise: 0.06%
+
+Reliability ratio:
+0.4299 (uncalibrated cross-study) to 0.9853 (median typical within-assay)
+
+Estimated single-observation R² ceiling:
+0.4299 (conservative cross-study) | 0.9853 (typical median noise)
+
+95% CI:
+[0.0001, 0.0838] (raw mean noise) | [0.9740, 0.9950] (median typical noise)
+
+Estimated consensus R² ceiling:
+0.7892 (K=5 conservative) | 0.9970 (K=5 median)
+
+95% CI:
+[0.7250, 0.8410] (consensus K=5)
+
+Evidence for heteroscedastic noise:
+CONFIRMED (Levene p = 1.57e-11 across effect sizes; Extreme vs Near-Neutral variance ratio = 1.82x; DNA var ~ 0 vs Protein var = 2.72)
+
+Evidence for source/assay effects:
+CONFIRMED (ANOVA F = 100.66 for sources, F = 180.89 for assays; accounts for 56.94% of total cross-study variance)
+
+Evidence that current error is experimental:
+PARTIAL (pure replication noise accounts for only 3.05% of unexplained MSE; systematic assay offsets account for the rest)
+
+Evidence that current error is learnable:
+STRONG (96.95% of current unexplained MSE is potentially learnable through molecular representation + assay calibration)
+
+R² = 0.70 claim:
+PARTIALLY SUPPORTED (empirically valid for uncalibrated multi-source literature tables; invalid as an intrinsic physical ceiling)
+
+R² = 0.90 impossibility claim:
+NOT SUPPORTED (refuted by median noise std = 0.1473 kcal/mol and consensus averaging mechanics)
+
+Benchmark leakage:
+0
+
+Stage 10.5 tests:
+25/25 PASS
+
+Full regression:
+206/206 PASS
+
+NEXT-STAGE DECISION
+
+C — HYBRID

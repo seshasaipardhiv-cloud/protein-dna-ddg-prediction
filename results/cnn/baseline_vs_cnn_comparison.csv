@@ -1,0 +1,5 @@
+Model,Input,Pearson_r,Spearman_rho,MAE,RMSE,R2,Protocol
+Multiple Linear Regression (MLR),29 engineered biophysical features,0.462,0.551,0.759,1.08,0.212,10-Fold CV
+XGBoost Regressor (Baseline Default),29 engineered biophysical features,0.465,0.518,0.76,1.094,0.19,10-Fold CV
+"3D CNN (Ours, Primary)","Mutation-centered 3D voxel difference (8ch, 20x20x20)",0.4374,0.4889,0.7763,1.0968,0.187,10-Fold CV
+"3D CNN (Ours, Leakage-Free)","Mutation-centered 3D voxel difference (8ch, 20x20x20)",0.4084,0.446,0.8017,1.1143,0.1608,GroupKFold (5-Fold by PDB)

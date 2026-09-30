@@ -1,0 +1,30 @@
+{
+  "stage": 57,
+  "timestamp_utc": "2026-09-29T17:17:53.717491+00:00",
+  "baseline_stage": 56,
+  "baseline_r2": 0.2817775421907477,
+  "baseline_sse": 1037.1217041015625,
+  "sst": 1444.0118,
+  "benchmark_access_allowed": false,
+  "benchmark_evaluated": false,
+  "historical_selection_allowed": false,
+  "stage56_artifact_hashes": {
+    "STAGE56_PREDICTIONS.csv": "7d617e780fd153aa9ff06eeadc96dce974015719c9011adadad04de5b5982166",
+    "STAGE56_FROZEN_CONFIG.json": "455b992d125a978fc0b38e1c88ed88043168c7068a8930c6d079899b01368a4e",
+    "STAGE56_RESULT.json": "1545f81f1d090f0e475bea97462128a181e9d6f3eb2f9c2a55f4f27c22f30c7a",
+    "STAGE56_REPORT.md": "16015e01645dd4ca2a6b688c429c0bf18235c2a3bd80443c2e3762c969e1c51d",
+    "stage56_reproducibility.json": "d0502468eaa77059020d07b279f870b7c3cb8f4845ab60bfcbb5f5cbcd7a9dcf",
+    "stage56_leakage_audit.json": "725dd45cb1128a5a1557b35395cb1e50f24558596e6ee4abcbbb85c84f03d6db"
+  },
+  "rules": [
+    "Stage 56 is completely frozen \u2014 additive correction c57 only",
+    "Strict OOF development target: e56 = y_true - y_hat_56_OOF",
+    "Cross-complex neighbours only (PDB_i != PDB_j)",
+    "Path-integrated transport across continuous mutation coordinates",
+    "Curl and curvature gating for directional stability",
+    "Orthogonalization against Stage 56 signals within training folds",
+    "Decision-theoretic utility safety (U_safe > 0)",
+    "Benchmark evaluated exactly once after freeze",
+    "Capital R2 only: 1 - SSE/1444.0118"
+  ]
+}

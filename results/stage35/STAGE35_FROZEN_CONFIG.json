@@ -1,0 +1,78 @@
+{
+  "stage": 35,
+  "benchmark_specification": {
+    "N": 976,
+    "unseen_complexes": 93,
+    "SST": 1444.0118,
+    "primary_metric": "Capital R2 = 1 - SSE / 1444.0118"
+  },
+  "frozen_baseline_stage26": {
+    "R2": 0.257947,
+    "SSE": 1071.532825,
+    "SST": 1444.0118,
+    "r": 0.5248,
+    "MAE": 0.7308,
+    "RMSE": 1.0478,
+    "N": 976,
+    "complexes": 93
+  },
+  "delivered_candidate_stage35": {
+    "code": "T",
+    "desc": "Stage 26 + Calibrated mmCSM Residual Correction",
+    "alpha_selected": 0.05,
+    "clipping_threshold_kcal_mol": 1.0,
+    "capital_r2": 0.2670250715615645,
+    "sse": 1058.4244457692564,
+    "pearson_r": 0.5303122946363882,
+    "mae": 0.7261523264006928,
+    "rmse": 1.041369903733984,
+    "delta_sse": -13.108379230743594,
+    "delta_r2": 0.009078071561564538
+  },
+  "statistical_significance": {
+    "bootstrap_replicates": 2000,
+    "bootstrap_95ci_delta_r2": [
+      0.006846308120330777,
+      0.011432552860238076
+    ],
+    "bootstrap_95ci_delta_sse": [
+      -16.753911516708207,
+      -9.548540523235562
+    ],
+    "permutation_tests": 10000,
+    "permutation_p_value": 0.0,
+    "improved_fraction": 1.0
+  },
+  "alpha_calibration": {
+    "grid_range": [
+      -0.2,
+      0.2
+    ],
+    "oof_optimal_grid_alpha": 0.2,
+    "oof_analytical_optimal_alpha": 0.9498113137757732,
+    "fold_stability": {
+      "mean": 0.9578709203781935,
+      "std": 0.25347328161727223,
+      "median": 0.8363398039750682,
+      "min": 0.7214092063594076,
+      "max": 1.443089814211939,
+      "fold_alphas": [
+        0.9535409278967172,
+        1.443089814211939,
+        0.8363398039750682,
+        0.8349748494478352,
+        0.7214092063594076
+      ]
+    },
+    "shrinkage_factor": 0.05
+  },
+  "random_seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "leakage_free": true,
+  "promotion_verdict": "PROMOTE STAGE35"
+}

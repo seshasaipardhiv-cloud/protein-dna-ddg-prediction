@@ -1,0 +1,13 @@
+{
+  "n_features": 137,
+  "train_shape": [
+    850,
+    137
+  ],
+  "bench_shape": [
+    976,
+    137
+  ],
+  "train_nans": 0,
+  "bench_nans": 0
+}

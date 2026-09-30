@@ -1,0 +1,9 @@
+{
+  "pairwise_ranking_accuracy": 0.9985458070770722,
+  "same_complex_spearman": 0.9595797530477052,
+  "dominant_mechanism": "packing",
+  "dominant_mechanism_weight": 0.7828,
+  "mechanism_locality_corr": -0.1206,
+  "sequence_distance_corr": -0.008,
+  "status": "STAGE18_CONTROLS_VERIFIED_AS_HYPOTHESIS"
+}

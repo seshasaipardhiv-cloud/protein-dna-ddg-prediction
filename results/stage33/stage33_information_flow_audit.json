@@ -1,0 +1,26 @@
+{
+  "stage26_baseline": {
+    "source": "Stage 26 frozen benchmark model",
+    "isolation": "frozen_benchmark"
+  },
+  "state_potential_model": {
+    "source": "112-dimensional shared state encoder + scalar head",
+    "isolation": "trained_on_train_set_only"
+  },
+  "novelty_attenuation_gate": {
+    "source": "Distance to nearest training scaffold d_nov",
+    "isolation": "unsupervised_structural_metric"
+  },
+  "uncertainty_confidence_gate": {
+    "source": "Heteroscedastic predictive variance sigma^2",
+    "isolation": "unsupervised_variance_model"
+  },
+  "interface_area_fraction": {
+    "source": "Normalized scalar f_interface in [0, 1]",
+    "isolation": "structural_invariant"
+  },
+  "calibration_and_shrinkage": {
+    "source": "5-fold GroupKFold by PDB on training set",
+    "isolation": "strictly_out_of_fold"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "total_records": 6069,
+  "protein_records": 3514,
+  "dna_records": 2555,
+  "benchmark_overlap_records": 2663,
+  "zero_overlap_records": 3406,
+  "unique_pdbs": 463,
+  "sources": [
+    "SAMPDI",
+    "PNBACE",
+    "DeepPNI",
+    "ProNAB",
+    "PDA_MutPred",
+    "PEMPNI"
+  ],
+  "target_units": [
+    "kcal/mol"
+  ],
+  "target_signs": [
+    "standard_positive_destabilizing"
+  ]
+}

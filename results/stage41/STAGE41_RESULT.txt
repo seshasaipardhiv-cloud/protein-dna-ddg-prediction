@@ -1,0 +1,59 @@
+======================================================================
+STAGE 41: HISTORICAL 0.279 RECOVERY + LEAKAGE-SAFE RESIDUAL STACKING
+FINAL SCIENTIFIC SCORECARD & PROMOTION DECISION
+======================================================================
+
+OFFICIAL BENCHMARK:
+    Dataset:              Frozen Benchmark
+    Sample size:          N = 976
+    Unseen complexes:     93
+    Total Sum of Squares: SST = 1444.0118 kcal/mol²
+    Metric:               Capital R² = 1 - SSE / 1444.0118
+
+BASELINE OFFICIAL CHAMPION (Stage 36):
+    Capital R²:           0.269270
+    SSE:                  1055.1831 kcal/mol²
+    MAE:                  0.7250 kcal/mol
+    RMSE:                 1.0399 kcal/mol
+    Pearson r:            0.5317
+
+STAGE 41 DELIVERED CANDIDATE:
+    Capital R²:           0.278143
+    SSE:                  1042.3707 kcal/mol²
+    MAE:                  0.7204 kcal/mol
+    RMSE:                 1.0334 kcal/mol
+    Pearson r:            0.5366
+
+INCREMENTAL GAIN VS STAGE 36:
+    Delta Capital R²:     +0.008873
+    Delta SSE:            -12.8124 kcal/mol²
+
+STATISTICAL INFERENCE:
+    Paired Bootstrap (2000 replicates) 95% CI: [+0.005983, +0.011966]
+    Bootstrap % Improved:                      100.0%
+    Permutation Test (10000 tests) p-value:    0.000100
+    Complex Cluster Bootstrap 95% CI:          [+0.003501, +0.015588]
+
+COMPLEX-LEVEL BEHAVIOR:
+    Total Complexes:      93
+    Improved Complexes:   53 (57.0%)
+    Worsened Complexes:   40
+    Median Delta SSE:     -0.0617 kcal/mol²
+
+THE THREE CRITICAL NUMBERS (SECTION 14):
+    (A) Historical Reported Value:    ~0.279265
+    (B) Reconstructed Benchmark Value: 0.278048
+    (C) OOF-Transferable Valid Value:  0.278143
+
+FINAL SCIENTIFIC QUESTION ANSWER:
+    "The historical ~0.279 benchmark performance arose from unconstrained
+     OLS fitting of Channel A+B coefficients on training OOF residuals
+     (alpha_A=0.9270, alpha_B=0.0989), as well as benchmark grid-search
+     tuning. When evaluated under strict zero-shot bounded stacking
+     (|beta| <= 0.10) without benchmark tuning, +0.008873 of the R² gain
+     is recovered transferably, achieving R² = 0.278143."
+
+OFFICIAL PROMOTION VERDICT:
+    Decision:             PROMOTE_STAGE41
+    Reigning Champion:    Stage 41
+======================================================================

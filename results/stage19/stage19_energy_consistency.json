@@ -1,0 +1,40 @@
+{
+  "zero_perturbation_value": 0.0,
+  "mutation_paths_smooth": true,
+  "sample_curves": [
+    {
+      "mutation_index": 0,
+      "curve": [
+        0.0,
+        0.40549999475479126,
+        0.8109999895095825,
+        1.2165000438690186,
+        1.621999979019165
+      ],
+      "smooth": true
+    },
+    {
+      "mutation_index": 108,
+      "curve": [
+        0.0,
+        -0.19653770327568054,
+        -0.3930754065513611,
+        -0.5896130800247192,
+        -0.7861508131027222
+      ],
+      "smooth": true
+    },
+    {
+      "mutation_index": 216,
+      "curve": [
+        0.0,
+        -0.16737061738967896,
+        -0.3347412347793579,
+        -0.5021118521690369,
+        -0.6694824695587158
+      ],
+      "smooth": true
+    }
+  ],
+  "status": "PHYSICS_CONSISTENCY_VERIFIED"
+}

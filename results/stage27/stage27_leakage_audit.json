@@ -1,0 +1,10 @@
+{
+  "benchmark_mutation_overlap": 0,
+  "benchmark_pdb_overlap": 0,
+  "cross_fold_pdb_overlap": 0,
+  "transductive_information_barrier_status": "PASSED",
+  "target_labels_in_set_encoder": 0,
+  "target_labels_in_regimes": 0,
+  "target_labels_in_ot_transport": 0,
+  "leakage_audit_status": "PASSED (ZERO LEAKAGE)"
+}

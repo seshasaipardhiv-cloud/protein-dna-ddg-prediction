@@ -1,0 +1,14 @@
+{
+  "files": {
+    "STAGE32_PREDICTIONS.csv": "fba563b2c47450b0a34cc875a8aa7f2457c3c8934ec217dce0b70bd1e309f947",
+    "STAGE32_RESULT.txt": "f76def299281cc4507a31efe27b7333ad8c3b4cc18131835c84ccb6bbcf0e50b",
+    "stage32_ablation_results.csv": "606753b9684ae98e5509e3418241f5dfa8fe63a83a2aa868ce9a6252bf0ddc1e",
+    "context_meta_train.parquet": "33ab64378f5d2984e545da507911d78bf06d7a3dd1ec1a1b3b26a87aecd1d396",
+    "context_meta_bench.parquet": "c4cc5af739e279a330cf89593ea43766f54d61380f35672e62a790a4d8f19fd4"
+  },
+  "environment": {
+    "python_version": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "numpy_version": "2.4.6",
+    "pandas_version": "3.0.6"
+  }
+}

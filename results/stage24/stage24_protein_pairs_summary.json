@@ -1,0 +1,9 @@
+{
+  "partner": "protein",
+  "n_samples": 850,
+  "n_pairs": 12000,
+  "strong_pairs": 4000,
+  "moderate_pairs": 4000,
+  "weak_pairs": 4000,
+  "zero_cross_fold_leakage": true
+}

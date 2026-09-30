@@ -1,0 +1,45 @@
+{
+  "stage": "Stage 54",
+  "title": "Bayes-Optimal Selective Residual Field + Conformal Risk Gate",
+  "timestamp_utc": "2026-09-29T16:15:40.425363Z",
+  "governance": {
+    "permanent_project_champion": {
+      "name": "Stage 53 Cross-Complex Counterfactual Residual Manifold",
+      "r2": 0.280738,
+      "sse": 1038.6231,
+      "pearson_r": 0.5379,
+      "status": "PERMANENT_PROJECT_CHAMPION"
+    },
+    "baseline_r2": 0.280738,
+    "baseline_sse": 1038.6231,
+    "benchmark_n": 976,
+    "benchmark_complexes": 93,
+    "benchmark_sst": 1444.0118,
+    "benchmark_frozen": true
+  },
+  "critical_development_tests": {
+    "pseudoblind_median_dsse_negative": true,
+    "placebo_anti_overfit_passed": true,
+    "correction_stability_passed": true,
+    "all_pre_freeze_tests_passed": true
+  },
+  "winning_candidate": {
+    "name": "Candidate J (Full Selective Stage 54)",
+    "anchor_model": "Stage 53 (completely frozen)",
+    "lambda_safe": 0.1,
+    "c_max": 0.05,
+    "active_fraction_cap": 0.05,
+    "decision_rule": "2 * c(x) * mu_safe(x) - c(x)^2 > 0",
+    "conformal_coverage": 0.8,
+    "sign_threshold": 0.05,
+    "operator_shrinkage_tau": 10.0,
+    "contextual_model": "HuberRegressor(alpha=25.0, epsilon=1.35)"
+  },
+  "random_seeds": {
+    "pseudoblind_seed": 54019,
+    "negative_control_seed": 54020,
+    "placebo_seed": 54021,
+    "bootstrap_seed": 54024
+  },
+  "config_sha256": "7621310f0eafeab8bf037f2ac7ed981f6b7cb989adca3ba5a290503efa6de315"
+}

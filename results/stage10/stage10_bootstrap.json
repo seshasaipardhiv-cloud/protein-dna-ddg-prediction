@@ -1,0 +1,20 @@
+{
+  "n_bootstrap": 2000,
+  "mean_delta_r2": 0.0003,
+  "ci_delta_r2": [
+    -0.0004,
+    0.001
+  ],
+  "p_value_r2": 0.192,
+  "mean_delta_r": 0.0005,
+  "ci_delta_r": [
+    -0.0002,
+    0.0012
+  ],
+  "p_value_r": 0.0715,
+  "mean_delta_mae": -0.0009,
+  "mean_delta_rmse": -0.0002,
+  "cases_improved": 502,
+  "cases_worsened": 467,
+  "cases_unchanged": 7
+}

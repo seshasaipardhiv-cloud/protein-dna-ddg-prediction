@@ -1,0 +1,6 @@
+{
+  "observed_mse_improvement": 0.00010800466775652357,
+  "permutation_p_value": 0.0291,
+  "significant": true,
+  "n_iter": 10000
+}

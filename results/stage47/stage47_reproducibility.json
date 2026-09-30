@@ -1,0 +1,13 @@
+{
+  "seeds_tested": [
+    42,
+    100,
+    2024,
+    777,
+    9999
+  ],
+  "max_prediction_deviation": 0.0,
+  "deterministic": true,
+  "status": "PASSED",
+  "notes": "Closed-form ridge regression on quadratic contact channels is 100% deterministic."
+}

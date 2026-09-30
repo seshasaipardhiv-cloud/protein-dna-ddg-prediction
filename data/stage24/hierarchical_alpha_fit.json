@@ -1,0 +1,68 @@
+{
+  "protein": {
+    "partner": "protein",
+    "n_samples": 850,
+    "alpha_ols": 0.05149664358814938,
+    "alpha_huber": 0.07099583326358132,
+    "alpha_weighted": 0.04330485344465523,
+    "fold_alphas": [
+      0.024111823560592677,
+      0.0884654509738498,
+      0.08492688291234236,
+      0.023655811826510543,
+      0.04100510108309116
+    ],
+    "mean_fold_alpha": 0.05243301407127732,
+    "std_fold_alpha": 0.02868798500293272,
+    "var_fold_alpha": 0.0008230004835284926
+  },
+  "dna": {
+    "partner": "dna",
+    "n_samples": 450,
+    "alpha_ols": 0.0403994680556957,
+    "alpha_huber": 0.17747881388038741,
+    "alpha_weighted": 0.020002690604924895,
+    "fold_alphas": [
+      0.14531708179117755,
+      0.05559156483701652,
+      0.11199692776974385,
+      0.0,
+      0.055530579376469956
+    ],
+    "mean_fold_alpha": 0.07368723075488157,
+    "std_fold_alpha": 0.05036942234225805,
+    "var_fold_alpha": 0.002537078707092765
+  },
+  "pooling": {
+    "no_pooling": {
+      "mode": "no_pooling",
+      "alpha_protein": 0.05149664358814938,
+      "alpha_dna": 0.0403994680556957,
+      "alpha_global": 0.04594805582192254
+    },
+    "complete_pooling": {
+      "mode": "complete_pooling",
+      "alpha_protein": 0.050708081176004415,
+      "alpha_dna": 0.050708081176004415,
+      "alpha_global": 0.050708081176004415
+    },
+    "partial_pooling": {
+      "mode": "partial_pooling",
+      "alpha_protein": 0.05138519121092161,
+      "alpha_dna": 0.043869481288087764,
+      "alpha_global": 0.050708081176004415
+    },
+    "huber_robust": {
+      "mode": "huber_robust",
+      "alpha_protein": 0.07099583326358132,
+      "alpha_dna": 0.17747881388038741,
+      "alpha_global": 0.12423732357198436
+    },
+    "density_weighted": {
+      "mode": "density_weighted",
+      "alpha_protein": 0.04330485344465523,
+      "alpha_dna": 0.020002690604924895,
+      "alpha_global": 0.03165377202479006
+    }
+  }
+}

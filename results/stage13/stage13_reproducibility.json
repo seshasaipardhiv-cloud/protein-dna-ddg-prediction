@@ -1,0 +1,16 @@
+{
+  "stage": "Stage 13",
+  "benchmark_mutations": 976,
+  "training_mutations": 850,
+  "sst": 1444.0118,
+  "stage10_sse": 1089.6971,
+  "stage13_sse": 1084.8805,
+  "stage10_r2": 0.2454,
+  "stage13_r2": 0.2487,
+  "delta_r2": 0.0033,
+  "pearson_r": 0.52,
+  "mae": 0.736,
+  "rmse": 1.0543,
+  "decision": "PROMOTE STAGE 13",
+  "leakage_count": 0
+}

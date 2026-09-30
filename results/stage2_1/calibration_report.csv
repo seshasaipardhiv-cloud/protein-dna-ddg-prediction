@@ -1,0 +1,4 @@
+model,n_test,mean_signed_error_bias,mae,rmse,calibration_slope,calibration_intercept,ideal_slope,ideal_intercept,empirical_95_coverage,mean_pi_width,calibration_quality
+Ridge_Biophysical,976,-0.1905,0.8004,1.1117,1.451,0.3766,1.0,0.0,0.9508,4.358,MODERATE_MISCALIBRATION
+Ridge_Multimodal,976,-0.1463,0.9975,1.3035,0.3614,-0.089,1.0,0.0,0.9457,5.1097,MODERATE_MISCALIBRATION
+RandomForest_Multimodal,976,-0.207,0.7952,1.1019,1.2954,0.3338,1.0,0.0,0.9467,4.3193,MODERATE_MISCALIBRATION

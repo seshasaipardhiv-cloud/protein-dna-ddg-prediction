@@ -1,0 +1,20 @@
+{
+  "train_pool": {
+    "path": "data/stage19/stage19_train_pool.parquet",
+    "sha256": "dfa5512da3590be4dc20cf251750b6125e64e86da85907fa311458073cfe220c",
+    "count": 850,
+    "unique_pdbs": 232
+  },
+  "filtered_pool": {
+    "path": "data/stage19/stage19_filtered_pool.parquet",
+    "sha256": "3de0c6fab22ca43c0a6e4a50bbffbfb62bd30ddf707a0edef5c2f23b090f49a6",
+    "count": 2263,
+    "unique_pdbs": 337
+  },
+  "full_control_pool": {
+    "path": "data/stage19/stage19_control_pool.parquet",
+    "sha256": "df5da5a9353e6845580a9b6470d795e49ba7297df2bd59f64c628f3b57216f85",
+    "count": 2639,
+    "unique_pdbs": 370
+  }
+}

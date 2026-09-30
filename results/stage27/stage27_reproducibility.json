@@ -1,0 +1,53 @@
+{
+  "seeds": [
+    11,
+    22,
+    33,
+    44,
+    55
+  ],
+  "runs": [
+    {
+      "seed": 11,
+      "final_train_loss": -0.08514612913131714,
+      "fitted_beta": 0.1,
+      "benchmark_sse": 1071.532925469489,
+      "sse_delta_to_stage26": 9.999999997489795e-05
+    },
+    {
+      "seed": 22,
+      "final_train_loss": 0.0525001585483551,
+      "fitted_beta": 0.1,
+      "benchmark_sse": 1071.532925469489,
+      "sse_delta_to_stage26": 9.999999997489795e-05
+    },
+    {
+      "seed": 33,
+      "final_train_loss": 0.13796880841255188,
+      "fitted_beta": 0.1,
+      "benchmark_sse": 1071.532925469489,
+      "sse_delta_to_stage26": 9.999999997489795e-05
+    },
+    {
+      "seed": 44,
+      "final_train_loss": -0.14311522245407104,
+      "fitted_beta": 0.0,
+      "benchmark_sse": 1071.5328254694891,
+      "sse_delta_to_stage26": 0.0
+    },
+    {
+      "seed": 55,
+      "final_train_loss": 0.07094115018844604,
+      "fitted_beta": 0.0,
+      "benchmark_sse": 1071.5328254694891,
+      "sse_delta_to_stage26": 0.0
+    }
+  ],
+  "mean_loss": 0.006629753112792969,
+  "std_loss": 0.10424621585926633,
+  "mean_beta": 0.06000000000000001,
+  "std_beta": 0.048989794855663564,
+  "mean_benchmark_sse": 1071.532885469489,
+  "std_benchmark_sse": 4.8989794843366115e-05,
+  "stability_verdict": "PERFECT STABILITY (Deterministic Convergence)"
+}

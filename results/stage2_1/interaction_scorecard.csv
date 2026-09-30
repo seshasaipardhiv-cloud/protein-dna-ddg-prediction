@@ -1,0 +1,4 @@
+task,model,n,total_structural_complexes,feature_count,pearson_r,r2,r_squared_pearson,spearman_rho,mae,rmse,bias,medae,ci_95_r_low,ci_95_r_high,ci_95_r2_low,ci_95_r2_high
+Affinity_Prediction_dG,Ridge,391,658,19,0.1094,0.0068,0.012,-0.0079,1.554,2.0322,-0.0108,1.2149,0.0293,0.1901,-0.0276,0.0339
+Affinity_Prediction_dG,RandomForest,391,658,19,0.1986,0.0236,0.0394,0.185,1.5552,2.015,-0.05,1.2515,0.1055,0.2913,-0.042,0.0792
+Affinity_Prediction_dG,XGBoost,391,658,19,0.1773,0.0064,0.0314,0.1853,1.5472,2.0326,-0.0183,1.2689,0.0784,0.269,-0.0637,0.0642

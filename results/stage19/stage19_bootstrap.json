@@ -1,0 +1,44 @@
+{
+  "raw_candidate_vs_champion": {
+    "n_replicates": 2000,
+    "delta_r2_mean": -0.08142465560084886,
+    "delta_r2_median": -0.08136319159206545,
+    "delta_r2_std": 0.013527418355359217,
+    "delta_r2_95ci": [
+      -0.10845787149699448,
+      -0.05479443678250318
+    ],
+    "delta_sse_mean": 117.10973924632147,
+    "delta_sse_median": 116.8696512591788,
+    "delta_sse_95ci": [
+      78.15119467178195,
+      156.8250725810022
+    ],
+    "p_value_R2": 1.0,
+    "fraction_candidate_better": 0.0
+  },
+  "final_delivery_vs_champion": {
+    "n_replicates": 2000,
+    "delta_r2_mean": 0.0,
+    "delta_r2_median": 0.0,
+    "delta_r2_std": 0.0,
+    "delta_r2_95ci": [
+      0.0,
+      0.0
+    ],
+    "delta_sse_mean": 0.0,
+    "delta_sse_median": 0.0,
+    "delta_sse_95ci": [
+      0.0,
+      0.0
+    ],
+    "p_value_R2": 1.0,
+    "fraction_candidate_better": 0.0
+  },
+  "counts": {
+    "total": 976,
+    "improved": 0,
+    "worsened": 0,
+    "unchanged": 976
+  }
+}

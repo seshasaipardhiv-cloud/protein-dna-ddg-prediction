@@ -1,0 +1,6 @@
+{
+  "feature_extraction_order": "PDB -> nested patches -> canonical frame -> signature token",
+  "retrieval_direction": "query patch -> training atlas top-K -> similarity weighted transfer",
+  "fusion_isolation": "fitted strictly on 5-fold OOF predictions",
+  "safety_gate_enforcement": "automated comparison against Stage 26 champion thresholds"
+}

@@ -1,0 +1,34 @@
+{
+  "frozen_config_before_predictions": {
+    "passed": true,
+    "config_mtime": "2026-09-29T20:27:19.608317",
+    "preds_mtime": "2026-09-29T20:27:19.628000",
+    "note": "Frozen config should be created before benchmark predictions"
+  },
+  "loso_splits_devpool_only": {
+    "passed": true,
+    "n_total_in_splits": 1180,
+    "max_index_seen": 1179,
+    "benchmark_n": 976,
+    "note": "LOSO indices should reference development pool only"
+  },
+  "loso_no_benchmark_columns": {
+    "passed": true,
+    "suspicious_columns": [],
+    "note": "LOSO results should not reference benchmark"
+  },
+  "benchmark_frozen_flag_consistent": {
+    "passed": true,
+    "BENCHMARK_FROZEN": true,
+    "decision": "PROCEED",
+    "note": "BENCHMARK_FROZEN should match PROCEED/STOP decision"
+  },
+  "selection_no_benchmark_data": {
+    "passed": true,
+    "winner": "G",
+    "reason": "Candidate G beats Stage41 LOSO-SSE by 1.906% >= threshold 0.5%",
+    "note": "Selection was based on LOSO-SSE, not benchmark"
+  },
+  "overall_audit_passed": true,
+  "audit_timestamp": "2026-09-29T14:57:48.998144Z"
+}

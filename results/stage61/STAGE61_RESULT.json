@@ -1,0 +1,33 @@
+{
+  "stage": 61,
+  "status": "NO_IMPROVEMENT",
+  "N": 976,
+  "unseen_complexes": 93,
+  "SST": 1444.0118,
+  "stage59": {
+    "R2": 0.28189355657066206,
+    "SSE": 1036.9541779679964,
+    "MAE": 0.7216845688428278,
+    "RMSE": 1.0307536326381381,
+    "pearson_r": 0.5373331286195787
+  },
+  "stage61": {
+    "R2": 0.26665649093211286,
+    "SSE": 1058.956680547436,
+    "MAE": 0.727973152330994,
+    "RMSE": 1.041631700228806,
+    "pearson_r": 0.522077775414038,
+    "active_mutations": 86,
+    "active_pct": 8.811475409836065
+  },
+  "comparison": {
+    "delta_R2": -0.015237065638549208,
+    "delta_SSE": 22.00250257943958,
+    "delta_MAE": 0.006288583488166188,
+    "delta_RMSE": 0.010878067590667895,
+    "delta_pearson": -0.015255353205540723,
+    "complexes_improved": 16,
+    "complexes_worsened": 23,
+    "complexes_neutral": 54
+  }
+}

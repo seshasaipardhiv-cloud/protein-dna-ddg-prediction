@@ -1,0 +1,32 @@
+{
+  "stage": 63,
+  "baseline_model": "Stage 62",
+  "status": "NO_IMPROVEMENT",
+  "metrics": {
+    "baseline_sse": 1031.0395006919964,
+    "baseline_r2": 0.28598955999390285,
+    "stage63_sse": 1033.4609251799777,
+    "stage63_r2": 0.2843126869323521,
+    "delta_sse": 2.4214244879813123,
+    "delta_r2": -0.0016768730615507321,
+    "baseline_mae": 0.7197015290887294,
+    "stage63_mae": 0.7197670636723711,
+    "baseline_rmse": 1.0278097737601455,
+    "stage63_rmse": 1.0290159856629912,
+    "baseline_pearson": 0.5404236194627824,
+    "stage63_pearson": 0.5391790931205314,
+    "active_mutations": 543,
+    "active_percentage": 55.635245901639344,
+    "total_benchmark_mutations": 976
+  },
+  "complex_summary": {
+    "improved": 44,
+    "neutral": 4,
+    "worsened": 45,
+    "total_complexes": 93
+  },
+  "governance": {
+    "config_hash": "213b46df13df6b52838d2a8b3473417f447da4482364a319e5728b10b163eb5a",
+    "benchmark_evaluated_once": true
+  }
+}

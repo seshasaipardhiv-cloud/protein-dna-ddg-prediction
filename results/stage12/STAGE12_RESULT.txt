@@ -1,0 +1,70 @@
+STAGE 12 FINAL RESULT
+
+Frozen benchmark:
+976 mutations
+
+Stage 10 baseline:
+R² = 0.2454
+
+Stage 12:
+R² = 0.2454
+
+ΔR²:
++0.0000
+
+Pearson r:
+0.5113
+
+Pearson r²:
+0.2614
+
+MAE:
+0.7386
+
+RMSE:
+1.0566
+
+SSE:
+1089.6971
+
+SST:
+1444.0118
+
+Bootstrap:
+ΔR² = +0.0000
+95% CI = [0.0, 0.0]
+p = 1.0
+
+Best ablation component:
+Model A: Stage 10 Champion (R²=0.2454, ΔR²=+0.0000)
+
+Expert contribution:
+Best single expert: physics (R²=0.0532)
+
+Analog retrieval contribution:
+k=15, bench R²=0.0897
+
+Stacking layer:
+Components: ['stage10', 'expert_protein', 'expert_sequence', 'expert_physics', 'analog', 'gated'], ΔR²=-0.1756, fallback=NO
+
+Champion gate:
+STAGE 10 RETAINED (safety fallback)
+
+Benchmark leakage:
+0
+
+Latent target supervision:
+None
+
+Stage 12 tests:
+40/40 PASS
+
+Full regression:
+266/266 PASS
+
+Performance tier:
+FAIL
+
+MODEL DECISION
+
+KEEP STAGE 10

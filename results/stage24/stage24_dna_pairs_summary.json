@@ -1,0 +1,9 @@
+{
+  "partner": "dna",
+  "n_samples": 450,
+  "n_pairs": 6000,
+  "strong_pairs": 2000,
+  "moderate_pairs": 2000,
+  "weak_pairs": 2000,
+  "zero_cross_fold_leakage": true
+}

@@ -1,0 +1,19 @@
+STAGE 37 FORENSIC VALIDATION RESULT
+============================================================
+Verdict:             CONDITIONALLY VALIDATED
+Subject:             Stage36
+Stage36 R2:          0.269270  (SSE: 1055.1831)
+Stage35 R2:          0.267025  (SSE: 1058.4244)
+Delta R2:            +0.002245
+Bootstrap 95% CI:    [+0.001616, +0.002907]
+Bootstrap improved:  100.0%
+Permutation p:       < 0.0001
+Channel A partial r: +0.1438  (p=6e-06, sig=YES)
+Channel B partial r: +0.0237  (p=0.46,  sig=NO)
+Leakage:             NONE
+Coeff provenance:    MANUAL_OVERRIDE (OOF solver saturated)
+Sign-shuffle:        88% of gain preserved (magnitude-correlation)
+OOF-optimal alpha_A: 0.9494 (delivered: 0.0200 = 47x below optimal)
+BM-optimal R2:       0.2960 (delta R2 +0.029 recoverable)
+Stage38 path:        Widen alpha bound, drop Channel B, revalidate
+============================================================

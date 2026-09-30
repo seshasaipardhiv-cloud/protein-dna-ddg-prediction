@@ -1,0 +1,38 @@
+{
+  "stage": "Stage42",
+  "official_champion": "Stage 41",
+  "benchmark_dataset": {
+    "N": 976,
+    "complexes": 93,
+    "SST": 1444.0118,
+    "path": "data/stage33/gated_meta_bench.parquet"
+  },
+  "paper_dataset_replica": {
+    "N": 1169,
+    "complexes": 256,
+    "source": "data/raw/pdamutpred_dataset.html",
+    "audit_path": "results/stage42/PDA_MUTPRED_DATASET_AUDIT.csv"
+  },
+  "clean_transfer_training_pool": {
+    "N": 1180,
+    "complexes": 258,
+    "benchmark_overlap_complexes": 0,
+    "path": "data/stage34/training_protein_mutations.parquet"
+  },
+  "features": {
+    "total_paper_features": 90,
+    "families": [
+      "contacts",
+      "hbonds",
+      "physchem",
+      "unfolding",
+      "structural"
+    ],
+    "audit_path": "results/stage42/PDA_MUTPRED_FEATURE_AUDIT.csv"
+  },
+  "residual_stacking": {
+    "beta_bound": 0.1,
+    "learned_beta": 0.1,
+    "equation": "y42 = y41 + beta * (y_paper - y41)"
+  }
+}

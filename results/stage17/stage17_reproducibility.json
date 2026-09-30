@@ -1,0 +1,134 @@
+{
+  "stage": "Stage 17: Filtered Representation -> Champion Residual Transfer Engine",
+  "python_version": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "artifacts": {
+    "results/stage17/stage17_champion_manifest.json": {
+      "size_bytes": 1240,
+      "sha256": "4ff1a02c58caf45a40fca9e63419188123c094b17778c10261bd6e2d983cb700"
+    },
+    "results/stage17/stage17_filtered_pool_manifest.json": {
+      "size_bytes": 743,
+      "sha256": "9e48fae151d7e87a915c180eb4d0decfc236ef8fc5e5d594abb9298efe507507"
+    },
+    "data/stage17/pretrain_filtered_features.npz": {
+      "size_bytes": 164991,
+      "sha256": "3832ef88a1cd01105a18af912b62dbd0463460f0e8e9debe37c311f0fd9be2c0"
+    },
+    "data/stage17/pretrain_control_features.npz": {
+      "size_bytes": 189610,
+      "sha256": "2a7d98742da1699968047debf52fa2356cdf2f2e40cdcbcbdde978a7d54c85cb"
+    },
+    "models/stage17/filtered_protein_model.pt": {
+      "size_bytes": 314533,
+      "sha256": "223390853807ecab10710ae429313b7ad1b07a3a48189933b7ab4fff44eaf397"
+    },
+    "models/stage17/filtered_dna_model.pt": {
+      "size_bytes": 211733,
+      "sha256": "0901aa02a08797a59fc2f94d7902d13c0a40d435ef768a01c56d8c7e32438dde"
+    },
+    "models/stage17/filtered_joint_model.pt": {
+      "size_bytes": 425361,
+      "sha256": "41ec72b9e0a70ae98921427fcad521dc70302264aadf800fa291e7169e9cf2e1"
+    },
+    "models/stage17/control_protein_model.pt": {
+      "size_bytes": 314513,
+      "sha256": "9cd546599500feb57ecff5eefe6c99415fb1326fdab982a3dca02aef05fb1f63"
+    },
+    "models/stage17/control_dna_model.pt": {
+      "size_bytes": 211713,
+      "sha256": "7a169b685d26c240033f389e9bfa2d5d73658e3116d15f812fb69a6928a03b8b"
+    },
+    "models/stage17/control_joint_model.pt": {
+      "size_bytes": 425339,
+      "sha256": "8d9b46d78e9295dcffe931c37a42a656572c38956da182dd97e14a57d7cf6872"
+    },
+    "results/stage17/pretraining_metrics.json": {
+      "size_bytes": 372,
+      "sha256": "fa4c1e3235df70b3d1f70c90164514e519de48d097c6ad18ad675c3a3edb54ef"
+    },
+    "results/stage17/stage17_transfer_embeddings.parquet": {
+      "size_bytes": 45971,
+      "sha256": "aaf5617101f1ed98b595dfe2df1b62722c4d4663725eaee1af9550ea731fad86"
+    },
+    "data/stage17/transfer_embeddings_train.npz": {
+      "size_bytes": 2802960,
+      "sha256": "80001a8546da4e39c5dfe3a7cca54dc13d7555be811ca37703b909d0162f024e"
+    },
+    "data/stage17/transfer_embeddings_bench.npz": {
+      "size_bytes": 3216360,
+      "sha256": "7a1949905c546d62fda2ca91e548b75ad2166e6584bd14c84fb5cc6959fec507"
+    },
+    "results/stage17/stage17_oof_predictions.parquet": {
+      "size_bytes": 47050,
+      "sha256": "800f266564a314112a2203fb25bcf63282bc5f09e9f6e5ea3f5ccc7d012acee6"
+    },
+    "results/stage17/stage17_residual_dataset.parquet": {
+      "size_bytes": 92467,
+      "sha256": "45e8f6643737e0e5d42bda54577d7abc5472d24eb214ef0fbccc311cc7926335"
+    },
+    "data/stage17/residual_features_train.npz": {
+      "size_bytes": 1493602,
+      "sha256": "791165a5c3fd199084b7c50186480efd2f3fa698ff55cc8bdc3ead5f7e1cf7db"
+    },
+    "data/stage17/residual_features_bench.npz": {
+      "size_bytes": 1679478,
+      "sha256": "40eeb03115f0fe3f0551c381d6df0879a6b0e8ed62a635db75a11f2a60796980"
+    },
+    "models/stage17/stage17_residual_models.pkl": {
+      "size_bytes": 164984,
+      "sha256": "5a3a037ba0e69296fff7c44a3729b7523ff813eead155ea19788d54a54cfecba"
+    },
+    "models/stage17/stage17_gate_model.pkl": {
+      "size_bytes": 14993,
+      "sha256": "0bf6650b7f1d790b67b0344de776cf3764fe9efd9478545210b22e8585636d7c"
+    },
+    "models/stage17/stage17_ood_model.pkl": {
+      "size_bytes": 2111,
+      "sha256": "1d65070c20624ec31a30449a8f094d0bb1b7a047d9b64352be110fe4c3c9329f"
+    },
+    "results/stage17/reliability_gate_summary.json": {
+      "size_bytes": 471,
+      "sha256": "8c4c78ff7fb95c20e6f79aef8cacbe05f2a49b728e7775f2933b2eccdd11663b"
+    },
+    "results/stage17/stage17_ablation.csv": {
+      "size_bytes": 1484,
+      "sha256": "cdf7c0db6b070564654a319498912d945469769fcd558fc2e12b1307a9035af6"
+    },
+    "results/stage17/STAGE17_ABLATION_MATRIX.md": {
+      "size_bytes": 2581,
+      "sha256": "1a5424ce805f0794a887492365af3810c6ab625933e4e6eb0fdcd3194813d6f9"
+    },
+    "results/stage17/negative_control_residual.json": {
+      "size_bytes": 900,
+      "sha256": "7e3074b3cd38e87d77802c5013a79b536f55bee1f01db191ea931a4ed06be586"
+    },
+    "results/stage17/candidate_selection_summary.json": {
+      "size_bytes": 278,
+      "sha256": "4c9f4b81347627cddf79f0bc8b587b6336977a3e1d395e6abffc0e0adb057dcf"
+    },
+    "results/stage17/stage17_bootstrap.json": {
+      "size_bytes": 2472,
+      "sha256": "413244b0ee14be1e12bd39f0587427a95e4ce0aecc5a4744d9e12b84950245c3"
+    },
+    "results/stage17/stage17_error_analysis.csv": {
+      "size_bytes": 201881,
+      "sha256": "80338b83b146198c77329df276a4ffd711774d23f05822e50403db1cd171f09e"
+    },
+    "results/stage17/stage17_benchmark_predictions.parquet": {
+      "size_bytes": 70104,
+      "sha256": "1e3bb00a382e8cbaeb23145dbe738060e18e216a3f1567d0071a0a3e8a2a0614"
+    },
+    "results/stage17/stage17_benchmark_metrics.json": {
+      "size_bytes": 493,
+      "sha256": "9f700ab2670839a2fc9a0035df432b08726de9b43c2dc964e539be67d6aab404"
+    },
+    "reports/stage17/stage17_report.md": {
+      "size_bytes": 2660,
+      "sha256": "313dfd674cd0c72bbf141263757e31d54d59797ac9780b70e3c7912b35398799"
+    },
+    "results/stage17/STAGE17_RESULT.txt": {
+      "size_bytes": 798,
+      "sha256": "3acf07b9ea5e722e732e59e09efe1f101d81450ee0419520c8bcffa75222cc53"
+    }
+  }
+}

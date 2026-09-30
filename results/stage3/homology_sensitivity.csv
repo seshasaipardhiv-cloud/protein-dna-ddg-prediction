@@ -1,0 +1,6 @@
+Homology_Threshold,Max_Identity_Cutoff,Retained_Mutations,Retained_PDB_Complexes,Excluded_Mutations,Excluded_PDB_Complexes,Internal_Pearson_r,Internal_Spearman_rho,Internal_R2,Internal_MAE,Internal_RMSE,p_val
+None (All Data),1.0,1180,258,0,0,0.1014,0.173,-2.9317,1.5078,2.2281,0.00048475236649904305
+Exclude >= 90% Identity,0.9,873,177,307,81,0.0132,0.0466,-2.1612,1.2931,1.8625,0.6976212927959682
+Exclude >= 80% Identity,0.8,820,172,360,86,0.0311,0.0925,-2.2639,1.3346,1.9304,0.3733217779640169
+Exclude >= 70% Identity,0.7,816,171,364,87,0.019,0.0712,-2.2811,1.3331,1.9255,0.5876539349113026
+Exclude >= 60% Identity,0.6,814,169,366,89,0.0137,0.0665,-2.3908,1.3559,1.9593,0.6953354934243662

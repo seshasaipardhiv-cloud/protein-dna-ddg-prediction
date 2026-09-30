@@ -1,0 +1,6 @@
+gate_name,val_R2,val_r,val_mae,dynamic_routing_pct
+Gate A: RMSF Threshold,0.0001,0.2041,0.8242,50.0
+Gate B: B-factor Threshold,0.0145,0.2226,0.8167,50.0
+Gate C: MLP Gate,0.0175,0.2189,0.8137,50.33
+Gate D: Random Forest Gate,0.0191,0.221,0.8139,50.3
+Gate E: Soft MOE Logistic Gate,0.0197,0.2217,0.8131,50.54

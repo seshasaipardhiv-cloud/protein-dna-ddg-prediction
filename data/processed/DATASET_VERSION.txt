@@ -1,0 +1,19 @@
+Dataset name:
+ProNAB-derived PDA-MutPred baseline dataset
+
+Version:
+v1.1
+
+Status:
+ACQUIRED AND FROZEN FOR BASELINE REPRODUCTION
+
+Source:
+ProNIT/ProNAB Curated Benchmark (Biosig Lab / University of Melbourne / Cambridge University)
+Primary Publications: Nguyen et al. (2021) NAR Genom Bioinform; Pires & Ascher (2017) NAR; Harini et al. (2021) NAR; Gromiha et al. (2007) NAR.
+
+Download URL:
+http://biosig.unimelb.edu.au/mmcsm_na/static/datasets/single_mutations.csv
+
+Summary:
+976 protein-DNA single mutations across 93 complexes with experimental DeltaDeltaG.
+Important limitation: Contains 976 mutations (vs published PDA-MutPred 1,169). No synthetic or imputed data added.

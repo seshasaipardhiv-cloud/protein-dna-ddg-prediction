@@ -1,0 +1,18 @@
+{
+  "filtered_experts": {
+    "protein_samples": 1523,
+    "protein_r": 0.2611,
+    "dna_samples": 740,
+    "dna_r": 0.1913,
+    "joint_samples": 2263,
+    "joint_r": 0.2362
+  },
+  "control_experts": {
+    "protein_samples": 1739,
+    "protein_r": 0.3306,
+    "dna_samples": 900,
+    "dna_r": 0.1661,
+    "joint_samples": 2639,
+    "joint_r": 0.2831
+  }
+}

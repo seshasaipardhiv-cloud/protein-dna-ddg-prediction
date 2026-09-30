@@ -1,0 +1,13 @@
+{
+  "stage": 64,
+  "baseline_stage": 62,
+  "baseline_r2": 0.28598955999390285,
+  "baseline_sse": 1031.0395006919964,
+  "sst": 1444.0118,
+  "N_benchmark": 976,
+  "N_complexes_benchmark": 93,
+  "stage62_pred_hash": "bd7fd660089fc1cbdc93e276aa76988de5719ba50c3181c52b1bb1bb4b3a1b70",
+  "BENCHMARK_ACCESS_ALLOWED": true,
+  "note": "Access locked until 35_freeze_config.py after \u0394R\u00b2_OOF \u2265 0.005",
+  "frozen_config_hash": "8a5bffa4513bf1b7fb1017bc895f88ba6ef0542e2d8726a055743de368caa5e0"
+}

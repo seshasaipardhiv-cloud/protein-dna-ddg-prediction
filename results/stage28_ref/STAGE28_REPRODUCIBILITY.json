@@ -1,0 +1,11 @@
+{
+  "description": "Reproducibility measured across 5 seeds (one per fold, SEEDS=[11,22,33,44,55])",
+  "oof_metrics": {
+    "r2": 0.33722766389866077,
+    "sse": 957.0510740438998,
+    "r": 0.283528671692399,
+    "mae": 0.775876559641804,
+    "rmse": 1.0611043492756247
+  },
+  "note": "Run step 02 with different global seeds to measure cross-seed variance."
+}

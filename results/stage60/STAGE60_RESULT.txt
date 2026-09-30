@@ -1,0 +1,33 @@
+================================================================================
+STAGE 60 SEALED BENCHMARK RESULT
+================================================================================
+Status:               NO_IMPROVEMENT
+Benchmark Mutations:  976
+Unseen PDB Complexes: 93
+SST:                  1444.0118
+
+Stage 59 (Baseline):
+  Capital R²:         0.281894
+  SSE:                1036.9542
+  MAE:                0.7217
+  RMSE:               1.0308
+  Pearson r:          0.5373
+
+Stage 60 (New Foundation MoE):
+  Capital R²:         0.179555
+  SSE:                1184.7329
+  MAE:                0.7863
+  RMSE:               1.1018
+  Pearson r:          0.4446
+  Active Mutations:   976/976 (100.0%)
+
+Delta (Stage 60 vs Stage 59):
+  ΔR²:                -0.102339
+  ΔSSE:               +147.7787
+  ΔMAE:               +0.0646
+  ΔRMSE:              +0.0710
+  ΔPearson r:         -0.0927
+  Complexes Improved: 24/93
+  Complexes Worsened: 69/93
+  Complexes Neutral:  0/93
+================================================================================

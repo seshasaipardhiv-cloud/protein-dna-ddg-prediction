@@ -1,0 +1,5 @@
+matrix_name,total_rows,feature_column_count,missing_values_total,constant_feature_count,constant_features,high_outlier_feature_count,overall_qc_status
+protein_mutation,1826,226,0,5,"bio_dna_delta_wc_hbonds,bio_dna_is_transversion,bio_dna_is_transition,bio_dna_major_groove_don_acc_change,bio_dna_minor_groove_don_acc_change",4,WARNING
+dna_mutation,502,173,0,36,"normalized_ddg_std,normalized_ddg_mad,normalized_ddg_range,observation_count,temperature_k",18,WARNING
+interaction,658,20,0,2,"temperature_k,ph",1,WARNING
+joint_delta,2276,83,0,2,"bio_dna_major_groove_don_acc_change,bio_dna_minor_groove_don_acc_change",7,WARNING

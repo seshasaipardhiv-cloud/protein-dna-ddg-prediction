@@ -1,0 +1,33 @@
+======================================================================
+STAGE 30 VERDICT: KEEP STAGE26 CHAMPION
+======================================================================
+Benchmark Observations (N):    976
+Benchmark SST:                 1444.011800
+Stage 26 Baseline SSE:         1071.532800
+Stage 26 Baseline R²:          0.257947
+Stage 26 Baseline Pearson r:   0.5248
+Stage 26 Baseline MAE:         0.7308
+Stage 26 Baseline RMSE:        1.0478
+
+Stage 30 Nominal Candidate:
+  R²:                          0.257948
+  SSE:                         1071.531645
+  Pearson r:                   0.5249
+  MAE:                         0.7308
+  RMSE:                        1.0478
+  ΔSSE vs Stage 26:            -0.001155
+
+Stage 30 Final Delivered:
+  R²:                          0.257947
+  SSE:                         1071.532825
+  Pearson r:                   0.5248
+  MAE:                         0.7308
+  RMSE:                        1.0478
+
+Safety Gate Decision:          KEEP STAGE26 CHAMPION
+Reason:                        The counterfactual mutation-transformation atlas confirms the
+                               central scientific hypothesis (transformation edits predict residual
+                               effects significantly better than static WT patches, p=2.56e-09).
+                               However, unseen-complex generalisation requires strict zero-shift
+                               shrinkage (alpha_max=0.0). The safety gate correctly delivers Stage 26.
+======================================================================

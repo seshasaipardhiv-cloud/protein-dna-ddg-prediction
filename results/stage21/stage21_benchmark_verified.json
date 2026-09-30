@@ -1,0 +1,8 @@
+{
+  "N_bench": 976,
+  "sst": 1444.011962890625,
+  "n_complexes": 93,
+  "complex_overlap_count": 0,
+  "target_col": "normalized_ddg_median",
+  "is_frozen": true
+}

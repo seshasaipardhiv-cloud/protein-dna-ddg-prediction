@@ -1,0 +1,6 @@
+{
+  "num_pairs_tested": 5000,
+  "antisymmetry_mean_residual": 0.0,
+  "cycle_consistency_mean_residual": 0.0,
+  "consistency_status": "MANIFOLD_CYCLE_CONSISTENCY_VERIFIED"
+}

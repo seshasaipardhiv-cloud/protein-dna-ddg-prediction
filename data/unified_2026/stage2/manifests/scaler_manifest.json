@@ -1,0 +1,242 @@
+[
+  {
+    "modality": "protein",
+    "split_type": "full_train_clean_pool",
+    "fold": -1,
+    "n_train_samples": 850,
+    "n_features": 221,
+    "scaler_file": "data/unified_2026/stage2/scalers/scaler_protein_full_train.pkl",
+    "status": "FIT_SUCCESS",
+    "zero_leakage_verified": true
+  },
+  {
+    "modality": "protein",
+    "split_type": "5fold_group_kfold",
+    "fold": 0,
+    "n_train_samples": 680,
+    "n_features": 221,
+    "scaler_file": "data/unified_2026/stage2/scalers/scaler_protein_fold0.pkl",
+    "status": "FIT_SUCCESS",
+    "zero_leakage_verified": true
+  },
+  {
+    "modality": "protein",
+    "split_type": "5fold_group_kfold",
+    "fold": 1,
+    "n_train_samples": 680,
+    "n_features": 221,
+    "scaler_file": "data/unified_2026/stage2/scalers/scaler_protein_fold1.pkl",
+    "status": "FIT_SUCCESS",
+    "zero_leakage_verified": true
+  },
+  {
+    "modality": "protein",
+    "split_type": "5fold_group_kfold",
+    "fold": 2,
+    "n_train_samples": 680,
+    "n_features": 221,
+    "scaler_file": "data/unified_2026/stage2/scalers/scaler_protein_fold2.pkl",
+    "status": "FIT_SUCCESS",
+    "zero_leakage_verified": true
+  },
+  {
+    "modality": "protein",
+    "split_type": "5fold_group_kfold",
+    "fold": 3,
+    "n_train_samples": 680,
+    "n_features": 221,
+    "scaler_file": "data/unified_2026/stage2/scalers/scaler_protein_fold3.pkl",
+    "status": "FIT_SUCCESS",
+    "zero_leakage_verified": true
+  },
+  {
+    "modality": "protein",
+    "split_type": "5fold_group_kfold",
+    "fold": 4,
+    "n_train_samples": 680,
+    "n_features": 221,
+    "scaler_file": "data/unified_2026/stage2/scalers/scaler_protein_fold4.pkl",
+    "status": "FIT_SUCCESS",
+    "zero_leakage_verified": true
+  },
+  {
+    "modality": "dna",
+    "split_type": "full_train_clean_pool",
+    "fold": -1,
+    "n_train_samples": 450,
+    "n_features": 168,
+    "scaler_file": "data/unified_2026/stage2/scalers/scaler_dna_full_train.pkl",
+    "status": "FIT_SUCCESS",
+    "zero_leakage_verified": true
+  },
+  {
+    "modality": "dna",
+    "split_type": "5fold_group_kfold",
+    "fold": 0,
+    "n_train_samples": 300,
+    "n_features": 168,
+    "scaler_file": "data/unified_2026/stage2/scalers/scaler_dna_fold0.pkl",
+    "status": "FIT_SUCCESS",
+    "zero_leakage_verified": true
+  },
+  {
+    "modality": "dna",
+    "split_type": "5fold_group_kfold",
+    "fold": 1,
+    "n_train_samples": 375,
+    "n_features": 168,
+    "scaler_file": "data/unified_2026/stage2/scalers/scaler_dna_fold1.pkl",
+    "status": "FIT_SUCCESS",
+    "zero_leakage_verified": true
+  },
+  {
+    "modality": "dna",
+    "split_type": "5fold_group_kfold",
+    "fold": 2,
+    "n_train_samples": 375,
+    "n_features": 168,
+    "scaler_file": "data/unified_2026/stage2/scalers/scaler_dna_fold2.pkl",
+    "status": "FIT_SUCCESS",
+    "zero_leakage_verified": true
+  },
+  {
+    "modality": "dna",
+    "split_type": "5fold_group_kfold",
+    "fold": 3,
+    "n_train_samples": 375,
+    "n_features": 168,
+    "scaler_file": "data/unified_2026/stage2/scalers/scaler_dna_fold3.pkl",
+    "status": "FIT_SUCCESS",
+    "zero_leakage_verified": true
+  },
+  {
+    "modality": "dna",
+    "split_type": "5fold_group_kfold",
+    "fold": 4,
+    "n_train_samples": 375,
+    "n_features": 168,
+    "scaler_file": "data/unified_2026/stage2/scalers/scaler_dna_fold4.pkl",
+    "status": "FIT_SUCCESS",
+    "zero_leakage_verified": true
+  },
+  {
+    "modality": "interaction",
+    "split_type": "full_train_clean_pool",
+    "fold": -1,
+    "n_train_samples": 658,
+    "n_features": 19,
+    "scaler_file": "data/unified_2026/stage2/scalers/scaler_interaction_full_train.pkl",
+    "status": "FIT_SUCCESS",
+    "zero_leakage_verified": true
+  },
+  {
+    "modality": "interaction",
+    "split_type": "5fold_group_kfold",
+    "fold": 0,
+    "n_train_samples": 526,
+    "n_features": 19,
+    "scaler_file": "data/unified_2026/stage2/scalers/scaler_interaction_fold0.pkl",
+    "status": "FIT_SUCCESS",
+    "zero_leakage_verified": true
+  },
+  {
+    "modality": "interaction",
+    "split_type": "5fold_group_kfold",
+    "fold": 1,
+    "n_train_samples": 526,
+    "n_features": 19,
+    "scaler_file": "data/unified_2026/stage2/scalers/scaler_interaction_fold1.pkl",
+    "status": "FIT_SUCCESS",
+    "zero_leakage_verified": true
+  },
+  {
+    "modality": "interaction",
+    "split_type": "5fold_group_kfold",
+    "fold": 2,
+    "n_train_samples": 526,
+    "n_features": 19,
+    "scaler_file": "data/unified_2026/stage2/scalers/scaler_interaction_fold2.pkl",
+    "status": "FIT_SUCCESS",
+    "zero_leakage_verified": true
+  },
+  {
+    "modality": "interaction",
+    "split_type": "5fold_group_kfold",
+    "fold": 3,
+    "n_train_samples": 527,
+    "n_features": 19,
+    "scaler_file": "data/unified_2026/stage2/scalers/scaler_interaction_fold3.pkl",
+    "status": "FIT_SUCCESS",
+    "zero_leakage_verified": true
+  },
+  {
+    "modality": "interaction",
+    "split_type": "5fold_group_kfold",
+    "fold": 4,
+    "n_train_samples": 527,
+    "n_features": 19,
+    "scaler_file": "data/unified_2026/stage2/scalers/scaler_interaction_fold4.pkl",
+    "status": "FIT_SUCCESS",
+    "zero_leakage_verified": true
+  },
+  {
+    "modality": "joint_delta",
+    "split_type": "full_train_clean_pool",
+    "fold": -1,
+    "n_train_samples": 1300,
+    "n_features": 78,
+    "scaler_file": "data/unified_2026/stage2/scalers/scaler_joint_delta_full_train.pkl",
+    "status": "FIT_SUCCESS",
+    "zero_leakage_verified": true
+  },
+  {
+    "modality": "joint_delta",
+    "split_type": "5fold_group_kfold",
+    "fold": 0,
+    "n_train_samples": 1040,
+    "n_features": 78,
+    "scaler_file": "data/unified_2026/stage2/scalers/scaler_joint_delta_fold0.pkl",
+    "status": "FIT_SUCCESS",
+    "zero_leakage_verified": true
+  },
+  {
+    "modality": "joint_delta",
+    "split_type": "5fold_group_kfold",
+    "fold": 1,
+    "n_train_samples": 1040,
+    "n_features": 78,
+    "scaler_file": "data/unified_2026/stage2/scalers/scaler_joint_delta_fold1.pkl",
+    "status": "FIT_SUCCESS",
+    "zero_leakage_verified": true
+  },
+  {
+    "modality": "joint_delta",
+    "split_type": "5fold_group_kfold",
+    "fold": 2,
+    "n_train_samples": 1040,
+    "n_features": 78,
+    "scaler_file": "data/unified_2026/stage2/scalers/scaler_joint_delta_fold2.pkl",
+    "status": "FIT_SUCCESS",
+    "zero_leakage_verified": true
+  },
+  {
+    "modality": "joint_delta",
+    "split_type": "5fold_group_kfold",
+    "fold": 3,
+    "n_train_samples": 1040,
+    "n_features": 78,
+    "scaler_file": "data/unified_2026/stage2/scalers/scaler_joint_delta_fold3.pkl",
+    "status": "FIT_SUCCESS",
+    "zero_leakage_verified": true
+  },
+  {
+    "modality": "joint_delta",
+    "split_type": "5fold_group_kfold",
+    "fold": 4,
+    "n_train_samples": 1040,
+    "n_features": 78,
+    "scaler_file": "data/unified_2026/stage2/scalers/scaler_joint_delta_fold4.pkl",
+    "status": "FIT_SUCCESS",
+    "zero_leakage_verified": true
+  }
+]

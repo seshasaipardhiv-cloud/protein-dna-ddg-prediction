@@ -1,0 +1,105 @@
+{
+  "stage": 51,
+  "decision": "PROCEED",
+  "winner_candidate_id": "G",
+  "reason": "Candidate G beats Stage41 LOSO-SSE by 1.906% >= threshold 0.5%",
+  "stopping_threshold_relative": 0.005,
+  "stage41_mean_loso_sse": 320.5848740415478,
+  "loso_summary": [
+    {
+      "candidate_id": "G",
+      "mean_loso_sse": 314.47487877912454,
+      "mean_delta_sse_vs_s41": -6.109995262423252,
+      "n_folds": 5,
+      "n_improving_folds": 4,
+      "frac_improving_folds": 0.8,
+      "mean_loso_r2": -0.0726234460588737,
+      "mean_loso_mae": 0.8318092598191488
+    },
+    {
+      "candidate_id": "A",
+      "mean_loso_sse": 320.5848740415478,
+      "mean_delta_sse_vs_s41": 0.0,
+      "n_folds": 5,
+      "n_improving_folds": 0,
+      "frac_improving_folds": 0.0,
+      "mean_loso_r2": -0.0904392110716444,
+      "mean_loso_mae": 0.8344936183699048
+    },
+    {
+      "candidate_id": "F",
+      "mean_loso_sse": 320.5848740415478,
+      "mean_delta_sse_vs_s41": 0.0,
+      "n_folds": 5,
+      "n_improving_folds": 0,
+      "frac_improving_folds": 0.0,
+      "mean_loso_r2": -0.0904392110716444,
+      "mean_loso_mae": 0.8344936183699048
+    },
+    {
+      "candidate_id": "I",
+      "mean_loso_sse": 320.5848740415478,
+      "mean_delta_sse_vs_s41": 0.0,
+      "n_folds": 5,
+      "n_improving_folds": 0,
+      "frac_improving_folds": 0.0,
+      "mean_loso_r2": -0.0904392110716444,
+      "mean_loso_mae": 0.8344936183699048
+    },
+    {
+      "candidate_id": "C",
+      "mean_loso_sse": 321.5178341653741,
+      "mean_delta_sse_vs_s41": 0.9329601238263422,
+      "n_folds": 5,
+      "n_improving_folds": 0,
+      "frac_improving_folds": 0.0,
+      "mean_loso_r2": -0.0931834500511681,
+      "mean_loso_mae": 0.8354003682957662
+    },
+    {
+      "candidate_id": "B",
+      "mean_loso_sse": 323.28680322625803,
+      "mean_delta_sse_vs_s41": 2.701929184710252,
+      "n_folds": 5,
+      "n_improving_folds": 0,
+      "frac_improving_folds": 0.0,
+      "mean_loso_r2": -0.0981072792860915,
+      "mean_loso_mae": 0.8364044279021922
+    },
+    {
+      "candidate_id": "D",
+      "mean_loso_sse": 325.2435338589761,
+      "mean_delta_sse_vs_s41": 4.658659817428315,
+      "n_folds": 5,
+      "n_improving_folds": 0,
+      "frac_improving_folds": 0.0,
+      "mean_loso_r2": -0.1072983376041549,
+      "mean_loso_mae": 0.843086385411189
+    },
+    {
+      "candidate_id": "E",
+      "mean_loso_sse": 325.64824219691303,
+      "mean_delta_sse_vs_s41": 5.063368155365271,
+      "n_folds": 5,
+      "n_improving_folds": 0,
+      "frac_improving_folds": 0.0,
+      "mean_loso_r2": -0.1049696252777028,
+      "mean_loso_mae": 0.8384543435004993
+    },
+    {
+      "candidate_id": "H",
+      "mean_loso_sse": 325.68145143863313,
+      "mean_delta_sse_vs_s41": 5.096577397085366,
+      "n_folds": 5,
+      "n_improving_folds": 0,
+      "frac_improving_folds": 0.0,
+      "mean_loso_r2": -0.1055465560815593,
+      "mean_loso_mae": 0.839493332442695
+    }
+  ],
+  "full_fit_params": {
+    "type": "huber_regression",
+    "beta": -0.8071072086260133
+  },
+  "benchmark_access_authorized": true
+}

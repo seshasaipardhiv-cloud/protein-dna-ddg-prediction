@@ -1,0 +1,5 @@
+Candidate,Internal_Pearson_r,Internal_Spearman_rho,Internal_R2,Internal_MAE,Internal_RMSE
+C1: Physics-only XGBoost,0.2562,0.295,0.043,0.7512,1.0993
+C2: Corrected ESM + Physics XGBoost,0.2972,0.3806,0.0579,0.7211,1.0907
+C3: Corrected ESM-Antisymmetric + Physics MLP,0.247,0.3329,-0.1771,0.7948,1.2191
+C4: Mutation-Centric Invariant + ESM,0.2681,0.3501,0.0653,0.7382,1.0864

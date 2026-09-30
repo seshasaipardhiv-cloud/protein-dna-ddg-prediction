@@ -1,0 +1,52 @@
+# 3D CNN Configuration for Mutation-Aware Protein-DNA Binding Affinity Prediction
+
+grid:
+  box_size: 20.0       # Cubic box edge length in Angstroms (20A x 20A x 20A)
+  voxel_size: 1.0     # Voxel edge length in Angstroms (resulting in 20x20x20 grid)
+  sigma: 0.85         # Gaussian density spread factor: sigma = r_vdw * factor
+  vdw_cutoff: 0.5     # Distance cutoff threshold for atom inclusion beyond vdW radius
+
+channels:
+  # 8 physically meaningful channels disentangling protein and DNA atoms
+  protein_atoms: ["C", "N", "O", "S"]
+  dna_atoms: ["C", "N", "O", "P"]
+  num_channels: 8
+  names:
+    - "Protein_C"
+    - "Protein_N"
+    - "Protein_O"
+    - "Protein_S"
+    - "DNA_C"
+    - "DNA_N"
+    - "DNA_O"
+    - "DNA_P"
+
+model:
+  in_channels: 8       # 8 for Diff / WT / Mut; 16 for WT_and_Mut concatenation
+  conv_channels: [32, 64, 128]
+  kernel_size: 3
+  pool_size: 2
+  fc_hidden: 64
+  dropout: 0.3
+
+training:
+  batch_size: 32
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  max_epochs: 80
+  patience: 15         # Early stopping patience based on validation loss
+  loss: "mse"          # Primary: mse; Alternative: huber
+  seed: 42
+  device: "auto"       # "auto", "cuda", or "cpu"
+  num_workers: 0       # Set to 0 for Windows multiprocessing stability
+
+data:
+  dataset_csv: "data/processed/mutation_structure_mapping_v2.csv"
+  pdb_dir: "data/raw/pdb"
+  voxel_dir: "data/processed/voxels"
+  rotabase_path: "data/raw/reference/rotabase.txt"
+
+evaluation:
+  kfold_splits: 10     # Standard 10-Fold CV matching baseline
+  group_splits: 5      # GroupKFold by PDB ID (leakage-free evaluation)
+  results_dir: "results/cnn"

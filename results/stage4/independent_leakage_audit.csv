@@ -1,0 +1,8 @@
+Audit_Point,Target_Rule,Observed_Metric,Status,Details
+1. Exact Canonical Key Overlap,"Zero mutation overlap with 1,180 training pool & 976 benchmark",Overlap with Train: 0 | Overlap with Benchmark: 0,PASS,All 112 mutation keys are strictly distinct from training and benchmark sets
+2. Structure Residue Correspondence,100% of residues match WT crystal structure coordinates,112 / 112 matches (100.0%),PASS,Every mutation position and wild-type amino acid confirmed in PDB model
+3. Standard Amino Acid Substitutions,All wild-type and mutant residues belong to standard 20 AAs,WT Standard: True | Mutant Standard: True,PASS,"No non-canonical, modified, or ambiguous residue types"
+4. Nucleic Acid Entity Integrity,"DNA-only complexes (DNA entity count >= 1, RNA entity count == 0)",DNA count: 1-3 | RNA count: 0,PASS,Zero RNA contamination; all structures are double-stranded or single-stranded protein-DNA
+5. Target Sign & Distribution Consistency,Negative ddG = destabilizing; predominant destabilization (>60%),"Mean ddG: -0.804 | Destabilizing: 83.0% | Range: [-3.37, 1.23]",PASS,Normalized target ddG aligns with biophysical expectations and ProNAB convention
+6. Literature Provenance Integrity,All measurements sourced from published literature with verified PMIDs,34 distinct PMIDs across 112 mutations,PASS,"Independent peer-reviewed binding affinity studies (e.g. PMIDs 23850291, 16524590, 8221895)"
+7. Complex & Homology Characterization,Sequence identity vs train and benchmark documented and stratified,Mean max train seq id: 0.405 | Mean max bench seq id: 0.641,PASS,Sequence identity distributions computed and logged for cross-domain stratification

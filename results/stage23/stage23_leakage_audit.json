@@ -1,0 +1,50 @@
+[
+  {
+    "channel": 1,
+    "name": "Benchmark Complex Separation",
+    "passed": true,
+    "details": "Zero PDB overlap (overlap count = 0)"
+  },
+  {
+    "channel": 2,
+    "name": "Training Fold GroupKFold Isolation",
+    "passed": true,
+    "details": "Zero cross-fold PDB leaks (max folds per complex = 1)"
+  },
+  {
+    "channel": 3,
+    "name": "Alpha Estimation Isolation",
+    "passed": true,
+    "details": "alpha*=0.07908 derived strictly on 850 training mutations"
+  },
+  {
+    "channel": 4,
+    "name": "Calibration Fitting Isolation",
+    "passed": true,
+    "details": "Calibration models fitted strictly on training OOF arrays"
+  },
+  {
+    "channel": 5,
+    "name": "Secondary Orthogonalization Isolation",
+    "passed": true,
+    "details": "Orthogonal features fit strictly on train; max |corr|=6.68e-10"
+  },
+  {
+    "channel": 6,
+    "name": "Zero-Anchoring Verification",
+    "passed": true,
+    "details": "g(0) = 0 strictly holds (zero pairwise signal => zero correction)"
+  },
+  {
+    "channel": 7,
+    "name": "Pre-Freezing Manifest Verification",
+    "passed": true,
+    "details": "STAGE23_FROZEN_CONFIG.json exists and is locked prior to benchmark"
+  },
+  {
+    "channel": 8,
+    "name": "Zero-Shot Benchmark Immutability",
+    "passed": true,
+    "details": "SST=1444.0118 matches permanently frozen 1444.0118 baseline"
+  }
+]

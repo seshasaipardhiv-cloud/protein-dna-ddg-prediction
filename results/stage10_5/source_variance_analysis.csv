@@ -1,0 +1,5 @@
+Level,N_Groups,Mean_Std,Median_Std,Mean_Variance,Median_Variance,RMS_Std
+"Level A: Within-Assay (Identical source, assay, T, pH)",254,0.0342,0.0,0.034,0.0,0.1845
+Level B: Same-Source Replicates (Same lab/database),2,0.0,0.0,0.0,0.0,0.0
+Level C: Cross-Source Replicates (Inter-laboratory),1241,0.6628,0.1485,1.6269,0.022,1.2755
+Level D: Cross-Assay Replicates (Different experimental methods),739,1.113,0.7275,2.732,0.5292,1.6529

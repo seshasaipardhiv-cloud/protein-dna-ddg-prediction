@@ -1,0 +1,13 @@
+{
+  "data/unified_2026/stage2/protein/protein_mutation_features.parquet": "a4562e6d2ec06aae05b6ce731fe0eb3c44c1c192ea36e6f891d166753efb2839",
+  "data/unified_2026/stage2/dna/dna_mutation_features.parquet": "e5a2e5a18f567cbfe4efb45d9fff4753cbfd7f26d78f11d500542d2d0aa2e8df",
+  "data/unified_2026/stage2/interaction/interaction_features.parquet": "eafa1d04e8dab2d602a5e79fa66f70c5ee1b03f6c180a51820d7252cf21ead42",
+  "data/unified_2026/stage2/joint_delta/joint_delta_features.parquet": "b5101dfd26aaaf2e757c873003f64f68a9c870e5250616e4d03b0ab43c7df979",
+  "data/unified_2026/stage2/structures/structure_catalog.parquet": "41e0d2ec43d232805d3217ac317f46ce4f59ee1b2b265defa8da1f078003a521",
+  "data/unified_2026/stage2/manifests/scaler_manifest.json": "4d0109aff0552d9b9ad994c36f7f407007fa1d10fc4b68508026f2dc01cc9f59",
+  "data/unified_2026/stage2/manifests/experimental_uncertainty_weights.parquet": "57effd5575014ff540d6a28e54121e95198af5f4331024466ff46829d00113f6",
+  "results/stage2_multimodal/feature_alignment_report.csv": "9761ec407f26af781ec731d81661002be7888c6150dc9959729aa3c7bae3dd30",
+  "results/stage2_multimodal/representation_qc.csv": "dbfc979e0c3f10707fc1f54e80a0cf71c6773bf898fdb1fa5bba549800ecc962",
+  "results/stage2_multimodal/domain_shift_report.csv": "d9d8618136995817fb791a2a09211cbafdc70f60eab8da5c03ac3a8b14127cd7",
+  "results/stage2_multimodal/feature_ablation_summary.csv": "3ef32c11b6c9bc973cd45c1975a6c2d18d9441f24ff5ea52d9dab18d03d5ef20"
+}

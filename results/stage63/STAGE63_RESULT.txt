@@ -1,0 +1,6 @@
+Stage 63 Benchmark Result: NO_IMPROVEMENT
+Baseline (Stage 62): SSE=1031.0395, R2=0.285990
+Stage 63:            SSE=1033.4609, R2=0.284313
+Delta:               SSE=+2.4214, R2=-0.001677
+Active Mutations:    543/976 (55.64%)
+Complexes:           44 Improved, 4 Neutral, 45 Worsened

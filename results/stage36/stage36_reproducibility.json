@@ -1,0 +1,17 @@
+{
+  "stage35_champion_verified": true,
+  "benchmark_n": 976,
+  "sst": 1444.0118,
+  "r2": 0.2670250715615645,
+  "sse": 1058.4244457692564,
+  "pearson_r": 0.5303122946363882,
+  "mae": 0.7261523264006928,
+  "rmse": 1.0413699037339839,
+  "diff_r2": 0.0,
+  "diff_sse": 0.0,
+  "tolerance": 1e-10,
+  "ablation_s_verified": true,
+  "ablation_s_r2": 0.26796710517899613,
+  "ablation_s_sse": 1057.0641381096884,
+  "ablation_s_diff_sse": 2.2256085685512517e-07
+}

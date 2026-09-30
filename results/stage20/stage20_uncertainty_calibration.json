@@ -1,0 +1,13 @@
+{
+  "corr_sigma_error": 0.0,
+  "calibration_bins": [
+    {
+      "bin_index": 5,
+      "sigma_min": 0.45,
+      "sigma_max": 0.45,
+      "count": 976,
+      "mean_sigma": 0.4500000000000001,
+      "empirical_rmse": 1.0536335845673894
+    }
+  ]
+}

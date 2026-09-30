@@ -1,0 +1,91 @@
+{
+  "candidate_model": "Model_B_ProteinOnly_b020",
+  "fold_results": [
+    {
+      "fold": 1,
+      "n_val_mutations": 170,
+      "n_val_complexes": 49,
+      "learned_beta": 0.2,
+      "val_sse_s45": 394.0977,
+      "val_sse_s41": 409.1545,
+      "delta_sse": -15.0567,
+      "val_r2_s45": -0.083149,
+      "val_r2_s41": -0.124531,
+      "delta_r2": 0.041382
+    },
+    {
+      "fold": 2,
+      "n_val_mutations": 223,
+      "n_val_complexes": 56,
+      "learned_beta": 0.2,
+      "val_sse_s45": 386.1884,
+      "val_sse_s41": 405.9027,
+      "delta_sse": -19.7143,
+      "val_r2_s45": -0.082656,
+      "val_r2_s41": -0.137924,
+      "delta_r2": 0.055268
+    },
+    {
+      "fold": 3,
+      "n_val_mutations": 257,
+      "n_val_complexes": 57,
+      "learned_beta": 0.2,
+      "val_sse_s45": 307.3758,
+      "val_sse_s41": 320.2024,
+      "delta_sse": -12.8266,
+      "val_r2_s45": -0.034186,
+      "val_r2_s41": -0.077342,
+      "delta_r2": 0.043156
+    },
+    {
+      "fold": 4,
+      "n_val_mutations": 246,
+      "n_val_complexes": 57,
+      "learned_beta": 0.2,
+      "val_sse_s45": 191.4291,
+      "val_sse_s41": 205.4408,
+      "delta_sse": -14.0117,
+      "val_r2_s45": 0.032492,
+      "val_r2_s41": -0.038325,
+      "delta_r2": 0.070817
+    },
+    {
+      "fold": 5,
+      "n_val_mutations": 284,
+      "n_val_complexes": 57,
+      "learned_beta": 0.2,
+      "val_sse_s45": 254.1864,
+      "val_sse_s41": 262.2446,
+      "delta_sse": -8.0582,
+      "val_r2_s45": 0.020202,
+      "val_r2_s41": -0.010859,
+      "delta_r2": 0.031061
+    }
+  ],
+  "mean_learned_beta": 0.2,
+  "std_learned_beta": 0.0,
+  "overall_protein_oof_s45": {
+    "r2": -0.029040839597812562,
+    "sse": 1533.2774761364117,
+    "mae": 0.7860224478966072,
+    "rmse": 1.139906878495356,
+    "pearson_r": 0.08683322365797808,
+    "pearson_pval": 0.0028330218398109016,
+    "spearman_rho": 0.15193258632177062,
+    "spearman_pval": 1.571362123258855e-07,
+    "n_samples": 1180
+  },
+  "overall_protein_oof_s41": {
+    "r2": -0.0757973459926744,
+    "sse": 1602.944971690902,
+    "mae": 0.8131349853618896,
+    "rmse": 1.1655161698195928,
+    "pearson_r": 0.04044080978971026,
+    "pearson_pval": 0.1650508705573912,
+    "spearman_rho": 0.08667507023950866,
+    "spearman_pval": 0.0028839882588114277,
+    "n_samples": 1180
+  },
+  "overall_delta_sse": -69.66749555449042,
+  "overall_delta_r2": 0.04675650639486184
+}
