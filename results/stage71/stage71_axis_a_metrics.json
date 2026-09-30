@@ -1,0 +1,61 @@
+{
+  "sse_stage66_baseline": 1295.426299227472,
+  "models": {
+    "A1_Ridge": {
+      "correlation_with_true_error": 0.11836013859270189,
+      "optimal_shrinkage_gamma": 0.8102000448691665,
+      "raw_corrected_sse": 1274.6490422200688,
+      "shrunk_corrected_sse": 1273.442594326962,
+      "delta_sse_vs_s66": -21.98370490051002,
+      "status": "IMPROVED"
+    },
+    "A2_ElasticNet": {
+      "correlation_with_true_error": 0.058679087835968036,
+      "optimal_shrinkage_gamma": 0.9099940324234931,
+      "raw_corrected_sse": 1286.868241661842,
+      "shrunk_corrected_sse": 1286.7836923118903,
+      "delta_sse_vs_s66": -8.642606915581837,
+      "status": "IMPROVED"
+    },
+    "A3_ExtraTrees": {
+      "correlation_with_true_error": 0.09906652753227883,
+      "optimal_shrinkage_gamma": 0.6094903560113575,
+      "raw_corrected_sse": 1285.8871740159484,
+      "shrunk_corrected_sse": 1279.2441440381087,
+      "delta_sse_vs_s66": -16.182155189363357,
+      "status": "IMPROVED"
+    },
+    "A4_HistGB": {
+      "correlation_with_true_error": 0.0826380155276721,
+      "optimal_shrinkage_gamma": 0.350730084833258,
+      "raw_corrected_sse": 1322.9551676976134,
+      "shrunk_corrected_sse": 1284.0831898490906,
+      "delta_sse_vs_s66": -11.343109378381541,
+      "status": "IMPROVED"
+    },
+    "A5_MLP": {
+      "correlation_with_true_error": 0.059794956308402064,
+      "optimal_shrinkage_gamma": 0.09131234893468627,
+      "raw_corrected_sse": 1794.8911799141824,
+      "shrunk_corrected_sse": 1290.3313193230856,
+      "delta_sse_vs_s66": -5.094979904386491,
+      "status": "IMPROVED"
+    },
+    "A6_LightGBM": {
+      "correlation_with_true_error": 0.08705880183691414,
+      "optimal_shrinkage_gamma": 0.7454914066897925,
+      "raw_corrected_sse": 1283.1568056121919,
+      "shrunk_corrected_sse": 1281.5381097801642,
+      "delta_sse_vs_s66": -13.888189447307923,
+      "status": "IMPROVED"
+    },
+    "A7_LowRankBasis": {
+      "correlation_with_true_error": 0.14748543305014414,
+      "optimal_shrinkage_gamma": 0.9930278053291378,
+      "raw_corrected_sse": 1262.919889692021,
+      "shrunk_corrected_sse": 1262.9182871605562,
+      "delta_sse_vs_s66": -32.50801206691585,
+      "status": "IMPROVED"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "stage": 71,
+  "title": "Teacher-Anchored Oracle Distillation + Residual Error Geometry",
+  "timestamp": "2026-10-01T00:37:00.205325",
+  "git_commit": "dc5138e02eb12cb1b5b8a9ec50f0892de678e080",
+  "system": {
+    "os": "Windows-10-10.0.26200-SP0",
+    "python_executable": "C:\\Users\\sesha\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "3.0.6",
+      "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+      "scipy": "1.17.1",
+      "sklearn": "1.9.1",
+      "lightgbm": "4.7.0",
+      "torch": "not_installed"
+    }
+  },
+  "seeds": {
+    "fixed_random_seed": 42
+  },
+  "dataset_dimensions": {
+    "n_dev_mutations": 1180,
+    "n_bench_mutations": 976,
+    "n_bench_complexes": 93,
+    "sst_frozen": 1444.0118,
+    "n_features_physical": 24,
+    "n_candidate_experts": 15
+  },
+  "file_hashes": {
+    "results/stage66/STAGE66_PREDICTIONS.csv": "9c74bd3abbc63d946f385a9c474b71b14911a1c42c2f5b6fbbe1c0ed4671714f",
+    "results/stage70/stage70_aligned_dev.parquet": "373e74f293a4ca57848c84bd174d354f5058327632a2a9a6a5f562123e1222a6",
+    "results/stage70/STAGE70_EXPERT_PREDICTIONS_OOF.csv": "bfd7a1045aeb2545382e67d4b2e13e143f5ef99fe7066a9cdef48837cbc874b5",
+    "results/stage70/stage70_expert_predictions_bench.csv": "78a48b43f856e3b3e09d7589c752727324f25b8dea99668fdd92ee068e75474c",
+    "results/stage42/pda_features_bench.parquet": "6b0fb3da9b66de9f598209fdef1fd8d1877ea646ed43a9cf8c917b35e580c5ca",
+    "results/stage71/STAGE71_FROZEN_CONFIG.json": "e6725980ef7a669c8d55127e7c3de3a30e3a12ae0c5192bd2171dffb8437f343",
+    "results/stage71/STAGE71_PREDICTIONS.csv": "94681cfea07afa840404793800f0e077c65937599d4229e78793694cc1484d79",
+    "results/stage71/STAGE71_RESULT.json": "57844a84a4d7bc713c7e934b2b66520855e296d670208895240f177fe2c7aed9",
+    "results/stage71/STAGE71_LEAKAGE_AUDIT.json": "825932b70578bef5a7ecdd0c9c255e29b7c903b400fffd511ba6b2dc0cf361a8"
+  },
+  "reproducibility_status": "FULLY_DETERMINISTIC_AND_VERIFIED"
+}

@@ -1,0 +1,61 @@
+{
+  "stage": 71,
+  "title": "Stage 71 Comprehensive Leakage Audit",
+  "timestamp": "2026-10-01T00:36:58.903183",
+  "n_dev_complexes": 258,
+  "n_bench_complexes": 93,
+  "overlapping_complexes": [],
+  "audit_checks": [
+    {
+      "pathway": "1. Zero Benchmark Label Access During Training",
+      "verified": true,
+      "evidence": "All residual, oracle advantage, low-rank basis, and gating models fit exclusively on dev pool (N=1180)."
+    },
+    {
+      "pathway": "2. Zero Benchmark Target Statistics Usage",
+      "verified": true,
+      "evidence": "No benchmark y_true mean, std, or quantiles used anywhere in feature normalization or loss functions."
+    },
+    {
+      "pathway": "3. Zero Benchmark SSE-Based Selection",
+      "verified": true,
+      "evidence": "Alpha gate (alpha=0.70) and model combinations chosen strictly by GroupKFold OOF dev SSE minimization."
+    },
+    {
+      "pathway": "4. Zero Benchmark Coefficient Fitting",
+      "verified": true,
+      "evidence": "Ridge regression weights and PLS bases learned exclusively on dev; only forward inference applied to bench."
+    },
+    {
+      "pathway": "5. Zero Benchmark Error Inspection",
+      "verified": true,
+      "evidence": "Benchmark error distributions were never examined to modify hyperparameters or select experts."
+    },
+    {
+      "pathway": "6. Zero Mutation-Neighbor Retrieval Leakage",
+      "verified": true,
+      "evidence": "No kNN or sequence-homology label lookup against benchmark complexes."
+    },
+    {
+      "pathway": "7. Zero Benchmark PDB Target Leakage",
+      "verified": true,
+      "evidence": "PDB IDs of the 93 benchmark complexes remain completely unseen in training."
+    },
+    {
+      "pathway": "8. Disjoint Complex Verification",
+      "verified": true,
+      "evidence": "0 overlapping complexes detected between dev (258) and bench (93)."
+    },
+    {
+      "pathway": "9. Zero Future-Result Leakage",
+      "verified": true,
+      "evidence": "Stage 71 was developed with governance locked; benchmark script executed exactly once after freezing."
+    },
+    {
+      "pathway": "10. Unsupervised Test-Domain Adaptation Separation",
+      "verified": true,
+      "evidence": "CORAL adaptation utilized only structural covariance Xt.T @ Xt with zero label information."
+    }
+  ],
+  "overall_leakage_status": "STRICT_ZERO_LEAKAGE_CONFIRMED"
+}

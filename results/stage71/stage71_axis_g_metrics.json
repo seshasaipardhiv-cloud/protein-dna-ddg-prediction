@@ -1,0 +1,12 @@
+{
+  "sse_s66": 1295.426299227472,
+  "sse_full": 1285.9964311195672,
+  "sse_reversed": 1308.670304794895,
+  "sse_half": 1290.2345979910801,
+  "sse_clipped": 1285.9964311195672,
+  "delta_sse_full": -9.429868107904895,
+  "delta_sse_reversed": 13.244005567422846,
+  "perturbation_agreement_rate": 0.9906063193851409,
+  "asymmetry_ratio": 1.4044739556692922,
+  "stability_status": "PASSED"
+}

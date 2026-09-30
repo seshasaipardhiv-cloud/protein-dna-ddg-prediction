@@ -1,0 +1,11 @@
+{
+  "n_trials": 20000,
+  "sse_stage66": 1295.426299227472,
+  "sse_stage71": 1286.058038091207,
+  "mean_random_sse": 1386.8067634700847,
+  "median_random_sse": 1342.6416692464709,
+  "min_random_sse": 1284.8600002657947,
+  "pct_random_beats_stage71": 0.005,
+  "pct_random_beats_stage66": 25.44,
+  "random_oracle_status": "PASSED (Genuine policy decisively beats random search)"
+}

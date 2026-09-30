@@ -1,0 +1,11 @@
+{
+  "winning_configuration": "System_A",
+  "exact_stage66_equality_pct": 0.2542372881355932,
+  "active_correction_pct": 87.11864406779661,
+  "mean_correction_magnitude": 0.03096899894358163,
+  "median_correction_magnitude": 0.0246025551581243,
+  "p95_correction_magnitude": 0.08448830444352458,
+  "max_correction_magnitude": 0.1856915935548429,
+  "effective_active_directions": 3,
+  "anti_collapse_status": "PASSED_NON_TRIVIAL_AND_STABLE"
+}

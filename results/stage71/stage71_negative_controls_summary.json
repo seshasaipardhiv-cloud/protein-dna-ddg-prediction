@@ -1,0 +1,6 @@
+{
+  "n_trials": 2000,
+  "mean_delta_sse": 1.9502006083883177,
+  "spurious_improvement_pct": 10.85,
+  "negative_controls_status": "PASSED (No convincing false-positive signals)"
+}
