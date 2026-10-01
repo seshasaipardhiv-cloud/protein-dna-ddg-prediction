@@ -1,0 +1,5 @@
+cohort,total_observations,unique_mutations,unique_complexes,unique_pdbs,protein_mutations,dna_mutations,extreme_cases_ddg_ge_2,mean_ddg,std_ddg
+Frozen Sacred Benchmark,976,976,97,93,0,976,80,-0.22221311475409836,1.2169789495986725
+Stage 78 Development Pool,1180,1180,258,258,1180,0,110,-0.6229824224966103,1.1241834050971165
+Stage 79 Full Unique Pool,2146,2146,458,380,1645,501,234,0.07493156276537744,1.2720865303994475
+Stage 79 Full Observations Pool,4796,2146,458,380,3384,1412,586,0.06585230049353626,1.3037046778184809

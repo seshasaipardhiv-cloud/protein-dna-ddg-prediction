@@ -1,0 +1,16 @@
+asset_name,path,format,total_items,train_cases,benchmark_cases,contains_benchmark_structures,contains_experimental_labels,generation_provenance,safe_for_supervised_training,safe_for_unlabeled_benchmark
+Stage 7 Mutant Ensembles,data/unified_2026/stage7/ensembles/mut_ensembles.npz,npz,1826,850,976,True,False,Historical Stage 7-9 (Sept 2026),True,True
+Stage 7 WT Ensembles,data/unified_2026/stage7/ensembles/wt_ensembles.npz,npz,1826,850,976,True,False,Historical Stage 7-9 (Sept 2026),True,True
+Stage 7 Conformation Registry,data/unified_2026/stage7/manifests/conformation_registry.parquet,parquet,36520,850,976,True,False,Historical Stage 7-9 (Sept 2026),True,True
+Stage 7 Dynamic QC,data/unified_2026/stage7/manifests/dynamic_qc.parquet,parquet,1826,850,976,True,False,Historical Stage 7-9 (Sept 2026),True,True
+Stage 7 Dynamic Interface Contacts,data/unified_2026/stage7/dynamic_contacts/dynamic_interface_features.parquet,parquet,1826,850,976,True,False,Historical Stage 7-9 (Sept 2026),True,True
+Stage 7 Dynamic Energy Features,data/unified_2026/stage7/dynamic_energy/dynamic_energy_features.parquet,parquet,1826,850,976,True,False,Historical Stage 7-9 (Sept 2026),True,True
+Stage 8 DNA Groove Features,data/unified_2026/stage8/dna_grooves/dna_groove_features.parquet,parquet,1826,850,976,True,False,Historical Stage 7-9 (Sept 2026),True,True
+Stage 8 Electrostatic Features,data/unified_2026/stage8/electrostatics/electrostatic_features.parquet,parquet,1826,850,976,True,False,Historical Stage 7-9 (Sept 2026),True,True
+Stage 8 Hydration Features,data/unified_2026/stage8/hydration/hydration_features.parquet,parquet,1826,850,976,True,False,Historical Stage 7-9 (Sept 2026),True,True
+Stage 9 HBond Geometry Features,data/unified_2026/stage9/hbond/hbond_geometry_features.parquet,parquet,1826,850,976,True,False,Historical Stage 7-9 (Sept 2026),True,True
+Stage 9 Water-Mediated Network,data/unified_2026/stage9/hydration/water_mediated_network_features.parquet,parquet,1826,850,976,True,False,Historical Stage 7-9 (Sept 2026),True,True
+Stage 9 Atomic Patches Train,data/unified_2026/stage9/atomic_patches/atomic_patches_train.npz,npz,5,5,0,False,False,Historical Stage 7-9 (Sept 2026),True,True
+Stage 9 Atomic Patches Bench,data/unified_2026/stage9/atomic_patches/atomic_patches_bench.npz,npz,5,5,0,False,False,Historical Stage 7-9 (Sept 2026),True,True
+Stage 60 WT Graph Features,data/shared_stage_assets/stage60_wt_graph_features.npz,npz,6,6,0,False,False,Historical Stage 7-9 (Sept 2026),True,True
+Stage 60 Mutant Graph Features,data/shared_stage_assets/stage60_mutant_graph_features.npz,npz,6,6,0,False,False,Historical Stage 7-9 (Sept 2026),True,True

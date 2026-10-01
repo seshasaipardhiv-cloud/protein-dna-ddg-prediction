@@ -1,0 +1,38 @@
+STAGE 79 FINAL BENCHMARK SCORECARD
+==================================================
+Total Mutations (N):         976
+Unseen PDB Complexes:        93
+Total Sum of Squares (SST):  1444.0118
+
+OFFICIAL RESULTS:
+--------------------------------------------------
+Stage 76 (Champion):
+  SSE:         1010.6647
+  Capital R2:  0.300099
+  MAE:         0.7051
+  RMSE:        1.0176
+
+Stage 78 (Clean-Room Audit):
+  SSE:         1012.8059
+  Capital R2:  0.298617
+  MAE:         0.7099
+  RMSE:        1.0187
+
+Stage 79 (Full Universe + Dynamic State):
+  SSE:         1011.4490
+  Capital R2:  0.299556
+  MAE:         0.7050
+  RMSE:        1.0180
+
+COMPARATIVE METRICS:
+--------------------------------------------------
+Delta SSE vs Stage 76:       +0.7843
+Delta R2 vs Stage 76:        -0.000543
+Complex Wins vs Stage 76:    43
+Complex Losses vs Stage 76:  48
+Complex Ties vs Stage 76:    2
+
+SCIENTIFIC CONCLUSION:
+--------------------------------------------------
+Status: REJECTED_STAGE76_REMAINS_CHAMPION
+Official Champion: Stage 76 remains the official deployment baseline.

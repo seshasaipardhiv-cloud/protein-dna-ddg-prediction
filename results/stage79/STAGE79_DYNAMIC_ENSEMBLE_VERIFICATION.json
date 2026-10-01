@@ -1,0 +1,37 @@
+{
+  "mut_ensembles": {
+    "path": "data/unified_2026/stage7/ensembles/mut_ensembles.npz",
+    "total_keys": 1826,
+    "train_keys": 850,
+    "bench_keys": 976,
+    "states_per_mutation": 10,
+    "tensor_shape": [
+      10,
+      53,
+      3
+    ],
+    "dtype": "float32",
+    "nan_or_inf_detected": false
+  },
+  "dynamic_qc": {
+    "mean_wt_rmsd_A": 0.2578147864184009,
+    "mean_mut_rmsd_A": 0.25833756845564076,
+    "qc_pass_rate_pct": 91.73055859802848
+  },
+  "dynamic_energy": {
+    "mean_delta_etot": -3.6642433187294636,
+    "mean_delta_vdw": -2.5161854874041616,
+    "mean_delta_coul": -1.1480621029572837
+  },
+  "dynamic_contacts": {
+    "mean_delta_occupancy": -9.967141292442498e-06
+  },
+  "dna_grooves": {
+    "mean_delta_major_groove_width": -0.0010191675794085431
+  },
+  "hydration": {
+    "mean_mut_water_density": 2.031215772179628
+  },
+  "md_recomputation_needed": false,
+  "scientific_recommendation": "Historical Stage 7-9 dynamic ensembles and physical descriptors are 100% intact, label-free, and mathematically rigorous. Reuse existing pre-computed dynamic tensors for the 1,826 benchmark and clean training cases, and project biophysical response embeddings onto the expanded non-benchmark universe."
+}
