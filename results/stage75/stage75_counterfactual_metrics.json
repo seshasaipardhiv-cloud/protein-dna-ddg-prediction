@@ -1,0 +1,14 @@
+{
+  "dev_cf_base_correlation": -0.007601985633188113,
+  "mean_dev_stability_score": 0.9043583535108959,
+  "mean_bench_stability_score": 0.9445257611241218,
+  "mean_attributions": {
+    "charge": 0.15045379292310437,
+    "volume": 0.3471279040340579,
+    "hbond": 0.06822508048511285,
+    "packing": 0.18595491177915405,
+    "electrostatic": 0.05871945721293689,
+    "dna_contact": 0.06897460336665917,
+    "solvent": 0.06197448629543475
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "total_controls_executed": 2000,
+  "overall_mean_delta_sse": 55.43591671571714,
+  "overall_pct_beats_stage73": 9.700000000000001,
+  "controls_passed": false,
+  "battery_breakdown": {
+    "fake_confidence": {
+      "n_tests": 182,
+      "mean_delta_sse": 48.9748012076841,
+      "pct_beats_stage73": 0.0
+    },
+    "random_counterfactual": {
+      "n_tests": 182,
+      "mean_delta_sse": 4.735514114866247,
+      "pct_beats_stage73": 16.483516483516482
+    },
+    "random_expert_latent": {
+      "n_tests": 182,
+      "mean_delta_sse": 48.45490444651123,
+      "pct_beats_stage73": 0.0
+    },
+    "random_mechanism": {
+      "n_tests": 182,
+      "mean_delta_sse": 16.66844548565366,
+      "pct_beats_stage73": 4.395604395604396
+    },
+    "random_ood": {
+      "n_tests": 182,
+      "mean_delta_sse": 3.7107631141996453,
+      "pct_beats_stage73": 10.989010989010989
+    },
+    "random_tail_assignment": {
+      "n_tests": 182,
+      "mean_delta_sse": 14.532944909578973,
+      "pct_beats_stage73": 4.945054945054945
+    },
+    "reversed_mutation": {
+      "n_tests": 182,
+      "mean_delta_sse": 5.5621201390652,
+      "pct_beats_stage73": 0.0
+    },
+    "shuffled_complex_ids": {
+      "n_tests": 182,
+      "mean_delta_sse": 2.7394983517353646,
+      "pct_beats_stage73": 22.52747252747253
+    },
+    "shuffled_labels": {
+      "n_tests": 182,
+      "mean_delta_sse": 423.9136573775711,
+      "pct_beats_stage73": 0.0
+    },
+    "target_independent_mechanism": {
+      "n_tests": 180,
+      "mean_delta_sse": 1.2424200303000488,
+      "pct_beats_stage73": 47.77777777777778
+    },
+    "wrong_mutation": {
+      "n_tests": 182,
+      "mean_delta_sse": 38.664481765114054,
+      "pct_beats_stage73": 0.0
+    }
+  }
+}

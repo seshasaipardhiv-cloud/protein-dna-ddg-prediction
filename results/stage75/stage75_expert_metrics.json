@@ -1,0 +1,6 @@
+{
+  "n_experts": 15,
+  "svd_variance_explained": 0.8188269475506184,
+  "dev_expert_correlation": 0.11199266876774086,
+  "mean_disagreement_bench": 0.6819567383400627
+}

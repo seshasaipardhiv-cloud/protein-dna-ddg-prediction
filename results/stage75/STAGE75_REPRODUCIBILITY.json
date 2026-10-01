@@ -1,0 +1,86 @@
+{
+  "stage": 75,
+  "system_name": "Stage 75 Mechanism-Conditional Mixture of Residual Laws + Extreme-Tail Specialists + Counterfactual State-Delta Field + OOD Robust Fusion",
+  "environment": {
+    "python_version": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "platform": "win32",
+    "packages": {
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "pandas": "3.0.6",
+      "scikit_learn": "1.9.1"
+    },
+    "git_commit": "1b0ad0ed0f7ab87d7bf102fb0974e5551d22afc6",
+    "random_seeds": [
+      42
+    ]
+  },
+  "cohort_parameters": {
+    "n_dev_mutations": 1180,
+    "n_bench_mutations": 976,
+    "n_bench_complexes": 93,
+    "sst_frozen": 1444.0118,
+    "stage73_anchor_sse": 1015.6695,
+    "target_maximum_sse": 866.4071,
+    "target_capital_r2": 0.4
+  },
+  "pipeline_script_hashes": {
+    "01_freeze_governance.py": "655227655808f5c084d8d3562bf4f221d5c4dc094317dcf035b659091b404946",
+    "02_stage73_forensic_audit.py": "68e7aee183caa52e393474af2fee97ca518b35cae0d4ff3f1e52cfbb9f7723f4",
+    "03_mechanism_features.py": "1df3fa39685e728145b7c129aba971c81b2375f05bc1cdaba8d6cf9e68e7a459",
+    "04_latent_mechanism_discovery.py": "d0ab2f9a4b1390d736b514363bde7f2e766e5263cab7b72955a8d06640749673",
+    "05_mechanism_conditional_models.py": "da6677b09b627c05a269ca4115a202d5b49be3f355c890534b1a14a7921978fe",
+    "06_tail_specialist_bank.py": "450139f6128681e79a4d05377d07297bf6b6e9243f5874f115f5b199769c6fd9",
+    "07_counterfactual_state_delta.py": "78c7de268841ec1da34d29bc8760ed9b383edd4e1d3b4450ab11dfbaf7d0a2cb",
+    "08_interaction_energy_field.py": "f220d204125d23684828a39f73e62d46a95b0cf77a08cc17a50b79538eccee3f",
+    "09_expert_latent_signal.py": "737eb09a4f8fac1f46dc0a3859bf6f55a7cb8d9120bf0dd6379518b5b9fe3a60",
+    "10_ood_model.py": "1a24cadef6994fd777f117e0bcb8374faf5685333119f44bd63d2dc47d800bf2",
+    "11_confidence_model.py": "34f7c0f1a7351fd01039465dcbdc0934335b14ea075cbe2f8a1b1b6854334c0c",
+    "12_residual_mixture.py": "39e5ee99a378837b2fe7253b94dd217d6a706ceebd78b75f4855572575f1b527",
+    "13_tail_recovery.py": "0072cb9e1dadb95dabb98948dffad814897f521712b9df94eb369dd9825d1f17",
+    "14_pseudo_benchmark_batteries.py": "479c3986138eebaee690d2842ff343207ae3c45038a330a2e6f5679f0e1c04cf",
+    "15_ablation_matrix.py": "505f27a4d56efca98a1affb6d8d70b9cc5d316d8174f7ed1e3e69921fc2f790a",
+    "16_random_oracle.py": "6ce2a11d0c5e498f5b4416c99c2aa28ddf8f17293a659446c55d60fcf7298377",
+    "17_negative_controls.py": "990d4b5e81af5122e177c16c7e3c08b7359274ce155134f0ea73f4c5172146eb",
+    "18_freeze_config.py": "ceebc8bc0dac4a95a05ce8c89de88c5c5fe746a82ebaa77c686574ac98e1109a",
+    "19_final_benchmark.py": "9fc1a59d5000d9da3ad5fb82b5b6eebc9e270e19d172ce66f8efb6ef4d0bdfda",
+    "20_statistics.py": "4f2372ac62d584a7d075c35d7e7e5078e5500bd5dc110369c596670301e17571",
+    "21_complex_analysis.py": "a55c76ead72037da39ac6e40e3f1aa4d04c8700cb7fd6540a55dada66feb98d3",
+    "22_leakage_audit.py": "a3f57483ff7d83fb2bc646b19d2c36f2414edc0916d20924498961d99c914590",
+    "23_reproducibility.py": "a2a37535c0caf647ef90282edfc1bc8f8580cee3258e19b951dd7f76acd4f6b0",
+    "24_generate_report.py": "172bcc58a53b97a80400920441f3466fe9d49ad98a04adc0397506855a32e836",
+    "run_stage75_pipeline.py": "6a89ae2adade05e7429b6ec62fee80d72a7d61a3da1a1caa53e3fddbd97b424d"
+  },
+  "input_dataset_hashes": {
+    "results/stage66/STAGE66_PREDICTIONS.csv": "9c74bd3abbc63d946f385a9c474b71b14911a1c42c2f5b6fbbe1c0ed4671714f",
+    "results/stage73/STAGE73_PREDICTIONS.csv": "97885a6566ec564999075238f14d8e9bd9289892e3a8f5134cc4d86cfa0e373c",
+    "results/stage73/STAGE73_OOF_PREDICTIONS.csv": "b1f3d20b50a4ba5d21618bc8b247cd0d8f5b04f36a9f2adbc5db4b0aab22f698",
+    "results/stage70/stage70_aligned_dev.parquet": "373e74f293a4ca57848c84bd174d354f5058327632a2a9a6a5f562123e1222a6",
+    "results/stage70/STAGE70_EXPERT_PREDICTIONS_OOF.csv": "bfd7a1045aeb2545382e67d4b2e13e143f5ef99fe7066a9cdef48837cbc874b5",
+    "results/stage42/pda_features_bench.parquet": "6b0fb3da9b66de9f598209fdef1fd8d1877ea646ed43a9cf8c917b35e580c5ca",
+    "results/stage70/stage70_expert_predictions_bench.csv": "78a48b43f856e3b3e09d7589c752727324f25b8dea99668fdd92ee068e75474c"
+  },
+  "output_artifact_hashes": {
+    "STAGE75_PREDICTIONS.csv": "f02969ace3151befee9b4f627200f0d937889d36dac962e430b67511d9078b8a",
+    "STAGE75_RESULT.json": "0aabe38e4107814053210dd456c49bce889a7e24308fb7dba160e2bc9ebd3181",
+    "STAGE75_RESULT.txt": "b8afd91ff1b4c57e690a9ba64cda4dcea9480e6444c50587fc46e813cff61247",
+    "STAGE75_FROZEN_CONFIG.json": "307c4b0a24aae774a1f91c0af28338ea8e37bb1a10883bcc8e1aaa8d85100d57",
+    "STAGE75_OOF_PREDICTIONS.csv": "1defe2bd16b7fd40a0905d91302f43cf8d5ff9af6781e49cfda4a5ffd5f8704e",
+    "STAGE75_MECHANISM_POSTERIORS.csv": "4caadb61eb958a9137b207d6327eebb61af978991c8c56b92f6aa2cc5686083a",
+    "STAGE75_MECHANISM_FEATURES.csv": "9e24fbf67606c8ce9e38ba8a307a8a9ce7e348f8e02d4efcb50dedf8202e1f0a",
+    "STAGE75_TAIL_SPECIALISTS.csv": "57fa5ee101da923c1b083ca8cc360e3aae73631cf63ed378ae2082ee1769a66d",
+    "STAGE75_COUNTERFACTUAL_FIELD.csv": "7d4ac003294d6cc47e18588b2715f0e67f50140acd1b4d04dc4e4030b7bbbc8a",
+    "STAGE75_EXPERT_LATENT.csv": "58c9246332867ed05967b1c0f5d5b32fe732edf56471cdc96f3b47fe1003401d",
+    "STAGE75_OOD_ANALYSIS.csv": "5731af581118fc65e2ca1f37fc38f4cd6558bb9885b34751645576ddd4c533ea",
+    "STAGE75_CONFIDENCE.csv": "bc63dac9a806bf317cf07128f71fad27de50936e187b908384e50ea97b0923b6",
+    "STAGE75_TAIL_ANALYSIS.csv": "00dd76e0d1b1b97ba05b1f910960826450540cafc9724be21340e9aa99f51888",
+    "STAGE75_MECHANISM_ANALYSIS.csv": "0b7be29441e69718a2f44a31cf38a98534e6d2687e6f74885d545e51b9ca75bd",
+    "STAGE75_ABLATION.csv": "4197d1a13357ff8b1b8f7a53c86ea62572f53ecfe921d5fb6452f36e08b822b1",
+    "STAGE75_HOLDOUT_RESULTS.csv": "3f3636b7031a3560454ddf3d49fe79fe4e832fac1d25c46af69b71a6b917e3bc",
+    "STAGE75_BOOTSTRAP_RESULTS.csv": "0e4889c50bc8c224a785a32c014ea1b355259892831404f1fcfc9f2cd3ab8553",
+    "STAGE75_RANDOM_ORACLE.csv": "8565b69af0f6f83d71098ecbed2fd0fd5e47d938873470b14e2f27cb8cb8b507",
+    "STAGE75_NEGATIVE_CONTROLS.csv": "02956a085d3c0d84238a58d043ca1ab9b89a8f0d30b3385e6fe87c8e61167349",
+    "STAGE75_COMPLEX_ANALYSIS.csv": "16a2c9754276e62d692eb3815c76434c64afa38d3ac6e9040933813ffec5d392",
+    "STAGE75_LEAKAGE_AUDIT.json": "0edf54c9919fae900cea4f74297e6da8ec8a1dd5cb9326986f7cb37df2c44107"
+  }
+}

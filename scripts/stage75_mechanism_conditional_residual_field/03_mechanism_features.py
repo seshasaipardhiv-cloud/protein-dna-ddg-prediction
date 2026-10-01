@@ -53,7 +53,10 @@ def main():
     df_dev = pd.read_parquet("results/stage70/stage70_aligned_dev.parquet")
     df_mech_dev = engineer_mechanism_features(df_dev)
     df_mech_dev['complex_id'] = df_dev['complex_id'].values
-    df_mech_dev['mutation_id'] = df_dev.get('mutation_id', [f"dev_{i}" for i in range(len(df_dev))]).values
+    if 'mutation_id' in df_dev.columns:
+        df_mech_dev['mutation_id'] = df_dev['mutation_id'].values
+    else:
+        df_mech_dev['mutation_id'] = [f"dev_{i}" for i in range(len(df_dev))]
     df_mech_dev.to_parquet("results/stage75/stage75_mech_feat_dev.parquet", index=False)
     print(f"  Extracted {df_mech_dev.shape[1] - 2} mechanism features on Development (N={len(df_mech_dev)})")
     

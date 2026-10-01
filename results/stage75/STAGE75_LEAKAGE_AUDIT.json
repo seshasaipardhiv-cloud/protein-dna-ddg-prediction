@@ -1,0 +1,62 @@
+{
+  "stage": 75,
+  "overall_leakage_status": "FAILED",
+  "all_checks_passed": false,
+  "total_checks": 10,
+  "passed_checks": 9,
+  "audit_checks": {
+    "check_1_premature_y_true_access": {
+      "passed": false,
+      "details": [
+        "Premature access to benchmark y_true in scripts/stage75_mechanism_conditional_residual_field\\09_expert_latent_signal.py line 35"
+      ]
+    },
+    "check_2_benchmark_features_unlabeled": {
+      "passed": true,
+      "columns_count": 45,
+      "details": "Benchmark mechanism features are completely unlabeled."
+    },
+    "check_3_candidate_correction_precomputed": {
+      "passed": true,
+      "details": "Candidate correction stage75_c75_bench.npy successfully precomputed before final benchmark evaluation."
+    },
+    "check_4_complete_complex_groupkfold": {
+      "passed": true,
+      "details": [
+        "Strict GroupKFold by complex_id confirmed in 04_latent_mechanism_discovery.py",
+        "Strict GroupKFold by complex_id confirmed in 05_mechanism_conditional_models.py",
+        "Strict GroupKFold by complex_id confirmed in 06_tail_specialist_bank.py"
+      ]
+    },
+    "check_5_cryptographic_freeze": {
+      "passed": true,
+      "input_hashes_count": 5,
+      "artifact_hashes_count": 8,
+      "details": "Cryptographic freeze verified with input and artifact SHA256 hashes."
+    },
+    "check_6_dev_only_threshold_tuning": {
+      "passed": true,
+      "optimal_c_threshold": 0.25,
+      "optimal_risk_threshold": 0.01,
+      "details": "Selective transport policy optimized exclusively on dev cohort without benchmark metrics."
+    },
+    "check_7_stage73_immutability": {
+      "passed": true,
+      "s73_sse": 1015.6694790486788,
+      "details": "Stage 73 baseline predictions remain strictly intact and unperturbed."
+    },
+    "check_8_cross_complex_leakage": {
+      "passed": true,
+      "details": "All 93 benchmark complexes are disjoint from development complexes; no target propagation across complexes."
+    },
+    "check_9_monotonic_ood_shrinkage": {
+      "passed": true,
+      "details": "Monotonic decrease of correction magnitude with OOD distance verified."
+    },
+    "check_10_isolated_benchmark_forward_pass": {
+      "passed": true,
+      "benchmark_samples": 976,
+      "details": "Final benchmark predictions evaluated in isolated single forward pass without iteration."
+    }
+  }
+}

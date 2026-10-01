@@ -1,0 +1,142 @@
+{
+  "tail_breakdown": [
+    {
+      "tail_tier": "Normal (|e| < 1)",
+      "n_mutations": 923,
+      "pct_mutations": 78.22033898305085,
+      "sse_stage66": 228.8048718356182,
+      "sse_stage73": 227.6203483209199,
+      "sse_stage75": 227.39303567298901,
+      "delta_sse_vs_stage73": -0.22731264793088712,
+      "delta_sse_vs_stage66": -1.4118361626291858
+    },
+    {
+      "tail_tier": "Moderate Tail (1 <= |e| < 2)",
+      "n_mutations": 193,
+      "pct_mutations": 16.35593220338983,
+      "sse_stage66": 361.82225893711046,
+      "sse_stage73": 363.6051539931422,
+      "sse_stage75": 364.2468124085331,
+      "delta_sse_vs_stage73": 0.6416584153909071,
+      "delta_sse_vs_stage66": 2.424553471422655
+    },
+    {
+      "tail_tier": "Strong Tail (2 <= |e| < 3)",
+      "n_mutations": 42,
+      "pct_mutations": 3.5593220338983054,
+      "sse_stage66": 263.3280759719035,
+      "sse_stage73": 260.6844171503623,
+      "sse_stage75": 259.47545260427825,
+      "delta_sse_vs_stage73": -1.2089645460840757,
+      "delta_sse_vs_stage66": -3.852623367625256
+    },
+    {
+      "tail_tier": "Extreme Tail (|e| >= 3)",
+      "n_mutations": 22,
+      "pct_mutations": 1.864406779661017,
+      "sse_stage66": 441.4710924828401,
+      "sse_stage73": 439.49772106196855,
+      "sse_stage75": 441.15956674647765,
+      "delta_sse_vs_stage73": 1.6618456845091032,
+      "delta_sse_vs_stage66": -0.31152573636245506
+    }
+  ],
+  "mechanism_breakdown": [
+    {
+      "mechanism_id": 0,
+      "n_mutations": 109,
+      "pct_mutations": 9.23728813559322,
+      "sse_stage73": 149.30520057134171,
+      "sse_stage75": 150.40746353632562,
+      "delta_sse_vs_stage73": 1.1022629649839075
+    },
+    {
+      "mechanism_id": 1,
+      "n_mutations": 51,
+      "pct_mutations": 4.322033898305085,
+      "sse_stage73": 90.67508234304294,
+      "sse_stage75": 90.24742920218148,
+      "delta_sse_vs_stage73": -0.4276531408614659
+    },
+    {
+      "mechanism_id": 2,
+      "n_mutations": 173,
+      "pct_mutations": 14.661016949152541,
+      "sse_stage73": 138.9243858101383,
+      "sse_stage75": 140.3358161668837,
+      "delta_sse_vs_stage73": 1.4114303567453987
+    },
+    {
+      "mechanism_id": 3,
+      "n_mutations": 100,
+      "pct_mutations": 8.47457627118644,
+      "sse_stage73": 98.12465812875281,
+      "sse_stage75": 97.3410037222991,
+      "delta_sse_vs_stage73": -0.7836544064537065
+    },
+    {
+      "mechanism_id": 4,
+      "n_mutations": 66,
+      "pct_mutations": 5.593220338983051,
+      "sse_stage73": 68.72276966987013,
+      "sse_stage75": 71.65542873631775,
+      "delta_sse_vs_stage73": 2.932659066447613
+    },
+    {
+      "mechanism_id": 5,
+      "n_mutations": 26,
+      "pct_mutations": 2.2033898305084745,
+      "sse_stage73": 12.070044419617323,
+      "sse_stage75": 11.823589843391957,
+      "delta_sse_vs_stage73": -0.24645457622536604
+    },
+    {
+      "mechanism_id": 6,
+      "n_mutations": 12,
+      "pct_mutations": 1.0169491525423728,
+      "sse_stage73": 4.881518206977863,
+      "sse_stage75": 4.881518206977863,
+      "delta_sse_vs_stage73": 0.0
+    },
+    {
+      "mechanism_id": 7,
+      "n_mutations": 104,
+      "pct_mutations": 8.813559322033898,
+      "sse_stage73": 80.30423306582284,
+      "sse_stage75": 80.20970969518606,
+      "delta_sse_vs_stage73": -0.09452337063677874
+    },
+    {
+      "mechanism_id": 8,
+      "n_mutations": 223,
+      "pct_mutations": 18.89830508474576,
+      "sse_stage73": 251.51752238138874,
+      "sse_stage75": 251.49721075028776,
+      "delta_sse_vs_stage73": -0.020311631100980776
+    },
+    {
+      "mechanism_id": 9,
+      "n_mutations": 25,
+      "pct_mutations": 2.11864406779661,
+      "sse_stage73": 17.252530645432262,
+      "sse_stage75": 17.110992198474797,
+      "delta_sse_vs_stage73": -0.14153844695746542
+    },
+    {
+      "mechanism_id": 10,
+      "n_mutations": 199,
+      "pct_mutations": 16.864406779661017,
+      "sse_stage73": 279.99929770829306,
+      "sse_stage75": 277.11313462394264,
+      "delta_sse_vs_stage73": -2.8861630843504145
+    },
+    {
+      "mechanism_id": 11,
+      "n_mutations": 92,
+      "pct_mutations": 7.796610169491526,
+      "sse_stage73": 99.63039757571492,
+      "sse_stage75": 99.65157075000924,
+      "delta_sse_vs_stage73": 0.021173174294318642
+    }
+  ]
+}

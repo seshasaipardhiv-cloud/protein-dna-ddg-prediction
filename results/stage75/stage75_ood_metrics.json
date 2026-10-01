@@ -1,0 +1,8 @@
+{
+  "n_pca_components": 10,
+  "dev_median_recon": 0.10405782842093769,
+  "dev_median_maha": 4.822216275691616,
+  "bench_median_ood": 56.50014115093596,
+  "bench_mean_shrinkage": 0.33073701780521436,
+  "monotonicity_verified": true
+}
