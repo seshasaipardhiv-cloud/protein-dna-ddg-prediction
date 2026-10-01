@@ -1,0 +1,55 @@
+{
+  "stage": 81,
+  "title": "MAE + RMSE Error Reduction Engine",
+  "objective": "Simultaneous reduction of broad prediction error (MAE) and large residual penalty (RMSE)",
+  "datasets": {
+    "total_development_observations": 4796,
+    "total_development_unique_mutations": 2146,
+    "training_universe_complexes": 408,
+    "training_universe_mutations": 1851,
+    "locked_development_complexes": 50,
+    "locked_development_mutations": 295,
+    "benchmark_complexes": 93,
+    "benchmark_mutations": 976,
+    "benchmark_features": "data/stage78_secure_benchmark/benchmark_features.parquet",
+    "benchmark_labels_lockbox": "data/stage78_secure_benchmark_labels/benchmark_labels.parquet"
+  },
+  "core_model": {
+    "type": "HuberRegressor",
+    "epsilon": 1.0,
+    "alpha": 50.0,
+    "max_iter": 300,
+    "rationale": "Optimized on Pareto frontier (alpha=0.0) to minimize central bulk errors without tail distortion"
+  },
+  "uncertainty_model": {
+    "type": "Heteroscedastic multi-component error estimator",
+    "components": [
+      "structural_conformational_variance",
+      "measurement_noise_std",
+      "predicted_residual_dispersion"
+    ],
+    "formula": "sigma_total = sqrt(sigma_struct^2 + sigma_meas^2 + sigma_pred^2)",
+    "index_formula": "u(x) = 1 - exp(-sigma_total / 1.5)"
+  },
+  "tail_shrinkage_model": {
+    "shrinkage_formula": "s(x) = Tail_Confidence(x) / (1.0 + gamma * sigma_total^2)",
+    "calibrated_gamma": 0.1,
+    "clipping_caps_applied": false,
+    "rationale": "Natural evidence-dependent shrinkage eliminating runaway corrections without arbitrary clipping"
+  },
+  "specialist_routing": {
+    "conservative_threshold": 0.55,
+    "rule": "When u(x) >= 0.55 defer strictly to Core Expert; when u(x) < 0.55 activate shrunk tail correction"
+  },
+  "benchmark_constants": {
+    "sst": 1444.0118,
+    "stage76_sse": 1010.6647,
+    "stage76_r2": 0.300099,
+    "stage76_mae": 0.7051,
+    "stage76_rmse": 1.0176
+  },
+  "benchmark_firewall": {
+    "labels_accessible_in_scripts_00_to_12": false,
+    "labels_strictly_confined_to": "scripts/stage81/99_final_benchmark.py"
+  }
+}

@@ -1,0 +1,50 @@
+STAGE 81 FINAL BENCHMARK SCORECARD
+==================================================
+Total Mutations (N):         976
+Unseen PDB Complexes:        93
+Total Sum of Squares (SST):  1444.0118
+
+OFFICIAL RESULTS:
+--------------------------------------------------
+Stage 76 (Champion):
+  SSE:         1010.6647
+  Capital R2:  0.300099
+  MAE:         0.7051
+  RMSE:        1.0176
+
+Stage 80 (Thermodynamic Latent-Target):
+  SSE:         1018.4563
+  Capital R2:  0.294704
+  MAE:         0.7016
+  RMSE:        1.0215
+
+Stage 81 (MAE + RMSE Engine):
+  SSE:         1012.8161
+  Capital R2:  0.298610
+  MAE:         0.7026
+  RMSE:        1.0187
+
+ERROR PERCENTILES (STAGE 81 BENCHMARK):
+--------------------------------------------------
+Median Absolute Error:       0.5075
+75th Percentile Abs Error:   0.8936
+90th Percentile Abs Error:   1.5049
+95th Percentile Abs Error:   1.9410
+99th Percentile Abs Error:   3.7892
+
+COMPARATIVE METRICS:
+--------------------------------------------------
+Delta SSE vs Stage 76:       +2.1514
+Delta R2 vs Stage 76:        -0.001489
+Delta MAE vs Stage 76:       -0.0025
+Delta RMSE vs Stage 76:      +0.0011
+Complex Wins vs Stage 76:    51
+Complex Losses vs Stage 76:  41
+Complex Ties vs Stage 76:    1
+
+SCIENTIFIC VERDICT:
+--------------------------------------------------
+Decision:                    REJECTED_TRADEOFF_STAGE76_REMAINS_CHAMPION
+Target Achieved (R2 >= 0.40): False
+Simultaneous Improvement:    False
+==================================================
