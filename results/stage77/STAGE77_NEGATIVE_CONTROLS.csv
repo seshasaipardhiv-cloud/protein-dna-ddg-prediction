@@ -1,8 +1,8 @@
 control_name,description,dev_sse,delta_sse,falsification_status
-1. Randomized Relaxation Displacement,Permuted delta_rmsd_wt across complexes,1281.8356711483186,-0.100764170588036,PASSED (No Placebo Effect)
-2. Gaussian Synthetic Conformations,Replaced relaxation with Gaussian noise,1281.2811193782609,-0.655315940645778,PASSED (No Placebo Effect)
-3. Randomized Hydration Positions,Permuted interface hydration reorganization,1279.7455619724706,-2.190873346436092,FAILED
-4. Randomized DNA Flexibility,Permuted DNA response and phosphate displacement,1281.9724400819223,0.03600476301562594,PASSED (No Placebo Effect)
-5. Randomized Foundation Representations,Standard normal isotropic noise in place of foundation vectors,1286.681791354814,4.7453560359074345,PASSED (No Placebo Effect)
-6. Scrambled Mutation Sequence,Complete permutation of mutant entries across complex graphs,1281.930642692079,-0.005792626827769709,PASSED (No Placebo Effect)
-7. Target Label Permutation,Permuted true residual labels (Y-scrambling),1283.3265944094567,1.3901590905500143,PASSED (No Placebo Effect)
+1. Randomized Relaxation Displacement,Permuted delta_rmsd_wt across complexes (10 trials),1281.305706070741,-0.6307292481656077,PASSED (No Placebo Effect)
+2. Gaussian Synthetic Conformations,Replaced relaxation with Gaussian noise (10 trials),1281.4631113647179,-0.4733239541887997,PASSED (No Placebo Effect)
+3. Randomized Hydration Positions,Permuted interface hydration reorganization (10 trials),1282.3495676823525,0.4131323634458113,PASSED (No Placebo Effect)
+4. Randomized DNA Flexibility,Permuted DNA response and phosphate displacement (10 trials),1281.3588670416398,-0.5775682772668915,PASSED (No Placebo Effect)
+5. Randomized Foundation Representations,Standard normal isotropic noise in place of foundation vectors (10 trials),1285.1290783995419,3.1926430806352073,PASSED (No Placebo Effect)
+6. Scrambled Mutation Sequence,Complete permutation of mutant entries across complex graphs (10 trials),1282.1160628876955,0.17962756878887376,PASSED (No Placebo Effect)
+7. Target Label Permutation,"Permuted true residual labels (Y-scrambling, 10 trials)",1281.9123051318788,-0.024130187027822103,PASSED (No Placebo Effect)

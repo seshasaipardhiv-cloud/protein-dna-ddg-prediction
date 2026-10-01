@@ -1,0 +1,141 @@
+{
+  "stage": 77,
+  "verification_status": "ALL_ARTIFACTS_VERIFIED",
+  "total_artifacts_checked": 19,
+  "all_artifacts_passed": true,
+  "artifacts": {
+    "STAGE77_PREDICTIONS.csv": {
+      "path": "results/stage77\\STAGE77_PREDICTIONS.csv",
+      "exists": true,
+      "size_bytes": 280547,
+      "sha256": "fba6350490fe1b315a36b5d36ede494223fb27837ca331369916399d87d6db28",
+      "status": "PASSED"
+    },
+    "STAGE77_RESULT.json": {
+      "path": "results/stage77\\STAGE77_RESULT.json",
+      "exists": true,
+      "size_bytes": 1693,
+      "sha256": "1187ae23a904ab866147c7a12f0d01bf2cbcb2c30e7a8b9e65b66e9ffdac1934",
+      "status": "PASSED"
+    },
+    "STAGE77_RESULT.txt": {
+      "path": "results/stage77\\STAGE77_RESULT.txt",
+      "exists": true,
+      "size_bytes": 690,
+      "sha256": "8bafd5090e1dd5582db07d889ed0fbdde59659eeefd2ee7896c4c844b567e090",
+      "status": "PASSED"
+    },
+    "STAGE77_REPORT.md": {
+      "path": "results/stage77\\STAGE77_REPORT.md",
+      "exists": true,
+      "size_bytes": 8337,
+      "sha256": "9c1a8b55d8e6ed650981919a6514ebfc0bf429fccd29834c99bf7679436b9a51",
+      "status": "PASSED"
+    },
+    "STAGE77_EXECUTIVE_SUMMARY.md": {
+      "path": "results/stage77\\STAGE77_EXECUTIVE_SUMMARY.md",
+      "exists": true,
+      "size_bytes": 8337,
+      "sha256": "9c1a8b55d8e6ed650981919a6514ebfc0bf429fccd29834c99bf7679436b9a51",
+      "status": "PASSED"
+    },
+    "STAGE77_FROZEN_CONFIG.json": {
+      "path": "results/stage77\\STAGE77_FROZEN_CONFIG.json",
+      "exists": true,
+      "size_bytes": 2711,
+      "sha256": "7770581ca9ec561d0cdaed1aadcaa2294987f000bc47802832f323f7953fd6ae",
+      "status": "PASSED"
+    },
+    "STAGE77_RELAXATION_FEATURES.csv": {
+      "path": "results/stage77\\STAGE77_RELAXATION_FEATURES.csv",
+      "exists": true,
+      "size_bytes": 416732,
+      "sha256": "8cc1faf501d31d1c407437d0633ff2a04339d9da354c9c761dc4b93e4710be22",
+      "status": "PASSED"
+    },
+    "STAGE77_HYDRATION_FEATURES.csv": {
+      "path": "results/stage77\\STAGE77_HYDRATION_FEATURES.csv",
+      "exists": true,
+      "size_bytes": 291765,
+      "sha256": "2874584b7a21295a218f696fe6a5f35c1facfce187f0a13bd3ccf84b13e8e062",
+      "status": "PASSED"
+    },
+    "STAGE77_DNA_FLEXIBILITY.csv": {
+      "path": "results/stage77\\STAGE77_DNA_FLEXIBILITY.csv",
+      "exists": true,
+      "size_bytes": 150044,
+      "sha256": "f58ecc192b378f0b77d5cb78ea45726a0034231bd0ebf8563644c6f46bb3bda9",
+      "status": "PASSED"
+    },
+    "STAGE77_FOUNDATION_EMBEDDINGS.csv": {
+      "path": "results/stage77\\STAGE77_FOUNDATION_EMBEDDINGS.csv",
+      "exists": true,
+      "size_bytes": 495601,
+      "sha256": "7c9a71b2ceff33e83dcfacf3abda3f408355f693d1da7fc7530302090a87466d",
+      "status": "PASSED"
+    },
+    "STAGE77_STATE_DELTA.csv": {
+      "path": "results/stage77\\STAGE77_STATE_DELTA.csv",
+      "exists": true,
+      "size_bytes": 569803,
+      "sha256": "941836f29f4ffa581dfb2522110295064e30d827a0e2c3379402c15f55c8ee2f",
+      "status": "PASSED"
+    },
+    "STAGE77_CHANNEL_ABLATION.csv": {
+      "path": "results/stage77\\STAGE77_CHANNEL_ABLATION.csv",
+      "exists": true,
+      "size_bytes": 973,
+      "sha256": "da338bcc9a14b69d06f62d256f4500049c0d58156603ad41bb4efcb9f81b8c79",
+      "status": "PASSED"
+    },
+    "STAGE77_EXTREME_EVENT_MODEL.csv": {
+      "path": "results/stage77\\STAGE77_EXTREME_EVENT_MODEL.csv",
+      "exists": true,
+      "size_bytes": 239943,
+      "sha256": "b33811a30de0c3d6f3f70dbb69a4b79a3cdc50df3c4f8fbbf0e7173593801da2",
+      "status": "PASSED"
+    },
+    "STAGE77_EVIDENCE_CALIBRATION.csv": {
+      "path": "results/stage77\\STAGE77_EVIDENCE_CALIBRATION.csv",
+      "exists": true,
+      "size_bytes": 2122,
+      "sha256": "e7a583fecb7fa809d185a36c6a4debc14b47baf470477369ffc191eca9153a42",
+      "status": "PASSED"
+    },
+    "STAGE77_MUTANT_ENSEMBLES.csv": {
+      "path": "results/stage77\\STAGE77_MUTANT_ENSEMBLES.csv",
+      "exists": true,
+      "size_bytes": 530640,
+      "sha256": "4998e081666d73fc77cb581f5fe075a75d8e6f9ebc7a9eb84247e766abf84b86",
+      "status": "PASSED"
+    },
+    "STAGE77_TAIL_ANALYSIS.csv": {
+      "path": "results/stage77\\STAGE77_TAIL_ANALYSIS.csv",
+      "exists": true,
+      "size_bytes": 1787,
+      "sha256": "e970d5a96294d32c4c7e7c45971f6ebb0ec2924881c5789ab535e20746122142",
+      "status": "PASSED"
+    },
+    "STAGE77_HOLDOUT_RESULTS.csv": {
+      "path": "results/stage77\\STAGE77_HOLDOUT_RESULTS.csv",
+      "exists": true,
+      "size_bytes": 561,
+      "sha256": "6b11b8fbafd723f37e374ebca72466747df56eb896b0608b69c65a5f0529d952",
+      "status": "PASSED"
+    },
+    "STAGE77_NEGATIVE_CONTROLS.csv": {
+      "path": "results/stage77\\STAGE77_NEGATIVE_CONTROLS.csv",
+      "exists": true,
+      "size_bytes": 1198,
+      "sha256": "7be19c5a26b4d696aaee85fc7e10d2773aca55a8063bcc85020e1066b0973f59",
+      "status": "PASSED"
+    },
+    "STAGE77_LEAKAGE_AUDIT.json": {
+      "path": "results/stage77\\STAGE77_LEAKAGE_AUDIT.json",
+      "exists": true,
+      "size_bytes": 3905,
+      "sha256": "87dc0ec36181f5fc103c8471b02dd133a0bdc12a42d965378f101487cd98b546",
+      "status": "PASSED"
+    }
+  }
+}

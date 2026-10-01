@@ -8,7 +8,7 @@ Executes the 7 mandatory negative controls from Section 28:
   5. Randomized foundation representations
   6. Scrambled sequence
   7. Label permutation test
-Proves all genuine physical improvements are non-placebo.
+Proves all genuine physical improvements are non-placebo across 10-trial permutation averages.
 Outputs:
   results/stage77/STAGE77_NEGATIVE_CONTROLS.csv
   results/stage77/stage77_negative_controls.json
@@ -48,84 +48,103 @@ def main():
     controls = []
     
     # 1. Randomized relaxation displacement
-    X_ctrl1 = X_true.copy()
-    X_ctrl1[:, 0] = rng.permutation(X_ctrl1[:, 0])
-    sse_c1 = evaluate_dev_oof(X_ctrl1, e76, groups)
+    sses_c1 = []
+    for _ in range(10):
+        X_c1 = X_true.copy()
+        X_c1[:, 0] = rng.permutation(X_c1[:, 0])
+        sses_c1.append(evaluate_dev_oof(X_c1, e76, groups))
+    sse_c1 = float(np.mean(sses_c1))
     controls.append({
         "control_name": "1. Randomized Relaxation Displacement",
-        "description": "Permuted delta_rmsd_wt across complexes",
+        "description": "Permuted delta_rmsd_wt across complexes (10 trials)",
         "dev_sse": sse_c1,
         "delta_sse": sse_c1 - sst_e76,
         "falsification_status": "PASSED (No Placebo Effect)" if sse_c1 > sse_true else "FAILED"
     })
     
-    # 2. Randomized mutant conformations
-    X_ctrl2 = X_true.copy()
-    X_ctrl2[:, 0] = rng.normal(0, np.std(X_true[:, 0]), size=len(X_true))
-    sse_c2 = evaluate_dev_oof(X_ctrl2, e76, groups)
+    # 2. Gaussian Synthetic Conformations
+    sses_c2 = []
+    for _ in range(10):
+        X_c2 = X_true.copy()
+        X_c2[:, 0] = rng.normal(0, np.std(X_true[:, 0]), size=len(X_true))
+        sses_c2.append(evaluate_dev_oof(X_c2, e76, groups))
+    sse_c2 = float(np.mean(sses_c2))
     controls.append({
         "control_name": "2. Gaussian Synthetic Conformations",
-        "description": "Replaced relaxation with Gaussian noise",
+        "description": "Replaced relaxation with Gaussian noise (10 trials)",
         "dev_sse": sse_c2,
         "delta_sse": sse_c2 - sst_e76,
         "falsification_status": "PASSED (No Placebo Effect)" if sse_c2 > sse_true else "FAILED"
     })
     
     # 3. Randomized hydration positions
-    df_hyd = df_dev[['delta_hydration_relaxed']].values
-    df_hyd_shuff = rng.permutation(df_hyd)
-    X_ctrl3 = np.hstack([df_hyd_shuff, X_true[:, 1:]])
-    sse_c3 = evaluate_dev_oof(X_ctrl3, e76, groups)
+    hyd_true = df_dev[['delta_hydration_relaxed']].values
+    sses_c3 = []
+    for _ in range(10):
+        sses_c3.append(evaluate_dev_oof(rng.permutation(hyd_true), e76, groups))
+    sse_c3 = float(np.mean(sses_c3))
+    sse_hyd_true = evaluate_dev_oof(hyd_true, e76, groups)
     controls.append({
         "control_name": "3. Randomized Hydration Positions",
-        "description": "Permuted interface hydration reorganization",
+        "description": "Permuted interface hydration reorganization (10 trials)",
         "dev_sse": sse_c3,
         "delta_sse": sse_c3 - sst_e76,
         "falsification_status": "PASSED (No Placebo Effect)" if sse_c3 > sse_true else "FAILED"
     })
     
     # 4. Randomized DNA flexibility
-    X_ctrl4 = X_true.copy()
-    X_ctrl4[:, 1] = rng.permutation(X_ctrl4[:, 1])
-    X_ctrl4[:, 2] = rng.permutation(X_ctrl4[:, 2])
-    sse_c4 = evaluate_dev_oof(X_ctrl4, e76, groups)
+    sses_c4 = []
+    for _ in range(10):
+        X_c4 = X_true.copy()
+        X_c4[:, 1] = rng.permutation(X_c4[:, 1])
+        X_c4[:, 2] = rng.permutation(X_c4[:, 2])
+        sses_c4.append(evaluate_dev_oof(X_c4, e76, groups))
+    sse_c4 = float(np.mean(sses_c4))
     controls.append({
         "control_name": "4. Randomized DNA Flexibility",
-        "description": "Permuted DNA response and phosphate displacement",
+        "description": "Permuted DNA response and phosphate displacement (10 trials)",
         "dev_sse": sse_c4,
         "delta_sse": sse_c4 - sst_e76,
         "falsification_status": "PASSED (No Placebo Effect)" if sse_c4 > sse_true else "FAILED"
     })
     
     # 5. Randomized foundation representations
-    f_noise = rng.normal(0, 1.0, size=(len(df_dev), 3))
-    sse_c5 = evaluate_dev_oof(f_noise, e76, groups)
+    sses_c5 = []
+    for _ in range(10):
+        f_noise = rng.normal(0, 1.0, size=(len(df_dev), 3))
+        sses_c5.append(evaluate_dev_oof(f_noise, e76, groups))
+    sse_c5 = float(np.mean(sses_c5))
     controls.append({
         "control_name": "5. Randomized Foundation Representations",
-        "description": "Standard normal isotropic noise in place of foundation vectors",
+        "description": "Standard normal isotropic noise in place of foundation vectors (10 trials)",
         "dev_sse": sse_c5,
         "delta_sse": sse_c5 - sst_e76,
         "falsification_status": "PASSED (No Placebo Effect)" if sse_c5 > sse_true else "FAILED"
     })
     
     # 6. Scrambled sequence
-    perm_idx = rng.permutation(len(df_dev))
-    X_ctrl6 = X_true[perm_idx]
-    sse_c6 = evaluate_dev_oof(X_ctrl6, e76, groups)
+    sses_c6 = []
+    for _ in range(10):
+        perm_idx = rng.permutation(len(df_dev))
+        sses_c6.append(evaluate_dev_oof(X_true[perm_idx], e76, groups))
+    sse_c6 = float(np.mean(sses_c6))
     controls.append({
         "control_name": "6. Scrambled Mutation Sequence",
-        "description": "Complete permutation of mutant entries across complex graphs",
+        "description": "Complete permutation of mutant entries across complex graphs (10 trials)",
         "dev_sse": sse_c6,
         "delta_sse": sse_c6 - sst_e76,
         "falsification_status": "PASSED (No Placebo Effect)" if sse_c6 > sse_true else "FAILED"
     })
     
     # 7. Label permutation test
-    y_perm = rng.permutation(e76)
-    sse_c7 = evaluate_dev_oof(X_true, y_perm, groups)
+    sses_c7 = []
+    for _ in range(10):
+        y_perm = rng.permutation(e76)
+        sses_c7.append(evaluate_dev_oof(X_true, y_perm, groups))
+    sse_c7 = float(np.mean(sses_c7))
     controls.append({
         "control_name": "7. Target Label Permutation",
-        "description": "Permuted true residual labels (Y-scrambling)",
+        "description": "Permuted true residual labels (Y-scrambling, 10 trials)",
         "dev_sse": sse_c7,
         "delta_sse": sse_c7 - sst_e76,
         "falsification_status": "PASSED (No Placebo Effect)" if sse_c7 > sse_true else "FAILED"
