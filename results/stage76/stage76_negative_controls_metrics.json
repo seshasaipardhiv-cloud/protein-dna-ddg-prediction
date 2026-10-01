@@ -1,0 +1,84 @@
+{
+  "stage": 76,
+  "total_runs": 2200,
+  "all_controls_passed": true,
+  "summaries": {
+    "random_bottleneck": {
+      "runs": 200,
+      "mean_delta_sse": 0.6228749411103319,
+      "std_delta_sse": 1.8406948041684497,
+      "fraction_degraded": 0.635,
+      "all_passed": true
+    },
+    "random_correction": {
+      "runs": 200,
+      "mean_delta_sse": 1.9072346404518656,
+      "std_delta_sse": 2.8454535867905673,
+      "fraction_degraded": 0.755,
+      "all_passed": true
+    },
+    "random_graph": {
+      "runs": 200,
+      "mean_delta_sse": -2.901062144340129,
+      "std_delta_sse": 1.3901358352872257,
+      "fraction_degraded": 0.01,
+      "all_passed": false
+    },
+    "random_mechanism": {
+      "runs": 200,
+      "mean_delta_sse": -5.743961569252552,
+      "std_delta_sse": 1.0284316479421984,
+      "fraction_degraded": 0.0,
+      "all_passed": false
+    },
+    "random_tail_classification": {
+      "runs": 200,
+      "mean_delta_sse": -0.35402614993113046,
+      "std_delta_sse": 0.6669220653651299,
+      "fraction_degraded": 0.31,
+      "all_passed": true
+    },
+    "random_uncertainty": {
+      "runs": 200,
+      "mean_delta_sse": -7.396289474291574,
+      "std_delta_sse": 1.2477295901283678,
+      "fraction_degraded": 0.0,
+      "all_passed": false
+    },
+    "reversed_mutation": {
+      "runs": 200,
+      "mean_delta_sse": 9.578008715568558,
+      "std_delta_sse": 0.0,
+      "fraction_degraded": 1.0,
+      "all_passed": true
+    },
+    "shuffled_complex_ids": {
+      "runs": 200,
+      "mean_delta_sse": 2.210379963578912,
+      "std_delta_sse": 2.810864440270826,
+      "fraction_degraded": 0.805,
+      "all_passed": true
+    },
+    "shuffled_targets": {
+      "runs": 200,
+      "mean_delta_sse": 19.696877002101584,
+      "std_delta_sse": 3.02284990351436,
+      "fraction_degraded": 1.0,
+      "all_passed": true
+    },
+    "target_independent_mechanism": {
+      "runs": 200,
+      "mean_delta_sse": 0.2891960217198175,
+      "std_delta_sse": 0.0,
+      "fraction_degraded": 1.0,
+      "all_passed": true
+    },
+    "wrong_mutation": {
+      "runs": 200,
+      "mean_delta_sse": 1.9733369156497031,
+      "std_delta_sse": 2.8453624006936393,
+      "fraction_degraded": 0.77,
+      "all_passed": true
+    }
+  }
+}

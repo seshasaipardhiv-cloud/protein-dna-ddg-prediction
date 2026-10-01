@@ -1,0 +1,152 @@
+{
+  "stage": 76,
+  "verification_timestamp": "2026-10-01T11:04:05.817072",
+  "all_artifacts_valid": true,
+  "total_artifacts_checked": 24,
+  "artifacts": {
+    "STAGE76_PREDICTIONS.csv": {
+      "exists": true,
+      "size_bytes": 200316,
+      "sha256": "c674ce1c84da8393c3843836606819ed893dd6959ebb1b426803bcba6c362b0e",
+      "status": "VALID"
+    },
+    "STAGE76_RESULT.json": {
+      "exists": true,
+      "size_bytes": 2486,
+      "sha256": "f0ba0dfbc190c151cc911664f794b324b2541b67f74e0ee8b8bab1f418dd618c",
+      "status": "VALID"
+    },
+    "STAGE76_RESULT.txt": {
+      "exists": true,
+      "size_bytes": 979,
+      "sha256": "b48b7989288a40d22f48d73ab8d91bb142af383d2c87c475d51a314ce2443ad8",
+      "status": "VALID"
+    },
+    "STAGE76_REPORT.md": {
+      "exists": true,
+      "size_bytes": 7568,
+      "sha256": "b687d94e7aa6b817541bfccd2b3788f9c7f18891d0fefed8a3115f69f109a5a1",
+      "status": "VALID"
+    },
+    "STAGE76_EXECUTIVE_SUMMARY.md": {
+      "exists": true,
+      "size_bytes": 1853,
+      "sha256": "92b4dfe459318ab591cbddfa289befc0d313e3976b36a61ead6f53ad23692764",
+      "status": "VALID"
+    },
+    "STAGE76_FROZEN_CONFIG.json": {
+      "exists": true,
+      "size_bytes": 4235,
+      "sha256": "c8e5817d1cd0543180f2723af90080cd494d01fd8839a62b7aa81b476cf207f9",
+      "status": "VALID"
+    },
+    "STAGE76_OOF_PREDICTIONS.csv": {
+      "exists": true,
+      "size_bytes": 254601,
+      "sha256": "54ccc5bb914fae487d98ab418e9ea261160754d47c6e5caf840f4421988f5cdb",
+      "status": "VALID"
+    },
+    "STAGE76_GRAPH_FEATURES.csv": {
+      "exists": true,
+      "size_bytes": 267956,
+      "sha256": "28263ef75cb8c8d401df096b55b2cde23dd4b2f67c9d8d79d13894689cb86259",
+      "status": "VALID"
+    },
+    "STAGE76_GRAPH_BOTTLENECK.csv": {
+      "exists": true,
+      "size_bytes": 149621,
+      "sha256": "85f3436eda8a79ca49b45a35d79d66f1f67887ba08184f3f5e92d90fd3449b3d",
+      "status": "VALID"
+    },
+    "STAGE76_MECHANISM_POSTERIORS.csv": {
+      "exists": true,
+      "size_bytes": 90830,
+      "sha256": "2f6e20b675d32518cdeca50de57f28372fd937cf9d95d5f5c4bf5d68c00a592c",
+      "status": "VALID"
+    },
+    "STAGE76_COUNTERFACTUAL_FIELD.csv": {
+      "exists": true,
+      "size_bytes": 198930,
+      "sha256": "c5e38b19c37963252f90a7c00de64e1cfb0ce57fdcf97aaa5b8ff6351d465927",
+      "status": "VALID"
+    },
+    "STAGE76_EXTREME_TRANSPORT.csv": {
+      "exists": true,
+      "size_bytes": 106530,
+      "sha256": "43250f6727a92c0c32f4d8295d7a297ffcb5ee61daf474e09ff0410f410902ef",
+      "status": "VALID"
+    },
+    "STAGE76_META_UNCERTAINTY.csv": {
+      "exists": true,
+      "size_bytes": 93348,
+      "sha256": "6e2669c18fccb59c1024a5503c5812694d1275031e765307fa5ce26b5c504b1c",
+      "status": "VALID"
+    },
+    "STAGE76_OOD_ANALYSIS.csv": {
+      "exists": true,
+      "size_bytes": 65302,
+      "sha256": "d2a285b95e0dd1b85a6d77f49fbad5c49668d5ba25ffcad658db49c1ffde1ac1",
+      "status": "VALID"
+    },
+    "STAGE76_CONTRASTIVE_EMBEDDING.csv": {
+      "exists": true,
+      "size_bytes": 189517,
+      "sha256": "82d07a3d1cf58babd8bed1defb8c1297197ef3f8720d7d97483ec3e2734f7af1",
+      "status": "VALID"
+    },
+    "STAGE76_RESIDUAL_BOOST.csv": {
+      "exists": true,
+      "size_bytes": 30357,
+      "sha256": "4ee182d5332344161ca70d4d777feabbf6b0d33b964205b231ef02788a7c8067",
+      "status": "VALID"
+    },
+    "STAGE76_TAIL_ANALYSIS.csv": {
+      "exists": true,
+      "size_bytes": 454,
+      "sha256": "944e541f7fcb6827399f8c044b0abebca966f11fa24668dc5ab603593994dc55",
+      "status": "VALID"
+    },
+    "STAGE76_ABLATION.csv": {
+      "exists": true,
+      "size_bytes": 3569,
+      "sha256": "9e2edf264066856469874df26ab8f69b620fcd36a81827c2dbf7f8553a44fe5d",
+      "status": "VALID"
+    },
+    "STAGE76_HOLDOUT_RESULTS.csv": {
+      "exists": true,
+      "size_bytes": 666165,
+      "sha256": "269972a9a67ab5872cc075fd2a01922a12c480a042f60656d71df840fe56c88f",
+      "status": "VALID"
+    },
+    "STAGE76_RANDOM_ORACLE.csv": {
+      "exists": true,
+      "size_bytes": 599,
+      "sha256": "1d6b02143c286dc48429859ee0923618cb6aea11a3e3e3656bed303a2ab307a4",
+      "status": "VALID"
+    },
+    "STAGE76_NEGATIVE_CONTROLS.csv": {
+      "exists": true,
+      "size_bytes": 105961,
+      "sha256": "f99d27093b0ea08206377bdc66df5323803466176575405d7797e1da335f977c",
+      "status": "VALID"
+    },
+    "STAGE76_BOOTSTRAP_RESULTS.csv": {
+      "exists": true,
+      "size_bytes": 1257,
+      "sha256": "7e5797ab8bbe6e941d3532f2d3d4766e96826a8874e21a76020228cb141e9014",
+      "status": "VALID"
+    },
+    "STAGE76_COMPLEX_ANALYSIS.csv": {
+      "exists": true,
+      "size_bytes": 21586,
+      "sha256": "688ba16e27aae11e09645d79605ff85eff82cffbd0dd5acdaccb319ad5a79138",
+      "status": "VALID"
+    },
+    "STAGE76_LEAKAGE_AUDIT.json": {
+      "exists": true,
+      "size_bytes": 1776,
+      "sha256": "b2be92eeeb3971bd82c6932706c9d9281650862657b3a990edcac2249dfbe7bd",
+      "status": "VALID"
+    }
+  }
+}

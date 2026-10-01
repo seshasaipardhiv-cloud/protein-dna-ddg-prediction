@@ -1,0 +1,12 @@
+{
+  "stage": 76,
+  "total_policies_tested": 20000,
+  "policies_beating_stage76": 99,
+  "empirical_p_value": 0.00495,
+  "oracle_test_passed": true,
+  "stage76_dev_dsse": -5.9638671411098585,
+  "random_mean_dsse": 12.794060177884727,
+  "random_std_dsse": 10.02956358508582,
+  "random_min_dsse": -18.074330182297217,
+  "random_max_dsse": 58.595786797033725
+}
