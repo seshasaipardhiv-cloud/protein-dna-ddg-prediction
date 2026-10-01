@@ -1,7 +1,0 @@
-{
-  "val_pairwise_accuracy": 0.5680687471732248,
-  "val_kendall_tau": 0.10051597190487135,
-  "val_spearman": 0.15048464635714615,
-  "train_pairs": 8908,
-  "val_pairs": 2211
-}

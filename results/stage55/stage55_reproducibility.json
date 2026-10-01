@@ -1,8 +1,0 @@
-{
-  "status": "PASS",
-  "max_action_diff": 0.0,
-  "max_pred_diff": 9.71445146547012e-17,
-  "n_benchmark": 976,
-  "identical_bits": true,
-  "timestamp_utc": "2026-09-29T16:48:54.697502+00:00"
-}

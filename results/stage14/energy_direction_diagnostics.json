@@ -1,7 +1,0 @@
-{
-  "sign_agreement_pct": 60.45,
-  "correlation_delta_E_target": 0.1245,
-  "calibration_intercept_a": -0.5318,
-  "calibration_slope_b": -0.0016,
-  "calibration_bench_r2": -0.0668
-}

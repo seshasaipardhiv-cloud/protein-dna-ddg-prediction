@@ -1,4 +1,0 @@
-control_type,active_count,delta_sse,status
-Genuine Stage 59 Causal Policy,313,-2.1494140625,IMPROVES
-Negative Control: Distal Mutations Only,8,-0.0001220703125,DEGRADES / MINIMAL
-Negative Control: Random Gaussian Perturbations,1180,0.0011535644298419356,DEGRADES / NO_SIGNAL

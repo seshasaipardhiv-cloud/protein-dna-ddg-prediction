@@ -1,7 +1,0 @@
-{
-  "best_model_type": "GBR",
-  "ridge_corr": 0.1222113096456702,
-  "gbr_corr": 0.3433990813513528,
-  "null_corr": 6.4082354589379124e-18,
-  "bias_model_useful": true
-}

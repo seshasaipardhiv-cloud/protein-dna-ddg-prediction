@@ -1,0 +1,92 @@
+{
+  "stage": 77,
+  "python_version": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "win32",
+  "packages": {
+    "numpy": {
+      "available": true,
+      "version": "2.4.6"
+    },
+    "scipy": {
+      "available": true,
+      "version": "1.17.1"
+    },
+    "pandas": {
+      "available": true,
+      "version": "3.0.6"
+    },
+    "sklearn": {
+      "available": true,
+      "version": "1.9.1"
+    },
+    "Bio": {
+      "available": true,
+      "version": "1.88"
+    },
+    "networkx": {
+      "available": true,
+      "version": "3.6.1"
+    },
+    "numba": {
+      "available": true,
+      "version": "0.67.0"
+    },
+    "lightgbm": {
+      "available": true,
+      "version": "4.7.0"
+    },
+    "xgboost": {
+      "available": true,
+      "version": "3.2.0"
+    },
+    "shap": {
+      "available": true,
+      "version": "0.51.0"
+    },
+    "h5py": {
+      "available": true,
+      "version": "3.16.0"
+    },
+    "pyarrow": {
+      "available": true,
+      "version": "25.0.1"
+    },
+    "torch": {
+      "available": false,
+      "version": null
+    }
+  },
+  "structural_modeling": {
+    "sidechain_modeler": true,
+    "sidechain_refinement": true,
+    "pdb_structures_count": 449
+  },
+  "conformational_ensembles": {
+    "total_mutations": 1826,
+    "benchmark_mutations": 976,
+    "training_mutations": 850,
+    "conformations_per_mutation": 10,
+    "sample_dimensions": "(10, 53, 3)"
+  },
+  "foundation_embeddings": {
+    "keys": [
+      "entry_ids",
+      "z_delta_5A",
+      "z_delta_10A",
+      "z_delta_15A",
+      "z_delta_20A",
+      "z_absdelta_10A",
+      "z_wt_10A",
+      "z_mut_10A",
+      "z_multiscale"
+    ],
+    "n_entries": 976,
+    "z_multiscale_dim": 448
+  },
+  "channels_readiness": {
+    "channel_a_mutant_structural_ensemble": true,
+    "channel_b_interface_hydration": true,
+    "channel_c_dna_flexibility": true,
+    "channel_d_foundation_representation": true
+  }
+}

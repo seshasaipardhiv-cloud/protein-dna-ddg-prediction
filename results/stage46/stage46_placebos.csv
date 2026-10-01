@@ -1,8 +1,0 @@
-control_name,delta_sse,delta_r2,status
-Shuffled_Contact_Features,6.3967,-0.004293,COLLAPSED
-Cross_Complex_Contact_Features,1.215,-0.000815,COLLAPSED
-WT_MUT_Labels_Shuffled,3.3735,-0.002264,COLLAPSED
-Contact_Feature_Sign_Inversion,30.0437,-0.020163,COLLAPSED
-Random_Reliability_Gate,-12.3309,0.008276,COLLAPSED
-Random_Complex_Support_Distance,-11.915,0.007997,COLLAPSED
-Random_Residual_Target,-5.7449,0.003856,COLLAPSED

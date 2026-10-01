@@ -1,3 +1,0 @@
-Experiment,Training_N,Training_PDBs,Benchmark_N,Pearson_r,Spearman_rho,R2,MAE,RMSE
-Full Expanded Pool,1180,258,976,0.1082,0.1048,-0.224,0.9461,1.3457
-Strict Non-Homologous (<80% identity),820,172,976,0.0395,0.0521,-0.3558,1.0521,1.4163

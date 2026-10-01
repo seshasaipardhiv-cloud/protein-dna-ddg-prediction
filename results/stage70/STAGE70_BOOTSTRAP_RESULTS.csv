@@ -1,6 +1,0 @@
-test,metric,ci_lower,ci_upper,p_value,notes
-Paired Mutation Bootstrap (Delta SSE),Delta SSE,22.1615,52.4187,,"20,000 resamples"
-Paired Mutation Bootstrap (Delta R^2),Delta Capital R^2,-0.036301,-0.015347,,"20,000 resamples"
-Complex Cluster Bootstrap (Delta SSE),Cluster Delta SSE,12.8904,67.3719,,"20,000 complex resamples"
-"50,000 Paired Permutations",Permutation p-value,,,0.0,Two-sided exact exchangeability
-93-Complex Non-Parametric Sign Test,"Wins: 40, Losses: 53, Ties: 0",,,0.926911,Binomial test on complex SSE

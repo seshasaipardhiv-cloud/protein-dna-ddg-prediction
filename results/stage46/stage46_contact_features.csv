@@ -1,7 +1,0 @@
-model_representation,n_features,feature_names,train_samples,bench_samples
-Model_1_Raw4,4,"CN_mut_1, NP_wild_1_diff, ON, SC_wild_diff",1180,976
-Model_2_Deltas,4,"delta_interface_contacts, delta_donors, delta_acceptors, delta_hb_sidechain",1180,976
-Model_3_WT_MUT,11,"contacts_CC, contacts_CN, contacts_CO, contacts_NN, contacts_NO, contacts_OO, contacts_CP, contacts_NP, contacts_OP, total_contacts_wt, total_contacts_mut",1180,976
-Model_4_NormRatios,6,"ratio_CN, ratio_NP, ratio_NO, ratio_OO, ratio_polar, ratio_nonpolar",1180,976
-Model_5_Raw_Deltas,8,"CN_mut_1, NP_wild_1_diff, ON, SC_wild_diff, delta_interface_contacts, delta_donors, delta_acceptors, delta_hb_sidechain",1180,976
-Model_6_Contact_Uncertainty,8,"ratio_CN, ratio_NP, ratio_NO, ratio_OO, ratio_polar, ratio_nonpolar, s41_magnitude, s41_mag_squared",1180,976

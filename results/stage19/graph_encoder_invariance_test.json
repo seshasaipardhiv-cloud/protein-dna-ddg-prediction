@@ -1,6 +1,0 @@
-{
-  "translation_invariance": true,
-  "rotation_invariance": true,
-  "wt_mut_identity_consistency": true,
-  "status": "GRAPH_ENCODERS_VERIFIED"
-}

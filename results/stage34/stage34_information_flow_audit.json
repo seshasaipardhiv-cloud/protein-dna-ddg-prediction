@@ -1,7 +1,0 @@
-{
-  "training_supervision": "Strictly non-benchmark training pool (N=1630)",
-  "reverse_augmentation": "Generated strictly inside training folds of GroupKFold",
-  "specialist_gating": "Convex weights learned strictly from OOF cross-validation",
-  "stacking_ensemble": "NNLS weights learned strictly from OOF cross-validation",
-  "benchmark_evaluation": "Single-pass inference on untouched frozen 976 benchmark mutations"
-}

@@ -1,6 +1,0 @@
-priority_rank,category,rationale,recommended_assay,target_sample_size
-1,Small-Effect Mutations (|ΔΔG| < 0.5 kcal/mol),Represents 44% of benchmark mutations and dominates target noise floor; critical for R² recovery.,ITC / SPR with high sensitivity (sub-0.2 kcal/mol resolution),500
-2,"Rare Amino Acid Substitutions (e.g. Trp, Met, Cys, His)",Currently 202/380 residue transitions have 0 training observations in public databases.,Deep Mutational Scanning (DMS) on diverse protein-DNA complexes,1000
-3,"High-Covariate-Shift Structural Families (e.g. Zinc Fingers, Multimers)",Significant topological and electrostatic divergence between training and benchmark distributions.,Targeted cryo-EM / X-ray + binding affinity assays,300
-4,True Single-Base DNA Mutations,Currently 0 validated single-strand DNA mutations in public pool; only base-pair substitutions exist.,Single-strand DNA binding microarrays / fluorescence polarization,400
-5,"Multi-Condition Replicates (T, pH, Salt Titrations)",Disentangles experimental condition variance from true biological delta-delta G.,Systematic salt (50-500 mM) and temperature (283-310 K) matrix profiling,250

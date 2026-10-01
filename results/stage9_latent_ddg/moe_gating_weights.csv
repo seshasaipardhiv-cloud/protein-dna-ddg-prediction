@@ -1,7 +1,0 @@
-expert_name,weight,weight_percent
-Expert A: Stage 8 Full Selective MOE Base,0.8,80.0
-Expert B: Stage 9 Atomic Interaction Graph Specialist,0.1187,11.87
-Expert C: Stage 9 Atomic H-Bond Specialist,0.0,0.0
-Expert D: Stage 9 Auxiliary Physical Heads Specialist,0.0,0.0
-Expert E: Stage 9 Water-Mediated Network Specialist,0.0,0.0
-Expert F: Stage 9 Latent Target Specialist,0.0813,8.13

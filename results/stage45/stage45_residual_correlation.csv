@@ -1,3 +1,0 @@
-pda_source,pearson_r_c_e41,p_val_pearson,spearman_rho_c_e41,p_val_spearman,ols_slope,var_explained_pct,partial_corr_controlling_ys41,partial_corr_controlling_magnitude,partial_corr_controlling_complexes,corr_c_y,corr_c_ys41
-5-Fold GroupKFold,0.2851,1.6508786678813837e-23,0.3472,9.097473742469339e-35,0.6118,8.13,0.1667,0.1667,0.1883,0.113,-0.575
-Leave-One-Complex-Out (LOCO),0.2736,1.0477527947273468e-21,0.3244,2.558924766601394e-30,0.6263,7.49,0.1488,0.1486,0.1874,0.0961,-0.5907

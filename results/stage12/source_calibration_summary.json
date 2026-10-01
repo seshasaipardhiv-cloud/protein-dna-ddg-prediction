@@ -1,9 +1,0 @@
-{
-  "method": "L2-shrunken per-source residual offset",
-  "selected_l2": 1.0,
-  "n_sources": 7,
-  "oof_r2_delta": 0.034171415688489026,
-  "benchmark_zero_fallback": true,
-  "latent_target_supervision": false,
-  "benchmark_label_leakage": false
-}

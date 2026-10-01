@@ -1,9 +1,0 @@
-{
-  "features": [
-    "support_density",
-    "structural_novelty"
-  ],
-  "max_corr_train": 6.677194628202531e-10,
-  "max_corr_bench": 0.09355027039909357,
-  "status": "PASSED"
-}

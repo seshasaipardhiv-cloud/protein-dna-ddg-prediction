@@ -1,6 +1,0 @@
-feature_category,raw_feature_count,train_samples,benchmark_samples,embedding_dim
-Dynamic Contact Occupancy,9,850,976,64
-Dynamic Interface Network,6,850,976,64
-DNA Groove Geometry,7,850,976,64
-Dynamic Energy Distributions,10,850,976,64
-Full Dynamic Embedding,64,850,976,64

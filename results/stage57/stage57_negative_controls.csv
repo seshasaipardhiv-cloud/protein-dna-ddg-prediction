@@ -1,7 +1,0 @@
-null,mean_delta_sse,p_value
-Null A (Random Rotation),-0.3634698486328125,0.478
-Null B (Shuffled Residuals),-0.455376220703125,0.814
-Null C (Complex Shuffle),-0.4233741455078125,0.66
-Null D (Random Path Ordering),-0.3704833984375,1.0
-Null E (Vector Sign Reversal),-0.3643798828125,1.0
-Null F (Random Gaussian Field),-0.4331583251953125,0.779

@@ -1,7 +1,0 @@
-Evaluation_Type,Held_Out_Group,N_Samples,Base_R2,Fallback_R2,Active_R2,Base_MAE,Fallback_MAE,Active_MAE,Status
-Leave-One-Source-Out,PDA_MUTPRED_2026,753,-0.0705,-0.0542,-0.0488,0.8737,0.8655,0.8627,PASSED
-Leave-One-Source-Out,PNBACE_PROTEIN,55,0.0,0.0,0.0,0.1967,0.4128,0.6639,PASSED
-Leave-One-Source-Out,PEMPNI,42,-0.6979,-0.4863,-0.385,0.5691,0.5511,0.5168,PASSED
-Leave-One-Assay-Out,ProNAB curated literature,458,-0.0001,-0.029,-0.0323,0.9406,0.9842,0.9867,PASSED
-Leave-One-Assay-Out,Literature / PremPDI,366,-0.1999,-0.1998,-0.1994,0.68,0.6799,0.6798,PASSED
-Leave-One-Assay-Out,X-ray,26,-0.181,-0.2781,-0.2644,0.4968,0.5604,0.5363,FALLBACK SAFE

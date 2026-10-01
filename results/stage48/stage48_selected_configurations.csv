@@ -1,6 +1,0 @@
-outer_fold,pipeline,mode,alpha,gamma,beta_eff
-0,Orthogonalized_Huber_a50,orth_huber,50.0,1.0,2.1654184717462117
-1,Orthogonalized_Huber_a50,orth_huber,50.0,1.0,2.187504391850969
-2,RankNormalized_LinearRidge_a100,rank_ridge,100.0,1.0,1.1877515845355346
-3,Orthogonalized_Huber_a50,orth_huber,50.0,1.0,2.7284474297453594
-4,Orthogonalized_LinearRidge_a100,orth_ridge,100.0,1.0,3.5209071860251524

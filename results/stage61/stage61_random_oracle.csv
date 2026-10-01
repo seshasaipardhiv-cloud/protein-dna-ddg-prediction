@@ -1,2 +1,0 @@
-num_trials,genuine_delta_sse,mean_random_delta_sse,min_random_delta_sse,max_random_delta_sse,beating_trials,p_value,beats_oracle
-10000,-126.08944293904665,131.35572091435833,27.266486920167367,237.10478178624086,0,0.0,True

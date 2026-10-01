@@ -1,7 +1,0 @@
-Source_1,Source_2,Overlap_Count,Pearson_r,Spearman_rho,Mean_Offset_S1_minus_S2,Median_Offset_S1_minus_S2,MAE_Disagreement,SD_Disagreement,Scale_Ratio_SD1_over_SD2,Fitted_Slope_S1_on_S2,Fitted_Intercept,Verdict
-NABE,PNBACE,231,0.8872,0.9293,0.0895,0.004,0.1999,0.5494,0.9396,0.8336,-0.0536,Concordant
-NABE,DeepPNI,1077,1.0,1.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,Concordant
-PNBACE,DeepPNI,205,0.8201,0.913,-0.0966,-0.003,0.2204,0.5822,1.1114,0.9115,-0.1514,Heterogeneous / Offset
-NABE,Benchmark,201,0.9042,0.9476,0.0267,-0.034,0.1867,0.4651,0.9685,0.8757,-0.0563,Concordant
-PNBACE,Benchmark,251,0.9755,0.9643,-0.0618,-0.05,0.1495,0.2833,1.1064,1.0793,-0.0002,Concordant
-DeepPNI,Benchmark,180,0.8446,0.9366,0.0425,-0.033,0.1901,0.4856,0.8842,0.7468,-0.1132,Heterogeneous / Offset

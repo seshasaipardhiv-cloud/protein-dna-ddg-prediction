@@ -1,6 +1,0 @@
-Loss_and_Weighting_Scheme,Objective,Evaluation_Protocol,Base_Model,Pearson_r,Spearman_rho,R2,MAE,RMSE
-1. Standard MSE (Uniform Weights),reg:squarederror,"5-Fold PDB GroupKFold (1,180 mutations)",C2 (Corrected ESM + Physics XGBoost),0.2972,0.3806,0.0579,0.7211,1.0907
-2. Robust Pseudo-Huber Loss,reg:pseudohubererror,"5-Fold PDB GroupKFold (1,180 mutations)",C2 (Corrected ESM + Physics XGBoost),0.3431,0.3888,0.1081,0.702,1.0612
-3. Balanced Target Magnitude Weighting,reg:squarederror,"5-Fold PDB GroupKFold (1,180 mutations)",C2 (Corrected ESM + Physics XGBoost),0.2776,0.3686,-0.016,0.7551,1.1327
-4. Source-Balanced Weighting,reg:squarederror,"5-Fold PDB GroupKFold (1,180 mutations)",C2 (Corrected ESM + Physics XGBoost),0.3179,0.3968,0.0908,0.7146,1.0715
-5. Measurement Confidence Weighting,reg:squarederror,"5-Fold PDB GroupKFold (1,180 mutations)",C2 (Corrected ESM + Physics XGBoost),0.2949,0.3823,0.0562,0.7151,1.0917

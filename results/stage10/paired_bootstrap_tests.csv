@@ -1,2 +1,0 @@
-comparison,delta_R2_mean,delta_R2_ci_lower,delta_R2_ci_upper,p_value_R2,delta_r_mean,delta_r_ci_lower,delta_r_ci_upper,p_value_r,delta_mae_mean,delta_rmse_mean,cases_improved,cases_worsened,cases_unchanged
-Stage 10 vs Stage 9 Base,0.0003,-0.0004,0.001,0.192,0.0005,-0.0002,0.0012,0.0715,-0.0009,-0.0002,502,467,7

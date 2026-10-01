@@ -1,5 +1,0 @@
-Held_Out_Source,Training_Sources,N_Train,N_Held_Out,Model,Pearson_r,Spearman_rho,R2,MAE,RMSE,Transfer_Verdict
-NABE,PNBACE,305,875,XGBoost,0.2569,0.2676,0.0293,0.759,1.1196,Transfers
-NABE,PNBACE,305,875,Ridge,0.221,0.2266,-0.2889,0.9426,1.2902,Transfers
-PNBACE,NABE,875,305,XGBoost,0.5415,0.5225,0.2619,0.6153,0.9256,Transfers
-PNBACE,NABE,875,305,Ridge,0.2738,0.3547,-0.3606,0.8475,1.2567,Transfers

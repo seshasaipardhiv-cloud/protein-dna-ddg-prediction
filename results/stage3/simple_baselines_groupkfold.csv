@@ -1,6 +1,0 @@
-Model,Representation,Model_Type,Protocol,N,Pearson_r,Spearman_rho,R2,MAE,RMSE,p_val
-Baseline 1: ESM + Physics -> XGBoost,ESM + Physics,XGBOOST,5-Fold PDB GroupKFold,1180,0.3076,0.401,0.0689,0.7102,1.0843,2.7713055225442014e-27
-Baseline 2a: ESM + Physics -> Ridge,ESM + Physics,RIDGE,5-Fold PDB GroupKFold,1180,0.1787,0.2367,-0.5171,0.9625,1.3841,6.36248370454001e-10
-Baseline 2b: ESM + Physics -> ElasticNet,ESM + Physics,ELASTICNET,5-Fold PDB GroupKFold,1180,0.2585,0.3037,0.0608,0.7413,1.089,1.831503305387379e-19
-Baseline 3: ESM + Physics + Structure -> XGBoost,ESM + Physics + Structure,XGBOOST,5-Fold PDB GroupKFold,1180,0.3057,0.371,0.077,0.7152,1.0796,5.977923884806197e-27
-Baseline 4: ESM + Physics + Structure -> Small MLP,ESM + Physics + Structure,MLP,5-Fold PDB GroupKFold,1180,0.2809,0.3662,-0.0808,0.762,1.1682,7.766277783402585e-23

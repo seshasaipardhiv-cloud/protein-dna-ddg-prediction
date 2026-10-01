@@ -1,2 +1,0 @@
-comparison,delta_R2,delta_R2_ci_low,delta_R2_ci_high,p_value_R2,delta_r,delta_r_ci_low,delta_r_ci_high,p_value_r,delta_MAE,delta_MAE_ci_low,delta_MAE_ci_high,p_value_MAE,delta_RMSE,delta_RMSE_ci_low,delta_RMSE_ci_high,p_value_RMSE,significant
-Stage 7 Final MOE vs Stage 6 Final Baseline,-0.0056,-0.0078,-0.0036,1.0,-0.0013,-0.0029,0.0004,0.931,0.0041,0.0024,0.0058,1.0,0.0039,0.0024,0.0054,1.0,NO

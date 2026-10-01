@@ -1,9 +1,0 @@
-{
-  "dataset_separation": "CLEAN - DS train audit is separate from benchmark audit",
-  "feature_normalization": "CLEAN - StandardScaler fitted on train set only",
-  "hyperparameter_selection": "EXACT - official C=5.0, eps=0.2, gamma=auto, rbf",
-  "sign_convention": "ProNAB source matches official PDA-MutPred sign convention",
-  "foldx_leakage": "N/A - FoldX not available, features set to NaN / 0",
-  "category_routing": "DS_ONLY - filtered by dna_strand == Double",
-  "benchmark_contamination": "NONE - benchmark not used during training"
-}

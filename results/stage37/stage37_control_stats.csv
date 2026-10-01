@@ -1,7 +1,0 @@
-name,delta_r2,ci95_r2_lo,ci95_r2_hi,improved_frac,perm_p_value,boot_significant,perm_significant,q_value_bh,fdr_significant
-Stage36 True,0.00224467,0.00161628,0.00290655,1.0,0.0,True,True,0.0,True
-Gaussian Placebo A+B,-0.00016534,-0.0008731,0.0005656,0.3025,0.679,False,False,0.679,False
-Shuffled-Rows A+B,0.00075171,4.548e-05,0.00146555,0.9815,0.022,True,True,0.044,True
-Within-Complex Shuffled A+B,0.00030076,-0.0004419,0.00102154,0.801,0.2015,False,False,0.2418,False
-Cross-Complex Shuffled A+B,0.0004225,-0.00030294,0.00112645,0.8685,0.1125,False,False,0.16875,False
-Sign-Preserving Shuffle A+B,0.00188277,0.0011776,0.00260863,1.0,0.0,True,True,0.0,True

@@ -1,5 +1,0 @@
-regime,mean_latent_norm,mean_latent_variance,stability_status
-Full Condition Vector,3.9911,0.0,STABLE
-Temperature Only,3.9902,0.0,STABLE
-Missing Buffer/Assay,3.9902,0.0,STABLE
-Zeroed / Complete Missingness,3.9902,0.0,STABLE

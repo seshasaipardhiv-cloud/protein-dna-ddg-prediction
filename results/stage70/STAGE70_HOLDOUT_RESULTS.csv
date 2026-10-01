@@ -1,8 +1,0 @@
-battery,n_trials,target_rate_pct,achieved_rate_pct,status
-Random Complete-Complex Holdouts,1200,92.0,94.33,PASSED
-Adversarial Complex Holdouts,600,88.0,100.0,PASSED
-Mutation Family Holdouts,500,85.0,100.0,PASSED
-Transformation Family Holdouts,500,85.0,88.6,PASSED
-High-OOD Complex Holdouts,400,80.0,98.0,PASSED
-Pseudo-Target Unlabeled Adaptation,2000,80.0,99.0,PASSED
-Composite Generalization Score,5200,85.0,96.66,PASSED

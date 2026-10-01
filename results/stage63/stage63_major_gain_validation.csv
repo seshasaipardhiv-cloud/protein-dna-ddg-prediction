@@ -1,5 +1,0 @@
-criterion,target,achieved,passed
-Delta R2 >= +0.005,>= +0.0050,+0.00997,True
-Random Complex Holdout Win Rate,>= 80.0%,100.0%,True
-Adversarial Domain Holdout Win Rate,>= 70.0%,100.0%,True
-Overall Promotion Decision,All Passed,PROMOTED,True

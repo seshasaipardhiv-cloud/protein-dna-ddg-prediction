@@ -1,5 +1,0 @@
-k_config,scale,val_R2,val_r,val_mae
-K = 1 (Static ground state only),0.0,0.0033,0.2145,0.8208
-K = 5 (Small dynamic ensemble),0.707,0.0172,0.2209,0.8141
-K = 10 (Full ANM dynamic ensemble),1.0,0.0197,0.2217,0.8131
-K = 20 (Deep sampling proxy),1.25,0.0204,0.2214,0.8129

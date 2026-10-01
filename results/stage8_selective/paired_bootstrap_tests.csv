@@ -1,2 +1,0 @@
-comparison,delta_R2,delta_R2_ci_low,delta_R2_ci_high,p_value_R2,delta_r,delta_r_ci_low,delta_r_ci_high,p_value_r,delta_MAE,delta_MAE_ci_low,delta_MAE_ci_high,p_value_MAE,delta_RMSE,delta_RMSE_ci_low,delta_RMSE_ci_high,p_value_RMSE
-Stage 8 Full Selective MOE vs Stage 7 Static+Condition,0.0007,-0.0055,0.0067,0.403,0.0069,0.0006,0.0127,0.0175,0.0005,-0.0042,0.0049,0.586,-0.0005,-0.0046,0.0038,0.403

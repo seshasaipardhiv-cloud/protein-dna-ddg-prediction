@@ -1,5 +1,0 @@
-Model_or_Ensemble,Outer_OOF_Pearson_r,Outer_OOF_Spearman_rho,Outer_OOF_R2,Outer_OOF_MAE,Outer_OOF_RMSE
-Best Single Base Model (C2),0.2972,0.3806,0.0579,0.7211,1.0907
-Ensemble: Equal Weighting (C1+C2+C3+C4),0.313,0.398,0.087,0.7106,1.0737
-Ensemble: Nested NNLS Stacking,0.3067,0.3895,0.085,0.7164,1.0749
-Ensemble: Nested Ridge Stacking,0.2904,0.3828,0.0843,0.7203,1.0753

@@ -1,9 +1,0 @@
-model_name,r2,sse,mae,rmse,pearson_r,delta_r2_vs_s41,delta_sse_vs_s41,delta_r2_vs_s44,delta_sse_vs_s44,beats_s44_provisional,notes
-Stage41_Baseline,0.278143,1042.3707,0.7204,1.0334,0.5366,0.0,0.0,-0.002109,3.0455,False,Zero-shot contact residual transport
-Stage44_Full_PDA_Residual_Diagnostic,0.280252,1039.3252,,,,0.002109,-3.0455,0.0,0.0,False,Stage44 Provisional Diagnostic Reference (beta = -0.05)
-PDA_Contact_Only_Raw4,0.255712,1074.7602,0.738,1.0494,0.5087,-0.02243,32.3895,-0.024539,35.435,False,Zero-shot contact residual transport
-Contact_Delta_Model2,0.235945,1103.3048,0.7499,1.0632,0.488,-0.042198,60.9342,-0.044307,63.9796,False,Zero-shot contact residual transport
-Contact_NormRatios_Model4_Candidate,0.280347,1039.188,0.72,1.0319,0.5374,0.002204,-3.1827,9.5e-05,-0.1372,True,Zero-shot contact residual transport
-Contact_Model4_Reliability_Gated,0.278644,1041.6473,0.7183,1.0331,0.5359,0.000501,-0.7234,-0.001608,2.3221,False,Zero-shot contact residual transport
-Contact_Model4_Domain_Gated,0.278774,1041.4592,0.7194,1.033,0.5367,0.000631,-0.9115,-0.001478,2.134,False,Zero-shot contact residual transport
-Contact_Model4_Reliability_Domain_Joint,0.278345,1042.0781,0.7195,1.0333,0.5363,0.000203,-0.2926,-0.001906,2.7529,False,Zero-shot contact residual transport

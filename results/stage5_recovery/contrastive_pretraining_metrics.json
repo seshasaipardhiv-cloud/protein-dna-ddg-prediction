@@ -1,9 +1,0 @@
-{
-  "n_train_samples": 850,
-  "n_bench_samples": 976,
-  "embedding_dim": 64,
-  "final_contrastive_loss": 0.045126847623448284,
-  "min_loss": 0.0410744678894324,
-  "epochs": 30,
-  "temperature": 0.1
-}

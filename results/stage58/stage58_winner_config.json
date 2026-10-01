@@ -1,8 +1,0 @@
-{
-  "winner_candidate": "J (FULL STAGE58 SECOND-ORDER POLICY)",
-  "winner_cmax": 0.02,
-  "winner_kappa": 0.5,
-  "selected_active_frac": 0.02,
-  "selected_n_active": 23,
-  "delta_sse_dev": -0.4376220703125
-}

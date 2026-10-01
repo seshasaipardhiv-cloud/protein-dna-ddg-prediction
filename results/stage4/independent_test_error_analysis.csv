@@ -1,8 +1,0 @@
-Subgroup,N,Fraction,Pearson_r,Spearman_rho,R2,MAE,RMSE
-Alanine Scanning Mutations (X -> A),88,0.7857,0.5365,0.3347,0.2843,0.6211,0.7837
-Non-Alanine Substitutions,24,0.2143,0.5658,0.4817,0.2817,0.3886,0.5084
-Charge-Altering Substitutions,55,0.4911,0.6293,0.5691,0.3705,0.5908,0.7641
-Charge-Preserving Substitutions,57,0.5089,0.4521,0.1682,0.1624,0.5525,0.7027
-Strongly Destabilizing (ddG < -0.5),65,0.5804,0.5918,0.4416,-0.0297,0.5474,0.7258
-Moderate / Neutral / Stabilizing (ddG >= -0.5),47,0.4196,-0.0037,-0.0204,-5.1645,0.6044,0.7439
-All Independent Test Mutations,112,1.0,0.5386,0.3822,0.2894,0.5713,0.7335

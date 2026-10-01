@@ -1,6 +1,0 @@
-STAGE 62 BENCHMARK RESULT: IMPROVED
-Stage 59: R2 = 0.281894, SSE = 1036.9542, MAE = 0.7217, RMSE = 1.0308, r = 0.5373
-Stage 62: R2 = 0.285990, SSE = 1031.0395, MAE = 0.7197, RMSE = 1.0278, r = 0.5404
-Delta: Delta R2 = +0.004096, Delta SSE = -5.9147
-Active Mutations: 46 / 976 (4.71%)
-Complexes: 18 improved, 66 neutral, 9 worsened

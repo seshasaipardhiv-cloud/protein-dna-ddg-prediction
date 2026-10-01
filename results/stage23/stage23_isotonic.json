@@ -1,9 +1,0 @@
-{
-  "model_type": "IsotonicCalibrator",
-  "g_zero": 0.0,
-  "sse_in_sample": 975.3021240234375,
-  "delta_sse_in_sample": -19.883544921875,
-  "sse_cv": 1051.026123046875,
-  "delta_sse_cv": 55.8404541015625,
-  "capital_r2_cv": -0.012056035658200459
-}

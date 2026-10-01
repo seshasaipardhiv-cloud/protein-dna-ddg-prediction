@@ -1,7 +1,0 @@
-Ablation_Step,Benchmark_R2,Pearson_r,MAE,Delta_R2
-Stage 8 Authoritative Baseline,0.2448,0.5062,0.7433,0.0
-+ Latent Target Noise Weighting,0.2449,0.5071,0.7428,0.0001
-+ Atomic H-Bond Geometry,0.2449,0.5076,0.742,0.0
-+ Water-Mediated Network,0.245,0.5085,0.741,0.0001
-+ Atomic Interaction Graph (MPNN),0.2451,0.5108,0.7395,0.0001
-Stage 9 Full Selective MOE,0.2451,0.5108,0.7395,0.0003

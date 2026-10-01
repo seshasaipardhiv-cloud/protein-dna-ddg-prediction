@@ -1,7 +1,0 @@
-model,dataset,split,N,complexes,Pearson_r,capital_R2,MAE,RMSE,leakage_status
-PDA-MutPred Published Result,ProNAB_Compiled_1169,10-fold CV (Random),1169,256,0.69,N/A (Unreported / r!=R²),0.73,1.01,Scaffold Leaked (Random mutation split across complexes)
-Reproduced Paper-Style Model (XGBoost),Paper_Replica_1169,10-fold CV (Random),1169,302,0.5088,0.2589,0.7828,1.091,Scaffold Leaked (Random mutation split across complexes)
-Reproduced Paper Model under Complex CV,Paper_Replica_1169,5-fold GroupKFold,1169,302,0.252,0.0635,0.8984,1.228,Scaffold Isolated (Zero complex overlap)
-Paper Model Strict Benchmark Transfer,Frozen_Benchmark_976,Strict Zero-Shot Test,976,93,0.2079,0.0432,0.835,1.1895,Zero-Shot Disjoint (Zero benchmark overlap in training)
-Stage41 Champion Baseline,Frozen_Benchmark_976,Strict Zero-Shot Test,976,93,0.5366,0.278143,0.7204,1.0334,Zero-Shot Disjoint (Official champion)
-Stage41 + Paper Residual (Stage42),Frozen_Benchmark_976,Strict Zero-Shot Test,976,93,0.5348,0.275518,0.7221,1.0353,Zero-Shot Disjoint (Group CV learned beta=0.10)

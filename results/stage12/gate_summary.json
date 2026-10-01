@@ -1,8 +1,0 @@
-{
-  "gate_method": "nnls_gate",
-  "stage10_bench_r2": 0.2453682848247446,
-  "gated_bench_r2": 0.11200593609965848,
-  "delta_r2_vs_s10": -0.13336234872508612,
-  "stage10_bench_sse": 1089.697116212522,
-  "gated_bench_sse": 1282.2739240707829
-}

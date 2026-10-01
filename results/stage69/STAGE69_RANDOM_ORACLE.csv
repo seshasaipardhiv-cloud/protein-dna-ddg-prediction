@@ -1,2 +1,0 @@
-n_trials,model_sse,random_mean_sse,random_min_sse,beaten_rate,status
-20000,1138.3016925408501,2981.7757603031805,2629.3165491668688,100.0,PASS

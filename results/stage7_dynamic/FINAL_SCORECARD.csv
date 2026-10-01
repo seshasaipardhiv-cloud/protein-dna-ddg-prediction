@@ -1,9 +1,0 @@
-model,feature_set,snapshot_count,protocol,n,pearson_r,pearson_r2,R2,MAE,RMSE,spearman,R2_CI_low,R2_CI_high
-Stage 4 MOE Baseline,Static Baseline,1,Zero-Shot Forward Inference,976,0.4936,0.2436,0.2249,0.7567,1.0708,0.5528,0.1899,0.2599
-Stage 6 Final Baseline,Static Baseline,1,Zero-Shot Forward Inference,976,0.5078,0.2579,0.2433,0.7409,1.0581,0.5687,0.2083,0.2783
-Stage 7 Static+Condition,Dynamic+Condition+Physics,10,Zero-Shot Forward Inference,976,0.4994,0.2494,0.2441,0.7428,1.0575,0.5593,0.2091,0.2791
-Stage 7 Dynamic CNN,Dynamic+Condition+Physics,10,Zero-Shot Forward Inference,976,0.4811,0.2315,0.1821,0.791,1.1,0.5388,0.1471,0.2171
-Stage 7 Dynamic Physics,Dynamic+Condition+Physics,10,Zero-Shot Forward Inference,976,0.478,0.2285,0.1824,0.7902,1.0998,0.5354,0.1474,0.2174
-Stage 7 Dynamic Residual Specialist,Dynamic+Condition+Physics,10,Zero-Shot Forward Inference,976,0.4806,0.2309,0.2249,0.7513,1.0709,0.5383,0.1899,0.2599
-Stage 7 Full Dynamic Fusion,Dynamic+Condition+Physics,10,Zero-Shot Forward Inference,976,0.4861,0.2363,0.1761,0.797,1.1041,0.5444,0.1411,0.2111
-Stage 7 Final MOE,Dynamic+Condition+Physics,10,Zero-Shot Forward Inference,976,0.5065,0.2565,0.2377,0.7451,1.062,0.5673,0.2027,0.2727

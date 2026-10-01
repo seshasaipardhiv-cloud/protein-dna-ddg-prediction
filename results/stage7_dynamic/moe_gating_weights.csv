@@ -1,6 +1,0 @@
-expert_name,weight,weight_percent
-Expert A: Stage 6 Static Final Baseline,0.8519,85.19
-Expert B: Stage 7 Dynamic Physics,0.0961,9.61
-Expert C: Stage 7 Dynamic CNN,0.052,5.2
-Expert D: Stage 7 Static+Condition,0.0,0.0
-Expert E: Stage 7 Dynamic Residual Specialist,0.0,0.0

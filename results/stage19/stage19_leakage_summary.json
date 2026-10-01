@@ -1,8 +1,0 @@
-{
-  "total_leaks": 0,
-  "audit_channels_verified": 8,
-  "benchmark_leakage": 0,
-  "cross_fold_leakage": 0,
-  "pretraining_leakage": 0,
-  "status": "ZERO_LEAKAGE_CONFIRMED"
-}

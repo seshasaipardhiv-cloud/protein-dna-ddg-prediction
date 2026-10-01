@@ -1,8 +1,0 @@
-assay_type,count,mean_ddg,std_ddg,mean_temp_k,mean_ph
-ProNAB curated literature,1060,-0.6697,1.2302,298.15,7.0
-Literature / Surface Plasmon Resonance / EMSA,1004,0.8043,1.0745,298.15,7.0
-X-ray,777,-0.8739,1.2417,298.15,7.0
-Literature / PremPDI,596,0.8516,1.1977,298.15,7.0
-X-ray / Fluorescence / Literature,521,-0.7829,1.2571,298.15,7.0
-Literature / ProNIT derived,324,-0.816,1.1433,298.15,7.0
-NMR,143,-0.6497,0.7193,298.15,7.0

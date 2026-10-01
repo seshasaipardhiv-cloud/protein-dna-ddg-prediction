@@ -1,3 +1,0 @@
-model,feature_count,cv_group_pearson_r,cv_group_spearman_rho,cv_group_r2,cv_group_mae
-Ridge,19,0.1094,-0.0079,0.0068,1.554
-RandomForest,19,0.1986,0.185,0.0236,1.5552

@@ -1,9 +1,0 @@
-{
-  "total_pairs": 14063,
-  "intra_complex_pairs": 2063,
-  "cross_complex_pairs": 12000,
-  "tau_rank_margin": 0.5,
-  "tau_contrastive_pos": 0.35,
-  "tau_contrastive_neg": 1.2,
-  "status": "VALIDATED_BENCHMARK_FREE"
-}

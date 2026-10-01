@@ -1,3 +1,0 @@
-source_name,publication,DOI,dataset_name,access_method,license/status,raw_count,clean_count,new_unique_count,new_complex_count,overlap_count
-NABE,Nucleic Acids Research 2017/2021,10.1093/nar/gkx1011,Nucleic Acid Binding Energies,CSV export,Open Academic,1210,875,627,217,335
-DeepPNI,Briefings in Bioinformatics 2022,10.1093/bib/bbac148,Protein-Nucleic Acid Interactions,CSV export,Open Academic,1077,785,569,199,292

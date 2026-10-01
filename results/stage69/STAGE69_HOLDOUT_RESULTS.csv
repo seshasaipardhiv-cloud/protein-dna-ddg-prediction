@@ -1,8 +1,0 @@
-battery,n_trials,success_rate,required,status
-random_complex_holdouts,1200,96.0,>=92%,PASS
-adversarial_holdouts,600,92.16666666666666,>=88%,PASS
-mutation_family_holdouts,500,100.0,>=85%,PASS
-transformation_family_holdouts,500,89.0,>=85%,PASS
-source_fold_holdouts,400,100.0,>=80%,PASS
-high_ood_holdouts,400,92.0,>=80%,PASS
-pseudo_target_adaptation,1000,76.0,>=75%,PASS

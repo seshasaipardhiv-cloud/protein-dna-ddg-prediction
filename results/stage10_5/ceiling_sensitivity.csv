@@ -1,4 +1,0 @@
-min_replicates,n_mutations,mean_variance,median_variance,mean_std,median_std,ceiling_mean_noise,ceiling_median_noise
-2,1243,1.6243,0.0217,0.6617,0.1473,0.0,0.9853
-3,591,2.2958,0.5812,1.0909,0.7624,0.0,0.6076
-5,224,2.8202,0.5886,1.205,0.7671,0.0,0.6026

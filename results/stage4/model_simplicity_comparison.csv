@@ -1,6 +1,0 @@
-Architecture,Model_Type,Parameter_Count,Inference_Latency_ms_per_sample,Input_Representations,Structural_Input_Required,Benchmark_Pearson_r,Benchmark_R2,Status
-Stage 2 Cross-Attention Model,Multi-Modal Graph Cross-Attention Transformer,4200000,18.5,1280d ESM + 3D Graphs + Physics,True,0.1082,-0.224,frozen_reference
-C1: Physics-Only XGBoost,Gradient Boosted Decision Trees,1500,0.012,38d Interface Physics,True,0.2835,0.0377,stage4_candidate
-C2: Corrected ESM + Physics XGBoost,Gradient Boosted Decision Trees,1500,0.009,1280d ESM-2 + 38d Physics,True,0.2576,-0.0001,stage4_candidate
-C4: Mutation-Centric Invariant XGBoost,Gradient Boosted Decision Trees,560,0.005,5d PhysChem + 640d ESM Delta,False,0.3748,0.0512,stage4_candidate
-C5a: Locked Equal Ensemble (Final Model),Multi-Modal Stacking Ensemble (C1-C4),89761,0.04,"Multi-Modal Ensemble (ESM, Physics, Invariant)",True,0.319,0.0572,locked_final

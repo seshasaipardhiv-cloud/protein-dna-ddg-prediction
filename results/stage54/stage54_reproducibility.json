@@ -1,9 +1,0 @@
-{
-  "timestamp_utc": "2026-09-29T16:15:46.182558Z",
-  "stage": "Stage 54",
-  "status": "PASSED",
-  "is_bit_equal": true,
-  "max_absolute_difference": 2.220446049250313e-16,
-  "mean_absolute_difference": 9.360130640740636e-19,
-  "n_predictions_checked": 976
-}

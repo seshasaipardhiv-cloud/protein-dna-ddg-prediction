@@ -1,5 +1,0 @@
-model_name,val_R2,val_r,val_mae
-Model A: Debye-Huckel Screened,-0.0115,0.2014,0.828
-Model B: Poisson-Boltzmann Dielectric Proxy,-0.0115,0.2016,0.8278
-Model C: Local Learned Electrostatic Field,-0.0014,0.2096,0.8222
-Model D: Combined Multi-Scale Electrostatics,-0.0014,0.2096,0.8222

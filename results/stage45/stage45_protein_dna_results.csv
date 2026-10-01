@@ -1,4 +1,0 @@
-subset,n_mutations,sse_stage41,sse_stage45,delta_sse,r2_stage41,r2_stage45,delta_r2
-protein_mutations,976,1042.3707,1077.4655,35.0948,0.278143,0.253839,-0.024304
-dna_mutations,0,0.0,0.0,0.0,1.0,1.0,0.0
-aggregate,976,1042.3707,1077.4655,35.0948,0.278143,0.253839,-0.024304

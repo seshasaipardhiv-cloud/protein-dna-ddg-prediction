@@ -1,3 +1,0 @@
-direction,train_cohort,test_cohort,shared_features_count,transfer_pearson_r,transfer_r2,transfer_mae,feasibility
-Protein_to_DNA,Protein Clean Pool (n=850),DNA Clean Pool (n=450),14,0.1106,-1.0054,1.1203,MARGINAL
-DNA_to_Protein,DNA Clean Pool (n=450),Protein Clean Pool (n=850),14,-0.0529,-3.77,2.1063,MARGINAL

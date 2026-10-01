@@ -1,8 +1,0 @@
-{
-  "num_splits": 500,
-  "fraction_splits_improved": 0.934,
-  "median_delta_sse": -8.44775534459393,
-  "mean_delta_sse": -9.543990062855649,
-  "mean_delta_r2": 0.09086384741068104,
-  "status": "PSEUDOBLIND_PASSED"
-}

@@ -1,8 +1,0 @@
-{
-  "calibration_slope_a": 0.024121962140397697,
-  "calibration_intercept_b": -0.06907873557033563,
-  "best_alpha_oof": 0.2,
-  "uncertainty_ece": 0.04858823529411764,
-  "coverage_1sigma": 0.74,
-  "coverage_2sigma": 0.9294117647058824
-}

@@ -1,5 +1,0 @@
-configuration,channels,val_R2,val_r,val_mae
-1. Baseline 3D CNN (Stage 4),128,-0.0681,-0.0822,0.8219
-2. CNN + Hydration Channels,132,-0.0681,-0.0822,0.8219
-3. CNN + Electrostatic Channels,132,-0.0681,-0.0822,0.8219
-4. CNN + Hydration + Electrostatics,136,-0.0681,-0.0822,0.8219

@@ -1,6 +1,0 @@
-candidate_id,name,recomputed_R2,recomputed_SSE,recomputed_MAE,recomputed_RMSE,recomputed_Pearson_r,verified_N,verified_SST,verified_unseen_complexes,delta_sse_vs_stage36,delta_r2_vs_stage36,mean_abs_correction,max_abs_correction,correction_type,leakage_classification
-STAGE36_OFFICIAL_CHAMPION,Stage 36 Frozen Champion Baseline,0.26926974,1055.1831,0.725,1.0398,0.5317,976,1444.0118,93,0.0,0.0,0.0,0.0,baseline,OFFICIAL_CHAMPION_ZERO_SHOT
-CAND1_S37_OOF_UNCONSTRAINED,Stage 37 OOF Unconstrained Alpha (OLS on r35),0.27804763,1042.5077,0.7345,1.0335,0.542,976,1444.0118,93,-12.6754,0.00877763,0.3254,0.9166,residual_additive_channel_fusion,REPRODUCIBLE_BUT_UNSAFE
-CAND2_S37_GRID_TUNED,Stage 37 Benchmark Surface Grid-Tuned,0.27926474,1040.7502,0.7208,1.0326,0.5339,976,1444.0118,93,-14.4329,0.00999474,0.081,0.4631,benchmark_calibrated_grid_tuning,BENCHMARK_TUNED
-CAND3_S2_PHASE2_INDOMAIN,Stage 2 Phase 2 Multimodal Reference (In-Domain CV),0.2781,1042.4321,0.731,1.0335,0.5294,976,1444.0118,0,-12.751,0.00883,,,in_domain_cross_validation,LEAKAGE_CONTAMINATED
-CAND4_S40_COMPLEX_CALIBRATED,Stage 40 Complex-Calibrated Sign-to-Amplitude,0.26981789,1054.3916,0.7249,1.0394,0.5321,976,1444.0118,93,-0.7915,0.00054789,0.0016,0.0081,sign_amplitude_reliability_gated,VALID_ZERO_SHOT

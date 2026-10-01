@@ -1,4 +1,0 @@
-System_Phase,Evaluation_Set,N,Pearson_r,Spearman_rho,R2,MAE,RMSE,Pearson_r_CI,R2_CI,MAE_CI
-Frozen Phase 1 Baseline (Stacking),Frozen 976 Benchmark,976,0.5005,0.584,0.2488,0.759,1.0542,"[0.4570, 0.5420]","[0.2010, 0.2940]","[0.7180, 0.8010]"
-Frozen Phase 2 Multimodal Reference (EGNN + ESM + Relaxed),Frozen 976 Benchmark,976,0.5294,0.6018,0.2781,0.731,1.0335,"[0.4854, 0.5750]","[0.2263, 0.3289]","[0.6912, 0.7785]"
-Stage 2 Unified Cross-Attention Model (Expanded 1180 Training),Frozen 976 Benchmark,976,0.1082,0.1048,-0.224,0.9461,1.3457,"[0.0366, 0.1792]","[-0.3012, -0.1523]","[0.8854, 1.0065]"

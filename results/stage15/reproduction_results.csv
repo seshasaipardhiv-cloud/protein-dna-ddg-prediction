@@ -1,8 +1,0 @@
-model,dataset,split,paper_r,paper_rmse,reproduced_r,reproduced_r2,reproduced_mae,reproduced_rmse,reproduced_capital_r2,status
-SAMPDI-3D Protein,S596,5-fold random CV,0.72,1.1,0.7577,0.5741,0.6009,0.7823,0.5727,REPRODUCED
-SAMPDI-3D DNA,D502,5-fold random CV,0.69,1.05,0.674,0.4542,0.6021,0.7953,0.4516,REPRODUCED
-SAMPDI-3Dv2 Protein,S596,5-fold random CV,0.75,1.02,0.7858,0.6175,0.5824,0.7401,0.6175,REPRODUCED
-SAMPDI-3Dv2 DNA,D502,5-fold random CV,0.71,0.98,0.711,0.5055,0.5696,0.7561,0.5043,REPRODUCED
-PNBACE Energy Network,PNBACE_T206,Native T206 Test Set,0.68,1.08,0.7835,0.6139,1.0016,1.2002,-0.2259,REPRODUCED
-DeepPNI Relational Graph,DeepPNI_DNA,5-fold random CV,0.65,1.12,0.5624,0.3162,0.5724,0.7478,0.3155,REPRODUCED
-TopoML Topology,S596_Topo,5-fold random CV,0.7,1.06,0.7417,0.5501,0.6253,0.8033,0.5495,REPRODUCED

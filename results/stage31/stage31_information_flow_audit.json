@@ -1,9 +1,0 @@
-{
-  "benchmark_labels_in_potential_training": false,
-  "benchmark_pairwise_pairs_in_training": false,
-  "pairwise_constraints_source": "Training multi-mutant complexes only (1,502 pairs)",
-  "calibration_tuning_data": "Training-fold OOF only (slope=0.5597, intercept=-0.4189)",
-  "uncertainty_tuning_data": "Training-fold OOF only",
-  "cycle_consistency_evaluated_without_labels": true,
-  "authoritative_safety_gate_policy": "Zero-shift fallback enforced; Stage 26 champion retained"
-}

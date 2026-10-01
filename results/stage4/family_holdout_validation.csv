@@ -1,5 +1,0 @@
-Grouping_Scheme,Unique_Groups,Pearson_r,Spearman_rho,R2,MAE,RMSE
-PDB GroupKFold (Individual PDBs),258,0.2562,0.295,0.043,0.7512,1.0993
-Cluster GroupKFold (>=90% Identity),169,0.1997,0.2314,0.0017,0.7728,1.1228
-Cluster GroupKFold (>=80% Identity),167,0.1769,0.1883,-0.0151,0.7808,1.1321
-Cluster GroupKFold (>=70% Identity),167,0.1769,0.1883,-0.0151,0.7808,1.1321

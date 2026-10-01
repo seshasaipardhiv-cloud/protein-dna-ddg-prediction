@@ -1,9 +1,0 @@
-channel,violations,status
-1_pdb_overlap,0,PASS
-2_complex_overlap,0,PASS
-3_mutation_key_overlap,0,PASS
-4_sequence_context_overlap,0,PASS
-5_pairwise_training_isolation,0,PASS
-6_triplet_training_isolation,0,PASS
-7_neighborhood_support_isolation,0,PASS
-8_calibrator_target_isolation,0,PASS

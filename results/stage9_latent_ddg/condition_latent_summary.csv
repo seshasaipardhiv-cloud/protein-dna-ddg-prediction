@@ -1,2 +1,0 @@
-model,dimension,train_samples,benchmark_samples,missingness_mask_integrated
-ConditionLatentNetwork,16,850,976,True

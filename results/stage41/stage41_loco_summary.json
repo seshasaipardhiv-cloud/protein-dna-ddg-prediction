@@ -1,9 +1,0 @@
-{
-  "n_complexes": 276,
-  "improved_complexes": 172,
-  "worsened_complexes": 104,
-  "pct_improved": 62.31884057971014,
-  "median_delta_sse": -0.027950000000000003,
-  "mean_delta_sse": -0.6760673913043479,
-  "total_delta_sse": -186.5946
-}

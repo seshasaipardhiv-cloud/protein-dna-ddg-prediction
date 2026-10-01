@@ -1,8 +1,0 @@
-Model_Candidate,Key,r_GroupKFold,r_SourceHoldout,r_FamilyHoldout,Composite_Score,Rank
-C5a (Ensemble: Equal Weighting),Ensemble_Equal,0.313,0.3154,0.2161,0.2944,1
-C2 (Corrected ESM + Physics XGBoost),C2_ESM_Phys_XGB,0.2972,0.3301,0.2052,0.2887,2
-C5b (Ensemble: Nested NNLS Stacking),Ensemble_NNLS,0.3067,0.3091,0.2118,0.2884,3
-C1 (Physics-Only XGBoost),C1_Physics_XGB,0.2562,0.3875,0.1769,0.2797,4
-C5c (Ensemble: Nested Ridge Stacking),Ensemble_Ridge,0.2904,0.2997,0.2005,0.2752,5
-C3 (Corrected ESM + Physics MLP),C3_ESM_Phys_MLP,0.247,0.2806,0.1705,0.2418,6
-C4 (Mutation-Centric Invariant XGBoost),C4_Invariant_ESM_XGB,0.2681,0.1147,0.2034,0.2091,7

@@ -1,8 +1,0 @@
-{
-  "status": "PASS",
-  "dev_complexes_count": 276,
-  "bench_complexes_count": 93,
-  "overlapping_complexes_count": 0,
-  "leakage_detected": false,
-  "zero_benchmark_targets_guaranteed": true
-}

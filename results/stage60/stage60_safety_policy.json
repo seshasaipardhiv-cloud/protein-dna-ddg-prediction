@@ -1,8 +1,0 @@
-{
-  "corr_errors_stage59_vs_moe": 0.9465237781278865,
-  "corr_corrections_d_vs_c59": 0.1208561295887275,
-  "optimal_lambda": 1.0,
-  "optimal_sse": 1388.0129895006457,
-  "optimal_r2": 0.06845168375536559,
-  "delta_sse_vs_stage59": -145.92912423379175
-}

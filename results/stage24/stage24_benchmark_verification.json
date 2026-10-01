@@ -1,9 +1,0 @@
-{
-  "benchmark_file": "data/unified_2026/stage4/manifests/stage4_benchmark_dataset.parquet",
-  "sha256": "2fc0fd74bf851c017f69b3de687a2b4615f0a4029cb6cf88eccac4043a4e86f3",
-  "n_mutations": 976,
-  "n_complexes": 93,
-  "target_mean": -0.22221311475409836,
-  "target_sst": 1444.0118196721312,
-  "status": "FROZEN_VALIDATED"
-}

@@ -1,8 +1,0 @@
-{
-  "n_samples": 1739,
-  "r": 0.3306,
-  "mae": 0.6954,
-  "rmse": 0.9658,
-  "epochs": 40,
-  "model_path": "models/stage15/protein_pretrained_model.pt"
-}

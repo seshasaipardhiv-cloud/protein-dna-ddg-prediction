@@ -1,5 +1,0 @@
-compression_scheme,latent_dimensions,cv_grouped_pearson_r,cv_grouped_r2,cv_grouped_mae,compression_efficiency
-Raw_Embedding,133,0.1415,-0.0566,0.848,1.0x
-PCA_64_Components,64,0.1186,-0.0628,0.8502,2.1x
-PCA_32_Components,32,0.1179,-0.0559,0.8427,4.2x
-PCA_16_Components,16,0.1089,-0.0707,0.8575,8.3x

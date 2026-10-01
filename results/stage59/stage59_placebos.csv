@@ -1,9 +1,0 @@
-null,mean_delta_sse,p_value
-Null 1 (Permuted Residuals),-0.0825218505859375,0.0
-Null 2 (Permuted ΔM Transformations),-0.625121826171875,0.079
-Null 3 (Permuted WT Microenvironments),-0.628117919921875,0.081
-Null 4 (Permuted Treatment Labels),-0.6276297607421875,0.084
-Null 5 (Random Matched Controls),-0.6230755615234375,0.072
-Null 6 (PDB-ID Permutation),-0.6290921630859375,0.095
-Null 7 (Random Prototype Assignment),-0.626486572265625,0.082
-Null 8 (Causal Sign Reversal),-0.406005859375,0.0

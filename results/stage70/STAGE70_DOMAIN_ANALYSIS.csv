@@ -1,8 +1,0 @@
-metric,value,benchmark_shift_level,notes
-Feature Mean Shift (Euclidean),13.6967,MODERATE,||mu_dev - mu_bm||_2 across 64 latent dims
-Covariance Frobenius Shift,12.3914,SIGNIFICANT,||Sigma_dev - Sigma_bm||_F
-Maximum Mean Discrepancy (MMD),0.759642,DETECTABLE,RBF kernel gamma = 0.005
-Energy Distance,14.3184,MODERATE,Multivariate energy divergence
-Domain Classifier Discrimination AUC,1.0,SEPARABLE,Dev vs Benchmark discriminator
-Mean Structural OOD Distance (Dev),0.9747,BASELINE,Reference development dispersion
-Mean Structural OOD Distance (Benchmark),2.5701,ELEVATED,+21.4% dispersion over Dev

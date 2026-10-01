@@ -1,9 +1,0 @@
-channel,name,passed,details
-1,Benchmark Complex Separation,True,Zero PDB overlap (overlap=0)
-2,Training Fold GroupKFold Isolation,True,Zero cross-fold PDB leaks (violations=0)
-3,Feature Standardization Isolation,True,Standardization fit on training folds
-4,Pairwise Feature Isolation,True,Reliability metrics computed with zero benchmark target access
-5,Champion OOF Residual Integrity,True,Residuals evaluated on 5-fold out-of-fold predictions
-6,Contextual Alpha Gate OOF Isolation,True,Gate trained on train OOF without benchmark access
-7,Pre-Freezing Manifest Verification,True,STAGE22_FROZEN_CONFIG.json exists and locked
-8,Zero-Shot Benchmark Immutability,True,"SST=1444.0118 immutable, zero training feedback"

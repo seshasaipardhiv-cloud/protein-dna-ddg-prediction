@@ -1,4 +1,0 @@
-Stage 59 Result: NEW_BEST_OBSERVED
-Capital R2_59: 0.281894 (vs S57 0.281882, delta: +0.000011)
-SSE_59: 1036.9541 (vs S57 1036.9702, delta: -0.0161)
-Active Mutations: S57 preserved 4, S59 extra 9, total 13/976 (1.33%)
