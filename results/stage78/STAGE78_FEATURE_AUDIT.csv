@@ -1,0 +1,9 @@
+test_configuration,feature_count,oof_sse,delta_sse,oof_r2,pred_pearson_r,complex_wins,evaluated_complexes,fold_stability,fold_delta_std,coeff_stability
+Test 1: Stage 76 Baseline (No Correction),0,1281.9364,0.0,0.139644,0.0,0,0,STABLE,0.0,N/A
+Test 2: Stage 76 + Relaxation Only,2,1281.7219,-0.2145,0.139788,0.0237,67,126,STABLE,0.1374,50% Consistent
+Test 3: Stage 76 + Hydration Only,1,1282.5704,0.634,0.139218,-0.0051,101,169,STABLE,0.3216,100% Consistent
+Test 4: Stage 76 + DNA Flexibility Only,2,1281.4984,-0.4381,0.139938,0.0101,27,54,STABLE,0.132,100% Consistent
+Test 5: Stage 76 + Foundation Delta Only,2,1282.1271,0.1906,0.139516,0.0051,147,258,VARIABLE,1.9261,100% Consistent
+Test 6: Stage 76 + Relaxation + DNA Flexibility,3,1281.2611,-0.6753,0.140097,0.0238,78,149,STABLE,0.0713,100% Consistent
+Test 7: Stage 76 + Relaxation + Hydration,2,1282.349,0.4126,0.139367,0.0009,117,216,STABLE,0.287,100% Consistent
+Test 8: Stage 76 + All Physical Channels,5,1281.8901,-0.0464,0.139675,0.0036,126,230,STABLE,0.2559,80% Consistent

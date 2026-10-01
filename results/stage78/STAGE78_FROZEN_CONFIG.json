@@ -1,0 +1,53 @@
+{
+  "stage": 78,
+  "title": "Stage 78 Clean-Room Physical State-Delta Predictor",
+  "governance": {
+    "protocol": "Strict Benchmark Firewall & Zero-Leakage Pre-Registration",
+    "benchmark_status": "LOCKED_UNTIL_PRE_REGISTRATION_COMPLETE",
+    "benchmark_access_count": 0,
+    "firewall_script": "scripts/stage78_clean_room/00_benchmark_firewall.py"
+  },
+  "model_architecture": {
+    "formulation": "y_hat_78 = y_hat_76 + f_Ridge(Delta_rmsd_wt, Delta_dna_response, phosphate_displacement_mean)",
+    "model_family": "Ridge Regression",
+    "alpha": 1.0,
+    "fit_intercept": false,
+    "n_folds": 5,
+    "ensemble_averaging": "Uniform fold mean",
+    "features": [
+      "delta_rmsd_wt",
+      "delta_dna_response",
+      "phosphate_displacement_mean"
+    ],
+    "mean_coefficients": [
+      -0.59468217,
+      0.4151604,
+      0.33212832
+    ],
+    "artificial_caps": "NONE (Pure physical-evidence-driven corrections)",
+    "correction_stats_dev": {
+      "min": -0.3566,
+      "max": 0.1682,
+      "mean": 0.0062,
+      "std": 0.0393
+    }
+  },
+  "development_performance": {
+    "dataset": "258 development PDB complexes (1,180 mutations)",
+    "validation_protocol": "5-fold GroupKFold by PDB complex",
+    "stage76_dev_baseline_sse": 1281.938,
+    "stage78_dev_oof_sse": 1280.6739,
+    "delta_sse": -1.2641,
+    "percent_residual_variance_explained": 0.099
+  },
+  "pre_registered_benchmark_expectations": {
+    "benchmark_complexes": 93,
+    "benchmark_mutations": 976,
+    "benchmark_sst": 1444.0118,
+    "stage76_benchmark_baseline_sse": 1010.6647,
+    "stage76_benchmark_r2": 0.300099,
+    "target_breakthrough_r2": 0.4,
+    "target_breakthrough_sse": 866.4071,
+    "honest_expectation": "Based on development information ceiling (0.10% var explained), expected benchmark delta is small (~ -0.5 to -1.5 SSE). Will NOT claim breakthrough if delta < 1 SSE."
+  }
+}
