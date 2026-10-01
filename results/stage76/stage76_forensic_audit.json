@@ -1,0 +1,126 @@
+{
+  "stage": 76,
+  "title": "Stage 75 Residual Forensic Audit & Causal Failure Analysis",
+  "development_residuals": {
+    "n_samples": 1180,
+    "total_sse": 1287.9003024600165,
+    "normal_sse": 225.09886873806533,
+    "normal_count": 924,
+    "moderate_sse": 365.8164930798455,
+    "moderate_count": 193,
+    "strong_sse": 256.4346084076149,
+    "strong_count": 41,
+    "extreme_sse": 440.5503322344907,
+    "extreme_count": 22,
+    "tail_2_plus_sse": 696.9849406421056,
+    "tail_2_plus_count": 63,
+    "tail_error_fraction": 0.541179266214004,
+    "tail_sample_fraction": 0.053389830508474574,
+    "tail_negative_count": 36,
+    "tail_positive_count": 27
+  },
+  "benchmark_residuals": {
+    "n_samples": 976,
+    "n_complexes": 93,
+    "total_sse": 1014.5291929886265,
+    "normal_sse": 191.62888343492094,
+    "moderate_sse": 323.3452248990893,
+    "strong_sse": 173.56517324698657,
+    "extreme_sse": 325.9899114076297,
+    "tail_2_plus_sse": 499.5550846546163,
+    "tail_error_fraction": 0.4924008969944117
+  },
+  "top_differentiating_features": [
+    {
+      "feature": "wt_sasa",
+      "mean_tail": 154.79095238095235,
+      "mean_normal": 323.2938137869293,
+      "diff": -168.50286140597697,
+      "p_value": 6.747926891677829e-10
+    },
+    {
+      "feature": "delta_sasa",
+      "mean_tail": -60.471269841269844,
+      "mean_normal": -203.0904744852283,
+      "diff": 142.61920464395845,
+      "p_value": 3.14688040714024e-09
+    },
+    {
+      "feature": "delta_interface_contacts",
+      "mean_tail": -8.619047619047619,
+      "mean_normal": -185.88093106535362,
+      "diff": 177.261883446306,
+      "p_value": 3.2559039849060365e-06
+    },
+    {
+      "feature": "is_distal",
+      "mean_tail": 0.0,
+      "mean_normal": 0.010743061772605193,
+      "diff": -0.010743061772605193,
+      "p_value": 0.0005182773084365608
+    },
+    {
+      "feature": "contacts_OP",
+      "mean_tail": 0.015873015873015872,
+      "mean_normal": 0.05640107430617726,
+      "diff": -0.04052805843316139,
+      "p_value": 0.02212224363891554
+    },
+    {
+      "feature": "mut_sasa",
+      "mean_tail": 93.55015873015874,
+      "mean_normal": 120.11653536257835,
+      "diff": -26.566376632419605,
+      "p_value": 0.036042567253466155
+    },
+    {
+      "feature": "min_dna_distance",
+      "mean_tail": 2.533015873015873,
+      "mean_normal": 2.6884512085944494,
+      "diff": -0.15543533557857625,
+      "p_value": 0.04689283982670043
+    },
+    {
+      "feature": "contacts_OO",
+      "mean_tail": 0.25396825396825395,
+      "mean_normal": 0.4288272157564906,
+      "diff": -0.17485896178823662,
+      "p_value": 0.04861655519975653
+    },
+    {
+      "feature": "delta_donors",
+      "mean_tail": -1.0952380952380953,
+      "mean_normal": -1.4977618621307072,
+      "diff": 0.4025237668926118,
+      "p_value": 0.21107860696390637
+    },
+    {
+      "feature": "delta_cf_helix",
+      "mean_tail": 0.22317460317460314,
+      "mean_normal": 0.2761593554162936,
+      "diff": -0.05298475224169047,
+      "p_value": 0.22523448926904183
+    },
+    {
+      "feature": "delta_charge",
+      "mean_tail": -0.13015873015873014,
+      "mean_normal": -0.25076096687555954,
+      "diff": 0.1206022367168294,
+      "p_value": 0.273436839260999
+    },
+    {
+      "feature": "delta_volume",
+      "mean_tail": -40.430158730158745,
+      "mean_normal": -47.27457475380484,
+      "diff": 6.844416023646097,
+      "p_value": 0.2833271579718902
+    }
+  ],
+  "key_takeaways": [
+    "Normal (|e|<1.0) and moderate (1.0<=|e|<2.0) regimes in Stage 75 are highly optimized and MUST be preserved.",
+    "Extreme/strong tail (|e|>=2.0) accounts for >49% of benchmark SSE and >54% of dev SSE.",
+    "Extreme errors are heavily concentrated in buried interface core residues with low SASA (p < 1e-9) and direct DNA contacts.",
+    "Severing salt bridges or donor-acceptor networks causes disproportionate loss of binding affinity (e75 < 0, severe over-prediction).",
+    "Stage 76 must use causal interaction graph bottlenecks and two-part extreme transport to target these events without disturbing the normal regime."
+  ]
+}
