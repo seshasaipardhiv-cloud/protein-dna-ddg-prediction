@@ -1,0 +1,128 @@
+{
+  "stage": 84,
+  "system_name": "Immutable Stage-76 Prior + Target-Domain Physics + Transferable Residual Operator",
+  "benchmark_evaluation": {
+    "n_samples": 976,
+    "n_complexes": 93,
+    "sst": 1444.0118,
+    "stage76_sse": 1010.664718,
+    "stage76_r2": 0.300099,
+    "stage76_mae": 0.7051,
+    "stage76_rmse": 1.0176,
+    "stage80_sse": 1018.4563,
+    "stage80_r2": 0.294704,
+    "stage81_sse": 1012.8161,
+    "stage81_r2": 0.29861,
+    "stage82_sse": 1014.7729,
+    "stage82_r2": 0.297254,
+    "stage83_sse": 1477.1097,
+    "stage83_r2": -0.022921,
+    "stage84_sse": 1014.9879631104341,
+    "stage84_r2": 0.29710549241326556,
+    "stage84_mae": 0.7026481512127647,
+    "stage84_rmse": 1.019777761825972,
+    "delta_sse_vs_stage76": 4.323245110434073,
+    "delta_r2_vs_stage76": -0.002993507586734445,
+    "delta_mae_vs_stage76": -0.0024518487872352557,
+    "delta_rmse_vs_stage76": 0.0021777618259719578,
+    "complex_wins": 48,
+    "complex_losses": 44,
+    "complex_ties": 1,
+    "tier_breakdown": [
+      {
+        "tier": "Normal (|e| < 1)",
+        "count": 766,
+        "sse_s76": 186.6903517325736,
+        "sse_s84": 183.29653412291796,
+        "delta_sse": -3.3938176096556276
+      },
+      {
+        "tier": "Moderate (1 <= |e| < 2)",
+        "count": 163,
+        "sse_s76": 325.09490521955144,
+        "sse_s84": 324.63073317434925,
+        "delta_sse": -0.46417204520219
+      },
+      {
+        "tier": "Strong (2 <= |e| < 3)",
+        "count": 28,
+        "sse_s76": 172.16154543901763,
+        "sse_s84": 174.24501904082325,
+        "delta_sse": 2.083473601805622
+      },
+      {
+        "tier": "Extreme (|e| >= 3)",
+        "count": 19,
+        "sse_s76": 326.71791547421105,
+        "sse_s84": 332.81567677234375,
+        "delta_sse": 6.097761298132696
+      }
+    ],
+    "subgroup_breakdown": [
+      {
+        "subgroup": "Protein Mutations",
+        "count": 976,
+        "sse_s76": 1010.6647178653536,
+        "sse_s84": 1014.9879631104341,
+        "delta_sse": 4.323245245080443
+      },
+      {
+        "subgroup": "DNA Mutations",
+        "count": 0,
+        "sse_s76": 0.0,
+        "sse_s84": 0.0,
+        "delta_sse": 0.0
+      },
+      {
+        "subgroup": "Interface-Core",
+        "count": 976,
+        "sse_s76": 1010.6647178653536,
+        "sse_s84": 1014.9879631104341,
+        "delta_sse": 4.323245245080443
+      },
+      {
+        "subgroup": "Interface-Edge",
+        "count": 0,
+        "sse_s76": 0.0,
+        "sse_s84": 0.0,
+        "delta_sse": 0.0
+      },
+      {
+        "subgroup": "Direct Contacts",
+        "count": 976,
+        "sse_s76": 1010.6647178653536,
+        "sse_s84": 1014.9879631104341,
+        "delta_sse": 4.323245245080443
+      },
+      {
+        "subgroup": "Second-Shell",
+        "count": 0,
+        "sse_s76": 0.0,
+        "sse_s84": 0.0,
+        "delta_sse": 0.0
+      },
+      {
+        "subgroup": "High Novelty",
+        "count": 488,
+        "sse_s76": 486.02840246193773,
+        "sse_s84": 487.6306238273183,
+        "delta_sse": 1.602221365380558
+      },
+      {
+        "subgroup": "Low Novelty",
+        "count": 488,
+        "sse_s76": 524.6363154034159,
+        "sse_s84": 527.3573392831158,
+        "delta_sse": 2.721023879699942
+      }
+    ],
+    "error_percentiles": {
+      "median_ae": 0.48612011458636784,
+      "p75_ae": 0.8985297006088717,
+      "p90_ae": 1.4954789861813587,
+      "p95_ae": 1.9355196239595343,
+      "p99_ae": 3.8022817172768555
+    },
+    "scientific_decision": "REJECTED_STAGE76_REMAINS_CHAMPION"
+  }
+}

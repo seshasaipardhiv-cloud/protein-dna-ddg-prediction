@@ -1,0 +1,16 @@
+{
+  "parity_check": "PASSED",
+  "row_count": 976,
+  "target_sse": 1010.664718,
+  "computed_sse": 1010.6647178653536,
+  "sse_diff": 1.346463704976486e-07,
+  "target_r2": 0.300099,
+  "computed_r2": 0.30009940509810684,
+  "r2_diff": 4.0509810683708736e-07,
+  "target_mae": 0.7051,
+  "computed_mae": 0.705073453417125,
+  "target_rmse": 1.0176,
+  "computed_rmse": 1.0176036207484735,
+  "max_feat_diff": 0.0,
+  "timestamp": "2026-10-01T22:42:15.895536"
+}
