@@ -1,0 +1,108 @@
+{
+  "stage": 83,
+  "system_name": "Cross-Complex Generalization & Transferable Physical Mutation Law",
+  "benchmark_evaluation": {
+    "n_samples": 976,
+    "n_complexes": 93,
+    "sst": 1444.0118,
+    "stage76_sse": 1010.6647,
+    "stage76_r2": 0.300099,
+    "stage76_mae": 0.7051,
+    "stage76_rmse": 1.0176,
+    "stage80_sse": 1018.4563,
+    "stage80_r2": 0.294704,
+    "stage81_sse": 1012.8161,
+    "stage81_r2": 0.29861,
+    "stage82_sse": 1014.7729,
+    "stage82_r2": 0.297254,
+    "stage83_primary_meta": {
+      "sse": 1477.1097073958726,
+      "r2": -0.022920801198350826,
+      "mae": 0.8444269791212606,
+      "rmse": 1.230216272551241,
+      "delta_sse_vs_s76": 466.4450073958726,
+      "delta_r2_vs_s76": -0.32301980119835083,
+      "delta_mae_vs_s76": 0.13932697912126069,
+      "delta_rmse_vs_s76": 0.21261627255124105,
+      "complex_wins": 34,
+      "complex_losses": 59,
+      "complex_ties": 0
+    },
+    "stage83_eval_models": {
+      "Stage 76 Baseline (Champion)": {
+        "sse": 1010.6647178653536,
+        "r2": 0.30009940509810684,
+        "mae": 0.705073453417125,
+        "rmse": 1.0176036207484735,
+        "delta_sse_vs_s76": 1.786535358405672e-05,
+        "delta_r2_vs_s76": 4.0509810683708736e-07,
+        "delta_mae_vs_s76": -2.6546582874931168e-05,
+        "delta_rmse_vs_s76": 3.6207484734873674e-06,
+        "complex_wins": 0,
+        "complex_losses": 0,
+        "complex_ties": 93
+      },
+      "Pure Transferable Physical Law": {
+        "sse": 1553.1558843894493,
+        "r2": -0.07558392832347294,
+        "mae": 0.8712234495673148,
+        "rmse": 1.2614865208167325,
+        "delta_sse_vs_s76": 542.4911843894492,
+        "delta_r2_vs_s76": -0.37568292832347294,
+        "delta_mae_vs_s76": 0.16612344956731484,
+        "delta_rmse_vs_s76": 0.24388652081673245,
+        "complex_wins": 32,
+        "complex_losses": 61,
+        "complex_ties": 0
+      },
+      "Stage 83 Adaptive Meta-Model": {
+        "sse": 1477.1097073958726,
+        "r2": -0.022920801198350826,
+        "mae": 0.8444269791212606,
+        "rmse": 1.230216272551241,
+        "delta_sse_vs_s76": 466.4450073958726,
+        "delta_r2_vs_s76": -0.32301980119835083,
+        "delta_mae_vs_s76": 0.13932697912126069,
+        "delta_rmse_vs_s76": 0.21261627255124105,
+        "complex_wins": 34,
+        "complex_losses": 59,
+        "complex_ties": 0
+      },
+      "Stage 83 Direct SSE Optimal Fusion": {
+        "sse": 1497.2918696417325,
+        "r2": -0.03689725363860075,
+        "mae": 0.8546885585387229,
+        "rmse": 1.2385921532828739,
+        "delta_sse_vs_s76": 486.6271696417325,
+        "delta_r2_vs_s76": -0.33699625363860075,
+        "delta_mae_vs_s76": 0.149588558538723,
+        "delta_rmse_vs_s76": 0.2209921532828738,
+        "complex_wins": 32,
+        "complex_losses": 61,
+        "complex_ties": 0
+      }
+    },
+    "error_percentiles": {
+      "median_ae": 0.5727460217980938,
+      "p75_ae": 1.1197962494237674,
+      "p90_ae": 1.8619695922242436,
+      "p95_ae": 2.5755496807345963,
+      "p99_ae": 4.289508643947441
+    },
+    "subgroups": {
+      "protein_mutations": {
+        "count": 976,
+        "sse_stage76": 1010.6647178653536,
+        "sse_stage83": 1477.1097073958726,
+        "delta_sse": 466.444989530519
+      },
+      "dna_mutations": {
+        "count": 0,
+        "sse_stage76": 0.0,
+        "sse_stage83": 0.0,
+        "delta_sse": 0.0
+      }
+    },
+    "scientific_decision": "REJECTED_STAGE76_REMAINS_CHAMPION"
+  }
+}

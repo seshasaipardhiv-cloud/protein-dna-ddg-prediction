@@ -1,0 +1,84 @@
+{
+  "stage": 83,
+  "stage_title": "Cross-Complex Generalization + Direct SSE/R2 Breakthrough",
+  "system_architecture": "Local Mutation State -> Physical Mechanism -> Cross-Complex Mutation Law -> SSE Optimized Prediction",
+  "benchmark_constants": {
+    "n_samples": 976,
+    "n_complexes": 93,
+    "sst": 1444.0118,
+    "stage76_sse": 1010.6647,
+    "stage76_r2": 0.300099,
+    "stage76_mae": 0.7051,
+    "stage76_rmse": 1.0176,
+    "target_r2_040_sse": 866.4071
+  },
+  "datasets": {
+    "development_splits": "results/stage83/STAGE83_PROTOCOL_SPLITS.parquet",
+    "benchmark_features": "data/stage78_secure_benchmark/benchmark_features.parquet",
+    "benchmark_labels_lockbox": "data/stage78_secure_benchmark_labels/benchmark_labels.parquet"
+  },
+  "feature_schemas": {
+    "local_graphs": [
+      "delta_charge",
+      "delta_volume",
+      "delta_hydropathy",
+      "delta_aromatic",
+      "contacts_lost",
+      "contacts_gained",
+      "net_contact_rewiring",
+      "hbonds_lost",
+      "hbonds_gained",
+      "net_hbond_rewiring",
+      "salt_bridges_broken",
+      "salt_bridges_formed",
+      "dna_contacts_rewired",
+      "water_contacts_changed",
+      "packing_density_change",
+      "second_shell_compensation",
+      "delta_g_interaction"
+    ],
+    "state_transitions": [
+      "trans_rmsd_norm",
+      "trans_contact_norm",
+      "trans_energy_norm",
+      "trans_dna_norm",
+      "trans_hyd_norm"
+    ],
+    "mechanism_energy": [
+      "delta_g_elec",
+      "delta_g_hbond",
+      "delta_g_pack",
+      "delta_g_solv",
+      "delta_g_dna",
+      "delta_g_conf"
+    ],
+    "analogs": [
+      "analog_predicted_target"
+    ],
+    "contrastive": [
+      "contrastive_latent_0",
+      "contrastive_latent_1",
+      "contrastive_latent_2",
+      "contrastive_latent_3"
+    ]
+  },
+  "model_hyperparameters": {
+    "physics_ridge_alpha": 30.0,
+    "physics_gb_n_estimators": 60,
+    "physics_gb_max_depth": 3,
+    "physics_gb_learning_rate": 0.04,
+    "physics_gb_subsample": 0.8,
+    "energy_ridge_alpha": 20.0,
+    "novelty_knn_neighbors": 10,
+    "novelty_dampening_lambda": 0.35,
+    "k_analogs": 5
+  },
+  "acceptance_gates": {
+    "gate_a": "OOF Delta SSE < 0",
+    "gate_b": "Majority of 5 Protocol Splits Improved",
+    "gate_c": "No Single Fold Dominance (< 70%)",
+    "gate_d": "Structural-Family & Novelty Holdout Improved",
+    "gate_e": "RMSE Not Materially Worsened",
+    "gate_f": "Zero Benchmark Label Leakage"
+  }
+}
