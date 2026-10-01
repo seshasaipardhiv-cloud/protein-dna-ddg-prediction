@@ -1,0 +1,15 @@
+{
+  "training_universe_mutations": 1851,
+  "training_universe_complexes": 408,
+  "locked_dev_mutations": 295,
+  "locked_dev_complexes": 50,
+  "locked_dev_sst": 549.3387060908324,
+  "baseline_stage76_sse": 571.8518753186324,
+  "ridge_booster_sse": 513.4361232400262,
+  "gb_booster_sse": 507.9171902382634,
+  "selective_gain_sse": 553.7240680268078,
+  "optimal_ensemble_sse": 506.2328757740965,
+  "all_hyperparameters_nested": true,
+  "zero_benchmark_access_confirmed": true,
+  "status": "PASSED_STRICT_NESTED_VALIDATION"
+}

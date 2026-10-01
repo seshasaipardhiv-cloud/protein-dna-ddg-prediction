@@ -1,0 +1,38 @@
+{
+  "stage": 82,
+  "system_name": "Direct SSE Reduction + RMSE Control + High-Leverage Error Repair",
+  "benchmark_evaluation": {
+    "n_samples": 976,
+    "n_complexes": 93,
+    "sst": 1444.0118,
+    "stage76_sse": 1010.6647,
+    "stage76_r2": 0.300099,
+    "stage76_mae": 0.7051,
+    "stage76_rmse": 1.0176,
+    "stage80_sse": 1018.4563,
+    "stage80_r2": 0.294704,
+    "stage81_sse": 1012.8161,
+    "stage81_r2": 0.29861,
+    "stage82_sse": 1014.7729005952955,
+    "stage82_r2": 0.29725442645600575,
+    "stage82_mae": 0.7055253370406197,
+    "stage82_rmse": 1.0196697173973281,
+    "delta_sse_vs_stage76": 4.108200595295443,
+    "delta_r2_vs_stage76": -0.0028445735439942554,
+    "delta_mae_vs_stage76": 0.0004253370406197554,
+    "delta_rmse_vs_stage76": 0.002069717397328086,
+    "complex_wins": 49,
+    "complex_losses": 43,
+    "complex_ties": 1,
+    "percentiles": {
+      "median_absolute_error": 0.5017111512893093,
+      "p75_absolute_error": 0.8957883726836373,
+      "p90_absolute_error": 1.5050050673847013,
+      "p95_absolute_error": 1.9466403381511892,
+      "p99_absolute_error": 3.7877975971110653
+    },
+    "simultaneous_improvement": false,
+    "target_achieved": false,
+    "decision": "REJECTED_STAGE76_REMAINS_CHAMPION"
+  }
+}
