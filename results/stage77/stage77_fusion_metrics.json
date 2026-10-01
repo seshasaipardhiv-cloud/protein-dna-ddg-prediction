@@ -1,0 +1,19 @@
+{
+  "stage": 77,
+  "dev_oof": {
+    "stage76_sse": 1281.9364353189067,
+    "stage77_sse": 1277.06145471722,
+    "delta_sse": -4.87498060168673,
+    "normal_sse_s76": 220.4531559121405,
+    "normal_sse_s77": 216.4992414065039,
+    "normal_delta": -3.9539145056365896,
+    "extreme_sse_s76": 690.1604872917891,
+    "extreme_sse_s77": 687.95859612574,
+    "extreme_delta": -2.2018911660491085
+  },
+  "benchmark_scale": {
+    "max_abs_correction": 3.7414359320384376,
+    "mean_abs_correction": 0.051509295982714164,
+    "fraction_active": 0.18954918032786885
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "stage": 77,
+  "model_architecture": "Structural-Ensemble + Hydration + Flexible-DNA + Foundation-Model Hybrid Fusion",
+  "baseline_anchor": "Stage 76 (SSE = 1010.6647, Capital R^2 = 0.300099)",
+  "primary_target": {
+    "capital_r2_threshold": 0.4,
+    "maximum_sse_threshold": 866.4071,
+    "sst_constant": 1444.0118,
+    "required_sse_reduction": 144.2576
+  },
+  "frozen_hyperparameters": {
+    "alpha_calibration_scale": -0.6,
+    "evidence_normalization": "sigmoid_standardized",
+    "extreme_classifier_c": 0.1,
+    "extreme_regressor_alpha": 200.0,
+    "active_channels": [
+      "Channel A: Mutant Structural Ensemble & Relaxation Delta (DeltaRelax)",
+      "Channel B: Interface Hydration & Solvent Reorganization (DeltaHydration)",
+      "Channel C: DNA Flexibility & Conformational Response (DeltaDNAResponse)",
+      "Channel D: Protein-DNA Foundation Representations (DeltaFoundation)"
+    ],
+    "unbounded_correction": true,
+    "global_clip_applied": false
+  },
+  "governance_barrier": {
+    "benchmark_y_true_used_for_training": false,
+    "benchmark_y_true_used_for_tuning": false,
+    "benchmark_residuals_inspected_before_freeze": false,
+    "leakage_audit_status": "LOCKED"
+  },
+  "cryptographic_signatures": {
+    "scripts/stage77_structural_ensemble_breakthrough/06_relaxation_features.py": "f6e17a65c596673a983e7331734366a19dc6ad219afa013a69bb36b5956c4d1b",
+    "scripts/stage77_structural_ensemble_breakthrough/07_hydration_model.py": "554902273bdc1940828a982f39a39b33a8701f8a2a99c6208571f6d6e00a28fb",
+    "scripts/stage77_structural_ensemble_breakthrough/08_dna_flexibility.py": "62154f45adcf158c8466043425ef0779068925af786ce095a05890fea329147a",
+    "scripts/stage77_structural_ensemble_breakthrough/09_foundation_embeddings.py": "0f0a7a6b25e70213b4cea27b290f6bb2bb276a6db27bdda1fe77b3f880c9af35",
+    "scripts/stage77_structural_ensemble_breakthrough/10_state_delta_representation.py": "3deace29bcf2711e9c8dc9340ba102789e30990c13476baac0caf12ba0aeeb86",
+    "scripts/stage77_structural_ensemble_breakthrough/12_extreme_event_model.py": "699b438b82c59ba440eb0c5480f86d4de4dc7c96871270f09299a66e5d05136e",
+    "scripts/stage77_structural_ensemble_breakthrough/13_evidence_calibration.py": "15138c7a7c27d9881efb1689b12810a32c691b13b2c59bffa975a3e5ef8c9653",
+    "results/stage77/stage77_state_delta_dev.parquet": "82c2186d20e54acc1cb0a9f30e203bcc6c073fb287f7c7fb672c9079ae3ba581",
+    "results/stage77/stage77_calibrated_corrections_dev.npy": "bdb0b43cc254f6fb9e03f786e859d636496353e9645c7a1b2b852561dbffc680",
+    "results/stage77/STAGE77_EVIDENCE_CALIBRATION.csv": "36fba466fc73dc0172ace36a2f9b5bc11046d553e1364fa29732d9d006e179d9"
+  }
+}

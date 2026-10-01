@@ -1,0 +1,42 @@
+[
+  {
+    "battery_name": "Random Complete-Complex Holdouts",
+    "iterations": 1000,
+    "mean_delta_sse": -0.921006754748093,
+    "median_delta_sse": -0.8924923337403357,
+    "win_rate_pct": 64.3,
+    "p_value": 0.357
+  },
+  {
+    "battery_name": "Adversarial Complete-Complex Holdouts",
+    "iterations": 500,
+    "mean_delta_sse": 0.008277247702163777,
+    "median_delta_sse": 0.04436746792248414,
+    "win_rate_pct": 49.2,
+    "p_value": 0.508
+  },
+  {
+    "battery_name": "Mutation-Family Complete-Complex Holdouts",
+    "iterations": 500,
+    "mean_delta_sse": -0.6661323143413277,
+    "median_delta_sse": -0.5184750911248557,
+    "win_rate_pct": 69.2,
+    "p_value": 0.308
+  },
+  {
+    "battery_name": "Transformation-Family Complete-Complex Holdouts",
+    "iterations": 500,
+    "mean_delta_sse": -0.7349516387226613,
+    "median_delta_sse": -0.7043292834742658,
+    "win_rate_pct": 62.6,
+    "p_value": 0.374
+  },
+  {
+    "battery_name": "High-OOD Complete-Complex Holdouts",
+    "iterations": 500,
+    "mean_delta_sse": -3.2616422375626435,
+    "median_delta_sse": -3.348675513706084,
+    "win_rate_pct": 82.6,
+    "p_value": 0.174
+  }
+]

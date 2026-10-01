@@ -1,0 +1,6 @@
+battery_name,iterations,mean_delta_sse,median_delta_sse,win_rate_pct,p_value
+Random Complete-Complex Holdouts,1000,-0.921006754748093,-0.8924923337403357,64.3,0.357
+Adversarial Complete-Complex Holdouts,500,0.008277247702163777,0.04436746792248414,49.2,0.508
+Mutation-Family Complete-Complex Holdouts,500,-0.6661323143413277,-0.5184750911248557,69.2,0.308
+Transformation-Family Complete-Complex Holdouts,500,-0.7349516387226613,-0.7043292834742658,62.6,0.374
+High-OOD Complete-Complex Holdouts,500,-3.2616422375626435,-3.348675513706084,82.6,0.174

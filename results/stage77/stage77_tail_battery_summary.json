@@ -1,0 +1,64 @@
+{
+  "stage": 77,
+  "tail_battery_1000_runs": {
+    "win_rate_pct": 65.2,
+    "mean_delta_sse": -1.1455999756907445,
+    "median_delta_sse": -1.2650150303073815
+  },
+  "tier_decomposition": [
+    {
+      "error_tier": "Normal (|e| < 1.0)",
+      "sample_count": 921,
+      "percentage_of_total": 78.05084745762711,
+      "stage76_sse": 220.4531559121405,
+      "stage77_sse": 216.4992414065039,
+      "delta_sse": -3.9539145056365896,
+      "pct_reduction": -1.7935395341822118
+    },
+    {
+      "error_tier": "Moderate (1.0 <= |e| < 2.0)",
+      "sample_count": 197,
+      "percentage_of_total": 16.694915254237287,
+      "stage76_sse": 371.32279211497706,
+      "stage77_sse": 372.6036171849759,
+      "delta_sse": 1.2808250699988548,
+      "pct_reduction": 0.34493575325757486
+    },
+    {
+      "error_tier": "Strong (2.0 <= |e| < 3.0)",
+      "sample_count": 40,
+      "percentage_of_total": 3.389830508474576,
+      "stage76_sse": 252.2617953127746,
+      "stage77_sse": 251.5251281130296,
+      "delta_sse": -0.7366671997449998,
+      "pct_reduction": -0.2920248778978284
+    },
+    {
+      "error_tier": "Extreme (|e| >= 3.0)",
+      "sample_count": 22,
+      "percentage_of_total": 1.864406779661017,
+      "stage76_sse": 437.8986919790144,
+      "stage77_sse": 436.4334680127103,
+      "delta_sse": -1.4652239663041087,
+      "pct_reduction": -0.3346034124199501
+    },
+    {
+      "error_tier": "All Severe Tail (|e| >= 2.0)",
+      "sample_count": 62,
+      "percentage_of_total": 5.2542372881355925,
+      "stage76_sse": 690.1604872917891,
+      "stage77_sse": 687.95859612574,
+      "delta_sse": -2.2018911660491085,
+      "pct_reduction": -0.3190404560378988
+    },
+    {
+      "error_tier": "Overall Population",
+      "sample_count": 1180,
+      "percentage_of_total": 100.0,
+      "stage76_sse": 1281.9364353189067,
+      "stage77_sse": 1277.06145471722,
+      "delta_sse": -4.87498060168673,
+      "pct_reduction": -0.3802825528142496
+    }
+  ]
+}

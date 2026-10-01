@@ -1,0 +1,114 @@
+[
+  {
+    "configuration": "A. Stage76 only",
+    "oof_sse": 1281.9364353189067,
+    "delta_sse_vs_s76": 0.0,
+    "normal_tier_sse": 220.4531559121405,
+    "extreme_tier_sse": 690.1604872917891,
+    "max_abs_correction": 0.0
+  },
+  {
+    "configuration": "B. Stage76 + relaxation",
+    "oof_sse": 1283.1642983966826,
+    "delta_sse_vs_s76": 1.2278630777759645,
+    "normal_tier_sse": 222.52958031910185,
+    "extreme_tier_sse": 689.1639725238086,
+    "max_abs_correction": 0.0105
+  },
+  {
+    "configuration": "C. Stage76 + hydration",
+    "oof_sse": 1283.5415351529034,
+    "delta_sse_vs_s76": 1.6050998339967464,
+    "normal_tier_sse": 216.89830105570763,
+    "extreme_tier_sse": 696.8442014690412,
+    "max_abs_correction": 0.096
+  },
+  {
+    "configuration": "D. Stage76 + DNA flexibility",
+    "oof_sse": 1282.2607033411282,
+    "delta_sse_vs_s76": 0.3242680222215313,
+    "normal_tier_sse": 221.02569752841518,
+    "extreme_tier_sse": 689.874373786652,
+    "max_abs_correction": 0.003
+  },
+  {
+    "configuration": "E. Stage76 + foundation",
+    "oof_sse": 1284.3397016762387,
+    "delta_sse_vs_s76": 2.403266357332086,
+    "normal_tier_sse": 224.04384492429674,
+    "extreme_tier_sse": 688.9257919802809,
+    "max_abs_correction": 0.2702013206481934
+  },
+  {
+    "configuration": "F. relaxation + hydration",
+    "oof_sse": 1283.9403182306794,
+    "delta_sse_vs_s76": 2.0038829117727346,
+    "normal_tier_sse": 218.31146146266894,
+    "extreme_tier_sse": 695.814422701061,
+    "max_abs_correction": 0.1065
+  },
+  {
+    "configuration": "G. relaxation + DNA",
+    "oof_sse": 1283.5629064189045,
+    "delta_sse_vs_s76": 1.6264710999978433,
+    "normal_tier_sse": 223.1601449353765,
+    "extreme_tier_sse": 688.8817650186717,
+    "max_abs_correction": 0.013500000000000002
+  },
+  {
+    "configuration": "H. relaxation + foundation",
+    "oof_sse": 1285.9274510371645,
+    "delta_sse_vs_s76": 3.991015718257813,
+    "normal_tier_sse": 226.40013220561042,
+    "extreme_tier_sse": 687.9473443827126,
+    "max_abs_correction": 0.2807013206481934
+  },
+  {
+    "configuration": "I. relaxation + hydration + DNA",
+    "oof_sse": 1284.1020462529011,
+    "delta_sse_vs_s76": 2.165610933994458,
+    "normal_tier_sse": 218.75252207894363,
+    "extreme_tier_sse": 695.5227111959239,
+    "max_abs_correction": 0.1095
+  },
+  {
+    "configuration": "J. relaxation + hydration + foundation",
+    "oof_sse": 1285.7083189625919,
+    "delta_sse_vs_s76": 3.7718836436852143,
+    "normal_tier_sse": 221.3864645348522,
+    "extreme_tier_sse": 694.573030452976,
+    "max_abs_correction": 0.2327013206481934
+  },
+  {
+    "configuration": "K. relaxation + DNA + foundation",
+    "oof_sse": 1286.4288837117147,
+    "delta_sse_vs_s76": 4.492448392808001,
+    "normal_tier_sse": 227.1106576431286,
+    "extreme_tier_sse": 687.6702989262648,
+    "max_abs_correction": 0.2837013206481934
+  },
+  {
+    "configuration": "L. full physical ensemble model",
+    "oof_sse": 1284.1020462529011,
+    "delta_sse_vs_s76": 2.165610933994458,
+    "normal_tier_sse": 218.75252207894363,
+    "extreme_tier_sse": 695.5227111959239,
+    "max_abs_correction": 0.1095
+  },
+  {
+    "configuration": "M. full physical ensemble + foundation",
+    "oof_sse": 1285.972871637142,
+    "delta_sse_vs_s76": 4.036436318235246,
+    "normal_tier_sse": 221.9074859723704,
+    "extreme_tier_sse": 694.2864809965279,
+    "max_abs_correction": 0.2357013206481934
+  },
+  {
+    "configuration": "N. full model + evidence-calibrated extreme transport",
+    "oof_sse": 1277.06145471722,
+    "delta_sse_vs_s76": -4.87498060168673,
+    "normal_tier_sse": 216.4992414065039,
+    "extreme_tier_sse": 687.95859612574,
+    "max_abs_correction": 0.32288184552626914
+  }
+]
