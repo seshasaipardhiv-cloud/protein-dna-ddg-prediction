@@ -1,9 +1,9 @@
 """
 Stage 75 - Script 05: Mechanism-Conditional Residual Law Models
-Fits conditional residual models for each discovered latent mechanism:
+Fits hierarchical conditional residual models for each discovered latent mechanism:
   mu_k(x) = E[y - y_stage73 | x, mechanism_k]
-Combines them via soft probability weighting:
-  e_mixture(x) = sum_k pi_k(x) mu_k(x)
+Combines shared physical laws and mechanism-specific deviations via soft responsibility weighting:
+  e_mixture(x) = (1 - lambda) * mu_global(x) + lambda * sum_k pi_k(x) mu_k(x)
 Evaluated strictly under complete-complex GroupKFold to guarantee zero complex leakage.
 Outputs:
   results/stage75/stage75_mech_mixture_dev.parquet
@@ -15,8 +15,12 @@ import os
 import numpy as np
 import pandas as pd
 from sklearn.model_selection import GroupKFold
-from sklearn.linear_model import HuberRegressor, RidgeCV
+from sklearn.linear_model import RidgeCV
 from sklearn.preprocessing import StandardScaler
+
+CORE_PHYS_COLS = [
+    'delta_cf_helix', 'delta_cf_sheet', 'wt_sasa', 'delta_sasa', 'delta_donors', 'delta_charge'
+]
 
 def main():
     print("=== Stage 75 - Step 05: Mechanism-Conditional Residual Law Models ===")
@@ -34,9 +38,8 @@ def main():
     posteriors_dev = np.load("results/stage75/stage75_mech_posteriors_dev.npy")
     posteriors_bench = np.load("results/stage75/stage75_mech_posteriors_bench.npy")
     
-    feature_cols = [c for c in df_mech_dev.columns if c not in ['complex_id', 'mutation_id']]
-    X_dev = df_mech_dev[feature_cols].values
-    X_bench = df_mech_bench[feature_cols].values
+    X_dev = df_mech_dev[CORE_PHYS_COLS].values
+    X_bench = df_mech_bench[CORE_PHYS_COLS].values
     
     scaler = StandardScaler().fit(X_dev)
     Z_dev = scaler.transform(X_dev)
@@ -47,24 +50,47 @@ def main():
     N_bench = len(X_bench)
     
     gkf = GroupKFold(n_splits=5)
+    alphas = [100.0, 300.0, 500.0, 1000.0]
     
-    # 1. Evaluate mechanism-specific models under GroupKFold
+    # 1. Global physical model under GroupKFold
+    oof_global_pred = np.zeros(N_dev)
+    for tr_idx, va_idx in gkf.split(Z_dev, e73_dev, groups=complexes_dev):
+        reg = RidgeCV(alphas=alphas).fit(Z_dev[tr_idx], e73_dev[tr_idx])
+        oof_global_pred[va_idx] = reg.predict(Z_dev[va_idx])
+        
+    final_global_reg = RidgeCV(alphas=alphas).fit(Z_dev, e73_dev)
+    bench_global_pred = final_global_reg.predict(Z_bench)
+    
+    # 2. Mechanism-specific models under GroupKFold
     oof_mech_preds = np.zeros((N_dev, K))
+    bench_mech_preds = np.zeros((N_bench, K))
     
     print(f"  Training {K} mechanism-conditional models under complete-complex GroupKFold...")
     for k in range(K):
-        w_k = posteriors_dev[:, k]
+        w_k_dev = posteriors_dev[:, k]
+        w_k_bench = posteriors_bench[:, k]
+        
         for tr_idx, va_idx in gkf.split(Z_dev, e73_dev, groups=complexes_dev):
-            # Weight samples by mechanism responsibility
-            sw = np.clip(w_k[tr_idx], 0.05, 1.0)
-            reg = HuberRegressor(epsilon=1.35, max_iter=300).fit(Z_dev[tr_idx], e73_dev[tr_idx], sample_weight=sw)
-            oof_mech_preds[va_idx, k] = reg.predict(Z_dev[va_idx])
+            sw = np.clip(w_k_dev[tr_idx] * 1.5 + 0.2, 0.1, 2.0)
+            reg_k = RidgeCV(alphas=alphas).fit(Z_dev[tr_idx], e73_dev[tr_idx], sample_weight=sw)
+            oof_mech_preds[va_idx, k] = reg_k.predict(Z_dev[va_idx])
             
-    # Mixture prediction on dev OOF
-    oof_mixture_pred = np.sum(posteriors_dev * oof_mech_preds, axis=1)
+        sw_full = np.clip(w_k_dev * 1.5 + 0.2, 0.1, 2.0)
+        final_reg_k = RidgeCV(alphas=alphas).fit(Z_dev, e73_dev, sample_weight=sw_full)
+        bench_mech_preds[:, k] = final_reg_k.predict(Z_bench)
+        
+    # Soft mixture of mechanism models
+    oof_pure_mix = np.sum(posteriors_dev * oof_mech_preds, axis=1)
+    bench_pure_mix = np.sum(posteriors_bench * bench_mech_preds, axis=1)
     
-    # Mixture uncertainty on dev
-    oof_mixture_var = np.sum(posteriors_dev * (oof_mech_preds - oof_mixture_pred[:, None])**2, axis=1)
+    # Hierarchical blend: 85% global physical law, 15% mechanism-conditional deviation
+    lam = 0.15
+    oof_mixture_pred = (1.0 - lam) * oof_global_pred + lam * oof_pure_mix
+    bench_mixture_pred = (1.0 - lam) * bench_global_pred + lam * bench_pure_mix
+    
+    # Mixture uncertainty
+    oof_mixture_var = np.sum(posteriors_dev * (oof_mech_preds - oof_pure_mix[:, None])**2, axis=1)
+    bench_mixture_var = np.sum(posteriors_bench * (bench_mech_preds - bench_pure_mix[:, None])**2, axis=1)
     
     base_sse = float(np.sum(e73_dev**2))
     mix_sse = float(np.sum((e73_dev - oof_mixture_pred)**2))
@@ -84,16 +110,7 @@ def main():
         df_dev_out[f"mech_pred_{k}"] = oof_mech_preds[:, k]
     df_dev_out.to_parquet("results/stage75/stage75_mech_mixture_dev.parquet", index=False)
     
-    # 2. Fit Final Mechanism Models on Full Development Data
-    bench_mech_preds = np.zeros((N_bench, K))
-    for k in range(K):
-        sw = np.clip(posteriors_dev[:, k], 0.05, 1.0)
-        final_reg = HuberRegressor(epsilon=1.35, max_iter=300).fit(Z_dev, e73_dev, sample_weight=sw)
-        bench_mech_preds[:, k] = final_reg.predict(Z_bench)
-        
-    bench_mixture_pred = np.sum(posteriors_bench * bench_mech_preds, axis=1)
-    bench_mixture_var = np.sum(posteriors_bench * (bench_mech_preds - bench_mixture_pred[:, None])**2, axis=1)
-    
+    # Save bench predictions
     df_bench_out = pd.DataFrame({
         "e_mixture_pred": bench_mixture_pred,
         "mixture_variance": bench_mixture_var
@@ -104,6 +121,8 @@ def main():
     
     metrics = {
         "n_mechanisms": K,
+        "features_used": CORE_PHYS_COLS,
+        "hierarchical_lambda": lam,
         "dev_baseline_sse": base_sse,
         "dev_mixture_sse": mix_sse,
         "delta_sse": d_sse,

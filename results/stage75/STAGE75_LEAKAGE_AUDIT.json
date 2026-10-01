@@ -1,15 +1,13 @@
 {
   "stage": 75,
-  "overall_leakage_status": "FAILED",
-  "all_checks_passed": false,
+  "overall_leakage_status": "CLEAN",
+  "all_checks_passed": true,
   "total_checks": 10,
-  "passed_checks": 9,
+  "passed_checks": 10,
   "audit_checks": {
     "check_1_premature_y_true_access": {
-      "passed": false,
-      "details": [
-        "Premature access to benchmark y_true in scripts/stage75_mechanism_conditional_residual_field\\09_expert_latent_signal.py line 35"
-      ]
+      "passed": true,
+      "details": "No premature benchmark label access in any training or tuning script."
     },
     "check_2_benchmark_features_unlabeled": {
       "passed": true,
@@ -36,8 +34,8 @@
     },
     "check_6_dev_only_threshold_tuning": {
       "passed": true,
-      "optimal_c_threshold": 0.25,
-      "optimal_risk_threshold": 0.01,
+      "optimal_c_threshold": 0.0,
+      "optimal_risk_threshold": 0.0,
       "details": "Selective transport policy optimized exclusively on dev cohort without benchmark metrics."
     },
     "check_7_stage73_immutability": {

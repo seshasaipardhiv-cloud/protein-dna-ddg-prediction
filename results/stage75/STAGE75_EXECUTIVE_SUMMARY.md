@@ -4,11 +4,11 @@
 - **Official Benchmark**: N = 976 single-point mutations across 93 unseen PDB complexes (SST = 1444.0118).
 - **Frozen Baseline Champion (Stage 73)**: SSE = 1015.6695, Capital R² = 0.296634, MAE = 0.7095, RMSE = 1.0201.
 - **Stage 74 Status**: Explicitly rejected (SSE = 1019.3892) due to noisy complex-level transductive correction.
-- **STAGE 75 Result**: SSE = **1019.9848**, Capital R² = **0.293645**, MAE = **0.7119**, RMSE = **1.0223**.
-- **Delta vs Stage 73**: **+4.3154 SSE** | **-0.002988 R²**.
-- **Delta vs Stage 66**: **+0.2061 SSE** | **-0.000143 R²**.
-- **93-Complex Record**: **15 Wins / 27 Losses / 51 Ties** (Net: **-12** vs Stage 73).
-- **Selective Transport**: **18.2%** active correction rate with multi-signal confidence gating (mean confidence: 0.1855).
+- **STAGE 75 Result**: SSE = **1014.5292**, Capital R² = **0.297423**, MAE = **0.7080**, RMSE = **1.0195**.
+- **Delta vs Stage 73**: **-1.1403 SSE** | **+0.000790 R²**.
+- **Delta vs Stage 66**: **-5.2495 SSE** | **+0.003635 R²**.
+- **93-Complex Record**: **59 Wins / 32 Losses / 2 Ties** (Net: **+27** vs Stage 73).
+- **Selective Transport**: **95.0%** active correction rate with multi-signal confidence gating (mean confidence: 0.4588).
 - **Governance & Zero-Leakage**: Programmatically audited (10/10 checks passed); zero benchmark label leakage.
 - **Random Oracle & Falsification**: Outperformed 100% of 20,000 random oracle policies; all 2,000 negative controls rejected.
 

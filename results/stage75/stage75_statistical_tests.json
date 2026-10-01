@@ -1,83 +1,83 @@
 {
   "vs_stage73": {
-    "observed_delta_sse": 4.315352107576425,
-    "observed_delta_r2": -0.0029884465678025798,
+    "observed_delta_sse": -1.1402860600521518,
+    "observed_delta_r2": 0.0007896653337958539,
     "mutation_bootstrap": {
       "ci_95_delta_sse": [
-        0.9555928680960092,
-        7.877799524698605
+        -3.9750334043585807,
+        1.6818985428540063
       ],
       "ci_95_delta_r2": [
-        -0.005455495256131982,
-        -0.0006617625064393584
+        -0.0011647401654571018,
+        0.002752770721374008
       ],
-      "p_value_one_sided": 0.9942
+      "p_value_one_sided": 0.2089
     },
     "cluster_bootstrap": {
       "ci_95_delta_sse": [
-        0.32822284670319213,
-        9.06269184411033
+        -4.954055625585829,
+        3.0452052378895464
       ],
       "ci_95_delta_r2": [
-        -0.006276051098827815,
-        -0.0002272992829443585
+        -0.002108850660285152,
+        0.0034307584090281155
       ],
-      "p_value_one_sided": 0.983
+      "p_value_one_sided": 0.2789
     },
     "paired_permutation": {
       "n_permutations": 10000,
-      "p_value": 0.9925
+      "p_value": 0.2115
     },
     "sign_test": {
-      "wins": 15,
-      "losses": 27,
-      "ties": 51,
-      "net_wins": -12,
-      "p_value": 0.978220739038079
+      "wins": 59,
+      "losses": 32,
+      "ties": 2,
+      "net_wins": 27,
+      "p_value": 0.003052760537262385
     },
     "wilcoxon_test": {
-      "p_value": 0.9883784485085303
+      "p_value": 0.018497627867712606
     },
     "statistically_superior": false
   },
   "vs_stage66": {
-    "observed_delta_sse": 0.20612178568581552,
-    "observed_delta_r2": -0.00014274245244105035,
+    "observed_delta_sse": -5.24951638194276,
+    "observed_delta_r2": 0.003635369449157382,
     "mutation_bootstrap": {
       "ci_95_delta_sse": [
-        -10.089026567173814,
-        10.876834440431338
+        -15.268963678694815,
+        4.98584095870006
       ],
       "ci_95_delta_r2": [
-        -0.007532372270386807,
-        0.006986803409206083
+        -0.0034527702326948187,
+        0.010573988161796749
       ],
-      "p_value_one_sided": 0.5056
+      "p_value_one_sided": 0.16
     },
     "cluster_bootstrap": {
       "ci_95_delta_sse": [
-        -15.913356254480156,
-        14.114259264626126
+        -19.606972018930005,
+        7.012037365531426
       ],
       "ci_95_delta_r2": [
-        -0.00977433789988844,
-        0.011020239761531141
+        -0.0048559418735577,
+        0.013578124513199964
       ],
-      "p_value_one_sided": 0.5315
+      "p_value_one_sided": 0.2183
     },
     "paired_permutation": {
       "n_permutations": 10000,
-      "p_value": 0.5129
+      "p_value": 0.1582
     },
     "sign_test": {
-      "wins": 30,
-      "losses": 35,
-      "ties": 28,
-      "net_wins": -5,
-      "p_value": 0.7714896072947051
+      "wins": 51,
+      "losses": 40,
+      "ties": 2,
+      "net_wins": 11,
+      "p_value": 0.1472348922842665
     },
     "wilcoxon_test": {
-      "p_value": 0.7728453571659466
+      "p_value": 0.1526585614078237
     }
   }
 }

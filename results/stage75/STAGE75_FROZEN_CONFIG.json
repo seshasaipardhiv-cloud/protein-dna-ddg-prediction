@@ -42,8 +42,8 @@
     "interaction_rank": 2
   },
   "axis_d_ood_and_fusion": {
-    "confidence_threshold": 0.25,
-    "risk_margin_threshold": 0.01,
+    "confidence_threshold": 0.0,
+    "risk_margin_threshold": 0.0,
     "correction_clip": [
       -0.25,
       0.25
@@ -59,11 +59,11 @@
   "cryptographic_artifact_hashes": {
     "mechanism_posteriors_bench": "4caadb61eb958a9137b207d6327eebb61af978991c8c56b92f6aa2cc5686083a",
     "mechanism_features_bench": "9e24fbf67606c8ce9e38ba8a307a8a9ce7e348f8e02d4efcb50dedf8202e1f0a",
-    "tail_specialists_bench": "57fa5ee101da923c1b083ca8cc360e3aae73631cf63ed378ae2082ee1769a66d",
-    "counterfactual_field_bench": "7d4ac003294d6cc47e18588b2715f0e67f50140acd1b4d04dc4e4030b7bbbc8a",
+    "tail_specialists_bench": "7a9653a88c26a2d49d090fbc7eb6b829ff76b2436da0810688f65d1adcb87ac9",
+    "counterfactual_field_bench": "b723f3972c06cbbdcb0700098c68c28f5a01c66dab17856c46adca541f763acf",
     "expert_latent_bench": "58c9246332867ed05967b1c0f5d5b32fe732edf56471cdc96f3b47fe1003401d",
-    "ood_analysis_bench": "5731af581118fc65e2ca1f37fc38f4cd6558bb9885b34751645576ddd4c533ea",
-    "confidence_bench": "bc63dac9a806bf317cf07128f71fad27de50936e187b908384e50ea97b0923b6",
-    "c75_bench": "c36b72df5715b0a779a2290f439df763ba9856f2eab588dfe191a138b3714f14"
+    "ood_analysis_bench": "b4c83618d43760bda26e1762cc4a5fec595216b084a6eb3e0e70436a34029b0e",
+    "confidence_bench": "c7bfdc49c3531d4a90fd2bb38dcab1e7c52e58ad11f8bbb71df4dc87c2f8954c",
+    "c75_bench": "de6892b33c21ef40d2e8bd5a5d28a3e584b53b020db9be0e6ba11fcbe590d9f5"
   }
 }

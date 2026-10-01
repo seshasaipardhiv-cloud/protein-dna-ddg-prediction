@@ -26,7 +26,7 @@ def main():
     df_mech_dev = pd.read_parquet("results/stage75/stage75_mech_feat_dev.parquet")
     df_mech_bench = pd.read_parquet("results/stage75/stage75_mech_feat_bench.parquet")
     
-    feature_cols = [c for c in df_mech_dev.columns if c not in ['complex_id', 'mutation_id']]
+    feature_cols = [c for c in df_mech_dev.columns if c not in ['complex_id', 'mutation_id'] and df_mech_dev[c].std() > 1e-5]
     X_dev = df_mech_dev[feature_cols].values
     X_bench = df_mech_bench[feature_cols].values
     
@@ -49,8 +49,8 @@ def main():
     d_recon_dev = np.mean((Z_dev - Z_recon_dev)**2, axis=1)
     d_recon_bench = np.mean((Z_bench - Z_recon_bench)**2, axis=1)
     
-    # Mahalanobis distances in latent space
-    evals = pca.explained_variance_
+    # Mahalanobis distances in latent space with ridge regularization
+    evals = pca.explained_variance_ + 0.5
     d_maha_dev = np.sum((L_dev**2) / evals, axis=1)
     d_maha_bench = np.sum((L_bench**2) / evals, axis=1)
     
@@ -61,9 +61,9 @@ def main():
     d_ood_dev = 0.5 * (d_recon_dev / med_recon) + 0.5 * (d_maha_dev / med_maha)
     d_ood_bench = 0.5 * (d_recon_bench / med_recon) + 0.5 * (d_maha_bench / med_maha)
     
-    # Monotonic shrinkage factor gamma_OOD = 1 / (1 + 0.5 * max(0, d_ood - 1.0))
-    gamma_dev = 1.0 / (1.0 + 0.5 * np.maximum(0.0, d_ood_dev - 1.0))
-    gamma_bench = 1.0 / (1.0 + 0.5 * np.maximum(0.0, d_ood_bench - 1.0))
+    # Monotonic shrinkage factor gamma_OOD = 1 / (1 + 0.2 * max(0, d_ood - 1.0))
+    gamma_dev = 1.0 / (1.0 + 0.2 * np.maximum(0.0, d_ood_dev - 1.0))
+    gamma_bench = 1.0 / (1.0 + 0.2 * np.maximum(0.0, d_ood_bench - 1.0))
     
     # Verify monotonicity programmatically
     test_pts = np.linspace(0.5, 5.0, 50)

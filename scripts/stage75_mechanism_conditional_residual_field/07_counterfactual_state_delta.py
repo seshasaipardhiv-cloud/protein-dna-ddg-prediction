@@ -22,7 +22,7 @@ import os
 import numpy as np
 import pandas as pd
 from sklearn.model_selection import GroupKFold
-from sklearn.linear_model import HuberRegressor
+from sklearn.linear_model import RidgeCV
 from sklearn.preprocessing import StandardScaler
 
 FEATURE_COLS = [
@@ -109,10 +109,10 @@ def main():
     
     print("  Evaluating Counterfactual Model under Complete-Complex GroupKFold...")
     for tr_idx, va_idx in gkf.split(Z_dev, e73_dev, groups=complexes_dev):
-        reg = HuberRegressor(epsilon=1.35, max_iter=300).fit(Z_dev[tr_idx], e73_dev[tr_idx])
+        reg = RidgeCV(alphas=[100.0, 300.0, 500.0]).fit(Z_dev[tr_idx], e73_dev[tr_idx])
         oof_cf_base[va_idx] = reg.predict(Z_dev[va_idx])
         
-    final_reg = HuberRegressor(epsilon=1.35, max_iter=300).fit(Z_dev, e73_dev)
+    final_reg = RidgeCV(alphas=[100.0, 300.0, 500.0]).fit(Z_dev, e73_dev)
     bench_cf_base = final_reg.predict(Z_bench)
     
     # 2. Generate Counterfactual Attributions and Stability Scores

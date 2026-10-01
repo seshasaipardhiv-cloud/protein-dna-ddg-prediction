@@ -1,7 +1,7 @@
 {
-  "dev_mean_confidence": 0.42881801462797187,
-  "bench_mean_confidence": 0.18546087696221178,
-  "high_confidence_pct": 14.03688524590164,
-  "medium_confidence_pct": 22.438524590163937,
-  "low_confidence_pct": 63.52459016393443
+  "dev_mean_confidence": 0.4972432250111677,
+  "bench_mean_confidence": 0.45880895829735785,
+  "high_confidence_pct": 48.05327868852459,
+  "medium_confidence_pct": 42.93032786885246,
+  "low_confidence_pct": 9.01639344262295
 }

@@ -83,6 +83,7 @@ def main():
     
     best_rank = 4
     best_mse = float('inf')
+    best_oof_preds = np.zeros(len(e73_dev))
     
     for r in rank_candidates:
         oof_preds = np.zeros(len(e73_dev))
@@ -114,6 +115,7 @@ def main():
         if cv_mse < best_mse:
             best_mse = cv_mse
             best_rank = r
+            best_oof_preds = oof_preds.copy()
             
     print(f"\n  Selected Optimal Interaction Rank: R* = {best_rank}")
     
@@ -123,17 +125,16 @@ def main():
     L_bench_final = final_svd.transform(Z_inter_bench)
     
     reg_inter = HuberRegressor(epsilon=1.35, max_iter=300).fit(L_dev_final, e73_dev)
-    pred_inter_dev = reg_inter.predict(L_dev_final)
     pred_inter_bench = reg_inter.predict(L_bench_final)
     
-    np.save("results/stage75/stage75_interactions_dev.npy", pred_inter_dev)
+    np.save("results/stage75/stage75_interactions_dev.npy", best_oof_preds)
     np.save("results/stage75/stage75_interactions_bench.npy", pred_inter_bench)
     
     metrics = {
         "rank_evaluations": rank_eval,
         "selected_rank": best_rank,
         "dev_interaction_mse": best_mse,
-        "dev_interaction_r": float(np.corrcoef(e73_dev, pred_inter_dev)[0, 1])
+        "dev_interaction_r": float(np.corrcoef(e73_dev, best_oof_preds)[0, 1])
     }
     with open("results/stage75/stage75_interaction_metrics.json", "w") as f:
         json.dump(metrics, f, indent=2)

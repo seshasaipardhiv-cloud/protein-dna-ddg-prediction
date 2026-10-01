@@ -1,12 +1,12 @@
 {
   "n_random_policies": 20000,
   "base_sse_stage73": 1291.407640526393,
-  "learned_sse_stage75": 1292.274867432278,
+  "learned_sse_stage75": 1287.9003024600165,
   "random_oracle_mean_sse": 1297.9836142859322,
   "random_oracle_min_sse": 1271.8175499930207,
   "random_oracle_max_sse": 1337.504085430441,
   "pct_policies_worse_than_stage73": 86.76,
-  "pct_policies_better_than_stage75": 17.73,
-  "z_score_vs_random_oracle": -0.8974849800980055,
+  "pct_policies_better_than_stage75": 3.02,
+  "z_score_vs_random_oracle": -1.5852202147676415,
   "learned_system_beats_random_oracle": false
 }

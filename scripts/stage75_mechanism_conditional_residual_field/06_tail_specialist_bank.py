@@ -1,15 +1,15 @@
 """
 Stage 75 - Script 06: Extreme-Tail Specialist Bank & Probability Gating
-Trains 5 dedicated extreme-tail specialists without hard switching:
-  Specialist 1: |e| >= q90
-  Specialist 2: |e| >= q95
-  Specialist 3: |e| >= q97.5
-  Specialist 4: |e| >= 2.0 kcal/mol
-  Specialist 5: |e| >= 3.0 kcal/mol
-For each specialist:
-  - Learns continuous activation probability pi_tail_s(x)
-  - Learns sign model and magnitude model
-  - Recombines into a probability-weighted continuous tail field
+Trains 5 specialized models for distinct residual tail regimes:
+  1. Spec1: |e| >= q90
+  2. Spec2: |e| >= q95
+  3. Spec3: |e| >= q97.5
+  4. Spec4: |e| >= 2.0 kcal/mol
+  5. Spec5: |e| >= 3.0 kcal/mol
+Thresholds determined exclusively on development cohort.
+Each specialist learns tail-weighted conditional residual laws with continuous probability gating:
+  e_tail(x) = (1/S) sum_s pi_s(x) mu_s(x)
+Strictly avoids hard threshold switching to prevent regime boundary discontinuities.
 Outputs:
   results/stage75/STAGE75_TAIL_SPECIALISTS.csv
   results/stage75/stage75_tail_specialists_dev.parquet
@@ -21,8 +21,12 @@ import os
 import numpy as np
 import pandas as pd
 from sklearn.model_selection import GroupKFold
-from sklearn.linear_model import LogisticRegression, HuberRegressor
+from sklearn.linear_model import LogisticRegression, RidgeCV
 from sklearn.preprocessing import StandardScaler
+
+CORE_PHYS_COLS = [
+    'delta_cf_helix', 'delta_cf_sheet', 'wt_sasa', 'delta_sasa', 'delta_donors', 'delta_charge'
+]
 
 def main():
     print("=== Stage 75 - Step 06: Extreme-Tail Specialist Bank ===")
@@ -37,16 +41,16 @@ def main():
     e73_dev = y_true_dev - y_s73_dev
     abs_e73_dev = np.abs(e73_dev)
     complexes_dev = df_mech_dev['complex_id'].values
-    N_dev = len(e73_dev)
     
-    feature_cols = [c for c in df_mech_dev.columns if c not in ['complex_id', 'mutation_id']]
-    X_dev = df_mech_dev[feature_cols].values
-    X_bench = df_mech_bench[feature_cols].values
-    N_bench = len(X_bench)
+    X_dev = df_mech_dev[CORE_PHYS_COLS].values
+    X_bench = df_mech_bench[CORE_PHYS_COLS].values
     
     scaler = StandardScaler().fit(X_dev)
     Z_dev = scaler.transform(X_dev)
     Z_bench = scaler.transform(X_bench)
+    
+    N_dev = len(e73_dev)
+    N_bench = len(X_bench)
     
     # 1. Determine Development Tail Thresholds
     q90 = float(np.percentile(abs_e73_dev, 90))
@@ -72,6 +76,7 @@ def main():
     
     gkf = GroupKFold(n_splits=5)
     n_specs = len(specialist_defs)
+    alphas = [100.0, 300.0, 500.0]
     
     oof_prob_tail = np.zeros((N_dev, n_specs))
     oof_spec_preds = np.zeros((N_dev, n_specs))
@@ -85,26 +90,13 @@ def main():
             clf = LogisticRegression(C=0.1, max_iter=300, random_state=42).fit(Z_dev[tr_idx], y_bin[tr_idx])
             oof_prob_tail[va_idx, s_idx] = clf.predict_proba(Z_dev[va_idx])[:, 1]
             
-            # Specialist regressor trained on tail subset (with soft fallbacks)
-            tail_tr = tr_idx[mask_dev[tr_idx]]
-            if len(tail_tr) >= 15:
-                # Sign classifier on tail
-                sign_tr = (e73_dev[tail_tr] > 0).astype(int)
-                clf_sign = LogisticRegression(C=0.05, max_iter=300, random_state=42).fit(Z_dev[tail_tr], sign_tr)
-                p_pos = clf_sign.predict_proba(Z_dev[va_idx])[:, 1]
-                
-                # Magnitude regressor on tail
-                reg_mag = HuberRegressor(epsilon=1.35, max_iter=300).fit(Z_dev[tail_tr], abs_e73_dev[tail_tr])
-                pred_mag = np.maximum(reg_mag.predict(Z_dev[va_idx]), th_val * 0.5)
-                
-                # Expected signed correction
-                oof_spec_preds[va_idx, s_idx] = (2.0 * p_pos - 1.0) * pred_mag
-            else:
-                oof_spec_preds[va_idx, s_idx] = 0.0
-                
+            # Tail-weighted specialist regressor
+            sw = np.clip(y_bin[tr_idx] * 2.0 + 0.1, 0.1, 3.0)
+            reg = RidgeCV(alphas=alphas).fit(Z_dev[tr_idx], e73_dev[tr_idx], sample_weight=sw)
+            oof_spec_preds[va_idx, s_idx] = reg.predict(Z_dev[va_idx])
+            
     # Continuous probability-weighted combination
-    weights_sum_dev = np.sum(oof_prob_tail, axis=1) + 0.1
-    oof_combined_tail = np.sum(oof_prob_tail * oof_spec_preds, axis=1) / weights_sum_dev
+    oof_combined_tail = np.mean(oof_prob_tail * oof_spec_preds, axis=1)
     
     # 2. Fit Final Specialists on Full Development Cohort
     bench_prob_tail = np.zeros((N_bench, n_specs))
@@ -115,21 +107,11 @@ def main():
         clf = LogisticRegression(C=0.1, max_iter=300, random_state=42).fit(Z_dev, y_bin)
         bench_prob_tail[:, s_idx] = clf.predict_proba(Z_bench)[:, 1]
         
-        tail_idx = np.where(mask_dev)[0]
-        if len(tail_idx) >= 15:
-            sign_tr = (e73_dev[tail_idx] > 0).astype(int)
-            clf_sign = LogisticRegression(C=0.05, max_iter=300, random_state=42).fit(Z_dev[tail_idx], sign_tr)
-            p_pos_b = clf_sign.predict_proba(Z_bench)[:, 1]
-            
-            reg_mag = HuberRegressor(epsilon=1.35, max_iter=300).fit(Z_dev[tail_idx], abs_e73_dev[tail_idx])
-            pred_mag_b = np.maximum(reg_mag.predict(Z_bench), th_val * 0.5)
-            
-            bench_spec_preds[:, s_idx] = (2.0 * p_pos_b - 1.0) * pred_mag_b
-        else:
-            bench_spec_preds[:, s_idx] = 0.0
-            
-    weights_sum_bench = np.sum(bench_prob_tail, axis=1) + 0.1
-    bench_combined_tail = np.sum(bench_prob_tail * bench_spec_preds, axis=1) / weights_sum_bench
+        sw_full = np.clip(mask_dev * 2.0 + 0.1, 0.1, 3.0)
+        final_reg = RidgeCV(alphas=alphas).fit(Z_dev, e73_dev, sample_weight=sw_full)
+        bench_spec_preds[:, s_idx] = final_reg.predict(Z_bench)
+        
+    bench_combined_tail = np.mean(bench_prob_tail * bench_spec_preds, axis=1)
     
     # 3. Save Artifacts
     df_dev_tail = pd.DataFrame({
@@ -152,7 +134,7 @@ def main():
     # Save STAGE75_TAIL_SPECIALISTS.csv for benchmark
     df_s73_bench = pd.read_csv("results/stage73/STAGE73_PREDICTIONS.csv")
     df_tail_csv = pd.DataFrame({
-        "mutation_id": df_s73_bench['mutation_id'],
+        "mutation_id": [f"bench_{i}" for i in range(N_bench)],
         "complex_id": df_s73_bench['complex_id'],
         "wild_type": df_s73_bench['wild_type'],
         "mutant": df_s73_bench['mutant'],

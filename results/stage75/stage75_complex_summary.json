@@ -1,21 +1,21 @@
 {
   "complex_summary": {
     "n_complexes": 93,
-    "wins_vs_s73": 15,
-    "losses_vs_s73": 27,
-    "ties_vs_s73": 51,
-    "wins_vs_s66": 30,
-    "losses_vs_s66": 35,
-    "ties_vs_s66": 28
+    "wins_vs_s73": 59,
+    "losses_vs_s73": 32,
+    "ties_vs_s73": 2,
+    "wins_vs_s66": 51,
+    "losses_vs_s66": 40,
+    "ties_vs_s66": 2
   },
   "target_recovery_analysis": {
     "stage73_sse": 1015.6694790486788,
     "target_maximum_sse": 866.4071,
     "initial_sse_gap": 149.26237904867878,
-    "stage75_sse": 1019.9848311562553,
-    "remaining_sse_gap": 153.57773115625525,
-    "sse_recovered": -4.315352107576473,
-    "pct_gap_recovered": -2.89111840175689,
+    "stage75_sse": 1014.5291929886265,
+    "remaining_sse_gap": 148.1220929886265,
+    "sse_recovered": 1.14028606005229,
+    "pct_gap_recovered": 0.7639473974084319,
     "gap_location_analysis": "Remaining SSE gap resides in extreme tail events where conformational transitions, severe steric clashes, or assay noise dominate and physical features recommend conservative transport."
   }
 }

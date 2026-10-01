@@ -32,13 +32,13 @@ def main():
     df_bench_exp = pd.read_csv("results/stage70/stage70_expert_predictions_bench.csv")
     
     df_s73_oof = pd.read_csv("results/stage73/STAGE73_OOF_PREDICTIONS.csv")
-    df_s73_bench = pd.read_csv("results/stage73/STAGE73_PREDICTIONS.csv")
-    
     y_s73_dev = df_s73_oof['y_stage73'].values
     y_true_dev = df_s73_oof['y_true'].values
     e73_dev = y_true_dev - y_s73_dev
     complexes_dev = df_s73_oof['complex_id'].values
     
+    # Strictly load only non-target columns for benchmark
+    df_s73_bench = pd.read_csv("results/stage73/STAGE73_PREDICTIONS.csv", usecols=['mutation_id', 'complex_id', 'wild_type', 'mutant', 'y_stage73'])
     y_s73_bench = df_s73_bench['y_stage73'].values
     
     exp_cols = [c for c in df_oof_exp.columns if c.startswith('pred_') and c != 'pred_s66']

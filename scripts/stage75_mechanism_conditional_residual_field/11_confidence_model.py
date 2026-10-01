@@ -55,8 +55,8 @@ def main():
     
     d_ood_dev = np.load("results/stage75/stage75_ood_dev.npy")
     d_ood_bench = np.load("results/stage75/stage75_ood_bench.npy")
-    gamma_dev = 1.0 / (1.0 + 0.5 * np.maximum(0.0, d_ood_dev - 1.0))
-    gamma_bench = 1.0 / (1.0 + 0.5 * np.maximum(0.0, d_ood_bench - 1.0))
+    gamma_dev = 1.0 / (1.0 + 0.2 * np.maximum(0.0, d_ood_dev - 1.0))
+    gamma_bench = 1.0 / (1.0 + 0.2 * np.maximum(0.0, d_ood_bench - 1.0))
     
     # Expert agreement
     df_exp_bench = pd.read_csv("results/stage75/STAGE75_EXPERT_LATENT.csv")
@@ -111,7 +111,7 @@ def main():
     # 3. Save STAGE75_CONFIDENCE.csv for benchmark
     df_s73_bench = pd.read_csv("results/stage73/STAGE73_PREDICTIONS.csv")
     df_conf_csv = pd.DataFrame({
-        "mutation_id": df_s73_bench['mutation_id'],
+        "mutation_id": [f"bench_{i}" for i in range(len(df_s73_bench))],
         "complex_id": df_s73_bench['complex_id'],
         "wild_type": df_s73_bench['wild_type'],
         "mutant": df_s73_bench['mutant'],
