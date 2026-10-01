@@ -2,41 +2,41 @@
   {
     "battery_name": "Random Complete-Complex Holdouts",
     "iterations": 1000,
-    "mean_delta_sse": -0.921006754748093,
-    "median_delta_sse": -0.8924923337403357,
-    "win_rate_pct": 64.3,
-    "p_value": 0.357
+    "mean_delta_sse": -0.1383399639990496,
+    "median_delta_sse": -0.12681455480522175,
+    "win_rate_pct": 61.4,
+    "p_value": 0.386
   },
   {
     "battery_name": "Adversarial Complete-Complex Holdouts",
     "iterations": 500,
-    "mean_delta_sse": 0.008277247702163777,
-    "median_delta_sse": 0.04436746792248414,
-    "win_rate_pct": 49.2,
-    "p_value": 0.508
+    "mean_delta_sse": -0.07744392253982187,
+    "median_delta_sse": -0.07415227108944578,
+    "win_rate_pct": 56.0,
+    "p_value": 0.44
   },
   {
     "battery_name": "Mutation-Family Complete-Complex Holdouts",
     "iterations": 500,
-    "mean_delta_sse": -0.6661323143413277,
-    "median_delta_sse": -0.5184750911248557,
-    "win_rate_pct": 69.2,
-    "p_value": 0.308
+    "mean_delta_sse": -0.06723079185931799,
+    "median_delta_sse": -0.02769501878863423,
+    "win_rate_pct": 54.0,
+    "p_value": 0.46
   },
   {
     "battery_name": "Transformation-Family Complete-Complex Holdouts",
     "iterations": 500,
-    "mean_delta_sse": -0.7349516387226613,
-    "median_delta_sse": -0.7043292834742658,
-    "win_rate_pct": 62.6,
-    "p_value": 0.374
+    "mean_delta_sse": -0.13312525462751312,
+    "median_delta_sse": -0.10774324565309712,
+    "win_rate_pct": 62.4,
+    "p_value": 0.376
   },
   {
     "battery_name": "High-OOD Complete-Complex Holdouts",
     "iterations": 500,
-    "mean_delta_sse": -3.2616422375626435,
-    "median_delta_sse": -3.348675513706084,
-    "win_rate_pct": 82.6,
-    "p_value": 0.174
+    "mean_delta_sse": -0.21037787952623246,
+    "median_delta_sse": -0.2086194494556537,
+    "win_rate_pct": 63.2,
+    "p_value": 0.368
   }
 ]

@@ -1,9 +1,9 @@
 {
   "stage": 77,
   "tail_battery_1000_runs": {
-    "win_rate_pct": 65.2,
-    "mean_delta_sse": -1.1455999756907445,
-    "median_delta_sse": -1.2650150303073815
+    "win_rate_pct": 62.0,
+    "mean_delta_sse": -0.18640080883324567,
+    "median_delta_sse": -0.1805315614118541
   },
   "tier_decomposition": [
     {
@@ -11,54 +11,54 @@
       "sample_count": 921,
       "percentage_of_total": 78.05084745762711,
       "stage76_sse": 220.4531559121405,
-      "stage77_sse": 216.4992414065039,
-      "delta_sse": -3.9539145056365896,
-      "pct_reduction": -1.7935395341822118
+      "stage77_sse": 220.59106046426814,
+      "delta_sse": 0.13790455212765096,
+      "pct_reduction": 0.06255503649156718
     },
     {
       "error_tier": "Moderate (1.0 <= |e| < 2.0)",
       "sample_count": 197,
       "percentage_of_total": 16.694915254237287,
       "stage76_sse": 371.32279211497706,
-      "stage77_sse": 372.6036171849759,
-      "delta_sse": 1.2808250699988548,
-      "pct_reduction": 0.34493575325757486
+      "stage77_sse": 369.9646932509827,
+      "delta_sse": -1.3580988639943712,
+      "pct_reduction": -0.3657461628624852
     },
     {
       "error_tier": "Strong (2.0 <= |e| < 3.0)",
       "sample_count": 40,
       "percentage_of_total": 3.389830508474576,
       "stage76_sse": 252.2617953127746,
-      "stage77_sse": 251.5251281130296,
-      "delta_sse": -0.7366671997449998,
-      "pct_reduction": -0.2920248778978284
+      "stage77_sse": 251.45037124604733,
+      "delta_sse": -0.8114240667272838,
+      "pct_reduction": -0.3216595147597418
     },
     {
       "error_tier": "Extreme (|e| >= 3.0)",
       "sample_count": 22,
       "percentage_of_total": 1.864406779661017,
       "stage76_sse": 437.8986919790144,
-      "stage77_sse": 436.4334680127103,
-      "delta_sse": -1.4652239663041087,
-      "pct_reduction": -0.3346034124199501
+      "stage77_sse": 439.1591805067546,
+      "delta_sse": 1.260488527740165,
+      "pct_reduction": 0.2878493475382593
     },
     {
       "error_tier": "All Severe Tail (|e| >= 2.0)",
       "sample_count": 62,
       "percentage_of_total": 5.2542372881355925,
       "stage76_sse": 690.1604872917891,
-      "stage77_sse": 687.95859612574,
-      "delta_sse": -2.2018911660491085,
-      "pct_reduction": -0.3190404560378988
+      "stage77_sse": 690.609551752802,
+      "delta_sse": 0.4490644610128811,
+      "pct_reduction": 0.06506667206855377
     },
     {
       "error_tier": "Overall Population",
       "sample_count": 1180,
       "percentage_of_total": 100.0,
       "stage76_sse": 1281.9364353189067,
-      "stage77_sse": 1277.06145471722,
-      "delta_sse": -4.87498060168673,
-      "pct_reduction": -0.3802825528142496
+      "stage77_sse": 1281.1653054680528,
+      "delta_sse": -0.7711298508538675,
+      "pct_reduction": -0.060153516945794114
     }
   ]
 }

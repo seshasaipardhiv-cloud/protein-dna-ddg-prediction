@@ -2,18 +2,18 @@
   "stage": 77,
   "dev_oof": {
     "stage76_sse": 1281.9364353189067,
-    "stage77_sse": 1277.06145471722,
-    "delta_sse": -4.87498060168673,
+    "stage77_sse": 1281.1653054680528,
+    "delta_sse": -0.7711298508538675,
     "normal_sse_s76": 220.4531559121405,
-    "normal_sse_s77": 216.4992414065039,
-    "normal_delta": -3.9539145056365896,
+    "normal_sse_s77": 220.59106046426814,
+    "normal_delta": 0.13790455212765096,
     "extreme_sse_s76": 690.1604872917891,
-    "extreme_sse_s77": 687.95859612574,
-    "extreme_delta": -2.2018911660491085
+    "extreme_sse_s77": 690.609551752802,
+    "extreme_delta": 0.4490644610128811
   },
   "benchmark_scale": {
-    "max_abs_correction": 3.7414359320384376,
-    "mean_abs_correction": 0.051509295982714164,
-    "fraction_active": 0.18954918032786885
+    "max_abs_correction": 0.1434187604171792,
+    "mean_abs_correction": 0.027475228292364245,
+    "fraction_active": 0.382172131147541
   }
 }

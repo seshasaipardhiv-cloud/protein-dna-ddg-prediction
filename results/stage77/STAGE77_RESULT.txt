@@ -1,0 +1,18 @@
+STAGE 77 OFFICIAL BENCHMARK RESULT
+==================================================
+Benchmark N:           976
+Unseen Complexes:      93
+SST:                   1444.0118
+Stage 76 Baseline SSE: 1010.6647
+Stage 77 SSE:          1010.5303
+Delta SSE:             -0.1344
+Stage 76 Capital R^2:  0.300099
+Stage 77 Capital R^2:  0.300192
+Delta Capital R^2:     +0.000093
+MAE:                   0.7071 (vs 0.7051)
+RMSE:                  1.0175 (vs 1.0176)
+Pearson r:             0.5520 (vs 0.5499)
+93-Complex Record:     35 Wins / 47 Losses / 11 Ties (Net: -12)
+Wilcoxon p-value:      0.837009
+Sign Test p-value:     0.224245
+Status:                ACCEPTED AS WORKING CHAMPION

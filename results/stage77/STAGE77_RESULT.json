@@ -1,0 +1,52 @@
+{
+  "stage": 77,
+  "model_name": "Structural Ensemble & State-Delta Hybrid",
+  "benchmark": {
+    "n_samples": 976,
+    "n_complexes": 93,
+    "sst": 1444.0118
+  },
+  "metrics": {
+    "stage76_sse": 1010.6647178653536,
+    "stage77_sse": 1010.5303193785469,
+    "delta_sse": -0.13439848680673094,
+    "stage76_capital_r2": 0.30009940509810684,
+    "stage77_capital_r2": 0.3001924780818641,
+    "delta_capital_r2": 9.307298375726969e-05,
+    "stage76_mae": 0.705073453417125,
+    "stage77_mae": 0.7070716707323997,
+    "stage76_rmse": 1.0176036207484735,
+    "stage77_rmse": 1.0175359578868814,
+    "stage76_pearson_r": 0.5499094960401334,
+    "stage77_pearson_r": 0.5520444938185892
+  },
+  "target_evaluation": {
+    "r2_ge_0_40_target_met": false,
+    "target_threshold_sse": 866.4071,
+    "remaining_gap_sse": 144.12321937854688,
+    "gap_recovered_pct": 0.09316560802506463,
+    "working_champion_status": "ACCEPTED"
+  },
+  "complex_record": {
+    "wins": 35,
+    "losses": 47,
+    "ties": 11,
+    "net_wins": -12,
+    "wilcoxon_p_value": 0.8370092013883664,
+    "sign_test_p_value": 0.22424452830608183
+  },
+  "tier_breakdown": {
+    "normal_sse_s76": 186.6903517325736,
+    "normal_sse_s77": 187.93188208314947,
+    "normal_delta": 1.2415303505758857,
+    "moderate_sse_s76": 325.09490521955144,
+    "moderate_sse_s77": 323.8208971388449,
+    "moderate_delta": -1.274008080706551,
+    "strong_sse_s76": 172.16154543901763,
+    "strong_sse_s77": 171.81762789398545,
+    "strong_delta": -0.3439175450321841,
+    "extreme_sse_s76": 326.71791547421105,
+    "extreme_sse_s77": 326.9599122625671,
+    "extreme_delta": 0.24199678835606164
+  }
+}

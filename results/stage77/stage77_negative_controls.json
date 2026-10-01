@@ -1,0 +1,51 @@
+[
+  {
+    "control_name": "1. Randomized Relaxation Displacement",
+    "description": "Permuted delta_rmsd_wt across complexes",
+    "dev_sse": 1281.8356711483186,
+    "delta_sse": -0.100764170588036,
+    "falsification_status": "PASSED (No Placebo Effect)"
+  },
+  {
+    "control_name": "2. Gaussian Synthetic Conformations",
+    "description": "Replaced relaxation with Gaussian noise",
+    "dev_sse": 1281.2811193782609,
+    "delta_sse": -0.655315940645778,
+    "falsification_status": "PASSED (No Placebo Effect)"
+  },
+  {
+    "control_name": "3. Randomized Hydration Positions",
+    "description": "Permuted interface hydration reorganization",
+    "dev_sse": 1279.7455619724706,
+    "delta_sse": -2.190873346436092,
+    "falsification_status": "FAILED"
+  },
+  {
+    "control_name": "4. Randomized DNA Flexibility",
+    "description": "Permuted DNA response and phosphate displacement",
+    "dev_sse": 1281.9724400819223,
+    "delta_sse": 0.03600476301562594,
+    "falsification_status": "PASSED (No Placebo Effect)"
+  },
+  {
+    "control_name": "5. Randomized Foundation Representations",
+    "description": "Standard normal isotropic noise in place of foundation vectors",
+    "dev_sse": 1286.681791354814,
+    "delta_sse": 4.7453560359074345,
+    "falsification_status": "PASSED (No Placebo Effect)"
+  },
+  {
+    "control_name": "6. Scrambled Mutation Sequence",
+    "description": "Complete permutation of mutant entries across complex graphs",
+    "dev_sse": 1281.930642692079,
+    "delta_sse": -0.005792626827769709,
+    "falsification_status": "PASSED (No Placebo Effect)"
+  },
+  {
+    "control_name": "7. Target Label Permutation",
+    "description": "Permuted true residual labels (Y-scrambling)",
+    "dev_sse": 1283.3265944094567,
+    "delta_sse": 1.3901590905500143,
+    "falsification_status": "PASSED (No Placebo Effect)"
+  }
+]

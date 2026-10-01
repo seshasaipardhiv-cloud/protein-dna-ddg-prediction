@@ -1,0 +1,122 @@
+[
+  {
+    "dataset_split": "Development (N=1180)",
+    "error_tier": "Normal (|e| < 1.0)",
+    "sample_count": 921,
+    "percentage": 78.05084745762711,
+    "stage76_sse": 220.4531559121405,
+    "stage77_sse": 220.59106046426814,
+    "delta_sse": 0.13790455212765096,
+    "pct_change": 0.06255503649156718
+  },
+  {
+    "dataset_split": "Development (N=1180)",
+    "error_tier": "Moderate (1.0 <= |e| < 2.0)",
+    "sample_count": 197,
+    "percentage": 16.694915254237287,
+    "stage76_sse": 371.32279211497706,
+    "stage77_sse": 369.9646932509827,
+    "delta_sse": -1.3580988639943712,
+    "pct_change": -0.3657461628624852
+  },
+  {
+    "dataset_split": "Development (N=1180)",
+    "error_tier": "Strong (2.0 <= |e| < 3.0)",
+    "sample_count": 40,
+    "percentage": 3.389830508474576,
+    "stage76_sse": 252.2617953127746,
+    "stage77_sse": 251.45037124604733,
+    "delta_sse": -0.8114240667272838,
+    "pct_change": -0.3216595147597418
+  },
+  {
+    "dataset_split": "Development (N=1180)",
+    "error_tier": "Extreme (|e| >= 3.0)",
+    "sample_count": 22,
+    "percentage": 1.864406779661017,
+    "stage76_sse": 437.8986919790144,
+    "stage77_sse": 439.1591805067546,
+    "delta_sse": 1.260488527740165,
+    "pct_change": 0.2878493475382593
+  },
+  {
+    "dataset_split": "Development (N=1180)",
+    "error_tier": "All Severe Tail (|e| >= 2.0)",
+    "sample_count": 62,
+    "percentage": 5.2542372881355925,
+    "stage76_sse": 690.1604872917891,
+    "stage77_sse": 690.609551752802,
+    "delta_sse": 0.4490644610128811,
+    "pct_change": 0.06506667206855377
+  },
+  {
+    "dataset_split": "Development (N=1180)",
+    "error_tier": "Total Population",
+    "sample_count": 1180,
+    "percentage": 100.0,
+    "stage76_sse": 1281.9364353189067,
+    "stage77_sse": 1281.1653054680528,
+    "delta_sse": -0.7711298508538675,
+    "pct_change": -0.060153516945794114
+  },
+  {
+    "dataset_split": "Benchmark (N=976)",
+    "error_tier": "Normal (|e| < 1.0)",
+    "sample_count": 766,
+    "percentage": 78.48360655737704,
+    "stage76_sse": 186.6903517325736,
+    "stage77_sse": 187.93188208314947,
+    "delta_sse": 1.2415303505758857,
+    "pct_change": 0.6650211642186672
+  },
+  {
+    "dataset_split": "Benchmark (N=976)",
+    "error_tier": "Moderate (1.0 <= |e| < 2.0)",
+    "sample_count": 163,
+    "percentage": 16.700819672131146,
+    "stage76_sse": 325.09490521955144,
+    "stage77_sse": 323.8208971388449,
+    "delta_sse": -1.274008080706551,
+    "pct_change": -0.39188804876722233
+  },
+  {
+    "dataset_split": "Benchmark (N=976)",
+    "error_tier": "Strong (2.0 <= |e| < 3.0)",
+    "sample_count": 28,
+    "percentage": 2.8688524590163933,
+    "stage76_sse": 172.16154543901763,
+    "stage77_sse": 171.81762789398545,
+    "delta_sse": -0.3439175450321841,
+    "pct_change": -0.19976443877474667
+  },
+  {
+    "dataset_split": "Benchmark (N=976)",
+    "error_tier": "Extreme (|e| >= 3.0)",
+    "sample_count": 19,
+    "percentage": 1.9467213114754098,
+    "stage76_sse": 326.71791547421105,
+    "stage77_sse": 326.9599122625671,
+    "delta_sse": 0.24199678835606164,
+    "pct_change": 0.07406902924341266
+  },
+  {
+    "dataset_split": "Benchmark (N=976)",
+    "error_tier": "All Severe Tail (|e| >= 2.0)",
+    "sample_count": 47,
+    "percentage": 4.815573770491803,
+    "stage76_sse": 498.87946091322857,
+    "stage77_sse": 498.7775401565525,
+    "delta_sse": -0.1019207566760656,
+    "pct_change": -0.020429936419810425
+  },
+  {
+    "dataset_split": "Benchmark (N=976)",
+    "error_tier": "Total Population",
+    "sample_count": 976,
+    "percentage": 100.0,
+    "stage76_sse": 1010.6647178653536,
+    "stage77_sse": 1010.5303193785469,
+    "delta_sse": -0.13439848680673094,
+    "pct_change": -0.013298028953716406
+  }
+]
