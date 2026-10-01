@@ -1,0 +1,78 @@
+{
+  "stage": 80,
+  "title": "Thermodynamic Latent-Target + Interface-State Foundation + Extreme-Event Breakthrough",
+  "universe": {
+    "total_experimental_observations": 4796,
+    "total_unique_biological_mutations": 2146,
+    "total_non_benchmark_complexes": 458,
+    "total_non_benchmark_pdbs": 380,
+    "locked_dev_complexes_count": 50,
+    "locked_dev_mutations_count": 295,
+    "training_universe_complexes_count": 408,
+    "training_universe_mutations_count": 1851
+  },
+  "measurement_model": {
+    "type": "Hierarchical Empirical Bayes (Model D)",
+    "observation_equation": "y_ij = mu_i + b_source + b_assay + epsilon_ij",
+    "source_debiasing_enabled": true,
+    "multi_source_mutations_count": 744,
+    "within_mutation_assay_std": 0.3035
+  },
+  "dynamic_state_features": [
+    "rmsd_wt_raw",
+    "rmsd_raw_relaxed",
+    "rmsd_wt_relaxed",
+    "ensemble_mean_disp",
+    "ensemble_var_disp",
+    "ensemble_spread",
+    "state_heterogeneity",
+    "clash_relief",
+    "contact_occupancy_wt",
+    "delta_contact_occupancy",
+    "structural_relaxation_intensity"
+  ],
+  "thermodynamic_proxy": {
+    "formula": "F = <Delta E> - (sigma_E^2) / (2 * k_B * T)",
+    "k_B_T": 0.593,
+    "components": [
+      "delta_e_vdw",
+      "delta_e_coul",
+      "delta_e_solvation",
+      "delta_e_dna_deformation",
+      "delta_e_raw_to_relaxed",
+      "delta_e_wt_to_mut",
+      "ensemble_energy_dispersion"
+    ]
+  },
+  "interface_archetypes": {
+    "algorithm": "KMeans (k=5)",
+    "input": "Unsupervised label-free interface geometry and relaxation dynamics",
+    "conditioning": "Archetype-specific physical head interactions"
+  },
+  "self_supervised_representation": {
+    "architecture": "MLP (32 -> 16) + 4-D PCA projection",
+    "objectives": [
+      "state_transition_magnitude",
+      "contact_rewiring",
+      "energy_response_sign"
+    ]
+  },
+  "extreme_event_tail_model": {
+    "classifier": "LogisticRegression(C=0.5, class_weight='balanced')",
+    "magnitude_regressor": "Ridge(alpha=10.0)",
+    "event_threshold": 2.0,
+    "clipping_caps_applied": false,
+    "scaling_damping": 0.35
+  },
+  "backbone_model": {
+    "type": "HuberRegressor",
+    "alpha": 10.0,
+    "max_iter": 300
+  },
+  "benchmark_firewall": {
+    "benchmark_sample_size": 976,
+    "benchmark_complexes_count": 93,
+    "labels_accessible_in_scripts_00_to_12": false,
+    "labels_strictly_confined_to": "scripts/stage80/99_final_benchmark.py"
+  }
+}
