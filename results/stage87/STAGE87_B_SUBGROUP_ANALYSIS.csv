@@ -1,0 +1,6 @@
+Subgroup_Category,Subgroup_Name,Split,n_samples,n_complexes,n_evaluable_complexes_gte3,mean_per_complex_spearman,median_per_complex_spearman,mean_per_complex_pearson,ss_within,sse,r2_within,overall_capital_r2,overall_pearson_r,overall_spearman_rho
+Mutation Side,Protein Mutations,Rebuilt Fresh Holdout,110,31,0,0.0,0.0,0.0,81.94391999999999,163.57348053576942,-0.9961637243589203,-0.0013100645224379814,0.0,0.0
+Mutation Side,DNA Mutations,Rebuilt Fresh Holdout,98,9,0,0.0,0.0,0.0,55.65506666666667,116.88899290929999,-1.100239922618007,-0.07453142156547754,0.0,0.0
+Assay Mix,High-Precision (ITC / SPR),Rebuilt Fresh Holdout,98,9,0,0.0,0.0,0.0,55.65506666666667,116.88899290929999,-1.100239922618007,-0.07453142156547754,0.0,0.0
+Assay Mix,Curated Screen (PDA-MutPred / ProNAB),Rebuilt Fresh Holdout,110,31,0,0.0,0.0,0.0,81.94391999999999,163.57348053576942,-0.9961637243589203,-0.0013100645224379814,0.0,0.0
+Mutation Side,Protein Mutations (Benchmark),Sacred Benchmark,976,93,71,0.4999604374857529,0.6098901098901099,0.5579976379302016,1098.8634636630284,1010.6647178653536,0.0802636075492642,0.30009941463302625,0.5499094960401332,0.6012324517639135

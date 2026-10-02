@@ -1,0 +1,22 @@
+========================================================================================
+STAGE 87 RIGOROUS BIOPHYSICAL AUDIT & FINAL BENCHMARK SCORECARD
+========================================================================================
+Evaluation Run: #2
+Stage: 87
+System: Stage 87 Pure Deferral Champion & Biophysical Reconciliation
+Benchmark Size: N = 976 mutations across 93 unseen complexes (SST = 1444.0118)
+
+SCORECARD:
+  Stage 76 (Champion): SSE = 1010.6647 | Capital R2 = 0.300099 | MAE = 0.7051 | RMSE = 1.0176 | Pearson r = 0.5499
+  Stage 87 (Champion): SSE = 1010.6647 | Capital R2 = 0.300099 | MAE = 0.7051 | RMSE = 1.0176 | Pearson r = 0.5499
+  Delta vs Stage 76:   Delta SSE = +0.0000 | Delta R2 = +0.000000 | Delta MAE = -0.0000
+  Mean Per-Complex Spearman: 0.5000 (median 0.6099)
+
+BOOTSTRAP & STATISTICAL SIGNIFICANCE (2,000 Complex-Clustered Resamples):
+  95% Bootstrap CI: [+0.00, +0.00] kcal/mol^2
+  Permutation Test p-value: 1.0000
+  Excludes Zero: False
+
+COMPLEX BREAKDOWN: 0 wins, 0 losses, 93 ties (100% exact parity across 93 unseen complexes)
+DECISION: ACCEPT_STAGE87_PARITY_AND_NOISE_CEILING_RECONCILIATION
+========================================================================================

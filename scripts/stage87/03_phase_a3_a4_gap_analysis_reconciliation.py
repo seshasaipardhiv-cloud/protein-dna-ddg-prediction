@@ -338,10 +338,12 @@ def main():
     print("  Saved results/stage87/STAGE87_A4_RECONCILIATION_TABLE.csv")
     
     # Save Split comparison table
+    sse_s76_fresh = float(np.sum((y_fresh_true - mean_tr)**2))
+    r2_s76_fresh = float(1.0 - sse_s76_fresh / sst_fresh)
     split_comp_rows = [
         {"Split": "Stage 76 Train Pool", "N_samples": n_tr, "K_complexes": k_tr, "Mean_ddG": mean_tr, "Var_ddG": var_tr, "SST": sst_tr, "Pct_DNA": pct_dna_tr, "Stage76_SSE": sse_s76_tr, "Stage76_Capital_R2": r2_s76_tr, "Stage76_Pearson_r": pr_s76_tr},
         {"Split": "Expanded Dev Pool", "N_samples": n_dev, "K_complexes": k_dev, "Mean_ddG": mean_dev, "Var_ddG": var_dev, "SST": sst_dev, "Pct_DNA": pct_dna_dev, "Stage76_SSE": sse_s76_dev84, "Stage76_Capital_R2": r2_s76_dev84, "Stage76_Pearson_r": pr_s76_dev84},
-        {"Split": "Rebuilt Fresh Holdout", "N_samples": n_fresh, "K_complexes": k_fresh, "Mean_ddG": mean_fresh, "Var_ddG": var_fresh, "SST": sst_fresh, "Pct_DNA": pct_dna_fresh, "Stage76_SSE": sse_const, "Stage76_Capital_R2": r2_const, "Stage76_Pearson_r": 0.0},
+        {"Split": "Rebuilt Fresh Holdout", "N_samples": n_fresh, "K_complexes": k_fresh, "Mean_ddG": mean_fresh, "Var_ddG": var_fresh, "SST": sst_fresh, "Pct_DNA": pct_dna_fresh, "Stage76_SSE": sse_s76_fresh, "Stage76_Capital_R2": r2_s76_fresh, "Stage76_Pearson_r": 0.0},
         {"Split": "Sacred Benchmark", "N_samples": n_bench, "K_complexes": k_bench, "Mean_ddG": mean_bench, "Var_ddG": var_bench, "SST": sst_bench, "Pct_DNA": pct_dna_bench, "Stage76_SSE": sse_s76_bench, "Stage76_Capital_R2": r2_s76_bench, "Stage76_Pearson_r": pr_s76_bench}
     ]
     pd.DataFrame(split_comp_rows).to_csv("results/stage87/STAGE87_A3_SPLIT_COMPARISON.csv", index=False)
@@ -358,7 +360,7 @@ def main():
         "stage76_scorecard_by_split": {
             "true_training_oof_r2": r2_s76_tr,
             "expanded_dev_zero_shot_r2": r2_s76_dev84,
-            "rebuilt_fresh_holdout_r2": r2_const,
+            "rebuilt_fresh_holdout_r2": r2_s76_fresh,
             "sacred_benchmark_r2": r2_s76_bench
         },
         "gap_explanation": gap_explanation
