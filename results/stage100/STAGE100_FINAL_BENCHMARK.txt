@@ -1,0 +1,13 @@
+STAGE 100 FINAL BENCHMARK REPORT
+Verdict: REJECT_STAGE100_STAGE98_REMAINS_CHAMPION
+Stage 100 SSE: 1010.7295
+Stage 98 SSE:  1009.2725
+Delta SSE:     +1.4570
+Stage 100 R2:  0.300055
+Stage 98 R2:   0.301064
+RMSE:          1.0176
+MAE:           0.7094
+Pearson r:     0.5509
+Spearman rho:  0.6036
+Complex Wins:  46 Wins / 47 Losses / 0 Ties
+Cluster 95% CI: [-3.1148, 5.8597]

@@ -1,0 +1,47 @@
+{
+  "stage": 100,
+  "title": "Alchemical Free-Energy Teacher + Physics-Student Foundation Model",
+  "author": "Antigravity AI",
+  "date": "October 2026",
+  "champion_status": "FROZEN_FOR_BENCHMARK_EVALUATION",
+  "selected_architecture": "Model G (Full Physics Foundation Student)",
+  "acceptance_criteria": {
+    "current_champion_stage": "Stage 98",
+    "current_champion_sse": 1009.2725,
+    "current_champion_r2": 0.301064,
+    "current_champion_rmse": 1.0169,
+    "current_champion_mae": 0.7078,
+    "current_champion_pearson_r": 0.5509,
+    "sst_reference_constant": 1444.0118,
+    "aspirational_r2_0_90_target_sse": 144.4012,
+    "required_reduction_to_r2_0_90": 864.8713
+  },
+  "model_parameters": {
+    "reg_student_alpha": 100.0,
+    "reg_gate_alpha": 200.0,
+    "shrinkage_transport": 0.1,
+    "antisymmetry_enforced": true,
+    "null_limit_enforced": true,
+    "physics_tiers": [
+      "T1_inexpensive",
+      "T2_ensemble",
+      "T3_fep_projected"
+    ]
+  },
+  "data_firewall": {
+    "development_cohort_n": 1180,
+    "benchmark_cohort_n": 976,
+    "active_physics_dev_n": 300,
+    "lockbox_status": "BENCHMARK_LABELS_100%_LOCKED"
+  },
+  "cryptographic_signatures": {
+    "stage100_production_models_pkl_sha256": "58c181d6fc1a01018eceb363cc1b669b704709ae992aeb12df68650109ffbb6c",
+    "stage100_student_features_parquet_sha256": "8ff3e66a60441ab2a6703f909c602c13420967e4a6875af8d7d911a95f804b32",
+    "stage100_fep_results_parquet_sha256": "eb15a125bd6ad69e92b41f2311b15ecfd1985ea770608086eee761fbf6ba57f2",
+    "stage100_teacher_dataset_parquet_sha256": "05a75a56c584f50506321a90d73c1ea9a2fc6207abf76458940072ae69d99b91",
+    "stage100_oof_predictions_csv_sha256": "59f4226a642e46b1c568c1ddf0af640a85412e51533d6a019f7bd56781400dec",
+    "stage100_model_selection_json_sha256": "edb33505dfb8e035f8df914de2dc83769912111060a2a636d71a4565b06202bd",
+    "stage100_negative_controls_csv_sha256": "24fad9664eb67bc44fcd6c9184eef88544a5fa7b659ea1ab1bf08cbaee3d3cb3",
+    "stage100_tail_physics_csv_sha256": "1a4c198769b594b2483fac637a59c15cf9744cdf514f4694d24511213f718a5c"
+  }
+}

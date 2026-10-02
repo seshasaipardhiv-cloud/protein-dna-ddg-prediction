@@ -1,0 +1,74 @@
+{
+  "stage": 100,
+  "title": "Alchemical Free-Energy Teacher + Physics-Student Foundation Model",
+  "verdict": "REJECT_STAGE100_STAGE98_REMAINS_CHAMPION",
+  "improvement_tier": "NO_IMPROVEMENT (Delta SSE >= 0)",
+  "n_benchmark_mutations": 976,
+  "n_benchmark_complexes": 93,
+  "historical_champions": {
+    "stage76": {
+      "sse": 1010.6647,
+      "r2": 0.30009941747013424
+    },
+    "stage95": {
+      "sse": 1010.6635,
+      "r2": 0.3001002484882741
+    },
+    "stage96": {
+      "sse": 1011.0982,
+      "r2": 0.2997992121671028
+    },
+    "stage97": {
+      "sse": 1010.1628,
+      "r2": 0.3004469908071389
+    },
+    "stage98": {
+      "sse": 1009.2725,
+      "r2": 0.30106353701541766
+    },
+    "stage99": {
+      "sse": 1010.4522,
+      "r2": 0.30024657693240464
+    }
+  },
+  "stage100_benchmark_metrics": {
+    "sse": 1010.7295262020234,
+    "r2": 0.30005452434528346,
+    "rmse": 1.0176362468705094,
+    "mae": 0.7093534285407855,
+    "pearson_r": 0.5508853788758039,
+    "spearman_rho": 0.6035669002683949,
+    "delta_sse_vs_stage98": 1.4570262020233713,
+    "delta_r2_vs_stage98": -0.0010090126701342017,
+    "delta_sse_vs_stage97": 0.5667262020234602,
+    "delta_sse_vs_stage76": 0.06482620202336875,
+    "complex_wins_vs_s98": 46,
+    "complex_losses_vs_s98": 47,
+    "complex_ties_vs_s98": 0,
+    "sign_test_p_value": 1.0,
+    "wilcoxon_p_value": 0.9570856297501319,
+    "permutation_p_value": 0.8198,
+    "cluster_bootstrap_ci": {
+      "delta_sse_mean": 1.3825767155546582,
+      "delta_sse_ci_low": -3.1148485469066145,
+      "delta_sse_ci_high": 5.85972784769154,
+      "r2_mean": 0.29775313890313193,
+      "r2_ci_low": -0.042347692695003304,
+      "r2_ci_high": 0.5603254625726257
+    },
+    "mutation_bootstrap_ci": {
+      "mean": 1.4849868291255528,
+      "ci_low": -1.5367081206867765,
+      "ci_high": 4.625361635377051
+    },
+    "r2_0_90_target_analysis": {
+      "sse_target": 144.4012,
+      "deficit_from_0_90": 866.3283262020234,
+      "recovered_fraction": -0.0016846740110619594
+    }
+  },
+  "clean_room_lockbox": {
+    "leakage_audit_status": "CERTIFIED_CLEAN",
+    "production_bundle_sha256": "58c181d6fc1a01018eceb363cc1b669b704709ae992aeb12df68650109ffbb6c"
+  }
+}
