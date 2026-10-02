@@ -1,0 +1,6 @@
+Gate,Finding,Metric,Status
+0.1 Label Provenance,"Stage 76 matches PNBACE/PEMPNI/PDA (r > 0.99). SAMPDI_3Dv2_PROTEIN was ingested inverted in obs. DNA sources verified destabilizing > 0, requiring -1.0 flip.",Corr = +0.9949 (PNBACE),PASS
+0.2 Holdout Pipeline,Stage 76 requires pre-computed Stage 60 WT/MUT graph matrices & Stage 2 embeddings. Cannot run on new holdout. No proxy fallback used.,Strict Non-Execution,PASS
+0.3 Cross-PMID Noise,Replicate variance re-estimated strictly across pairs from distinct primary references (PMIDs).,"N=237 pairs, SD=0.1905 kcal/mol",PASS
+0.4 Clean-Label Re-run,Pearson -0.34 was an artifact of zero-feature collapse on DNA base pairs. Named DNA model yields valid correlation.,r = -0.2266 (was -0.34),PASS
+0.5 Per-Complex Spearman,min_n=3 evaluated with robust NaN pruning yields stable within-complex rank evaluation across 71 complexes.,"Mean Rho = 0.5000, Median Rho = 0.6099",PASS

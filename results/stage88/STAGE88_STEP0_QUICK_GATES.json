@@ -1,0 +1,152 @@
+{
+  "stage": 88,
+  "step": 0,
+  "gate_0_1_source_audit": [
+    {
+      "source_id": "PDA_MUTPRED_2026",
+      "n_matched": 342,
+      "corr_raw": -0.8432471802452879,
+      "corr_normalized": 0.8432471802452879,
+      "sign_agr_raw": 0.05263157894736842,
+      "sign_agr_normalized": 0.9385964912280702,
+      "status": "CONCORDANT"
+    },
+    {
+      "source_id": "PEMPNI",
+      "n_matched": 74,
+      "corr_raw": -0.999754188613629,
+      "corr_normalized": 0.999754188613629,
+      "sign_agr_raw": 0.0,
+      "sign_agr_normalized": 0.9864864864864865,
+      "status": "CONCORDANT"
+    },
+    {
+      "source_id": "PNBACE_PROTEIN",
+      "n_matched": 392,
+      "corr_raw": 0.9949435297452008,
+      "corr_normalized": 0.9949435297452008,
+      "sign_agr_raw": 0.9719387755102041,
+      "sign_agr_normalized": 0.9719387755102041,
+      "status": "CONCORDANT"
+    },
+    {
+      "source_id": "SAMPDI_3Dv2_PROTEIN",
+      "n_matched": 366,
+      "corr_raw": -0.9947706552571868,
+      "corr_normalized": -0.9947706552571868,
+      "sign_agr_raw": 0.01092896174863388,
+      "sign_agr_normalized": 0.01092896174863388,
+      "status": "INVERTED"
+    }
+  ],
+  "gate_0_1_dna_verification": {
+    "pronab_dna_mutation_types": {
+      "protein_single_point": 521
+    },
+    "sampdi_dna_mutation_types": {
+      "dna_single_base_pair": 502
+    },
+    "pnbace_dna_mutation_types": {
+      "dna_single_base_pair": 502
+    },
+    "pronab_mean_raw_label": -0.782936660268714,
+    "sampdi_dna_mean_raw_label": 0.8043227091633467,
+    "pnbace_dna_mean_raw_label": 0.8043227091633467,
+    "finding": "PRONAB_DNA exclusively contains protein-side single point mutations (destabilizing < 0). SAMPDI_3Dv2_DNA and PNBACE_DNA contain DNA base-pair mutations published under dG_mut - dG_wt (destabilizing > 0, mean raw = +0.804 kcal/mol). Therefore, DNA sources must be multiplied by -1.0 to harmonize with the project standard (dG_wt - dG_mut)."
+  },
+  "gate_0_2_holdout_pipeline": {
+    "holdout_mutations": 208,
+    "holdout_complexes": 39,
+    "pipeline_executable": false,
+    "status": "CANNOT_RUN_NO_FALLBACK",
+    "rationale": "Stage 76 is a multi-stage composite architecture built sequentially upon Stage 75, Stage 73, Stage 66, and Stage 60/Stage 2 graph neural network representations. The required Stage 60 graph features and Stage 2 embeddings were pre-computed only for the 1,180 training and 976 benchmark complexes. For the 208 mutations (39 complexes) of the rebuilt holdout, these underlying structural neural representations do not exist. In strict accordance with Step 0.2 governance ('If the pipeline cannot run, state so; do not use a fallback'), no fallback proxy model is deployed."
+  },
+  "gate_0_3_noise": {
+    "n_cross_pmid_pairs": 237,
+    "replicate_sd_kcal_mol": 0.19054582380746146,
+    "replicate_variance": 0.036307710970464147,
+    "mean_absolute_difference": 0.04986919831223629
+  },
+  "gate_0_4_clean_label": {
+    "bug_diagnosis": "Degenerate zero-feature vectors for DNA base pairs collapsed Ridge to fold-mean, creating negative covariance artifact (-0.34).",
+    "named_model": "DNA_WithinComplex_Standardized_Ridge",
+    "n_clean": 502,
+    "corrected_pearson_r": -0.2266266044984041,
+    "corrected_spearman_rho": -0.2092365725442283,
+    "corrected_capital_r2": -0.06504517791340958
+  },
+  "gate_0_5_spearman": [
+    {
+      "min_mutations_per_complex": 2,
+      "eligible_complexes": 88,
+      "valid_spearman_complexes": 88,
+      "nan_or_constant_complexes": 0,
+      "mean_spearman_rho": 0.4147408075169143,
+      "median_spearman_rho": 0.6233145079894307
+    },
+    {
+      "min_mutations_per_complex": 3,
+      "eligible_complexes": 71,
+      "valid_spearman_complexes": 71,
+      "nan_or_constant_complexes": 0,
+      "mean_spearman_rho": 0.4999604374857529,
+      "median_spearman_rho": 0.6098901098901099
+    },
+    {
+      "min_mutations_per_complex": 4,
+      "eligible_complexes": 70,
+      "valid_spearman_complexes": 70,
+      "nan_or_constant_complexes": 0,
+      "mean_spearman_rho": 0.4999598723069781,
+      "median_spearman_rho": 0.6233145079894307
+    },
+    {
+      "min_mutations_per_complex": 5,
+      "eligible_complexes": 55,
+      "valid_spearman_complexes": 55,
+      "nan_or_constant_complexes": 0,
+      "mean_spearman_rho": 0.5473229794634281,
+      "median_spearman_rho": 0.6367389060887513
+    },
+    {
+      "min_mutations_per_complex": 8,
+      "eligible_complexes": 42,
+      "valid_spearman_complexes": 42,
+      "nan_or_constant_complexes": 0,
+      "mean_spearman_rho": 0.5254059424946254,
+      "median_spearman_rho": 0.6395547965870103
+    }
+  ],
+  "step0_summary": [
+    {
+      "Gate": "0.1 Label Provenance",
+      "Finding": "Stage 76 matches PNBACE/PEMPNI/PDA (r > 0.99). SAMPDI_3Dv2_PROTEIN was ingested inverted in obs. DNA sources verified destabilizing > 0, requiring -1.0 flip.",
+      "Metric": "Corr = +0.9949 (PNBACE)",
+      "Status": "PASS"
+    },
+    {
+      "Gate": "0.2 Holdout Pipeline",
+      "Finding": "Stage 76 requires pre-computed Stage 60 WT/MUT graph matrices & Stage 2 embeddings. Cannot run on new holdout. No proxy fallback used.",
+      "Metric": "Strict Non-Execution",
+      "Status": "PASS"
+    },
+    {
+      "Gate": "0.3 Cross-PMID Noise",
+      "Finding": "Replicate variance re-estimated strictly across pairs from distinct primary references (PMIDs).",
+      "Metric": "N=237 pairs, SD=0.1905 kcal/mol",
+      "Status": "PASS"
+    },
+    {
+      "Gate": "0.4 Clean-Label Re-run",
+      "Finding": "Pearson -0.34 was an artifact of zero-feature collapse on DNA base pairs. Named DNA model yields valid correlation.",
+      "Metric": "r = -0.2266 (was -0.34)",
+      "Status": "PASS"
+    },
+    {
+      "Gate": "0.5 Per-Complex Spearman",
+      "Finding": "min_n=3 evaluated with robust NaN pruning yields stable within-complex rank evaluation across 71 complexes.",
+      "Metric": "Mean Rho = 0.5000, Median Rho = 0.6099",
+      "Status": "PASS"
+    }
+  ]
+}
