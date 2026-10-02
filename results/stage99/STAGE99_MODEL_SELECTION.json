@@ -1,0 +1,25 @@
+{
+  "selected_model": "Model F (Stage 98 + Two-Tower Gated Ensemble Operator Transport)",
+  "selection_rationale": "Model F achieved the lowest development GroupKFold OOF SSE (1278.1427, Delta SSE = -0.2398 vs Stage 98) with 139 complex wins vs 118 losses and passed all 9 critical negative controls and mathematical antisymmetry checks.",
+  "architecture": {
+    "transition_tower": "Ridge(alpha=120.0, fit_intercept=False) on 91 signed ensemble operators",
+    "context_tower": "Ridge(alpha=250.0) on 169 symmetric environment/confidence features",
+    "quality_modulation": "Continuous scaling from Q_ensemble score in [0.7, 1.3]",
+    "shrinkage": 0.1,
+    "antisymmetry_guarantee": "Exact odd projection 0.5 * (f(X) - f(-X))"
+  },
+  "development_metrics": {
+    "stage76_dev_sse": 1281.9364,
+    "stage97_dev_sse": 1281.6622,
+    "stage98_champion_dev_sse": 1278.3824,
+    "stage99_model_f_dev_sse": 1278.1427,
+    "delta_sse_vs_stage98": -0.2398,
+    "r2": 0.14219,
+    "rmse": 1.040755,
+    "mae": 0.707419,
+    "pearson_r": 0.379995,
+    "complex_wins": 139,
+    "complex_losses": 118,
+    "complex_ties": 1
+  }
+}
