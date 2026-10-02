@@ -1,0 +1,8 @@
+ceiling,sse,delta_sse_vs_s76,r2,rmse,mae,pearson_r
+Ceiling_A_Stage76_Baseline,1281.9364,0.0,0.139644,1.0423,0.71,0.3764
+Ceiling_B_Stage94_Unmodulated,1255.817,-26.1194,0.157173,1.0316,0.6948,0.3982
+Ceiling_C_Stage94_MutationGate,1268.5966,-13.3398,0.148597,1.0369,0.6953,0.3885
+Ceiling_D_Stage94_ComplexGate,1260.7986,-21.1379,0.15383,1.0337,0.6986,0.3931
+Ceiling_E_Stage94_Complex_x_Mech,1267.5713,-14.3652,0.149285,1.0364,0.7024,0.3877
+Ceiling_F_Stage94_DomainCalibrated,1260.0693,-21.8671,0.15432,1.0334,0.6988,0.3939
+Ceiling_G_Full_Stage95,1261.2099,-20.7266,0.153554,1.0338,0.7001,0.393

@@ -1,0 +1,25 @@
+{
+  "stage": 95,
+  "name": "Cross-Complex Transferability Gate for Mechanism Corrections",
+  "timestamp": "2026-10-02T22:20:00Z",
+  "production_bundle": "results/stage95/stage95_production_models.pkl",
+  "n_dev_mutations": 1180,
+  "n_dev_complexes": 258,
+  "mutation_features_count": 123,
+  "context_features_count": 27,
+  "calibration": {
+    "tau_base": 0.15,
+    "tau_full": 0.5,
+    "support_scale": 2.0,
+    "min_support_clip": 0.1,
+    "max_support_clip": 1.0
+  },
+  "target_benchmark": {
+    "n_mutations": 976,
+    "n_complexes": 93,
+    "sst_benchmark": 1444.0118,
+    "baseline_s76_sse": 1010.6647,
+    "baseline_s76_r2": 0.300099
+  },
+  "cryptographic_hash_sha256": "d754b74277b8ddac579b53102a09a5149c9cc851b531026612fb540786c0a883"
+}

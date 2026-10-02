@@ -1,0 +1,13 @@
+STAGE 95 OFFICIAL BENCHMARK RESULT
+====================================
+Dataset: Official Benchmark (N = 976, Complexes = 93, SST = 1444.0118)
+Baseline Stage 76: SSE = 1010.6647, Capital R2 = 0.300099, RMSE = 1.0176, MAE = 0.7051, r = 0.5499
+Candidate Stage 95: SSE = 1010.6635, Capital R2 = 0.300100, RMSE = 1.0176, MAE = 0.7051, r = 0.5499
+Delta SSE: -0.0012
+Delta R2:  +0.000001
+Delta RMSE: -0.0000
+Delta MAE:  -0.0000
+Delta r:    +0.0000
+Complex Record: 2 Wins / 0 Losses / 91 Ties
+Complex Actions: {'BASELINE': 91, 'PARTIAL_CORRECTION': 2}
+FINAL VERDICT: ACCEPT_STAGE95
