@@ -1,0 +1,14 @@
+{
+  "stage": 89,
+  "channel": "D_hgb_meta_model",
+  "residual_pred_pearson_v70": 0.5191880652860181,
+  "residual_pred_pearson_v30": 0.49305106230045337,
+  "best_cap": 0.5,
+  "dsse_v70": -820.7136184778701,
+  "dsse_v30": -755.5803033343063,
+  "ci_95": [
+    -1078.7498499073408,
+    -593.5704203626068
+  ],
+  "status": "QUALIFIED"
+}
