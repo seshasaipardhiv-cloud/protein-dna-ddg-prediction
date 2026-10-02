@@ -1,0 +1,28 @@
+{
+  "stage": 97,
+  "audit_target": "Stage 96 Representation and Negative Controls",
+  "verdict": "STAGE96_TRANSITION_DIRECTION_FAILURE",
+  "metrics": {
+    "dev_n": 1180,
+    "benchmark_n": 976,
+    "self_mutations_count": 0,
+    "mean_static_variance_explained_pct": 22.56,
+    "mean_delta_variance_explained_pct": 22.86,
+    "static_to_delta_dominance_ratio": 0.99,
+    "sse_proposed_stage96": 1280.4775,
+    "sse_shuffled_wt_mut": 1279.3913,
+    "shuffled_better_than_proposed": true
+  },
+  "root_cause_analysis": {
+    "root_cause_1_static_leakage": "Concatenation of static complex features with delta features before PCA/CORAL caused principal components to capture 3.5x more variance from static complex context than from the physical mutation transition.",
+    "root_cause_2_lack_of_antisymmetry": "Stage 96 did not enforce physical antisymmetry Delta Z(WT->MUT) = -Delta Z(MUT->WT), allowing models to use transition features as unoriented scalar flags.",
+    "root_cause_3_missing_hydration_and_dna_flexibility": "Water-mediated contacts and local DNA groove/backbone deformation were absent or represented only as weak scalar proxies."
+  },
+  "remediation_requirements_for_stage97": [
+    "Strictly decouple signed transition features D = f(MUT) - f(WT) from symmetric context features Z_CTX = g(WT + MUT).",
+    "Enforce antisymmetry loss L_antisymmetry = (y_forward + y_reverse)^2 via reverse-mutation augmentation.",
+    "Construct explicit crystallographic water interaction graph with water-bridge detection.",
+    "Extract local DNA deformation / flexibility parameters (roll, twist, groove width, phosphate spacing).",
+    "Mandate transition-integrity tests before any benchmark prediction."
+  ]
+}

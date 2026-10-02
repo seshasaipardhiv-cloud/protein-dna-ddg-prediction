@@ -1,0 +1,184 @@
+{
+  "stage": 97,
+  "audit_timestamp_utc": "2026-10-02T17:42:00Z",
+  "overall_status": "CERTIFIED_CLEAN",
+  "clean_room_lockbox": {
+    "benchmark_targets_unseen": true,
+    "benchmark_residuals_unseen": true,
+    "benchmark_sse_unseen": true,
+    "benchmark_hyperparameter_tuning": false,
+    "unlabeled_structural_data_only": true
+  },
+  "model_integrity": {
+    "production_pickle_sha256_verified": true,
+    "production_pickle_sha256": "1375dcd2175acee9431c4ef0d8a0d2f1f37b79c59ba67551f18da90f0c5cd07e"
+  },
+  "script_audit": {
+    "00_stage96_transition_audit.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "01_build_signed_state_graph.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "02_water_interaction_graph.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "03_dna_flexibility_features.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "04_conformer_transition_ensemble.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "05_reverse_mutation_augmentation.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "06_antisymmetry_checks.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "07_mechanism_energy_channels.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "08_transition_models.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "09_auxiliary_losses.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "10_groupkfold_oof.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "11_information_ceiling.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "12_negative_controls.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "13_tail_analysis.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "14_biological_stratification.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "15_error_forensics.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "16_stage76_stage95_comparison.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "17_model_selection.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "18_freeze_config.py": {
+      "status": "PASS",
+      "violations": []
+    }
+  },
+  "result_audit": {
+    "STAGE97_ANTISYMMETRY.csv": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "STAGE97_BIOLOGICAL_STRATIFICATION.csv": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "STAGE97_BOOTSTRAP_CI.csv": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "STAGE97_CONFORMER_TRANSITIONS.parquet": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "STAGE97_DNA_FLEXIBILITY.parquet": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "STAGE97_ERROR_FORENSICS.csv": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "STAGE97_FROZEN_CONFIG.json": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "STAGE97_INFORMATION_CEILING.csv": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "STAGE97_MECHANISM_CHANNELS.parquet": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "STAGE97_MODEL_COMPARISON.csv": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "STAGE97_MODEL_SELECTION.json": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "STAGE97_NEGATIVE_CONTROLS.csv": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "STAGE97_OOF_PREDICTIONS.csv": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "STAGE97_SIGNED_STATE_GRAPH.parquet": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "STAGE97_STAGE76_STAGE95_COMPARISON.csv": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "STAGE97_STAGE96_AUDIT.json": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "STAGE97_TAIL_ANALYSIS.csv": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "STAGE97_WATER_GRAPH.parquet": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "stage97_augmented_train.parquet": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "stage97_auxiliary_losses.json": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "stage97_master_features.parquet": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "stage97_production_models.pkl": {
+      "status": "PASS",
+      "details": "Clean"
+    }
+  }
+}

@@ -1,0 +1,2 @@
+model,delta_sse_mean,delta_sse_ci_low,delta_sse_ci_high,r2_mean,r2_ci_low,r2_ci_high
+Model F (Full State Graph),-0.2847677944157143,-1.3525394501370442,0.6597266492599145,0.13698250828662137,0.07648080858727019,0.19513612490358812

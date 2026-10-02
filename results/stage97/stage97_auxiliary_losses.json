@@ -1,0 +1,8 @@
+{
+  "alpha": 200.0,
+  "shrinkage": 0.15,
+  "lambda_conformer_weighting": true,
+  "lambda_antisymmetry": "EXACT_ANALYTIC (Augmentation + Odd Projection)",
+  "dev_sse": 1281.9047,
+  "delta_sse_vs_s76": -0.0317
+}

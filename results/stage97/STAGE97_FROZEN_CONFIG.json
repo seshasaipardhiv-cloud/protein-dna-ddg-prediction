@@ -1,0 +1,27 @@
+{
+  "stage": 97,
+  "title": "Signed Counterfactual Thermodynamic State Graph with Hydration and DNA Flexibility",
+  "timestamp_utc": "2026-10-02T17:40:00Z",
+  "lockbox_status": "LOCKED",
+  "cryptographic_signatures": {
+    "stage97_production_models_pkl_sha256": "1375dcd2175acee9431c4ef0d8a0d2f1f37b79c59ba67551f18da90f0c5cd07e",
+    "stage97_master_features_parquet_sha256": "88d3697b66ac8d66faf7e9216ba385eedd086afb5c515b0d6380b2d87cd7843d",
+    "stage97_mechanism_channels_parquet_sha256": "8ea02eb8a71c2103752f39bc70647aff28e12ff390cd6edd2fe67156dde7daca",
+    "stage97_model_selection_json_sha256": "4503ea9ca2378ceec7a658ed4206b735c9950d13a5d45ad82dae91edb6f06ca6"
+  },
+  "model_architecture": {
+    "type": "Two-Tower Signed State Graph Model (Model F)",
+    "transition_channels": 7,
+    "interaction_channels": 5,
+    "elasticnet_alpha": 0.05,
+    "elasticnet_l1_ratio": 0.3,
+    "ridge_ctx_alpha": 100.0,
+    "shrinkage_factor": 0.15,
+    "conformer_stability_modulation": "R_transition = exp(-sigma^2_trans / 0.15) * conf_stability * conf_preservation"
+  },
+  "transfer_policy": {
+    "prior_baseline": "Stage 76 (Frozen R2 = 0.300099, SSE = 1010.6647)",
+    "correction_formula": "y_hat = y_stage76 + 0.15 * R_transition * f_antisym(D) * g_context(Z_CTX)",
+    "benchmark_label_status": "COMPLETELY UNSEEN - ZERO BENCHMARK TARGETS USED"
+  }
+}

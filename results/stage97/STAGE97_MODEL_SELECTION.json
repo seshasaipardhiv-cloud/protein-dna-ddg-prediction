@@ -1,0 +1,32 @@
+{
+  "stage": 97,
+  "selected_architecture": {
+    "model_name": "Model F (Full Thermodynamic State Graph Model)",
+    "mathematical_formulation": "y_hat = y_stage76 + 0.15 * R_transition * f_antisym(D) * g_context(Z_CTX)",
+    "components": {
+      "branch_1_signed_transition": "Antisymmetric ElasticNet on 7 physical mechanism channels (M1..M7) + 5 interaction terms (I1..I5)",
+      "branch_2_symmetric_context": "Symmetric Ridge context model scaling magnitude: g_context in [0.5, 2.0]",
+      "branch_3_conformer_uncertainty": "Continuous confidence score R_transition = exp(-sigma^2) downweighting unstable poses",
+      "branch_4_prior_baseline": "Stage 76 retained as frozen baseline prior (SSE = 1010.6647, R2 = 0.300099)"
+    },
+    "physical_principles": [
+      "Strict physical antisymmetry: f(-D) = -f(D)",
+      "Zero mutation null limit: f(0) = 0",
+      "Decoupled mutation transition from static complex environment",
+      "Explicit crystallographic water-mediated interaction rewiring (M6)",
+      "Local DNA flexibility and groove deformation (M7)"
+    ]
+  },
+  "quantitative_validation": {
+    "dev_sse": 1281.6622,
+    "dev_delta_sse_vs_s76": -0.2742,
+    "dev_r2": 0.139828,
+    "bootstrap_delta_sse_mean": -0.2848,
+    "bootstrap_delta_sse_ci_95": [
+      -1.3525,
+      0.6597
+    ],
+    "water_mechanism_delta_sse": -0.5807,
+    "base_readout_major_groove_delta_sse": -0.3868
+  }
+}
