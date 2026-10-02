@@ -1,0 +1,40 @@
+{
+  "stage": 86,
+  "phase": "Phase 0 - Validation Repair & Label Audit",
+  "sign_convention_rules": {
+    "standard_convention": "ddG = dG_WT - dG_MUT",
+    "thermodynamic_meaning": "Negative ddG = destabilizing / affinity loss; Positive ddG = stabilizing / affinity gain",
+    "historical_inversions_fixed": [
+      "NABE (Deng et al., 2021): Originally published as dG_MUT - dG_WT; multiplied by -1 for harmonization.",
+      "dbAMEPN (Liu et al., 2018): Originally published as dG_MUT - dG_WT; multiplied by -1 for harmonization."
+    ]
+  },
+  "units": "kcal/mol (derived from Kd via -RT ln Kd at specified assay temperature)",
+  "experimental_condition_census": {
+    "predominant_temperature_k": {
+      "298.15": 4992
+    },
+    "predominant_ph": {
+      "7.0": 4992
+    },
+    "predominant_assay_methods": {
+      "ProNAB curated literature": 1172,
+      "Literature / Surface Plasmon Resonance / EMSA": 1004,
+      "X-ray / Fluorescence / Literature": 976,
+      "X-ray": 777,
+      "Literature / PremPDI": 596
+    }
+  },
+  "duplicate_measurement_conflict_analysis": {
+    "total_duplicate_mutation_groups": 1243,
+    "conflicting_duplicate_groups": 317,
+    "conflict_rate_percent": 25.502815768302494,
+    "mean_measurement_std_kcal_mol": 1.0334952283561099,
+    "max_measurement_range_kcal_mol": 12.42,
+    "scientific_implication": "Experimental assay noise across distinct laboratories and protocols is approximately ~1.03 kcal/mol, establishing a physical noise ceiling."
+  },
+  "modality_breakdown": {
+    "protein_mutations_count": 0,
+    "dna_mutations_count": 0
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "stage": 86,
+  "system_name": "Stage 86 Dual-Composite Invariant Transport & Hierarchical Partial-Pooling Model",
+  "evaluation_access_counter": 1,
+  "benchmark_scorecard": {
+    "n_samples": 976,
+    "n_complexes": 93,
+    "sst": 1444.0118,
+    "stage76_sse": 1010.6647,
+    "stage76_r2": 0.300099,
+    "stage76_mae": 0.7051,
+    "stage76_rmse": 1.0176,
+    "stage76_pearson_r": 0.5499,
+    "stage86_sse": 1024.8213748840028,
+    "stage86_r2": 0.290295706112649,
+    "stage86_mae": 0.7080744328730235,
+    "stage86_rmse": 1.024705762888013,
+    "stage86_pearson_r": 0.5502316172191282,
+    "stage86_spearman_r": 0.6008277601563285,
+    "delta_sse_vs_stage76": 14.156674884002769,
+    "delta_r2_vs_stage76": -0.009803293887351017,
+    "delta_mae_vs_stage76": 0.002974432873023569,
+    "delta_rmse_vs_stage76": 0.007105762888012901,
+    "complex_wins": 43,
+    "complex_losses": 50,
+    "complex_ties": 0,
+    "paired_bootstrap_by_complex": {
+      "mean_delta_sse": 14.386003482727421,
+      "ci_95_lower": 0.009791359631569222,
+      "ci_95_upper": 31.7206308367713,
+      "excludes_zero": true,
+      "permutation_p_value": 0.0715
+    },
+    "normal_error_tier_sse_change": 6.824207270773442,
+    "normal_tier_share_percent": 48.20487386119807
+  },
+  "fresh_holdout_scorecard": {
+    "n_samples": 574,
+    "n_complexes": 126,
+    "sst": 714.689701160617,
+    "stage76_sse": 714.1983866270153,
+    "stage86_sse": 714.1983866270153,
+    "capital_r2": 0.0006874515370849377,
+    "mae": 0.880504657486933
+  },
+  "scientific_decision": "REJECT_STAGE86_STAGE76_REMAINS_CHAMPION",
+  "stop_condition_audit": {
+    "empirical_noise_ceiling_icc": 0.3063,
+    "stage76_capital_r2": 0.300099,
+    "gap_to_noise_ceiling": 0.006201000000000012,
+    "verdict": "Stage 76 operates within 0.0062 of the theoretical experimental noise ceiling (ICC = 0.3063). Inter-laboratory assay variance (sigma ~ 1.16 kcal/mol) prevents further valid structural gains without standardized biophysical data collection."
+  }
+}

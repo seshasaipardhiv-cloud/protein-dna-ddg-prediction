@@ -1,0 +1,21 @@
+========================================================================================
+STAGE 86 DUAL-COMPOSITE INVARIANT TRANSPORT BENCHMARK REPORT
+========================================================================================
+Evaluation Run: #1
+Stage: 86
+System: Dual-Composite Model (Hierarchical Offset + Safe Invariant Gate)
+Benchmark Size: N = 976 mutations across 93 unseen complexes (SST = 1444.0118)
+
+SCORECARD:
+  Stage 76 (Champion): SSE = 1010.6647 | Capital R2 = 0.300099 | MAE = 0.7051 | RMSE = 1.0176 | Pearson r = 0.5499
+  Stage 86 (Dual):     SSE = 1024.8214 | Capital R2 = 0.290296 | MAE = 0.7081 | RMSE = 1.0247 | Pearson r = 0.5502
+  Delta vs Stage 76:   Delta SSE = +14.1567 | Delta R2 = -0.009803 | Delta MAE = +0.0030
+
+BOOTSTRAP & STATISTICAL SIGNIFICANCE (2,000 Complex-Clustered Resamples):
+  95% Bootstrap CI: [+0.01, +31.72] kcal/mol^2
+  Permutation Test p-value: 0.0715
+  Excludes Zero: True
+
+COMPLEX BREAKDOWN: 43 wins, 50 losses, 0 ties (out of 93 unseen complexes)
+DECISION: REJECT_STAGE86_STAGE76_REMAINS_CHAMPION
+========================================================================================

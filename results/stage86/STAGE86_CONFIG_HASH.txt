@@ -1,0 +1,30 @@
+========================================================================================
+STAGE 86 CRYPTOGRAPHIC INTEGRITY REGISTRY (SHA-256 CHECKSUMS)
+========================================================================================
+
+3b23a44fd46fc3d004dc1a75858355b15f72d8dd5b3540f386fb7b8a349def4d  results/stage86/STAGE86_FRESH_HOLDOUT.parquet
+b2adb31bad812737ecd0b0b4dc55d6c6d9ec9f7cda3ea0b53a4705a3103c3fa5  results/stage86/STAGE86_FRESH_HOLDOUT.csv
+714fe3d7cadf8774ec439fe7fa7d92b9b49d9c679210a14ded74f688110f9695  results/stage86/STAGE86_FRESH_HOLDOUT_AUDIT.json
+75f4c0d75d17d7344429323e41f7ab5987ddfbaa68fa9253a8cebc9210d8125b  results/stage86/STAGE86_LABEL_AUDIT.json
+332d9dab5639223b579ef879cceba39af81540d204d5c8abf6fa9696d23931a5  results/stage86/STAGE86_VARIANCE_DECOMPOSITION.csv
+ae7e5fb93a04e54a9c9a624b5674fbc5a03d19c0c58511b36b27feac22500e41  results/stage86/STAGE86_NOISE_CEILING_REPORT.md
+f367a86bd3baf54397cb877d0a63964a6814a2dd62715f2b6a0ceed7f4b73a09  results/stage86/STAGE86_EXPANDED_DATASET.csv
+39d97b1062dbd64a6f7e5d530113975e04b2513877e4637f9a13ba243b4d7459  results/stage86/STAGE86_LEARNING_CURVE.csv
+0d098a41f2b69937be1e5c294e27d9106cb3aeeed5cbc101aed2b97e3b9a58df  results/stage86/STAGE86_FEATURE_SHIFT_AUDIT.csv
+32c07dcbc7970aab1108869d087ff5c6f2742ad0f22ed346fdc1752842e85b48  results/stage86/STAGE86_INVARIANT_FEATURES.csv
+3417af750959aa95acfdcf82cf3346e433ae15bee9a4a09ec2eeb23aa02324d7  results/stage86/STAGE86_HIERARCHICAL_MODEL.csv
+240fe6d335274c40f26859e418d1f2aff6d91f6de61a0fd724e7c17e8afc1296  results/stage86/STAGE86_SAFE_GATING.csv
+f2460605a05192c44acf4b52b9e1bee59d374f1670c460bf9d6cc22c42025435  results/stage86/STAGE86_ERROR_CORRELATION.csv
+e3a6c047a8b1bbea177b91cf41b2d2d37aff535cbb7779166f4db57de672fa0b  results/stage86/STAGE86_CONFORMAL_UNCERTAINTY.json
+ab30ce812fff52a7d7d4af67e410d9c4f94482a3ce7d2084dd66756075fb087f  results/stage86/STAGE86_CANDIDATE_LEADERBOARD.csv
+4aecce1ca712700694696c06d875de43159ab414f5090bb776c521daa1cd7ffc  results/stage86/STAGE86_FROZEN_CONFIG.json
+8e94d9dcbe9933c5a9af6cb8502b621fea6b69ac3e3fc7b2137e7a86c04cbed9  scripts/stage86\00_phase0_validation_repair.py
+209bdae0e4371d8388d4640d19a74b6f336957e00ab44d4238f1d1bf6b79fd1f  scripts/stage86\01_phase1_variance_decomposition.py
+6a49884903e4e46a39ce3ae02047cef360a05a57f10109cf692804c1d8d6b382  scripts/stage86\02_phase2_data_expansion.py
+936fa5577c79e32213499e9d3019f5954ae9613d4f4fda65c6ff38dd648a404f  scripts/stage86\03_phase3_invariant_representation.py
+b46716c8d0d953dcc58076c37313a7943afd10114680f41c501a1b687ea38e9d  scripts/stage86\04_phase4_hierarchical_complex_model.py
+091b0f6bb26f38a9beab7a1af3f6a6f04e7c921291ab6d751b2ef6ca5c2b1cdf  scripts/stage86\05_phase5_safe_correction_gate.py
+f2b649008ee031a3fc926e8337b9f4624766bde45e4261c860d59b9424c5e65d  scripts/stage86\06_phase6_ensemble_and_uncertainty.py
+8813ac52535e92ba007d4a40f2665ed7df31deddebc73a57d783e0e13b37596c  scripts/stage86\07_freeze_config.py
+9c459021d82d460e82a095e0b194a03a82ce48fb66ce17a935c77c17c590bbf4  scripts/stage86\08_leakage_audit.py
+87e6bcc4f162aac40c845b993a64a563aea06311e39c47b685ba74cf98775dac  scripts/stage86\09_negative_controls.py

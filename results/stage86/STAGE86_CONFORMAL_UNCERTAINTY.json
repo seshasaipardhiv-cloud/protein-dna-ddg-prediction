@@ -1,0 +1,31 @@
+{
+  "stage": 86,
+  "nominal_confidence_level": 0.9,
+  "conformal_quantiles": {
+    "Candidate 1: Stage 76 Prior Baseline": {
+      "conformal_half_width_kcal_mol": 2.0892213535435697,
+      "nominal_coverage_pct": 90.0,
+      "empirical_dev_coverage_pct": 90.02795899347623
+    },
+    "Candidate 2: Hierarchical Offset Model": {
+      "conformal_half_width_kcal_mol": 1.9276206538489433,
+      "nominal_coverage_pct": 90.0,
+      "empirical_dev_coverage_pct": 90.02795899347623
+    },
+    "Candidate 3: Safe Gated Invariant Correction": {
+      "conformal_half_width_kcal_mol": 2.0735408402303412,
+      "nominal_coverage_pct": 90.0,
+      "empirical_dev_coverage_pct": 90.02795899347623
+    },
+    "Candidate 4: Dual-Composite Model": {
+      "conformal_half_width_kcal_mol": 1.906626803314216,
+      "nominal_coverage_pct": 90.0,
+      "empirical_dev_coverage_pct": 90.02795899347623
+    }
+  },
+  "fresh_holdout_evaluation": {
+    "holdout_samples": 574,
+    "fresh_coverage_s76_pct": 93.72822299651567,
+    "coverage_gap_pct": 3.728222996515669
+  }
+}

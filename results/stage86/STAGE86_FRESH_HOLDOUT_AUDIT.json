@@ -1,0 +1,758 @@
+{
+  "stage": 86,
+  "phase": "Phase 0 - Fresh Untouched Holdout Construction",
+  "holdout_size_samples": 574,
+  "holdout_complexes": 126,
+  "holdout_pdbs": 125,
+  "sst_holdout": 714.689701160617,
+  "stage76_expected_score_under_selection_bias": {
+    "sse": 714.1983866270155,
+    "capital_r2": 0.0006874515370848266,
+    "mae": 0.880504657486933,
+    "rmse": 1.1154586771036437
+  },
+  "sha256_parquet": "3b23a44fd46fc3d004dc1a75858355b15f72d8dd5b3540f386fb7b8a349def4d",
+  "sha256_csv": "b2adb31bad812737ecd0b0b4dc55d6c6d9ec9f7cda3ea0b53a4705a3103c3fa5",
+  "homology_filtering_threshold": "Sequence identity <= 30% to ANY training or benchmark chain",
+  "passed_pdbs_count": 125,
+  "quarantined_homologs_count": 23,
+  "homology_details": {
+    "1A1T": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "1ASY": {
+      "max_identity": 0.018367346938775512,
+      "closest_training_chain": "1NNE_A",
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "1AUD": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "1B23": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "1C9S": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "1CSP": {
+      "max_identity": 0.8333333333333334,
+      "closest_training_chain": "2HAX_A",
+      "status": "QUARANTINED_HOMOLOG"
+    },
+    "1HYS": {
+      "max_identity": 1.0,
+      "closest_training_chain": "2HMI_D",
+      "status": "QUARANTINED_HOMOLOG"
+    },
+    "1JBS": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "1K8W": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "1KXL": {
+      "max_identity": 1.0,
+      "closest_training_chain": "1S40_A",
+      "status": "QUARANTINED_HOMOLOG"
+    },
+    "1L1C": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "1N78": {
+      "max_identity": 0.027777777777777776,
+      "closest_training_chain": "5N8O_A",
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "1O0B": {
+      "max_identity": 0.021660649819494584,
+      "closest_training_chain": "6ALG_J",
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "1QFQ": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "1RPU": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "1T0K": {
+      "max_identity": 0.3891891891891892,
+      "closest_training_chain": "5E24_A",
+      "status": "QUARANTINED_HOMOLOG"
+    },
+    "1U0B": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "1URN": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "1VS5": {
+      "max_identity": 1.0,
+      "status": "QUARANTINED_NO_SEQUENCE"
+    },
+    "1WF2": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "1WHQ": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "1WNE": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "1YVP": {
+      "max_identity": 0.020446096654275093,
+      "closest_training_chain": "6ALG_I",
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "1YVR": {
+      "max_identity": 0.020446096654275093,
+      "closest_training_chain": "6ALG_I",
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "1ZDI": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "1ZH5": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "1ZL3": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "1ZVT": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "2A8V": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "2BX2": {
+      "max_identity": 0.015473887814313346,
+      "closest_training_chain": "1NNE_A",
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "2DNM": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "2EC0": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "2ERR": {
+      "max_identity": 0.4036697247706422,
+      "closest_training_chain": "3OD8_A",
+      "status": "QUARANTINED_HOMOLOG"
+    },
+    "2I91": {
+      "max_identity": 0.020446096654275093,
+      "closest_training_chain": "6ALG_I",
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "2IX1": {
+      "max_identity": 0.030120481927710843,
+      "closest_training_chain": "5AWH_A",
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "2JTM": {
+      "max_identity": 1.0,
+      "closest_training_chain": "4R56_A",
+      "status": "QUARANTINED_HOMOLOG"
+    },
+    "2KG0": {
+      "max_identity": 0.3448275862068966,
+      "closest_training_chain": "3OD8_A",
+      "status": "QUARANTINED_HOMOLOG"
+    },
+    "2KHL": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "2KXN": {
+      "max_identity": 0.41379310344827586,
+      "closest_training_chain": "3OD8_A",
+      "status": "QUARANTINED_HOMOLOG"
+    },
+    "2LEC": {
+      "max_identity": 0.3706896551724138,
+      "closest_training_chain": "3OD8_A",
+      "status": "QUARANTINED_HOMOLOG"
+    },
+    "2LUP": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "2M8D": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "2MGZ": {
+      "max_identity": 0.9896907216494846,
+      "closest_training_chain": "4CH1_A",
+      "status": "QUARANTINED_HOMOLOG"
+    },
+    "2MJH": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "2MZN": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "2PJP": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "2VWK": {
+      "max_identity": 0.9987063389391979,
+      "closest_training_chain": "2VWJ_A",
+      "status": "QUARANTINED_HOMOLOG"
+    },
+    "2XB2": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "2XGJ": {
+      "max_identity": 0.01485148514851485,
+      "closest_training_chain": "6ALG_J",
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "2XS2": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "2Y8W": {
+      "max_identity": 0.018604651162790697,
+      "closest_training_chain": "1NNE_A",
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "2ZI0": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "2ZKO": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "2ZZM": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "2ZZN": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "3AM1": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "3EQT": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "3GIB": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "3GPQ": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "3K49": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "3K5Q": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "3K5Y": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "3K64": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "3K8A": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "3L25": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "3MOJ": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "3NCU": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "3OL6": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "3QG9": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "3QOD": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "3QSU": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "3RW6": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "3SN2": {
+      "max_identity": 0.014317180616740088,
+      "closest_training_chain": "6ALG_J",
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "3U4M": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "3UZS": {
+      "max_identity": 0.027576197387518143,
+      "closest_training_chain": "6ALG_J",
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "3VYX": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "3VYY": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "3WBM": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "4ALP": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "4AQ7": {
+      "max_identity": 0.028277634961439587,
+      "closest_training_chain": "5AWH_A",
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "4ARC": {
+      "max_identity": 0.028277634961439587,
+      "closest_training_chain": "5AWH_A",
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "4AY2": {
+      "max_identity": 0.013100436681222707,
+      "closest_training_chain": "6ALG_I",
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "4BS2": {
+      "max_identity": 1.0,
+      "closest_training_chain": "4IUF_A",
+      "status": "QUARANTINED_HOMOLOG"
+    },
+    "4CIO": {
+      "max_identity": 1.0,
+      "closest_training_chain": "4CH1_A",
+      "status": "QUARANTINED_HOMOLOG"
+    },
+    "4CSF": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "4ED5": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "4ERD": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "4F3T": {
+      "max_identity": 0.020905923344947737,
+      "closest_training_chain": "6ALG_J",
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "4G0A": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "4HOB": {
+      "max_identity": 1.0,
+      "closest_training_chain": "4WCG_A",
+      "status": "QUARANTINED_HOMOLOG"
+    },
+    "4HT8": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "4HT9": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "4I67": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "4JVH": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "4LIF": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "4LKJ": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "4MDX": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "4ME7": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "4NGB": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "4NGD": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "4NHA": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "4NKU": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "4NL3": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "4OI0": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "4OLA": {
+      "max_identity": 0.02211874272409779,
+      "closest_training_chain": "6ALG_J",
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "4OOG": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "4PMW": {
+      "max_identity": 0.01948051948051948,
+      "closest_training_chain": "6ALG_J",
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "4QJN": {
+      "max_identity": 1.0,
+      "closest_training_chain": "4QJU_A",
+      "status": "QUARANTINED_HOMOLOG"
+    },
+    "4QVC": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "4QVD": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "4R3I": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "4R8I": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "4W5O": {
+      "max_identity": 0.02211874272409779,
+      "closest_training_chain": "6ALG_J",
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "4YVI": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "5DNO": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "5E24_": {
+      "max_identity": 1.0,
+      "status": "QUARANTINED_NO_SEQUENCE"
+    },
+    "5E3H": {
+      "max_identity": 0.012949640287769784,
+      "closest_training_chain": "6ALG_I",
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "5EIM": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "5ELK": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "5EN1": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "5EV1": {
+      "max_identity": 0.9827586206896551,
+      "closest_training_chain": "3VAK_A",
+      "status": "QUARANTINED_HOMOLOG"
+    },
+    "5EV2": {
+      "max_identity": 0.9827586206896551,
+      "closest_training_chain": "3VAK_A",
+      "status": "QUARANTINED_HOMOLOG"
+    },
+    "5EV3": {
+      "max_identity": 0.9827586206896551,
+      "closest_training_chain": "3VAK_A",
+      "status": "QUARANTINED_HOMOLOG"
+    },
+    "5EV4": {
+      "max_identity": 0.9827586206896551,
+      "closest_training_chain": "3VAK_A",
+      "status": "QUARANTINED_HOMOLOG"
+    },
+    "5GXH": {
+      "max_identity": 0.02774108322324967,
+      "closest_training_chain": "6ALG_J",
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "5H1K": {
+      "max_identity": 0.027247956403269755,
+      "closest_training_chain": "6ALG_J",
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "5HO4": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "5IP2": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "5JBJ": {
+      "max_identity": 0.03235294117647059,
+      "closest_training_chain": "6ALG_J",
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "5M0J": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "5M3H": {
+      "max_identity": 0.019329896907216496,
+      "closest_training_chain": "6ALG_J",
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "5NAF": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "5UDZ": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "5UP6": {
+      "max_identity": 1.0,
+      "status": "QUARANTINED_NO_SEQUENCE"
+    },
+    "5W1H": {
+      "max_identity": 0.013793103448275862,
+      "closest_training_chain": "1NJZ_A",
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "5WWW": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "5WWX": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "5Z98": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "6ABQ": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "6CMN": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "6D12": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "6D8P": {
+      "max_identity": 0.974293059125964,
+      "closest_training_chain": "5AWH_A",
+      "status": "QUARANTINED_HOMOLOG"
+    },
+    "6DCL": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "6G2K": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "6HYU": {
+      "max_identity": 0.029717682020802376,
+      "closest_training_chain": "6ALG_J",
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "6KWQ": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "6LVR": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    },
+    "6O5C": {
+      "max_identity": 0.0,
+      "closest_training_chain": null,
+      "status": "PASSED_STRICT_NON_HOMOLOG"
+    }
+  }
+}
