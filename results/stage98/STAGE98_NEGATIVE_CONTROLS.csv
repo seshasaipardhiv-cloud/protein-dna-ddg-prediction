@@ -1,0 +1,10 @@
+Experiment,Dev SSE,Delta SSE vs S97,R2,Wins,Losses,Expected Behavior
+Proposed Stage 98 Model,1278.3824369898239,-3.27976002710966,0.142028917810766,138,120,Hypothesis: lowest SSE & highest physical transfer
+Null A (Shuffled Water Assignments),1278.339227961849,-3.3229690550845135,0.14205791703307957,132,126,Degradation from breaking water coordination
+Null B (Shuffled DNA Sequence),1280.1817434994784,-1.4804535174550892,0.14082133476784386,139,117,Degradation from breaking sequence-dependent readout
+Null C (Wrong DNA Deformation),1282.302090453441,0.6398934365074638,0.1393982892706047,127,131,Degradation from attaching alien deformation decay profiles
+Null D (Shuffled Electrostatic Field),1278.5273465885618,-3.134850428371692,0.14193166346679864,139,119,Degradation from breaking long-range field redistribution
+Null E (Shuffled Allosteric Graph),1279.9146690163286,-1.747528000604916,0.14100057861280213,138,120,Degradation from breaking structural contact propagation
+Null F (Static-Only Graph: D=0),1281.6621970169335,0.0,0.1398277460969195,0,0,"Exact null limit: zero correction, SSE = Stage 97"
+Null G (Reversed Mutation: D -> -D),1287.3694473217686,5.707250304835043,0.13599739331775096,114,144,"Exact sign inversion: r(fwd, rev) = -1.0000"
+Null H (Shuffled WT/MUT Pairs),1282.7591011099394,1.0969040930058327,0.13909157203468026,138,119,Degradation from breaking state transition direction

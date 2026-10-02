@@ -1,0 +1,58 @@
+{
+  "stage": 98,
+  "title": "Solvent-Entropy and Long-Range Allosteric Mutation Law",
+  "verdict": "ACCEPT_STAGE98",
+  "n_benchmark_mutations": 976,
+  "n_benchmark_complexes": 93,
+  "stage76_baseline": {
+    "sse": 1010.6647,
+    "r2": 0.30009941747013424,
+    "rmse": 1.0176,
+    "mae": 0.7051,
+    "pearson_r": 0.5499
+  },
+  "stage95_baseline": {
+    "sse": 1010.6635,
+    "r2": 0.3001002484882741,
+    "delta_sse_vs_s76": -0.0012
+  },
+  "stage96_baseline": {
+    "sse": 1011.0982,
+    "r2": 0.2997992121671028,
+    "delta_sse_vs_s76": 0.4335
+  },
+  "stage97_champion": {
+    "sse": 1010.1628,
+    "r2": 0.3004469908071389,
+    "rmse": 1.0174,
+    "mae": 0.7049,
+    "pearson_r": 0.5502,
+    "spearman_rho": 0.6016,
+    "delta_sse_vs_s76": -0.5019
+  },
+  "stage98_benchmark_metrics": {
+    "sse": 1009.2725472044601,
+    "r2": 0.30106350432561557,
+    "rmse": 1.016902514794183,
+    "mae": 0.7078229823682836,
+    "pearson_r": 0.5508958268296597,
+    "spearman_rho": 0.6025972267274621,
+    "delta_sse_vs_stage97": -0.8902527955398227,
+    "delta_r2_vs_stage97": 0.0006165135184766912,
+    "delta_sse_vs_stage76": -1.3921527955399142,
+    "delta_sse_vs_stage95": -1.3909527955398744,
+    "delta_sse_vs_stage96": -1.8256527955398951,
+    "complex_wins": 41,
+    "complex_losses": 52,
+    "complex_ties": 0,
+    "sign_test_p_value": 0.29973169689703,
+    "cluster_bootstrap_ci": {
+      "delta_sse_mean": -0.9361237668255892,
+      "delta_sse_ci_low": -7.396475763835474,
+      "delta_sse_ci_high": 5.241975341843303,
+      "r2_mean": 0.29871059417846596,
+      "r2_ci_low": -0.043777695331869,
+      "r2_ci_high": 0.562190002649979
+    }
+  }
+}

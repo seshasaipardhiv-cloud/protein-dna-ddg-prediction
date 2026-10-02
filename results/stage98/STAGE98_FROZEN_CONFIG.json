@@ -1,0 +1,38 @@
+{
+  "stage": 98,
+  "title": "Solvent-Entropy and Long-Range Allosteric Mutation Law",
+  "author": "Antigravity AI",
+  "date": "October 2026",
+  "champion_status": "FROZEN_FOR_BENCHMARK_EVALUATION",
+  "selected_architecture": "TWO_TOWER_GATED_THERMODYNAMIC_OPERATORS",
+  "acceptance_criteria": {
+    "primary_threshold_sse": 1010.1628,
+    "primary_threshold_r2": 0.300447,
+    "meaningful_improvement_target_sse": 1008.1628,
+    "sst_reference_constant": 1444.0118
+  },
+  "model_parameters": {
+    "trans_ridge_alpha": 100.0,
+    "ctx_ridge_alpha": 200.0,
+    "shrinkage_factor": 0.15,
+    "gating_clamp_min": 0.7,
+    "gating_clamp_max": 1.4,
+    "odd_projection_enforced": true,
+    "null_limit_enforced": true
+  },
+  "operator_channels": {
+    "TW_hydration": 15,
+    "TD_dna_indirect_readout": 12,
+    "TE_electrostatic_propagation": 6,
+    "TA_allosteric_graph": 4,
+    "Interactions": 6,
+    "Total_Transitions": 43,
+    "Total_Context": 106
+  },
+  "cryptographic_signatures": {
+    "stage98_production_models_pkl_sha256": "b77e8dbd881c20b6efe3de6ed21f3846934f21eca681d3824d4b16cad1d6fcf7",
+    "stage98_operator_channels_parquet_sha256": "a96a9db4bca169722eb39df8ff3052bf09ce08253c2fd9aa576424054cd0e9da",
+    "stage98_augmented_train_parquet_sha256": "f563d3ed4ded80b4ccd9d595337c1bb5aee4c0f3275102baf9752797c7d06d7e",
+    "stage98_oof_predictions_csv_sha256": "0abd99d386823c63935115d9af0737ce44441bfb92f649ab3b3f5ee5538811d3"
+  }
+}

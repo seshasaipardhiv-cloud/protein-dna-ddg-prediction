@@ -1,0 +1,61 @@
+{
+  "stage": 98,
+  "title": "Solvent-Entropy and Long-Range Allosteric Mutation Law",
+  "author": "Antigravity AI",
+  "date": "October 2026",
+  "frozen_champion": "STAGE_97",
+  "frozen_benchmark_targets": {
+    "acceptance_sse_threshold": 1010.1628236274107,
+    "acceptance_r2_threshold": 0.30044697444479973,
+    "meaningful_improvement_target_sse": 1008.1628236274107
+  },
+  "dataset_structure": {
+    "total_mutations": 2156,
+    "development_mutations": 1180,
+    "development_complexes": 258,
+    "benchmark_mutations": 976,
+    "benchmark_complexes": 93,
+    "clean_room_lockbox": "STRICTLY_ENFORCED_ZERO_BENCHMARK_LABELS_BEFORE_SCRIPT_99"
+  },
+  "reference_baselines": {
+    "sst_reference_constant": 1444.0118,
+    "stage76": {
+      "sse": 1010.6647,
+      "r2": 0.30009941747013424,
+      "rmse": 1.0176,
+      "mae": 0.7051,
+      "pearson_r": 0.5499
+    },
+    "stage95": {
+      "sse": 1010.6635,
+      "r2": 0.3001002484882741,
+      "delta_sse_vs_s76": -0.0012
+    },
+    "stage96": {
+      "sse": 1011.0982,
+      "r2": 0.2997992121671028,
+      "delta_sse_vs_s76": 0.4335
+    },
+    "stage97": {
+      "sse": 1010.1628236274107,
+      "r2": 0.30044697444479973,
+      "rmse": 1.017350919329644,
+      "mae": 0.70486620900925,
+      "pearson_r": 0.5501865999958611,
+      "delta_sse_vs_s76": -0.5018763725893223,
+      "delta_sse_vs_s95": -0.5006763725892824,
+      "delta_sse_vs_s96": -0.9353763725893032
+    }
+  },
+  "development_baseline_sse": {
+    "stage76_dev_sse": 1281.9364353189067,
+    "stage97_dev_sse": 1281.6621970169335,
+    "delta_sse_dev": -0.2742383019731278
+  },
+  "four_physical_channels": {
+    "M1_hydration_entropy": "Explicit hydration reorganization, water multi-shell occupancies, residence proxies, and network rewiring (TW)",
+    "M2_dna_indirect_readout": "Multi-scale sequence-dependent DNA deformation beyond immediate mutation (local, intermediate, extended, decay profile) (TD)",
+    "M3_electrostatic_propagation": "Long-range protein-DNA electrostatic field propagation and charge redistribution profile (TE)",
+    "M4_allosteric_coupling": "Global protein-DNA sparse interaction network perturbation, path disruption, and allosteric transmission (TA)"
+  }
+}
