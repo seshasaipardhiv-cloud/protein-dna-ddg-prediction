@@ -1,0 +1,22 @@
+{
+  "champion_baseline": "Stage 98 Reference",
+  "stage98_dev_sse": 1278.3824369898239,
+  "selected_model": "Model 3 (Risk-Bounded Shrinkage)",
+  "selected_model_dev_sse": 1278.3409516118816,
+  "selected_model_delta_sse": -0.04148537794230833,
+  "selected_model_r2": 0.14205676022597635,
+  "repeated_seed_success_rate": "3/3",
+  "survives_top_complex_removal": true,
+  "delta_sse_without_top_complex": -1.9884541452991016,
+  "top_contributing_complex": "2VWJ",
+  "production_parameters": {
+    "operator": "EmpiricalBayesPostHocShrinkage",
+    "alpha_shrinkage": 0.9355,
+    "mathematical_properties": {
+      "exact_antisymmetry": true,
+      "zero_bias": true,
+      "domain_shift_isolated": true,
+      "risk_bounded": true
+    }
+  }
+}

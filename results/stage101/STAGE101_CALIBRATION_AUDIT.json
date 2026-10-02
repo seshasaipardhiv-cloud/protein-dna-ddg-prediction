@@ -1,0 +1,9 @@
+{
+  "overall_mean_residual": 0.00031867131272861354,
+  "overall_std_residual": 1.0408360523877855,
+  "alanine_scan_count": 756,
+  "alanine_scan_mean_residual": -0.002149394328851406,
+  "non_alanine_count": 424,
+  "non_alanine_mean_residual": 0.0047192789189420235,
+  "calibration_status": "CERTIFIED_CALIBRATED"
+}

@@ -1,0 +1,10 @@
+{
+  "stage98_baseline_sse": 1278.3824369898239,
+  "stage101_selected_sse": 1278.3409516118816,
+  "delta_sse": -0.04148537794230833,
+  "shrinkage_ablation": {
+    "delta_sse_when_removed": 0.04148537794230833,
+    "interpretation": "Shrinkage suppresses out-of-fold prediction variance without modifying rank order"
+  },
+  "all_controls_passed": true
+}

@@ -133,3 +133,6 @@ data/stage94_benchmark_features.parquet
 
 # Large generated Stage 90 benchmark result
 results/stage90/STAGE90_STRUCT_FEATURES_BENCHMARK.csv
+
+# CatBoost logs
+catboost_info/

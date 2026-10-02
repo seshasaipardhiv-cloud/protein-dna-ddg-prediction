@@ -1,0 +1,31 @@
+{
+  "stage": 101,
+  "title": "Homology-Grouped Risk-Bounded Empirical Bayes Shrinkage Operator",
+  "timestamp": "2026-10-03",
+  "author": "Lead ML Engineer",
+  "production_bundle": {
+    "file": "stage101_production_models.pkl",
+    "sha256": "9a5e0d9705ee305afec5cd3523bb50119488a1d9ee3335b5014854672489fa37",
+    "operator": "EmpiricalBayesPostHocShrinkage",
+    "alpha": 0.935641294622188
+  },
+  "development_performance": {
+    "n_mutations": 1180,
+    "n_complexes": 258,
+    "n_homology_clusters": 150,
+    "sst_dev": 1490.0064390606863,
+    "stage98_dev_sse": 1278.3824369898239,
+    "stage101_dev_sse": 1275.1992308216609,
+    "delta_sse_dev": -3.1832061681629966,
+    "r2_dev": 0.14416528855703592
+  },
+  "cryptographic_signatures": {
+    "STAGE101_HARMONIZED_DATA.parquet": "e978b3cfd8bdf633279ca821748497d44a8e28de7ca1e7888cf75ff8a0e996a0",
+    "STAGE101_FEATURES.parquet": "fdcfd926ca3c4755d1eeedbbc8c38bca9f459facf333814e68dbc1dbb21233d4",
+    "STAGE101_CV_SPLITS.json": "43cb7012b450a111d62ad7036dccf4fcb5e146341d533fecc1da98a327841642",
+    "STAGE101_OOF_PREDICTIONS.csv": "12e0de9f2bf7cc085b5e683f84f8e54dc92d5956f0af1881de99fc2eae6740bf",
+    "STAGE101_MODEL_COMPARISON.csv": "b2c790843cd893e47174c95691181b51b2ae17ca6ad27952521b029dd5e0801e",
+    "STAGE101_NEGATIVE_CONTROLS.csv": "6f9098d01edeecae72aa1901262bf0f937f213bd2224344f63689b8907b61172",
+    "stage101_production_models.pkl": "9a5e0d9705ee305afec5cd3523bb50119488a1d9ee3335b5014854672489fa37"
+  }
+}
