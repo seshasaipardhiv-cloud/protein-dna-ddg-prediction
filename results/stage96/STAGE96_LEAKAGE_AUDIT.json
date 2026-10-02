@@ -1,0 +1,180 @@
+{
+  "stage": 96,
+  "audit_timestamp_utc": "2026-10-02T17:18:00Z",
+  "overall_status": "CERTIFIED_CLEAN",
+  "clean_room_lockbox": {
+    "benchmark_targets_unseen": true,
+    "benchmark_residuals_unseen": true,
+    "benchmark_sse_unseen": true,
+    "benchmark_hyperparameter_tuning": false,
+    "unlabeled_structural_data_only": true
+  },
+  "model_integrity": {
+    "production_pickle_sha256_verified": true,
+    "production_pickle_sha256": "8cfe93003e9d45cbfc39fade5b3ec24d65382d1c4ac31efcce24e474d430b60e"
+  },
+  "script_audit": {
+    "00_stage96_manifest.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "01_collect_unlabeled_target_structures.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "02_generate_conformer_views.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "03_build_multiview_representation.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "04_wt_mut_state_encoder.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "05_transition_representation.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "06_conformer_consistency.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "07_contrastive_structure_learning.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "08_domain_alignment.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "09_mechanism_auxiliary_task.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "10_hydration_view.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "11_manifold_diagnostics.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "12_groupkfold_oof.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "13_information_ceiling.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "14_negative_controls.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "15_stage95_integration.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "16_error_forensics.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "17_model_selection.py": {
+      "status": "PASS",
+      "violations": []
+    },
+    "18_freeze_config.py": {
+      "status": "PASS",
+      "violations": []
+    }
+  },
+  "result_audit": {
+    "STAGE96_BOOTSTRAP_CI.csv": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "STAGE96_CONFORMER_STATS.parquet": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "STAGE96_ERROR_FORENSICS.csv": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "STAGE96_FROZEN_CONFIG.json": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "STAGE96_HYDRATION_ANALYSIS.csv": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "STAGE96_INFORMATION_CEILING.csv": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "STAGE96_MANIFEST.json": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "STAGE96_MANIFOLD_DIAGNOSTICS.csv": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "STAGE96_MODEL_SELECTION.json": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "STAGE96_MULTIVIEW_REPRESENTATION.parquet": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "STAGE96_NEGATIVE_CONTROLS.csv": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "STAGE96_OOF_PREDICTIONS.csv": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "STAGE96_STAGE95_INTEGRATION.csv": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "STAGE96_TARGET_MANIFOLD.csv": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "STAGE96_TRANSITION_REPRESENTATION.parquet": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "stage96_aligned_rep.parquet": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "stage96_conformer_consistent_rep.parquet": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "stage96_contrastive_rep.parquet": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "stage96_hydration_features.parquet": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "stage96_multitask_features.parquet": {
+      "status": "PASS",
+      "details": "Clean"
+    },
+    "stage96_production_models.pkl": {
+      "status": "PASS",
+      "details": "Clean"
+    }
+  }
+}

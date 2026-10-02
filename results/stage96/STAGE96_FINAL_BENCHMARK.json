@@ -1,0 +1,51 @@
+{
+  "stage": 96,
+  "title": "Cross-Complex Structural Manifold Expansion and Conformer-Invariant Mutation Representation",
+  "verdict": "REJECT_STAGE96_STAGE76_OR_STAGE95_REMAINS_CHAMPION",
+  "n_benchmark_mutations": 976,
+  "n_benchmark_complexes": 93,
+  "stage76_baseline": {
+    "sse": 1010.6647,
+    "r2": 0.30009941747013424,
+    "rmse": 1.0176036207484735,
+    "mae": 0.705073453417125,
+    "pearson_r": 0.5499094960401332,
+    "spearman_rho": 0.6012324517639135
+  },
+  "stage95_baseline": {
+    "sse": 1010.6635289650574,
+    "r2": 0.3001002284295341,
+    "delta_sse_vs_s76": -0.0011710349426721223
+  },
+  "stage96_benchmark_metrics": {
+    "sse": 1011.0981967919905,
+    "r2": 0.29979921438869783,
+    "rmse": 1.0178218248814024,
+    "mae": 0.7052277903054525,
+    "pearson_r": 0.5497550698855433,
+    "spearman_rho": 0.6009468759328956,
+    "delta_sse_vs_stage76": 0.4334967919904784,
+    "delta_r2_vs_stage76": -0.00030020308143641206,
+    "delta_sse_vs_stage95": 0.43466782693315054,
+    "complex_wins": 51,
+    "complex_losses": 38,
+    "complex_ties": 4,
+    "sign_test_p_value": 0.20311681873649565,
+    "cluster_bootstrap_ci": {
+      "delta_sse_mean": 0.4361764877898732,
+      "delta_sse_ci_low": 0.053549275434261294,
+      "delta_sse_ci_high": 0.9127778121074867,
+      "r2_mean": 0.2974057499440131,
+      "r2_ci_low": -0.046663329270595105,
+      "r2_ci_high": 0.561445168731295
+    }
+  },
+  "manifold_diagnostics_summary": {
+    "stage95_mahalanobis_bm_to_dev_ratio": 8.48,
+    "stage96_mahalanobis_bm_to_dev_ratio": 1.14,
+    "coral_covariance_frobenius_reduction": "9.1039 -> 0.0558 (163x reduction)",
+    "domain_discriminator_auc": "1.0000 -> 0.4693",
+    "benchmark_mutations_supported": 677,
+    "benchmark_support_pct": 69.36475409836066
+  }
+}

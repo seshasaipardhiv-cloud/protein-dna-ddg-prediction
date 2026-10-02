@@ -1,0 +1,29 @@
+STAGE 96 FINAL OFFICIAL BENCHMARK REPORT
+================================================================================
+Scientific Verdict: REJECT_STAGE96_STAGE76_OR_STAGE95_REMAINS_CHAMPION
+Acceptance Target: SSE < 1010.6647 (R2 > 0.300099)
+
+BENCHMARK METRICS:
+  Stage 76 Baseline SSE:       1010.6647 (R2 = 0.300099)
+  Stage 95 Baseline SSE:       1010.6635 (R2 = 0.300100)
+  Stage 96 Benchmark SSE:      1011.0982 (R2 = 0.299799)
+  Delta SSE vs Stage 76:       +0.4335
+  Delta R2 vs Stage 76:        -0.000300
+  Delta SSE vs Stage 95:       +0.4347
+  Benchmark RMSE:              1.0178
+  Benchmark MAE:               0.7052
+  Benchmark Pearson r:         0.5498
+  Benchmark Spearman rho:      0.6009
+
+COMPLEX LEVEL TRANSFERABILITY:
+  Wins / Losses / Ties:        51 Wins / 38 Losses / 4 Ties
+  Sign Test p-value:           0.2031
+  Cluster Bootstrap Delta SSE: 0.4362 [95% CI: 0.0535, 0.9128]
+  Cluster Bootstrap R2:        0.297406 [95% CI: -0.046663, 0.561445]
+
+STRUCTURAL MANIFOLD DIAGNOSTICS:
+  Mahalanobis D_M Ratio:       8.48x (Stage 95) -> 1.14x (Stage 96)
+  CORAL Covariance Distance:   9.1039 -> 0.0558
+  Domain Discriminator AUC:    1.0000 -> 0.4693
+  Benchmark Mutations Covered: 677 / 976 (69.4%)
+================================================================================
