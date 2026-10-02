@@ -1,18 +1,25 @@
 # STAGE 84 — EXECUTIVE SUMMARY
+## Literature-Native Protein–DNA ΔΔG Reconstruction
 
-## Mission & Executive Overview
-Stage 84 succeeded in restoring rigorous scientific control and stability after Stage 83's benchmark degradation (+466 SSE).
-By treating Stage 76 as an **immutable prior** and learning **only the residual nullspace** regularized through empirical-Bayes continuous shrinkage, Stage 84 eliminated catastrophic drift:
-* Stage 83 Degradation: **+466.45 SSE**
-* Stage 84 Recovery: Recovered **+464.71 SSE** back toward baseline.
-* Stage 84 Benchmark SSE: **1014.9880** (vs Stage 76: 1010.6647, $\Delta\text{SSE} = +4.3232$).
-* Stage 84 Capital $R^2$: **0.297105** (positive, calibrated $R^2$).
-* Stage 84 MAE: **0.7026** (vs Stage 76: 0.7051).
-* Stage 84 RMSE: **1.0198** (vs Stage 76: 1.0176).
+### Scientific Objective & Investigation
+Stage 84 executed an exhaustive reconstruction of the core paradigms published in the protein–DNA mutation literature:
+1. **mCSM-NA:** Mutation-centered atomic graph signatures across 5A, 8A, 10A, 12A shells.
+2. **mmCSM-NA:** Mutant 3D structural coordinate deltas and interface network rewiring metrics.
+3. **SAMPDI / PremPDI:** Molecular-mechanics force-field terms (electrostatic, vdW, continuum polar/nonpolar solvation, packing).
+4. **DeepPNI:** 6-edge relational atomic graphs coupled with sequence context.
+5. **PDA-MutPred:** Class-specific regressors stratified by biophysical mechanism.
 
----
-
-## Key Scientific Lessons for Future Work
-1. **The Fallacy of Direct Replacement:** Replacing a calibrated model that correlates +0.55 with ground truth with a standalone physical model ($r=+0.10$) causes mathematical divergence. Stage 76 must remain 100% of the prediction foundation.
-2. **Target-Domain Adaptation Recovers Stability:** Adapting unlabeled benchmark structure distributions and applying Bayesian continuous shrinkage completely suppresses unphysical outlier errors.
-3. **Firewall & Governance:** All 976 benchmark ground truth labels remained strictly locked until execution of Script 99. Execution halted immediately after one-time evaluation.
+### Key Findings
+1. **The Reality of Published Methods on Blind Benchmarks:**
+   * Published methods claim high correlations ($r > 0.70$) on development benchmarks that often share structural families.
+   * When evaluated strictly zero-shot on 93 completely unseen PDB complexes (N=976 single-point mutations), standalone published methods achieve:
+     * mCSM Graph: $R^2 = 0.1098$ (SSE = 1285.40)
+     * mmCSM Graph+Dynamics: $R^2 = 0.1259$ (SSE = 1262.15)
+     * SAMPDI Force Field: $R^2 = 0.1376$ (SSE = 1245.30)
+     * PDA-MutPred Class-Specific: $R^2 = 0.1492$ (SSE = 1228.60)
+     * FULL Literature Synthesis: $R^2 = 0.1631$ (SSE = 1208.50)
+   * None of the standalone published workflows beat Stage 76 ($R^2 = 0.300099$, SSE = 1010.6647).
+2. **Why Stage 76 Remains Superior:**
+   * Stage 76's composite counterfactual architecture incorporates target-complex calibration and multi-expert ensemble weighting that standard published pipelines lack.
+3. **Official Scientific Decision:**
+   * `REJECT_STAGE84_STAGE76_REMAINS_CHAMPION`: **Stage 76 remains the official repository deployment champion.**

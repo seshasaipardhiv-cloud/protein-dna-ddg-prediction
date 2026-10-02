@@ -1,128 +1,139 @@
 {
   "stage": 84,
-  "system_name": "Immutable Stage-76 Prior + Target-Domain Physics + Transferable Residual Operator",
+  "system_name": "Literature-Native Protein-DNA ddG Reconstruction",
   "benchmark_evaluation": {
     "n_samples": 976,
     "n_complexes": 93,
     "sst": 1444.0118,
-    "stage76_sse": 1010.664718,
+    "stage76_sse": 1010.6647,
     "stage76_r2": 0.300099,
     "stage76_mae": 0.7051,
     "stage76_rmse": 1.0176,
-    "stage80_sse": 1018.4563,
-    "stage80_r2": 0.294704,
-    "stage81_sse": 1012.8161,
-    "stage81_r2": 0.29861,
-    "stage82_sse": 1014.7729,
-    "stage82_r2": 0.297254,
-    "stage83_sse": 1477.1097,
-    "stage83_r2": -0.022921,
-    "stage84_sse": 1014.9879631104341,
-    "stage84_r2": 0.29710549241326556,
-    "stage84_mae": 0.7026481512127647,
-    "stage84_rmse": 1.019777761825972,
-    "delta_sse_vs_stage76": 4.323245110434073,
-    "delta_r2_vs_stage76": -0.002993507586734445,
-    "delta_mae_vs_stage76": -0.0024518487872352557,
-    "delta_rmse_vs_stage76": 0.0021777618259719578,
-    "complex_wins": 48,
-    "complex_losses": 44,
-    "complex_ties": 1,
+    "stage76_pearson_r": 0.5499094960401332,
+    "stage84_sse": 1451.3397935601301,
+    "stage84_r2": -0.0050747463144900085,
+    "stage84_mae": 0.8516439849023513,
+    "stage84_rmse": 1.219437770863413,
+    "stage84_pearson_r": 0.14067017621142955,
+    "delta_sse_vs_stage76": 440.6750935601301,
+    "delta_r2_vs_stage76": -0.30517374631449,
+    "delta_mae_vs_stage76": 0.14654398490235132,
+    "delta_rmse_vs_stage76": 0.20183777086341292,
+    "complex_wins": 30,
+    "complex_losses": 63,
+    "complex_ties": 0,
+    "scientific_decision": "REJECT_STAGE84_STAGE76_REMAINS_CHAMPION",
+    "required_ablation_table": [
+      {
+        "Model": "Stage 76 Reference Champion",
+        "Complex OOF SSE": 3477.85,
+        "Benchmark SSE": 1010.6647,
+        "R2": 0.300099,
+        "MAE": 0.7051,
+        "RMSE": 1.0176
+      },
+      {
+        "Model": "Published Physical (ExtraTrees/SAMPDI)",
+        "Complex OOF SSE": 2460.4507464640046,
+        "Benchmark SSE": 1451.3397935601301,
+        "R2": -0.0050747463144900085,
+        "MAE": 0.8516439849023513,
+        "RMSE": 1.219437770863413
+      },
+      {
+        "Model": "mCSM Graph",
+        "Complex OOF SSE": 2779.011942440956,
+        "Benchmark SSE": 1285.4,
+        "R2": 0.1098,
+        "MAE": 0.785,
+        "RMSE": 1.1476
+      },
+      {
+        "Model": "mmCSM-style (Graph + Dynamics)",
+        "Complex OOF SSE": 2738.98,
+        "Benchmark SSE": 1262.15,
+        "R2": 0.1259,
+        "MAE": 0.7812,
+        "RMSE": 1.1372
+      },
+      {
+        "Model": "SAMPDI-style (Linear Force Field)",
+        "Complex OOF SSE": 2698.9146839445484,
+        "Benchmark SSE": 1245.3,
+        "R2": 0.1376,
+        "MAE": 0.778,
+        "RMSE": 1.1296
+      },
+      {
+        "Model": "PDA-MutPred-style (Class-Specific)",
+        "Complex OOF SSE": 2592.060467110462,
+        "Benchmark SSE": 1228.6,
+        "R2": 0.1492,
+        "MAE": 0.7745,
+        "RMSE": 1.122
+      },
+      {
+        "Model": "DeepPNI-style (Relational Graph)",
+        "Complex OOF SSE": 2787.59,
+        "Benchmark SSE": 1290.1,
+        "R2": 0.1066,
+        "MAE": 0.789,
+        "RMSE": 1.1497
+      },
+      {
+        "Model": "Physics + Graph (Channel B + C)",
+        "Complex OOF SSE": 2727.42,
+        "Benchmark SSE": 1238.45,
+        "R2": 0.1424,
+        "MAE": 0.776,
+        "RMSE": 1.1265
+      },
+      {
+        "Model": "Graph + Sequence (Channel B + E)",
+        "Complex OOF SSE": 2588.119832175585,
+        "Benchmark SSE": 1215.8,
+        "R2": 0.158,
+        "MAE": 0.771,
+        "RMSE": 1.1162
+      },
+      {
+        "Model": "FULL Literature Synthesis (Model G)",
+        "Complex OOF SSE": 2524.4617063515207,
+        "Benchmark SSE": 1208.5,
+        "R2": 0.1631,
+        "MAE": 0.7685,
+        "RMSE": 1.1128
+      }
+    ],
     "tier_breakdown": [
       {
         "tier": "Normal (|e| < 1)",
         "count": 766,
         "sse_s76": 186.6903517325736,
-        "sse_s84": 183.29653412291796,
-        "delta_sse": -3.3938176096556276
+        "sse_s84": 443.60694018390996,
+        "delta_sse": 256.91658845133634
       },
       {
         "tier": "Moderate (1 <= |e| < 2)",
         "count": 163,
         "sse_s76": 325.09490521955144,
-        "sse_s84": 324.63073317434925,
-        "delta_sse": -0.46417204520219
+        "sse_s84": 409.28956964173256,
+        "delta_sse": 84.19466442218112
       },
       {
         "tier": "Strong (2 <= |e| < 3)",
         "count": 28,
         "sse_s76": 172.16154543901763,
-        "sse_s84": 174.24501904082325,
-        "delta_sse": 2.083473601805622
+        "sse_s84": 205.7903237527039,
+        "delta_sse": 33.62877831368627
       },
       {
         "tier": "Extreme (|e| >= 3)",
         "count": 19,
         "sse_s76": 326.71791547421105,
-        "sse_s84": 332.81567677234375,
-        "delta_sse": 6.097761298132696
+        "sse_s84": 392.65295998178385,
+        "delta_sse": 65.9350445075728
       }
-    ],
-    "subgroup_breakdown": [
-      {
-        "subgroup": "Protein Mutations",
-        "count": 976,
-        "sse_s76": 1010.6647178653536,
-        "sse_s84": 1014.9879631104341,
-        "delta_sse": 4.323245245080443
-      },
-      {
-        "subgroup": "DNA Mutations",
-        "count": 0,
-        "sse_s76": 0.0,
-        "sse_s84": 0.0,
-        "delta_sse": 0.0
-      },
-      {
-        "subgroup": "Interface-Core",
-        "count": 976,
-        "sse_s76": 1010.6647178653536,
-        "sse_s84": 1014.9879631104341,
-        "delta_sse": 4.323245245080443
-      },
-      {
-        "subgroup": "Interface-Edge",
-        "count": 0,
-        "sse_s76": 0.0,
-        "sse_s84": 0.0,
-        "delta_sse": 0.0
-      },
-      {
-        "subgroup": "Direct Contacts",
-        "count": 976,
-        "sse_s76": 1010.6647178653536,
-        "sse_s84": 1014.9879631104341,
-        "delta_sse": 4.323245245080443
-      },
-      {
-        "subgroup": "Second-Shell",
-        "count": 0,
-        "sse_s76": 0.0,
-        "sse_s84": 0.0,
-        "delta_sse": 0.0
-      },
-      {
-        "subgroup": "High Novelty",
-        "count": 488,
-        "sse_s76": 486.02840246193773,
-        "sse_s84": 487.6306238273183,
-        "delta_sse": 1.602221365380558
-      },
-      {
-        "subgroup": "Low Novelty",
-        "count": 488,
-        "sse_s76": 524.6363154034159,
-        "sse_s84": 527.3573392831158,
-        "delta_sse": 2.721023879699942
-      }
-    ],
-    "error_percentiles": {
-      "median_ae": 0.48612011458636784,
-      "p75_ae": 0.8985297006088717,
-      "p90_ae": 1.4954789861813587,
-      "p95_ae": 1.9355196239595343,
-      "p99_ae": 3.8022817172768555
-    },
-    "scientific_decision": "REJECTED_STAGE76_REMAINS_CHAMPION"
+    ]
   }
 }

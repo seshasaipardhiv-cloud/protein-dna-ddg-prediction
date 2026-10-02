@@ -1,0 +1,70 @@
+{
+  "stage": 84,
+  "champion_model": "Model B: ExtraTrees Regressor (Physical)",
+  "selection_metric": "Complex-Held-Out OOF SSE",
+  "development_pool_size": 2146,
+  "development_complexes": 458,
+  "champion_performance": {
+    "complex_oof_sse": 2460.4507464640046,
+    "capital_r2": 0.1187139081069473,
+    "mae": 0.7623499920236165,
+    "rmse": 1.0707608382904208
+  },
+  "all_candidates": [
+    {
+      "Model Family": "Model B: ExtraTrees Regressor (Physical)",
+      "Complex OOF SSE": 2460.4507464640046,
+      "Capital R2": 0.1187139081069473,
+      "MAE": 0.7623499920236165,
+      "RMSE": 1.0707608382904208
+    },
+    {
+      "Model Family": "Model A: Gradient Boosting (Physical)",
+      "Complex OOF SSE": 2481.252690358848,
+      "Capital R2": 0.1112630522565666,
+      "MAE": 0.7675594756151676,
+      "RMSE": 1.0752776988808768
+    },
+    {
+      "Model Family": "Model G: Full Literature Synthesis (Physics+Graph+Seq)",
+      "Complex OOF SSE": 2524.4617063515207,
+      "Capital R2": 0.0957864145333964,
+      "MAE": 0.7690876837378815,
+      "RMSE": 1.0845998369512977
+    },
+    {
+      "Model Family": "Model E: Graph + Sequence Model",
+      "Complex OOF SSE": 2588.119832175585,
+      "Capital R2": 0.0729852993290581,
+      "MAE": 0.7732316297364522,
+      "RMSE": 1.0981896125253237
+    },
+    {
+      "Model Family": "Model F: Class-Specific PDA-MutPred Models",
+      "Complex OOF SSE": 2592.060467110462,
+      "Capital R2": 0.0715738397555121,
+      "MAE": 0.7797016198270976,
+      "RMSE": 1.0990253385761684
+    },
+    {
+      "Model Family": "Model C: Regularized Linear Physical Model",
+      "Complex OOF SSE": 2698.9146839445484,
+      "Capital R2": 0.0333007163079738,
+      "MAE": 0.7736674061155451,
+      "RMSE": 1.1214494938941009
+    },
+    {
+      "Model Family": "Model D: Graph Model (mCSM + DeepPNI)",
+      "Complex OOF SSE": 2779.011942440956,
+      "Capital R2": 0.0046114202458226,
+      "MAE": 0.783844050378725,
+      "RMSE": 1.1379687808333865
+    }
+  ],
+  "selection_governance": {
+    "benchmark_labels_accessed": false,
+    "benchmark_feedback_used": false,
+    "cross_complex_leakage_prevented": true,
+    "decision_rule": "Strict minimization of cross-complex GroupKFold SSE inside development training pool."
+  }
+}
