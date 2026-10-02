@@ -1,0 +1,9 @@
+Ceiling,Description,SSE,R2,RMSE,MAE,Pearson_r,Delta_SSE_vs_S76,Delta_R2_vs_S76
+Ceiling A,Stage 76 Only,1281.9364,0.139644,1.0423,0.71,0.3764,0.0,0.0
+Ceiling B,Mechanism Features Only,1334.7762,0.104181,1.0636,0.7272,0.3274,52.8398,-0.035463
+Ceiling C,Stage 93 Mechanism Residual Model Only,1458.4184,0.0212,1.1117,0.7565,0.1605,176.482,-0.118444
+Ceiling D,Stage 76 + Stage 93 Correction,1263.4015,0.152083,1.0347,0.6961,0.3916,-18.5349,0.012439
+Ceiling E,Stage 76 + Mechanism-Conditioned Amplitude,1269.2302,0.148171,1.0371,0.6946,0.3891,-12.7062,0.008528
+Ceiling F,Stage 76 + Amplitude + Selective Defer,1267.741,0.149171,1.0365,0.6955,0.3889,-14.1954,0.009527
+Ceiling G,Stage 76 + Amplitude + Tail Specialist,1269.2302,0.148171,1.0371,0.6946,0.3891,-12.7062,0.008528
+Ceiling H,Full Stage 94 (Complete System),1268.5966,0.148597,1.0369,0.6953,0.3885,-13.3398,0.008953

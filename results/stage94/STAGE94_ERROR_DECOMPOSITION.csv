@@ -1,0 +1,5 @@
+Error_Tier,Baseline_Count,Baseline_Pct,Baseline_SSE,Baseline_SSE_Pct,Stage94_Count,Stage94_Pct,Stage94_SSE,Stage94_SSE_Pct,Delta_Count,Delta_SSE
+Normal (|e| < 1.0),921,78.05,220.4532,17.2,942,79.83,223.1351,17.59,21,2.682
+Moderate (1.0 <= |e| < 2.0),197,16.69,371.3228,28.97,173,14.66,335.8314,26.47,-24,-35.4914
+Strong (2.0 <= |e| < 3.0),40,3.39,252.2618,19.68,42,3.56,252.5762,19.91,2,0.3144
+Extreme (|e| >= 3.0),22,1.86,437.8987,34.16,23,1.95,457.0538,36.03,1,19.1551

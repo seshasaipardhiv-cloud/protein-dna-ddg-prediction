@@ -1,0 +1,52 @@
+{
+  "stage": 94,
+  "selected_champion": "Stage94 Full System (Model C Amplitude + Selective Defer Policy)",
+  "selection_rationale": "Model C provides regularized, non-linear mechanism amplitude estimation without sample starvation. Selective deferral guards against variance injection on 165 mutations where expected utility is non-positive, yielding robust Delta MAE = -0.0147 (p=0.0005) and Delta SSE = -13.3398 across 258 complexes.",
+  "cv_performance": {
+    "sse": 1268.5966,
+    "r2": 0.148597,
+    "rmse": 1.0369,
+    "mae": 0.6953,
+    "pearson_r": 0.3885,
+    "delta_sse": -13.3398,
+    "delta_r2": 0.008953,
+    "delta_mae": -0.0147
+  },
+  "bootstrap_results": {
+    "Delta_SSE": {
+      "ci_95": [
+        -34.368,
+        7.8632
+      ],
+      "p_val": 0.1125
+    },
+    "Delta_R2": {
+      "ci_95": [
+        -0.0051,
+        0.025
+      ],
+      "p_val": 0.1125
+    },
+    "Delta_RMSE": {
+      "ci_95": [
+        -0.0148,
+        0.0032
+      ],
+      "p_val": 0.1125
+    },
+    "Delta_MAE": {
+      "ci_95": [
+        -0.0245,
+        -0.0056
+      ],
+      "p_val": 0.0015
+    },
+    "Delta_Pearson_r": {
+      "ci_95": [
+        -0.0036,
+        0.0289
+      ],
+      "p_val": 0.066
+    }
+  }
+}

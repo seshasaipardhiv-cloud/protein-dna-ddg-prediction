@@ -1,0 +1,9 @@
+{
+  "total_mutations": 1180,
+  "deferred_count": 165,
+  "corrected_count": 1015,
+  "correction_mean": 0.0530183227082873,
+  "correction_std": 0.14787622470711448,
+  "correction_min": -0.6117962947237078,
+  "correction_max": 0.3896629460469103
+}

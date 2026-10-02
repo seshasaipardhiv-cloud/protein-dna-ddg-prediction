@@ -1,0 +1,31 @@
+{
+  "stage": 94,
+  "audit_name": "Stage94 Governance and Leakage Audit",
+  "overall_status": "PASS",
+  "checks": {
+    "check1_groupkfold_complex_isolation": {
+      "status": "PASS",
+      "max_overlap_complexes": 0,
+      "details": "Checked all 5 folds. Overlapping complexes: [0, 0, 0, 0, 0]"
+    },
+    "check2_benchmark_pdb_overlap": {
+      "status": "PASS",
+      "n_dev_pdbs": 258,
+      "n_bench_pdbs": 93,
+      "overlapping_pdbs": []
+    },
+    "check3_benchmark_lockbox_enforcement": {
+      "status": "PASS",
+      "details": "Benchmark target lockbox strictly enforced. Script 99 is the sole authorized benchmark executor."
+    },
+    "check4_normalization_and_threshold_isolation": {
+      "status": "PASS",
+      "details": "Complex normalization uses within-complex statistics (z_local, percentiles). Expected utility thresholds fitted strictly inside training folds."
+    },
+    "check5_mutation_id_uniqueness": {
+      "status": "PASS",
+      "n_total": 1180,
+      "n_unique": 1180
+    }
+  }
+}
