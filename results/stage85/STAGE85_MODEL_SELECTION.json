@@ -1,0 +1,104 @@
+{
+  "stage": 85,
+  "champion_model": "Model E (Hybrid MS-ETN)",
+  "selection_metric": "Complex-Held-Out GroupKFold OOF SSE",
+  "development_pool_size": 2146,
+  "development_complexes": 458,
+  "champion_performance": {
+    "complex_oof_sse": 3784.1204097204336,
+    "capital_r2": -0.3553990836548721,
+    "mae": 0.97474812660004,
+    "rmse": 1.3279068607440103,
+    "delta_sse_vs_s76": 306.2656075619552
+  },
+  "all_candidates": [
+    {
+      "Model Architecture": "Model E (Hybrid MS-ETN)",
+      "Complex OOF SSE": 3784.1204097204336,
+      "Capital R2": -0.3553990836548721,
+      "MAE": 0.97474812660004,
+      "RMSE": 1.3279068607440103,
+      "Delta SSE vs Stage76": 306.2656075619552
+    },
+    {
+      "Model Architecture": "Model C (MLP)",
+      "Complex OOF SSE": 3798.673546294353,
+      "Capital R2": -0.3606117370170445,
+      "MAE": 0.9786544400712646,
+      "RMSE": 1.3304578716817113,
+      "Delta SSE vs Stage76": 320.8187441358741
+    },
+    {
+      "Model Architecture": "Model A (ExtraTrees)",
+      "Complex OOF SSE": 3803.502756952705,
+      "Capital R2": -0.3623414673090017,
+      "MAE": 0.9782060989884952,
+      "RMSE": 1.3313033010830777,
+      "Delta SSE vs Stage76": 325.64795479422673
+    },
+    {
+      "Model Architecture": "Model B (XGBoost/GBR)",
+      "Complex OOF SSE": 3813.564715742663,
+      "Capital R2": -0.3659454672474418,
+      "MAE": 0.979531646293858,
+      "RMSE": 1.3330630830825208,
+      "Delta SSE vs Stage76": 335.7099135841845
+    },
+    {
+      "Model Architecture": "Model D (Paired Graph)",
+      "Complex OOF SSE": 3890.636359213501,
+      "Capital R2": -0.3935510462527534,
+      "MAE": 0.9902563594829296,
+      "RMSE": 1.346466218078842,
+      "Delta SSE vs Stage76": 412.78155705502286
+    }
+  ],
+  "information_ceiling_experiments": [
+    {
+      "Experiment": "Experiment 1: Stage 76 Prediction Only",
+      "Complex OOF SSE": 3477.8548021584784,
+      "Capital R2": -0.2457006388648597,
+      "MAE": 0.9191329586721704,
+      "RMSE": 1.2730365255616258,
+      "Incremental Delta SSE": 0.0
+    },
+    {
+      "Experiment": "Experiment 2: Transition Features Only",
+      "Complex OOF SSE": 2463.535841272936,
+      "Capital R2": 0.1176088865367371,
+      "MAE": 0.7645753669610221,
+      "RMSE": 1.0714319274894133,
+      "Incremental Delta SSE": -1014.3189608855428
+    },
+    {
+      "Experiment": "Experiment 3: Stage 76 + Transition Features (Unrestricted)",
+      "Complex OOF SSE": 3593.4126326379665,
+      "Capital R2": -0.2870912291692031,
+      "MAE": 0.950618221132978,
+      "RMSE": 1.2940131397667802,
+      "Incremental Delta SSE": 1129.8767913650308
+    },
+    {
+      "Experiment": "Experiment 4: Stage 76 + Transition + Consistency",
+      "Complex OOF SSE": 3710.8798309092326,
+      "Capital R2": -0.3291657182598244,
+      "MAE": 0.965429374372666,
+      "RMSE": 1.3149934409436088,
+      "Incremental Delta SSE": 117.46719827126616
+    },
+    {
+      "Experiment": "Experiment 5: Stage 76 + Trans + Consistency + Conformer (MS-ETN)",
+      "Complex OOF SSE": 3803.502756952705,
+      "Capital R2": -0.3623414673090017,
+      "MAE": 0.9782060989884952,
+      "RMSE": 1.3313033010830777,
+      "Incremental Delta SSE": 92.62292604347248
+    }
+  ],
+  "selection_governance": {
+    "benchmark_labels_accessed": false,
+    "benchmark_feedback_used": false,
+    "cross_complex_leakage_prevented": true,
+    "decision_rule": "Strict minimization of cross-complex GroupKFold SSE inside development training pool."
+  }
+}

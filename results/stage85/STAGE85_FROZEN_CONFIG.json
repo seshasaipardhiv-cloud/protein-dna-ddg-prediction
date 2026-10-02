@@ -1,0 +1,46 @@
+{
+  "stage": 85,
+  "system_name": "Mutation-State Energy Transport Network (MS-ETN)",
+  "scientific_paradigm": "WT molecular state -> mutation -> relaxed MUT state -> physical state transition (Delta S) -> Factored Transport Law -> DeltaDeltaG",
+  "factored_transport_law": "y_hat = y_hat_76_modulated + alpha * [T_raw(Delta S, C, M) * Consistency * ConformerAgreement]",
+  "core_components": [
+    "A. WT State Encoder: local protein/DNA environment, interface contacts, burial, grooves",
+    "B. MUT State Encoder: relaxed mutant side-chain & backbone displacement, contact & H-bond changes",
+    "C. Paired WT-MUT Graph: G_pair = (G_WT, G_MUT, G_Delta) with 16 discrete rewiring & contact events",
+    "D. Energy-Transport Branch: 7 observable transition coordinates (elec, vdW, solv, HB, pack, DNA, network)",
+    "E. Conformer Ensemble: mean, variance, sign agreement, unphysical relaxation filter, reliability factor",
+    "F. Unsupervised Mechanism Discovery: GMM K=6 biophysical transition clusters on dev pool",
+    "G. Physical Transition Consistency: Cross-channel agreement between graph, energy, and structure",
+    "H. Cross-Complex Normalization: Strategy 3 (Local-Interface-Relative)",
+    "I. Stage-76 Prior Decomposition: Agreement, conflict, evidence scores and evidence modulation"
+  ],
+  "champion_model": "Model E (Hybrid MS-ETN)",
+  "champion_oof_sse": 3784.1204097204336,
+  "benchmark_constants": {
+    "n_samples": 976,
+    "n_complexes": 93,
+    "sst": 1444.0118,
+    "stage76_sse": 1010.6647,
+    "stage76_r2": 0.300099,
+    "stage76_mae": 0.7051,
+    "stage76_rmse": 1.0176
+  },
+  "acceptance_criteria": {
+    "target_sse": 1010.6647,
+    "target_r2": 0.300099,
+    "aspirational_target_r2": 0.4,
+    "aspirational_target_sse": 866.4071,
+    "evaluation_rule": "SSE < 1010.6647 required to declare victory."
+  },
+  "datasets": {
+    "dev_pool_path": "results/stage84/STAGE84_DEV_ONLY_OOF.csv",
+    "dev_mutations": 2146,
+    "dev_complexes": 458,
+    "benchmark_lockbox": "data/stage78_secure_benchmark_labels/benchmark_labels.parquet"
+  },
+  "governance": {
+    "benchmark_firewall_status": "LOCKED",
+    "benchmark_feedback_used": false,
+    "decision_policy": "If SSE < 1010.6647 accept Stage 85; if SSE >= 1010.6647 reject Stage 85 and conduct complete forensic investigation."
+  }
+}
