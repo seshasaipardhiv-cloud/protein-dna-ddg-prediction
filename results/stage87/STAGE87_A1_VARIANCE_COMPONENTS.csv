@@ -1,0 +1,5 @@
+Component,Sum_of_Squares,Share_Percent,Recoverable_by_Structure
+Between-Complex,2492.6501231887087,49.67790865419066,Partially (via complex descriptors)
+Mutation-within-Complex,2286.8516081378884,45.57639447185359,Yes (core target of ML models)
+Source / Database Bias,6.194796843893758,0.12346078933394078,No (nuisance variable)
+Residual Replicate Noise,238.12117333333333,4.745696873955736,No (irreducible measurement error)
