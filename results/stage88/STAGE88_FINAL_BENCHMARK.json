@@ -1,0 +1,77 @@
+{
+  "stage": 88,
+  "benchmark_evaluation": {
+    "n_mutations": 976,
+    "n_complexes": 93,
+    "sst": 1444.0118,
+    "access_number": 3,
+    "metrics": {
+      "stage76_sse": 1010.6647178653536,
+      "stage88_sse": 1088.7429776335239,
+      "delta_sse": 78.07825976817026,
+      "stage76_r2": 0.30009940509810684,
+      "stage88_r2": 0.24602902993346465,
+      "delta_r2": -0.05407037516464219,
+      "stage76_mae": 0.705073453417125,
+      "stage88_mae": 0.7348220800886964,
+      "delta_mae": 0.02974862667157141,
+      "stage76_rmse": 1.0176036207484735,
+      "stage88_rmse": 1.0561795992803438,
+      "delta_rmse": 0.038575978531870225,
+      "stage76_pearson_r": 0.5499094960401332,
+      "stage88_pearson_r": 0.535312230256634,
+      "stage76_spearman_rho": 0.6012324517639135,
+      "stage88_spearman_rho": 0.5876073158620303,
+      "stage76_mean_complex_spearman": 0.4999604374857529,
+      "stage88_mean_complex_spearman": 0.49777917170112523
+    },
+    "complex_record": {
+      "wins": 28,
+      "losses": 65,
+      "ties": 0,
+      "net_wins": -37
+    },
+    "statistical_significance": {
+      "paired_bootstrap_ci_95": [
+        38.18135222708656,
+        129.59152933008332
+      ],
+      "permutation_p_value": 1.0
+    },
+    "identity_stratified_results": [
+      {
+        "Identity_Strata": "<30%",
+        "Count": 942,
+        "Stage76_SSE": 990.8582234313279,
+        "Stage88_SSE": 1067.7325593044768,
+        "Delta_SSE": 76.87433587314888,
+        "Stage76_R2": 0.29376185096711194,
+        "Stage88_R2": 0.23896936159645887,
+        "Stage76_MAE": 0.711436483949401,
+        "Stage88_MAE": 0.7423179726259743
+      },
+      {
+        "Identity_Strata": "30-70%",
+        "Count": 13,
+        "Stage76_SSE": 2.4453425165127354,
+        "Stage88_SSE": 1.706407183046815,
+        "Delta_SSE": -0.7389353334659203,
+        "Stage76_R2": 0.48361219867927263,
+        "Stage88_R2": 0.6396546301955031,
+        "Stage76_MAE": 0.3383282423590718,
+        "Stage88_MAE": 0.28288412244539773
+      },
+      {
+        "Identity_Strata": ">=70%",
+        "Count": 21,
+        "Stage76_SSE": 17.36115191751307,
+        "Stage88_SSE": 19.304011146000274,
+        "Delta_SSE": 1.9428592284872046,
+        "Stage76_R2": 0.08513714938914207,
+        "Stage88_R2": -0.017243714539386445,
+        "Stage76_MAE": 0.6466788335290632,
+        "Stage88_MAE": 0.678348874338567
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "stage": 88,
+  "step": 5,
+  "channel_name": "Physical_WT_Affinity_Tail_Bound",
+  "n_pstar_complexes": 380,
+  "n_complexes_with_wt_affinity": 107,
+  "coverage_percentage": 28.157894736842103,
+  "threshold_required": 70.0,
+  "threshold_met": false,
+  "status": "SKIPPED_BELOW_COVERAGE_THRESHOLD",
+  "rationale": "Wild-type affinity (dG_WT) is available for only 107/380 complexes (28.2%), which is strictly below the mandatory >=70% threshold. Applying tail bounds only to a 37% minority would create severe cross-complex discontinuity and bias between complexes with known vs unknown affinities. In strict compliance with Step 5 governance ('If wild-type affinity is available for >=70% of P*...'), this channel is skipped."
+}

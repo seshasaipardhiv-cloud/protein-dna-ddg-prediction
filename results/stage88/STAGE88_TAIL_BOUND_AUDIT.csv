@@ -1,0 +1,2 @@
+Channel,Total_Complexes,Covered_Complexes,Coverage_Pct,Threshold_Req,Status
+Physical_Tail_Bound,380,107,28.157894736842103,70.0,SKIPPED_BELOW_COVERAGE_THRESHOLD
