@@ -1,0 +1,92 @@
+{
+  "stage": 85,
+  "system_name": "Mutation-State Energy Transport Network (MS-ETN)",
+  "benchmark_evaluation": {
+    "n_samples": 976,
+    "n_complexes": 93,
+    "sst": 1444.0118,
+    "stage76_sse": 1010.6647,
+    "stage76_r2": 0.300099,
+    "stage76_mae": 0.7051,
+    "stage76_rmse": 1.0176,
+    "stage76_pearson_r": 0.5499094960401332,
+    "stage85_sse": 1794.254910607061,
+    "stage85_r2": -0.24254864856856506,
+    "stage85_mae": 1.0119134900580342,
+    "stage85_rmse": 1.3558672254313981,
+    "stage85_pearson_r": -0.12224337613364179,
+    "delta_sse_vs_stage76": 783.590210607061,
+    "delta_r2_vs_stage76": -0.5426476485685651,
+    "delta_mae_vs_stage76": 0.30681349005803427,
+    "delta_rmse_vs_stage76": 0.3382672254313981,
+    "complex_wins": 18,
+    "complex_losses": 75,
+    "complex_ties": 0,
+    "scientific_decision": "REJECT_STAGE85_STAGE76_REMAINS_CHAMPION",
+    "ablation_study": [
+      {
+        "Model Variant": "Stage 76 Prior Baseline",
+        "Benchmark SSE": 1010.6647,
+        "Capital R2": 0.300099,
+        "MAE": 0.7051,
+        "RMSE": 1.0176,
+        "Delta SSE": 0.0
+      },
+      {
+        "Model Variant": "Stage 85 MS-ETN (Champion: Factored Transport)",
+        "Benchmark SSE": 1794.254910607061,
+        "Capital R2": -0.24254864856856506,
+        "MAE": 1.0119134900580342,
+        "RMSE": 1.3558672254313981,
+        "Delta SSE": 783.590210607061
+      },
+      {
+        "Model Variant": "Ablation: Ungated Transport (No Consistency/Conformer)",
+        "Benchmark SSE": 25436504.548326828,
+        "Capital R2": -17614.163912321786,
+        "MAE": 79.88720623564738,
+        "RMSE": 161.4372706814909,
+        "Delta SSE": 25435493.883626826
+      },
+      {
+        "Model Variant": "Ablation: Consistency Gate Only",
+        "Benchmark SSE": 165211.1087167148,
+        "Capital R2": -113.41119021099053,
+        "MAE": 8.53342293690001,
+        "RMSE": 13.010521779077392,
+        "Delta SSE": 164200.4440167148
+      },
+      {
+        "Model Variant": "Ablation: Conformer Reliability Gate Only",
+        "Benchmark SSE": 65613.82034214918,
+        "Capital R2": -44.43856244259858,
+        "MAE": 4.557422397622274,
+        "RMSE": 8.199224045037836,
+        "Delta SSE": 64603.15564214918
+      }
+    ],
+    "tier_breakdown": [
+      {
+        "tier": "High Error Tier (|e_76| >= 2.0)",
+        "count": 47,
+        "sse_s76": 498.87946091322857,
+        "sse_s85": 581.8995761528843,
+        "delta_sse": 83.0201152396557
+      },
+      {
+        "tier": "Moderate Error Tier (1.0 <= |e_76| < 2.0)",
+        "count": 163,
+        "sse_s76": 325.09490521955144,
+        "sse_s85": 497.10132364448157,
+        "delta_sse": 172.00641842493013
+      },
+      {
+        "tier": "Normal Error Tier (|e_76| < 1.0)",
+        "count": 766,
+        "sse_s76": 186.6903517325736,
+        "sse_s85": 715.2540108096949,
+        "delta_sse": 528.5636590771213
+      }
+    ]
+  }
+}
