@@ -1,0 +1,152 @@
+{
+  "cohort_statistics": [
+    {
+      "Cohort": "Development (Dev)",
+      "N": 1180,
+      "N_complexes": 258,
+      "Label_Variance": 1.2638,
+      "Between_Complex_Share_Pct": 55.86,
+      "Label_SD_Within_Complex": 0.7465,
+      "MAD": 0.7753
+    },
+    {
+      "Cohort": "Training Pool T",
+      "N": 661,
+      "N_complexes": 126,
+      "Label_Variance": 0.5848,
+      "Between_Complex_Share_Pct": 61.78,
+      "Label_SD_Within_Complex": 0.4724,
+      "MAD": 0.4842
+    },
+    {
+      "Cohort": "Locked Holdout H",
+      "N": 253,
+      "N_complexes": 41,
+      "Label_Variance": 0.6285,
+      "Between_Complex_Share_Pct": 24.1,
+      "Label_SD_Within_Complex": 0.6893,
+      "MAD": 0.5347
+    },
+    {
+      "Cohort": "Pooled Non-Benchmark (T + H)",
+      "N": 914,
+      "N_complexes": 167,
+      "Label_Variance": 0.6019,
+      "Between_Complex_Share_Pct": 51.28,
+      "Label_SD_Within_Complex": 0.5412,
+      "MAD": 0.4833
+    }
+  ],
+  "model_results": [
+    {
+      "Cohort": "Development",
+      "Model": "Stage 98 OOF (Original Cascade, PDB CV)",
+      "Headline_Relative_Error": 0.858,
+      "MSE": 1.0834,
+      "MAE": 0.7085,
+      "Relative_MAE": 0.9139,
+      "Within_Complex_Spearman": 0.3113,
+      "Original_R2": 0.142
+    },
+    {
+      "Cohort": "Development",
+      "Model": "Stage 98 Operator Retrained (on S97 prior, cluster_30 CV)",
+      "Headline_Relative_Error": 0.861,
+      "MSE": 1.0872,
+      "MAE": 0.7106,
+      "Relative_MAE": 0.9165,
+      "Within_Complex_Spearman": 0.3132,
+      "Original_R2": 0.139
+    },
+    {
+      "Cohort": "Development",
+      "Model": "Portable Stage 98 Standalone (direct on y, cluster_30 CV)",
+      "Headline_Relative_Error": 1.0139,
+      "MSE": 1.2803,
+      "MAE": 0.7917,
+      "Relative_MAE": 1.0211,
+      "Within_Complex_Spearman": 0.17,
+      "Original_R2": -0.0139
+    },
+    {
+      "Cohort": "Development",
+      "Model": "Ridge Baseline (Simple Physico-chemical, cluster_30 CV)",
+      "Headline_Relative_Error": 1.0116,
+      "MSE": 1.2774,
+      "MAE": 0.7827,
+      "Relative_MAE": 1.0095,
+      "Within_Complex_Spearman": 0.22,
+      "Original_R2": -0.0116
+    },
+    {
+      "Cohort": "Development",
+      "Model": "Global Mean Baseline",
+      "Headline_Relative_Error": 1.0,
+      "MSE": 1.2627,
+      "MAE": 0.7753,
+      "Relative_MAE": 1.0,
+      "Within_Complex_Spearman": 0.0,
+      "Original_R2": 0.0
+    },
+    {
+      "Cohort": "Training Pool T",
+      "Model": "Portable Stage 98 (cluster_30 GroupKFold OOF)",
+      "Headline_Relative_Error": 1.1523,
+      "MSE": 0.6729,
+      "MAE": 0.5039,
+      "Relative_MAE": 1.0407,
+      "Within_Complex_Spearman": 0.1444,
+      "Original_R2": -0.1523
+    },
+    {
+      "Cohort": "Training Pool T",
+      "Model": "Ridge Baseline (Simple Physico-chemical, cluster_30 CV)",
+      "Headline_Relative_Error": 1.0956,
+      "MSE": 0.6397,
+      "MAE": 0.4975,
+      "Relative_MAE": 1.0274,
+      "Within_Complex_Spearman": 0.0996,
+      "Original_R2": -0.0956
+    },
+    {
+      "Cohort": "Training Pool T",
+      "Model": "Global Mean Baseline",
+      "Headline_Relative_Error": 1.0,
+      "MSE": 0.5839,
+      "MAE": 0.4842,
+      "Relative_MAE": 1.0,
+      "Within_Complex_Spearman": 0.0,
+      "Original_R2": 0.0
+    },
+    {
+      "Cohort": "Locked Holdout H",
+      "Model": "Portable Stage 98 (Zero-shot scored, Access 1/3)",
+      "Headline_Relative_Error": 1.1709,
+      "MSE": 0.733,
+      "MAE": 0.5682,
+      "Relative_MAE": 1.0627,
+      "Within_Complex_Spearman": 0.0468,
+      "Original_R2": -0.1709
+    },
+    {
+      "Cohort": "Locked Holdout H",
+      "Model": "Ridge Baseline (Simple Physico-chemical, Access 1/3)",
+      "Headline_Relative_Error": 1.027,
+      "MSE": 0.6429,
+      "MAE": 0.5294,
+      "Relative_MAE": 0.9901,
+      "Within_Complex_Spearman": 0.021,
+      "Original_R2": -0.027
+    },
+    {
+      "Cohort": "Locked Holdout H",
+      "Model": "Global Mean Baseline (T mean, Access 1/3)",
+      "Headline_Relative_Error": 1.0448,
+      "MSE": 0.6541,
+      "MAE": 0.5347,
+      "Relative_MAE": 1.0,
+      "Within_Complex_Spearman": 0.0,
+      "Original_R2": -0.0448
+    }
+  ]
+}

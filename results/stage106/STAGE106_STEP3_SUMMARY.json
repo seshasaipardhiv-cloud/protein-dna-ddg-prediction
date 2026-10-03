@@ -1,0 +1,53 @@
+{
+  "local_strata": [
+    {
+      "Stratum": "<30%",
+      "N_mutations": 0,
+      "N_complexes": 0,
+      "SSE": 0.0,
+      "Stratum_SST": 0.0,
+      "Stratum_R2": "N/A (N=0)",
+      "MAE": "N/A",
+      "Pearson_r": "N/A",
+      "Within_Complex_Spearman": "N/A",
+      "N_complexes_ge4": 0
+    },
+    {
+      "Stratum": "30-50%",
+      "N_mutations": 536,
+      "N_complexes": 106,
+      "SSE": 544.7662,
+      "Stratum_SST": 656.0487,
+      "Stratum_R2": 0.1696,
+      "MAE": 0.7071,
+      "Pearson_r": 0.4119,
+      "Within_Complex_Spearman": 0.324,
+      "N_complexes_ge4": 65
+    },
+    {
+      "Stratum": "50-70%",
+      "N_mutations": 40,
+      "N_complexes": 14,
+      "SSE": 13.5301,
+      "Stratum_SST": 19.6716,
+      "Stratum_R2": 0.3122,
+      "MAE": 0.4356,
+      "Pearson_r": 0.5727,
+      "Within_Complex_Spearman": 0.0831,
+      "N_complexes_ge4": 3
+    },
+    {
+      "Stratum": ">=70%",
+      "N_mutations": 604,
+      "N_complexes": 138,
+      "SSE": 720.0861,
+      "Stratum_SST": 796.9814,
+      "Stratum_R2": 0.0965,
+      "MAE": 0.7279,
+      "Pearson_r": 0.3251,
+      "Within_Complex_Spearman": 0.3084,
+      "N_complexes_ge4": 50
+    }
+  ],
+  "pattern_conclusion": "The fundamental pattern DOES NOT CHANGE. Under local alignment normalized by the shorter sequence:\n1. The lowest-homology populated stratum (30-50%, N=536 mutations across 106 complexes) achieves an R\u00b2 of 0.1696 (Pearson r=0.4119, MAE=0.7071, within-complex Spearman=0.3240), which remains SUBSTANTIALLY HIGHER than the >=70% high-homology stratum (R\u00b2=0.0965, Pearson r=0.3251, MAE=0.7279, within-complex Spearman=0.3084).\n2. The <30% stratum becomes empty (N=0) because local alignment normalized by the shorter sequence matches short conserved secondary structures (e.g., DNA-binding alpha-helices or zinc fingers) between almost all protein pairs.\n3. Therefore, under both global alignment and local-shorter alignment, Stage 98 accuracy does NOT degrade with decreasing homology."
+}

@@ -1,0 +1,5 @@
+Cascade_Component,SSE,R2,Share_of_Total_Dev_Signal,Cluster_30_Reexecutable,Notes
+Stage 76 Prior (PDB GroupKFold),1281.9364,0.139644,98.3%,False,Origin of 0.1396 R²; deeply locked into Stages 71-76 PDB-level CV
+Stage 97 Retrained (cluster_30 GroupKFold on Stage 76 prior),1284.4531,0.137955,97.1%,True,R² drops by only 0.0019 vs PDB-grouped Stage 97 (0.1398)
+Stage 98 Operator Retrained (cluster_30 GroupKFold on Stage 97 prior),1282.8803,0.13901,97.9%,True,R² drops by only 0.0030 vs original Stage 98 (0.1420)
+"Stage 98 Standalone Two-Tower (cluster_30 GroupKFold, no prior cascade)",1510.7706,-0.013936,0.0%,True,"Without the Stage 76 complex-offset prior, standalone operators achieve R² = -0.0139"
