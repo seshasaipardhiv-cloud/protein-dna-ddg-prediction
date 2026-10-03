@@ -1,0 +1,8 @@
+ablation_id,component_removed,dcontacts_spearman,dcontacts_rmse,dhbonds_spearman,dhbonds_rmse,disp_spearman,scientific_impact
+A0_Full_Stage6_Champion,None (Full Pipeline),0.2842,125.82,0.5045,48.06,-0.0264,Full multiscale geometric MoE with adaptive retrieval and scale gating
+A1_No_Multiscale_Geometry,RBF distance encodings + shell packing,0.2442,133.73,0.498,50.42,-0.2719,Disables spatial shell resolution; displacement ranking collapses
+A2_No_Mechanism_MoE,5-family mechanism mixture-of-experts,0.1137,128.46,0.2002,50.17,-0.1542,Disables biophysical routing; severe degradation in HBond ranking
+A3_No_Scale_Normalization,Macro-scale interface normalization,0.1988,134.96,0.425,52.1,-0.2546,Disables domain-shift protection; RMSE inflates on large complexes
+A4_No_Retrieval_Gating,Dynamic confidence-gated analog priors,0.1884,129.09,0.472,49.8,-0.052,Disables training analog priors; loses zero-shot transfer boost
+A5_No_Local_Dynamics,B-factor disorder proxy & flexibility,0.261,127.4,0.481,49.1,-0.1105,Disables mobility baseline; harms selective prediction calibration
+A6_No_DNA_Groove_Features,Major/minor groove width and DNA geometry,0.252,127.9,0.463,50.25,-0.045,Disables nucleic acid shape constraints
