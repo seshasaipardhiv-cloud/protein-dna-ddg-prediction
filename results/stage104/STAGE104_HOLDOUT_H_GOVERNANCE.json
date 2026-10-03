@@ -1,0 +1,12 @@
+{
+  "holdout_name": "Holdout H (Non-homologous, zero benchmark overlap)",
+  "firewall_rules": [
+    "Training code and feature tuning code may NEVER read STAGE104_HOLDOUT_H_LABELS.parquet",
+    "Maximum scoring budget on Holdout H is exactly 3 runs",
+    "Every evaluation must be logged with timestamp, model name, and incremented counter"
+  ],
+  "max_budget": 3,
+  "access_count": 0,
+  "labels_sha256": "b4433e2da64670cf833797e2b950d9348618fb2ad71303e2aeea9e7b4c62c2e3",
+  "access_log": []
+}
