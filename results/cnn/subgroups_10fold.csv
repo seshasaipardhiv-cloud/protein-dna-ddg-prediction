@@ -1,4 +1,0 @@
-Pearson_r,Spearman_rho,MAE,RMSE,R2,Cohort,Count
-0.4374,0.4889,0.7763,1.0968,0.187,All Records,976
-0.2216,0.2751,0.8546,1.2584,-0.0039,Direct Forward (WT_CRYSTAL),521
-0.1638,0.1372,0.6867,0.8759,-0.2886,Reverse Antisymmetric Pairs,455

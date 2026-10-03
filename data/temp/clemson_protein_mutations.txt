@@ -1,4 +1,0 @@
-#chain wildtype-aa residueid mutated-aa
-A R 103 A
-A P 104 S
-A Y 105 C

@@ -1,2 +1,0 @@
-pool_mutations,pool_pdbs,benchmark_mutations,benchmark_pdbs,pdb_overlap_count,mutation_overlap_count,leakage_status
-1180,258,976,93,0,0,CLEAN_ZERO_LEAKAGE

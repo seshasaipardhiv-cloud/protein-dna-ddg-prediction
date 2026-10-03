@@ -1,5 +1,0 @@
-Rank,Error Bucket,SSE Magnitude,Percent of Total SSE,Recoverability,Physical Mechanism,Targeted Intervention
-1,Heavy Tail Extreme Errors (Top 5% Residuals),1403.7849832739787,40.3635304844452,HIGH,Large electrostatic / steric clash mispredictions; catastrophic penalties on single severe errors.,Phase 5 Selective Gating + Invariant Event Transform (caps & signs).
-2,Between-Complex Systematic Offset (Mean Intercept),2089.281745229735,60.07386346126508,MODERATE,"Global complex baseline shift due to DNA length, interface size, experimental buffer / pH difference.",Phase 4 Hierarchical Complex-Level Random-Effects / Partial Pooling.
-3,"Charged Interface Rewiring (Arg, Lys, Glu, Asp)",1811.1454589284106,52.07651158421997,MODERATE,Phosphate salt-bridge disruption and electrostatic polarization across diverse dielectric media.,Phase 3 Invariant Scale-Free Contact/H-bond Count Features.
-4,Irreducible Experimental Assay Noise,2864.0432151193345,82.35085643431144,ZERO (IRREDUCIBLE PHYSICAL NOISE),"Inter-laboratory variance in Kd measurement across EMSA, SPR, ITC, and spectroscopic assays.",Phase 2 Reliability Sample Weighting; accept noise floor.

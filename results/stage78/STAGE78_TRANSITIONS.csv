@@ -1,5 +1,0 @@
-transition_class,dev_count,dev_pct,mean_abs_error,dev_sse,sse_share_pct,extreme_tail_count_ge_2
-Backbone Conformation Shift,98,8.31,0.7254,113.2185,8.83,7
-Hydration Expulsion,122,10.34,0.7299,125.8508,9.82,5
-Hydration Trapping,2,0.17,1.2561,3.3413,0.26,0
-Minimal Perturbation,958,81.19,0.7048,1039.5259,81.09,50

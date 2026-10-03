@@ -1,7 +1,0 @@
-mechanism,positive_transfer_rate,positive_complex_count,mean_complex_utility,roc_auc,brier_score,accuracy,corr_gate_utility
-packing_cavity,0.5736,148,0.04867,0.5675,0.2403,0.5853,0.1413
-base_readout,0.5814,150,0.03566,0.5492,0.2438,0.5736,0.0706
-electrostatic,0.4264,110,0.03283,0.6826,0.2196,0.6047,0.08
-structural_coupling,0.5659,146,0.01838,0.5084,0.2521,0.5349,-0.0375
-phosphate_contact,0.3488,90,0.01755,0.7927,0.1757,0.7054,0.1893
-steric_disruption,0.124,32,5e-05,0.7667,0.0967,0.876,0.0608

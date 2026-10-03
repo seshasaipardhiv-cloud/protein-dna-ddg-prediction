@@ -1,9 +1,0 @@
-{
-  "optimal_c_threshold": 0.0,
-  "optimal_scale": 0.4,
-  "optimal_risk_threshold": 0.0,
-  "dev_active_transport_pct": 92.20338983050847,
-  "dev_sse_reduction": 3.5073380663764055,
-  "bench_active_transport_pct": 94.97950819672131,
-  "bench_mean_abs_correction": 0.023322098070373477
-}

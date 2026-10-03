@@ -1,3 +1,0 @@
-Model,Dataset,Pearson_r,MAE_kcal_mol,RMSE_kcal_mol
-Multiple_Linear_Regression,ProNAB-Derived (976 muts),0.462,0.759,1.08
-XGBoost_Regressor,ProNAB-Derived (976 muts),0.465,0.76,1.094

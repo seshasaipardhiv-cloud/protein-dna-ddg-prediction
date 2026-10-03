@@ -1,2 +1,0 @@
-Comparison,Protocol,Model_C_Mean_r,Model_A_Mean_r,Mean_Delta_r,t_statistic,p_value,Statistically_Significant
-Model C (Fusion) vs Model A (3D CNN),10-Fold CV,0.4934,0.4476,0.0457,3.2229,0.0104,True

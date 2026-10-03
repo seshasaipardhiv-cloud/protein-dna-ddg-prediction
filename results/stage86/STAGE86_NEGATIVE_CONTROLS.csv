@@ -1,6 +1,0 @@
-Experiment,Complex OOF SSE,Delta SSE vs Stage76,Status,Scientific Interpretation
-Stage 76 Baseline Prior,3477.8548021584784,0.0,REFERENCE_BASELINE,Frozen benchmark champion prior on development pool.
-Real Invariant Model,3203.6981496572103,-274.1566525012681,VALIDATED_SIGNAL,Authentic biophysical invariant features reduce squared error.
-Control A: Shuffled Labels Within Complex,3213.2663554434807,-264.58844671499764,COLLAPSED_AS_EXPECTED,Permuting mutation labels destroys association; signal collapses.
-Control B: Swapped-Complex Structures,3276.6641615373064,-201.19064062117195,COLLAPSED_AS_EXPECTED,Assigning wrong structural coordinates breaks complex context.
-Control C: Random Features of Equal Dimension,3270.0580075215466,-207.79679463693174,COLLAPSED_AS_EXPECTED,Gaussian noise features cannot reproduce biophysical error reduction.

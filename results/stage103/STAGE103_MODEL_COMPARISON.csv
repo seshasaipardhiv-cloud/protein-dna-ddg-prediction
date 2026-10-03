@@ -1,3 +1,0 @@
-model_name,mean_sse,delta_sse,mean_r2,delta_r2,wins_vs_s98,losses_vs_s98
-Stage 98 Frozen Champion Reference,1278.3824369898239,0.0,0.142028917810766,0.0,0.0,0.0
-Stage 103 Nucleic-Acid Inverse Folding Model,1275.4047266166995,-2.9777103731244097,0.14402737251207698,0.001998454701310992,150.0,108.0

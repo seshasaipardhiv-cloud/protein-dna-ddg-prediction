@@ -1,9 +1,0 @@
-control,sse,delta_sse_vs_s76,delta_sse_vs_s94,r2,rmse,mae,pearson_r
-Control_A_Randomized_Labels,1261.0691,-20.8674,-7.5275,0.153649,1.0338,0.6986,0.3931
-Control_B_Shuffled_Descriptors,1261.7537,-20.1828,-6.8429,0.153189,1.0341,0.6995,0.3924
-Control_C_Wrong_Complex_Gate,1265.0843,-16.8522,-3.5123,0.150954,1.0354,0.7011,0.39
-Control_D_Uniform_Random_Gate,1265.3033,-16.6331,-3.2933,0.150807,1.0355,0.7007,0.3896
-Control_E_Always_Correct,1255.817,-26.1194,-12.7796,0.157173,1.0316,0.6948,0.3982
-Control_F_Never_Correct_Stage76,1281.9364,0.0,13.3398,0.139644,1.0423,0.71,0.3764
-Control_G_Stage94_Original_Gate,1268.5966,-13.3398,0.0,0.148597,1.0369,0.6953,0.3885
-Proposed_Stage95_Hierarchical,1261.2099,-20.7266,-7.3867,0.153554,1.0338,0.7001,0.393

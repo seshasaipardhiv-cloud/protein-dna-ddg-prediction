@@ -1,8 +1,0 @@
-{
-  "optimal_a_thresh": 0.3,
-  "optimal_risk_threshold": 0.01,
-  "dev_active_pct": 34.49152542372882,
-  "dev_sse_reduction": 7.632242849928616,
-  "bench_active_pct": 35.96311475409836,
-  "bench_mean_abs_transported": 0.0702765309569138
-}

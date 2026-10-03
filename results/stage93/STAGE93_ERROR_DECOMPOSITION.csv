@@ -1,5 +1,0 @@
-Error_Tier,Baseline_Count,Baseline_Pct,Baseline_SSE,Baseline_SSE_Pct,Candidate_Count,Candidate_Pct,Candidate_SSE,Candidate_SSE_Pct,Delta_Count,Delta_SSE
-Normal (|e| < 1.0),921,78.05,220.4532,17.2,946,80.17,226.597,17.94,25,6.1438
-Moderate (1.0 <= |e| < 2.0),197,16.69,371.3228,28.97,170,14.41,333.8102,26.42,-27,-37.5126
-Strong (2.0 <= |e| < 3.0),40,3.39,252.2618,19.68,40,3.39,238.9406,18.91,0,-13.3212
-Extreme (|e| >= 3.0),22,1.86,437.8987,34.16,24,2.03,464.0538,36.73,2,26.1551

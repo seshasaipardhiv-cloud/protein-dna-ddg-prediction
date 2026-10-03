@@ -1,7 +1,0 @@
-Model,Architecture,SSE,R2,RMSE,MAE,Pearson_r,Delta_SSE,Delta_R2
-Stage 76 Baseline,Frozen Prior,1281.9364,0.139644,1.0423,0.71,0.3764,0.0,0.0
-Model_A_Ridge,Ridge Linear Amplitude,1387.7502,0.068628,1.0845,0.737,0.3204,105.8138,-0.071016
-Model_B_ElasticNet,ElasticNet Sparse Amplitude,1322.1442,0.112659,1.0585,0.7164,0.3516,40.2077,-0.026985
-Model_C_HGB,Conservative HistGradientBoosting,1269.2302,0.148171,1.0371,0.6946,0.3891,-12.7062,0.008528
-Model_D_LowRank,Low-Rank SVD (12 comp) + Ridge,1302.403,0.125908,1.0506,0.7149,0.3629,20.4665,-0.013736
-Model_E_TwoStage,Two-Stage Sign x Magnitude,1282.2738,0.139417,1.0424,0.7055,0.3746,0.3374,-0.000226

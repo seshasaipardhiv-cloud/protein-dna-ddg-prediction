@@ -1,5 +1,0 @@
-,Stage 76,Channel 1: Retrained Architecture (P*),Channel 2: Homology-Template Transfer,Channel 3: Invariant Conservation Head
-Stage 76,1.0,0.8236844700537347,0.9859407560586949,0.9840348209059406
-Channel 1: Retrained Architecture (P*),0.8236844700537347,1.0,0.8247285466690879,0.8676123110170287
-Channel 2: Homology-Template Transfer,0.9859407560586949,0.8247285466690879,1.0,0.9773214455922493
-Channel 3: Invariant Conservation Head,0.9840348209059406,0.8676123110170287,0.9773214455922493,1.0

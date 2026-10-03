@@ -1,8 +1,0 @@
-{
-  "adversarial_accuracy": 51.85185185185185,
-  "chance_accuracy": 10.0,
-  "complex_invariance_status": "PASSED (No shortcut memorization)",
-  "lomfo_correlation": 0.12277880989181772,
-  "lomfo_delta_sse": -21.989093092505527,
-  "lomfo_status": "PASSED"
-}

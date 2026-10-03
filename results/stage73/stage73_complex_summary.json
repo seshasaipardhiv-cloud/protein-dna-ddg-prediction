@@ -1,9 +1,0 @@
-{
-  "n_complexes": 93,
-  "wins": 22,
-  "losses": 27,
-  "ties": 44,
-  "net_wins": -5,
-  "mean_complex_delta_sse": -0.04418527227839361,
-  "median_complex_delta_sse": 0.0
-}

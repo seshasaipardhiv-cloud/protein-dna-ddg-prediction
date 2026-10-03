@@ -1,6 +1,0 @@
-Control Name,Description,Observed Metric,Requirement,Verdict
-Control 1: Complex Label Shuffle,Permute experimental labels across complexes,R2 = -0.2346,R2 <= 0.000,PASSED
-Control 2: Homology Isolation Audit,GroupKFold on cluster_id strictly prevents homology leakage,Zero-shot clusters = 150,Zero homology cluster overlap across folds,PASSED
-Ablation: Post-Hoc Shrinkage Factor,Remove shrinkage operator (alpha = 1.0),Delta SSE = +0.0415,Delta SSE > 0 (Shrinkage provides true variance reduction),PASSED
-Control 4: Calibration by Mutation Type,Audit mean residual across alanine and non-alanine mutations,Overall Mean = 0.0003 kcal/mol,|Mean Residual| <= 0.05 kcal/mol,PASSED
-Control 5: Distribution Shift Firewall,KS test and PSI audit between Dev and Unlabeled Benchmark,"84 severely shifted features dropped, 101 clean features retained",Zero severely shifted features permitted in production,PASSED

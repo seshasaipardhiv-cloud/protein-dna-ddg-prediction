@@ -1,5 +1,0 @@
-Cohort,N,N_complexes,Label_Variance,Between_Complex_Share_Pct,Label_SD_Within_Complex,MAD
-Development (Dev),1180,258,1.2638,55.86,0.7465,0.7753
-Training Pool T,661,126,0.5848,61.78,0.4724,0.4842
-Locked Holdout H,253,41,0.6285,24.1,0.6893,0.5347
-Pooled Non-Benchmark (T + H),914,167,0.6019,51.28,0.5412,0.4833

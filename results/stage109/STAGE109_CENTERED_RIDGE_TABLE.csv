@@ -1,4 +1,0 @@
-Model,SSE,Relative_Error,MSE,Within_Complex_Spearman
-Global Mean Baseline,1905.81,1.0048,1.0352,0.0
-Raw Ridge (Stage 108 Protocol),1805.8,0.952,0.9809,0.2006
-Within-Complex Centered Ridge,1872.72,0.9873,1.0172,0.194

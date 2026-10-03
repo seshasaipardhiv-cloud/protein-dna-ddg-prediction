@@ -1,7 +1,0 @@
-{
-  "n_experts": 15,
-  "mean_pairwise_correlation": 0.44845234331722916,
-  "leading_singular_value_variance": 0.5932822618344689,
-  "z_expert_pred_correlation": 0.025603966703436957,
-  "z_expert_error_correlation": 0.1139621629411032
-}

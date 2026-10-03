@@ -1,5 +1,0 @@
-Modality,Total_Feature_Importance,Relative_Percentage
-ESM-2 Pretrained Sequence (1280-dim),0.8103,81.03
-Multi-Scale 3D Graph (384-dim),0.1781,17.81
-Evolutionary / Conservation (11-dim),0.0092,0.92
-Open Molecular Mechanics Physics (6-dim),0.0025,0.25

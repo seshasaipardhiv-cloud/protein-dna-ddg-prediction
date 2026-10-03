@@ -1,8 +1,0 @@
-{
-  "n_mutations": 1180,
-  "n_experts": 15,
-  "mean_oracle_headroom_sse": 649.5008277681925,
-  "pairwise_ranking_accuracy": 0.5313314863102999,
-  "expected_gain_correlation": -0.027318310883213265,
-  "fraction_with_positive_advantage": 0.8991525423728813
-}

@@ -1,0 +1,14 @@
+control_id,description,rmse,spearman,status
+Clean_Baseline,Full intact input features and targets,15.065079388336455,-0.06650213469853465,PASS
+N1_Mutation_Shuffle,Shuffled mutation chemistry,13.443783950642214,0.02215012354112072,FAIL
+N2_Target_Shuffle,Randomized target values,12.237461838738168,-0.08773763628192568,FAIL
+N3_WT_Structure_Shuffle,Shuffled WT structural context,13.012151009205585,-0.0753771703269669,PASS
+N4_Coord_Randomization,Randomized distance/geometry features,14.842993154838592,-0.05452814957948045,FAIL
+N5_Mutation_Removal,WT context only (no mutation identity),13.246049106131476,0.046492171838635576,PASS
+N6_Sequence_Only,Mutation chemistry only (no 3D structure),12.971048398665694,-0.09863446660986047,PASS
+N7_Site_Swapped,Mutation site features moved to random residue,15.120909449240541,-0.07740884373094202,PASS
+N8_Interface_Label_Shuffle,Permuted interface classification tags,14.946519165432205,-0.058411185080610994,PASS
+N9_Graph_Rewiring,Shuffled contact graph degree and packing,14.678487925731007,-0.06724778592227845,PASS
+N10_Retrieval_Shuffle,Randomized retrieved analog targets,15.04382836692085,-0.07042076718330259,PASS
+N11_Mechanism_Shuffle,Randomized mechanism descriptors,13.515785981036933,-0.08892439142030116,PASS
+N12_Complex_Norm_Shuffle,Permuted complex grouping identifiers,11.827791394980482,0.1729494526534081,PASS

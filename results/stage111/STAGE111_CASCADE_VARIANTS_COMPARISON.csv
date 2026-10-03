@@ -1,4 +1,0 @@
-Variant,Fold_Definition,Stage66_Dev_SSE,Stage76_Dev_SSE,Delta_SSE_vs_S66,Bootstrap_CI_95,Mismatched_Complexes_15_Experts,Mismatched_Complexes_Pred_S66,Total_Known_Expert_Mismatches
-Variant A: GroupKFold(5) (Original Committed),GroupKFold(n_splits=5) at all cascade layers,1295.4263,1281.9364,-13.4899,"[-30.21, -0.17]",0,258,0
-Variant B: Saved Fold Column (Stage 109 Patch),Saved 'fold' column at all cascade layers,1295.4263,1290.207,-5.2193,"[-20.30, 8.19]",258,0,258
-"Variant C: Hybrid Correct (GKF for 15 Experts, S66 as is)",GroupKFold(5) for layers consuming 15 experts; S66 left as is,1295.4263,1281.9364,-13.4899,"[-30.21, -0.17]",0,258,0

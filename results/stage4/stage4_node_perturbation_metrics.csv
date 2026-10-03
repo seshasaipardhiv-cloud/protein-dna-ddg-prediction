@@ -1,0 +1,8 @@
+task,metric,dev,test
+node_displacement_magnitude,Spearman,0.8895454257209413,0.13747114579514674
+node_displacement_magnitude,RMSE,9.271204459069905,9.14106603717492
+perturbed_node_classification,Precision,0.9429060927294143,0.6609108568961796
+perturbed_node_classification,Recall,0.8905181829214028,0.8829296424452133
+perturbed_node_classification,F1,0.9159636768361817,0.7559560548080484
+perturbed_node_classification,AUROC,0.9623926187894429,0.5987660304553769
+spatial_top10_recall,Top10_Recall,0.26092715231788083,0.18076923076923077

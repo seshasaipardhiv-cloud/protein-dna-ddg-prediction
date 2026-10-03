@@ -1,5 +1,0 @@
-Protocol,Model,Slope,Intercept,Mean_Residual_Bias,SD_Residual,R2
-GroupKFold,Model 4 (ESM + Relaxed Graph),0.3093,-0.146,0.0074,1.0195,0.2974
-GroupKFold,Model 8 (Full Multimodal),0.3048,-0.1561,-0.0016,1.0298,0.2832
-10-Fold CV,Model 4 (ESM + Relaxed Graph),0.3558,-0.1348,0.0084,0.9589,0.3784
-10-Fold CV,Model 10 (Stacking Ensemble),0.3872,-0.1375,-0.0013,0.9541,0.3848

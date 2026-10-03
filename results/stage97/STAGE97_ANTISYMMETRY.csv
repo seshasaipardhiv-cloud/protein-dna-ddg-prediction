@@ -1,7 +1,0 @@
-test_id,test_name,metric,value,threshold,status
-1,Forward/Reverse Antisymmetry,Mean |y_fwd + y_rev|,0.0,< 0.05,PASS
-2,Zero Mutation Null Limit,Mean |y(Delta Z=0)|,0.0,< 0.05,PASS
-3,Shuffled WT/MUT Pair Degradation,Delta SSE (Shuffled - Fwd),-2.1796,> 0.0,FAIL
-4,Wrong-Complex Mutation Degradation,Delta SSE (Wrong - Fwd),0.0,> 0.0,FAIL
-5,Static-Only Distinguishability,Abs Delta SSE (Static - Fwd),7.7521,> 0.01,PASS
-6,Sign Inversion Consistency,"Pearson r(fwd, -D)",-1.0,< -0.80,PASS

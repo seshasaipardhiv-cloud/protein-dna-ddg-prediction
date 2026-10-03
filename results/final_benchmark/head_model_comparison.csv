@@ -1,7 +1,0 @@
-Architecture,Protocol,N,Pearson_r,Pearson_r2,Spearman_rho,MAE,RMSE,R2,p_val
-Model 8 + XGBoost Regressor,10-Fold CV,976,0.5858,0.3432,0.6242,0.6951,0.9858,0.3431,5.527066634626969e-91
-Model 8 + Multi-Layer Perceptron (MLP),10-Fold CV,976,0.5101,0.2602,0.5186,0.7575,1.0617,0.2381,9.052864066786052e-66
-Model 8 + Elastic Net Comparator,10-Fold CV,976,0.5139,0.2641,0.5533,0.7354,1.0435,0.264,6.751799193943553e-67
-Model 8 + XGBoost Regressor,GroupKFold,976,0.4928,0.2428,0.5701,0.7613,1.0644,0.2343,7.664955505667452e-61
-Model 8 + Multi-Layer Perceptron (MLP),GroupKFold,976,0.415,0.1722,0.4633,0.8203,1.1463,0.1119,6.569451648616795e-42
-Model 8 + Elastic Net Comparator,GroupKFold,976,0.3754,0.1409,0.484,0.7993,1.1539,0.1,5.139982593938997e-34

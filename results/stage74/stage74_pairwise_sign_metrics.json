@@ -1,7 +1,0 @@
-{
-  "overall_accuracy": 0.5910436713545522,
-  "roc_auc": 0.6332228767795778,
-  "brier_score": 0.23646800298307288,
-  "high_confidence_accuracy": 0.6888567293777135,
-  "high_confidence_coverage": 0.2557364914877868
-}

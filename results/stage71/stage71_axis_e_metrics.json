@@ -1,8 +1,0 @@
-{
-  "covariance_distance_before": 650086415692.216,
-  "covariance_distance_after": 2.471853077701527,
-  "distance_reduction_pct": 99.99999999961977,
-  "mean_dev_mahalanobis": 4.160724063364323,
-  "mean_bm_mahalanobis": 3.8698658399733867,
-  "adaptation_status": "SUCCESS"
-}

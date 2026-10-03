@@ -1,4 +1,0 @@
-Model,N_complexes_ge4,N_mutations_ge4,Within_Complex_R2,Within_R2_95CI,Centered_Pearson_r,Mean_Per_Complex_Spearman,Median_Per_Complex_Spearman,Spearman_95CI,CI_Excludes_Zero
-Portable Stage 98,64,551,-0.1211,"[-0.2831, -0.0072]",0.0846,0.1444,0.1083,"[0.0359, 0.2531]",True
-Simple Physico-Chem,64,551,-0.1117,"[-0.2588, -0.0066]",0.0904,0.0996,0.0618,"[-0.0106, 0.2102]",False
-Random-Permutation Control (Null),64,551,-1.0053,"[-1.2749, -0.7242]",0.0,-0.0012,0.0006,"[-0.1208, 0.1056]",False

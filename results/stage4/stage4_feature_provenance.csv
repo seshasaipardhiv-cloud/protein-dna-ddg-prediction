@@ -1,0 +1,71 @@
+column_name,provenance_category,is_wt_only,is_mutation_only,is_mut_derived,is_target_derived,legal_at_inference,notes
+pair_id,DATASET_METADATA,False,False,False,False,True,"Sample partitioning, provenance, or grouping ID."
+mutation_event_id,DATASET_METADATA,False,False,False,False,True,"Sample partitioning, provenance, or grouping ID."
+wt_pdb,WT_ONLY,True,False,False,False,True,Extracted purely from unmutated WT crystal structure.
+mut_pdb,DATASET_METADATA,False,False,True,False,False,"Sample partitioning, provenance, or grouping ID."
+protein_chain,WT_ONLY,True,False,False,False,True,Extracted purely from unmutated WT crystal structure.
+dna_chain,WT_ONLY,True,False,False,False,True,Extracted purely from unmutated WT crystal structure.
+mutation_key,MUTATION_METADATA,False,True,False,False,True,Derived from amino acid / nucleotide chemical identity lookup.
+tier,DATASET_METADATA,False,False,False,False,True,"Sample partitioning, provenance, or grouping ID."
+is_experimental,DATASET_METADATA,False,False,False,False,False,"Sample partitioning, provenance, or grouping ID."
+is_computational,DATASET_METADATA,False,False,False,False,False,"Sample partitioning, provenance, or grouping ID."
+software,DATASET_METADATA,False,False,False,False,True,"Sample partitioning, provenance, or grouping ID."
+split_partition,DATASET_METADATA,False,False,False,False,True,"Sample partitioning, provenance, or grouping ID."
+cluster_30,DATASET_METADATA,False,False,False,False,True,"Sample partitioning, provenance, or grouping ID."
+component_id,DATASET_METADATA,False,False,False,False,True,"Sample partitioning, provenance, or grouping ID."
+INPUT_is_dna_mutation,MUTATION_METADATA,False,True,False,False,True,Derived from amino acid / nucleotide chemical identity lookup.
+INPUT_MUT_wt_mw,DERIVED_MUTATION_CHEMISTRY,False,True,False,False,True,Derived from amino acid / nucleotide chemical identity lookup.
+INPUT_MUT_mut_mw,DERIVED_MUTATION_CHEMISTRY,False,True,False,False,True,Derived from amino acid / nucleotide chemical identity lookup.
+INPUT_MUT_delta_mw,DERIVED_MUTATION_CHEMISTRY,False,True,False,False,True,Derived from amino acid / nucleotide chemical identity lookup.
+INPUT_MUT_wt_vol,DERIVED_MUTATION_CHEMISTRY,False,True,False,False,True,Derived from amino acid / nucleotide chemical identity lookup.
+INPUT_MUT_mut_vol,DERIVED_MUTATION_CHEMISTRY,False,True,False,False,True,Derived from amino acid / nucleotide chemical identity lookup.
+INPUT_MUT_delta_vol,DERIVED_MUTATION_CHEMISTRY,False,True,False,False,True,Derived from amino acid / nucleotide chemical identity lookup.
+INPUT_MUT_wt_hydro,DERIVED_MUTATION_CHEMISTRY,False,True,False,False,True,Derived from amino acid / nucleotide chemical identity lookup.
+INPUT_MUT_mut_hydro,DERIVED_MUTATION_CHEMISTRY,False,True,False,False,True,Derived from amino acid / nucleotide chemical identity lookup.
+INPUT_MUT_delta_hydro,DERIVED_MUTATION_CHEMISTRY,False,True,False,False,True,Derived from amino acid / nucleotide chemical identity lookup.
+INPUT_MUT_wt_charge,DERIVED_MUTATION_CHEMISTRY,False,True,False,False,True,Derived from amino acid / nucleotide chemical identity lookup.
+INPUT_MUT_mut_charge,DERIVED_MUTATION_CHEMISTRY,False,True,False,False,True,Derived from amino acid / nucleotide chemical identity lookup.
+INPUT_MUT_delta_charge,DERIVED_MUTATION_CHEMISTRY,False,True,False,False,True,Derived from amino acid / nucleotide chemical identity lookup.
+INPUT_MUT_wt_polarity,MUTATION_METADATA,False,True,False,False,True,Derived from amino acid / nucleotide chemical identity lookup.
+INPUT_MUT_mut_polarity,MUTATION_METADATA,False,True,False,False,True,Derived from amino acid / nucleotide chemical identity lookup.
+INPUT_MUT_delta_polarity,DERIVED_MUTATION_CHEMISTRY,False,True,False,False,True,Derived from amino acid / nucleotide chemical identity lookup.
+INPUT_MUT_wt_aromatic,MUTATION_METADATA,False,True,False,False,True,Derived from amino acid / nucleotide chemical identity lookup.
+INPUT_MUT_mut_aromatic,MUTATION_METADATA,False,True,False,False,True,Derived from amino acid / nucleotide chemical identity lookup.
+INPUT_MUT_delta_aromatic,DERIVED_MUTATION_CHEMISTRY,False,True,False,False,True,Derived from amino acid / nucleotide chemical identity lookup.
+INPUT_MUT_wt_h_donors,MUTATION_METADATA,False,True,False,False,True,Derived from amino acid / nucleotide chemical identity lookup.
+INPUT_MUT_mut_h_donors,MUTATION_METADATA,False,True,False,False,True,Derived from amino acid / nucleotide chemical identity lookup.
+INPUT_MUT_delta_h_donors,DERIVED_MUTATION_CHEMISTRY,False,True,False,False,True,Derived from amino acid / nucleotide chemical identity lookup.
+INPUT_MUT_wt_h_acceptors,MUTATION_METADATA,False,True,False,False,True,Derived from amino acid / nucleotide chemical identity lookup.
+INPUT_MUT_mut_h_acceptors,MUTATION_METADATA,False,True,False,False,True,Derived from amino acid / nucleotide chemical identity lookup.
+INPUT_MUT_delta_h_acceptors,DERIVED_MUTATION_CHEMISTRY,False,True,False,False,True,Derived from amino acid / nucleotide chemical identity lookup.
+INPUT_MUT_wt_flexibility,MUTATION_METADATA,False,True,False,False,True,Derived from amino acid / nucleotide chemical identity lookup.
+INPUT_MUT_mut_flexibility,MUTATION_METADATA,False,True,False,False,True,Derived from amino acid / nucleotide chemical identity lookup.
+INPUT_MUT_delta_flexibility,DERIVED_MUTATION_CHEMISTRY,False,True,False,False,True,Derived from amino acid / nucleotide chemical identity lookup.
+INPUT_WT_contacts_total,WT_ONLY,True,False,False,False,True,Extracted purely from unmutated WT crystal structure.
+INPUT_WT_hbonds_total,WT_ONLY,True,False,False,False,True,Extracted purely from unmutated WT crystal structure.
+INPUT_WT_mut_site_contacts,WT_ONLY,True,False,False,False,True,Extracted purely from unmutated WT crystal structure.
+INPUT_WT_mut_site_hbonds,WT_ONLY,True,False,False,False,True,Extracted purely from unmutated WT crystal structure.
+INPUT_WT_min_dna_dist,WT_ONLY,True,False,False,False,True,Extracted purely from unmutated WT crystal structure.
+INPUT_WT_ca_phosphate_dist,WT_ONLY,True,False,False,False,True,Extracted purely from unmutated WT crystal structure.
+INPUT_WT_major_groove_width,WT_ONLY,True,False,False,False,True,Extracted purely from unmutated WT crystal structure.
+INPUT_WT_is_interface,WT_ONLY,True,False,False,False,True,Extracted purely from unmutated WT crystal structure.
+TARGET_delta_contacts,TARGET_DERIVED,False,False,True,True,False,Ground truth target label derived from WT vs MUT 3D comparison.
+TARGET_contacts_lost,TARGET_DERIVED,False,False,True,True,False,Ground truth target label derived from WT vs MUT 3D comparison.
+TARGET_contacts_gained,TARGET_DERIVED,False,False,True,True,False,Ground truth target label derived from WT vs MUT 3D comparison.
+TARGET_delta_hbonds,TARGET_DERIVED,False,False,True,True,False,Ground truth target label derived from WT vs MUT 3D comparison.
+TARGET_hbonds_lost,TARGET_DERIVED,False,False,True,True,False,Ground truth target label derived from WT vs MUT 3D comparison.
+TARGET_hbonds_gained,TARGET_DERIVED,False,False,True,True,False,Ground truth target label derived from WT vs MUT 3D comparison.
+TARGET_delta_sasa_complex,TARGET_DERIVED,False,False,True,True,False,Ground truth target label derived from WT vs MUT 3D comparison.
+TARGET_delta_bsa,TARGET_DERIVED,False,False,True,True,False,Ground truth target label derived from WT vs MUT 3D comparison.
+TARGET_delta_mut_res_sasa,TARGET_DERIVED,False,False,True,True,False,Ground truth target label derived from WT vs MUT 3D comparison.
+TARGET_global_bb_rmsd,TARGET_DERIVED,False,False,True,True,False,Ground truth target label derived from WT vs MUT 3D comparison.
+TARGET_interface_rmsd,TARGET_DERIVED,False,False,True,True,False,Ground truth target label derived from WT vs MUT 3D comparison.
+TARGET_local_rmsd,TARGET_DERIVED,False,False,True,True,False,Ground truth target label derived from WT vs MUT 3D comparison.
+TARGET_ca_displacement,TARGET_DERIVED,False,False,True,True,False,Ground truth target label derived from WT vs MUT 3D comparison.
+TARGET_delta_min_dna_dist,TARGET_DERIVED,False,False,True,True,False,Ground truth target label derived from WT vs MUT 3D comparison.
+TARGET_delta_ca_phosphate_dist,TARGET_DERIVED,False,False,True,True,False,Ground truth target label derived from WT vs MUT 3D comparison.
+TARGET_delta_major_groove_width,TARGET_DERIVED,False,False,True,True,False,Ground truth target label derived from WT vs MUT 3D comparison.
+TARGET_delta_minor_groove_width,TARGET_DERIVED,False,False,True,True,False,Ground truth target label derived from WT vs MUT 3D comparison.
+TARGET_structural_perturbation_index,TARGET_DERIVED,False,False,True,True,False,Ground truth target label derived from WT vs MUT 3D comparison.
+TARGET_mut_site_contacts_lost,TARGET_DERIVED,False,False,True,True,False,Ground truth target label derived from WT vs MUT 3D comparison.
+TARGET_mut_site_contacts_gained,TARGET_DERIVED,False,False,True,True,False,Ground truth target label derived from WT vs MUT 3D comparison.

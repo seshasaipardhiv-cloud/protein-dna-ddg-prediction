@@ -1,4 +1,0 @@
-regime,sse,delta_sse_vs_s76,r2,mae
-Stage_76_Baseline,1281.9364,0.0,0.139644,0.71
-Stage_96_Without_Hydration,1292.9805,11.044,0.132232,0.7079
-Stage_96_With_Hydration,1293.6771,11.7407,0.131764,0.7081

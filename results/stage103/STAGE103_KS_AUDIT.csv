@@ -1,7 +1,0 @@
-feature,ks_statistic,p_value,status
-rank_local_pmpnn_vanilla_llr_with_dna,0.0819081689358155,0.0014290757376514505,PASS
-rank_local_pmpnn_vanilla_llr_no_dna,0.0819081689358155,0.0014290757376514505,PASS
-rank_local_pmpnn_vanilla_llr_interface,0.08084537371492082,0.0017212998775592882,PASS
-rank_local_pmpnn_soluble_llr_with_dna,0.0819081689358155,0.0014290757376514505,PASS
-rank_local_pmpnn_soluble_llr_no_dna,0.0819081689358155,0.0014290757376514505,PASS
-rank_local_pmpnn_soluble_llr_interface,0.08409627674353987,0.0009668943692276248,PASS

@@ -1,6 +1,0 @@
-{
-  "n_basis_components": 5,
-  "svd_cumulative_variance_top5": 0.9023412292113071,
-  "structure_to_lowrank_correlation": 0.11508423590159284,
-  "delta_sse_vs_s66": -3.5582901501238666
-}

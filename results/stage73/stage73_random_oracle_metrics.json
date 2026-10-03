@@ -1,8 +1,0 @@
-{
-  "n_policies": 20000,
-  "stage73_dsse": -4.018658701079175,
-  "mean_random_dsse": 207.99628537503966,
-  "median_random_dsse": 205.36842013637045,
-  "empirical_p_value": 5e-05,
-  "pct_worse_than_s66": 99.995
-}

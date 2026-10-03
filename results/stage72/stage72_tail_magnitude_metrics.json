@@ -1,7 +1,0 @@
-{
-  "corr_huber": 0.05439748459549096,
-  "corr_reweighted": -0.052172291863466856,
-  "corr_ridge": -0.037328610172412464,
-  "mean_tail_true_magnitude": 2.4839606075160985,
-  "mean_tail_pred_magnitude": 1.1158161597616192
-}

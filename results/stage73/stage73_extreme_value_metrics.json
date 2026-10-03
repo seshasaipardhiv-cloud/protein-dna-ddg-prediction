@@ -1,9 +1,0 @@
-{
-  "n_samples": 1180,
-  "n_extreme_cases": 65,
-  "sse_extreme_baseline": 709.0384046019991,
-  "sse_extreme_corrected": 709.7083400810966,
-  "delta_sse_extreme": 0.6699354790974894,
-  "mean_predicted_exceedance": 4.086410591629588e-06,
-  "mean_extreme_probability": 0.056255693319025066
-}

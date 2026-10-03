@@ -1,7 +1,0 @@
-Model,Representation,CV_Type,Pearson_r,Spearman_rho,MAE,RMSE,R2
-MODEL A (3D CNN),"Mutation 3D voxel difference (8ch, 20x20x20)",10-Fold CV,0.4374,0.4889,0.7763,1.0968,0.187
-"MODEL A (3D CNN, Leakage-Free)","Mutation 3D voxel difference (8ch, 20x20x20)",GroupKFold (5-Fold by PDB),0.4084,0.446,0.8017,1.1143,0.1608
-MODEL B (XGBoost Baseline),29 engineered biophysical features,10-Fold CV,0.4654,0.5179,0.7599,1.0944,0.1905
-"MODEL B (XGBoost, Leakage-Free)",29 engineered biophysical features,GroupKFold (5-Fold by PDB),0.4272,0.5217,0.7635,1.1105,0.1665
-MODEL C (Multimodal Fusion),3D CNN embedding + 29 biophysical features,10-Fold CV,0.4875,0.557,0.7314,1.0632,0.236
-"MODEL C (Multimodal Fusion, Leakage-Free)",3D CNN embedding + 29 biophysical features,GroupKFold (5-Fold by PDB),0.4475,0.528,0.7475,1.0886,0.199

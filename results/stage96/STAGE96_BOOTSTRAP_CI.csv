@@ -1,2 +1,0 @@
-model,delta_sse_mean,delta_sse_ci_low,delta_sse_ci_high,r2_mean,r2_ci_low,r2_ci_high
-Model E (Multi-view Blend),0.24849095630887347,-1.56131278643266,2.0550848382997713,0.13663546743894076,0.07557613224757762,0.19472676303921246

@@ -1,4 +1,0 @@
-Model,Evaluation,SSE,SST,R2,R2_95CI,Pearson_r
-Multivariate Ridge (19 Structural Context Features),Leave-Cluster-Out (88 cluster_30 groups),66.4438,65.0317,-0.0217,"[-0.2952, 0.0696]",0.0838
-Multivariate Ridge (All Aggregated Features),Leave-Cluster-Out (88 cluster_30 groups),64.875,65.0317,0.0024,"[-0.3327, 0.1112]",0.1589
-Best Single Feature (trans_delta_volume),Leave-Cluster-Out (88 cluster_30 groups),66.1629,65.0317,0.0224,N/A,0.1623
