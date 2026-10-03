@@ -1,0 +1,15 @@
+{
+  "step": "STEP 2 \u2014 Non-homologous clustering & benchmark purge",
+  "identity_threshold": "30% sequence identity (global pairwise alignment)",
+  "total_clusters_30_formed": 223,
+  "benchmark_clusters_count": 84,
+  "pool_complexes_total": 435,
+  "pool_complexes_removed": 267,
+  "pool_complexes_retained": 168,
+  "pool_mutations_total": 2093,
+  "pool_mutations_removed": 1174,
+  "pool_mutations_retained": 919,
+  "retained_unique_clusters": 113,
+  "purged_parquet_path": "artifacts/stage104/STAGE104_PURGED_POOL.parquet",
+  "clusters_parquet_path": "artifacts/stage104/STAGE104_CLUSTERS_30.parquet"
+}
