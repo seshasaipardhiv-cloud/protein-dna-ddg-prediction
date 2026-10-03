@@ -1,0 +1,22 @@
+Loaded DNA targets dataset with 1128 records.
+
+[1] DNA GROOVE GEOMETRY METRICS
+                          count       mean       std        min        50%        max
+delta_major_groove_width  863.0  -0.004569  0.086304  -0.424331   0.000000   0.737403
+delta_minor_groove_width  863.0   0.000321  0.104326  -0.735894   0.000000   0.656369
+wt_major_groove_width     863.0  19.367255  1.192758  11.808788  19.463605  23.188489
+mut_major_groove_width    863.0  19.362686  1.193673  11.808788  19.439980  23.188489
+
+[2] DNA GEOMETRY CHANGES BY STRUCTURAL TIER
+
+  Tier: Tier A (N = 178)
+    delta_major_groove_width    : mean=-0.027 Å, median=-0.075 Å
+    delta_minor_groove_width    : mean=0.002 Å, median=0.070 Å
+    wt_major_groove_width       : mean=19.777 Å, median=19.722 Å
+    mut_major_groove_width      : mean=19.750 Å, median=19.692 Å
+
+  Tier: Tier C (N = 950)
+    delta_major_groove_width    : mean=0.000 Å, median=0.000 Å
+    delta_minor_groove_width    : mean=0.000 Å, median=0.000 Å
+    wt_major_groove_width       : mean=19.284 Å, median=19.234 Å
+    mut_major_groove_width      : mean=19.284 Å, median=19.234 Å

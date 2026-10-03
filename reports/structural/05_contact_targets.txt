@@ -1,0 +1,35 @@
+Loaded contact targets dataset with 1128 records.
+
+[1] CONTACT REMODELING METRICS
+                    count       mean        std    min   50%    max
+contacts_wt        1128.0  77.382092  71.324697    0.0  56.0  466.0
+contacts_mut       1128.0  76.998227  70.136854    0.0  56.0  420.0
+contacts_retained  1128.0  67.648936  62.884219    0.0  47.0  390.0
+contacts_lost      1128.0   9.733156  37.807041    0.0   0.0  466.0
+contacts_gained    1128.0   9.349291  31.956942    0.0   0.0  244.0
+delta_contacts     1128.0  -0.383865  23.736291 -280.0   0.0  188.0
+
+[2] CONTACT REMODELING BY STRUCTURAL TIER
+
+  Tier: Tier A (N = 178)
+    Mean WT contacts:       128.07
+    Mean MUT contacts:      127.03
+    Mean contacts retained: 69.40
+    Mean contacts lost:     58.66
+    Mean contacts gained:   57.62
+    Mean delta contacts:    -1.04
+
+  Tier: Tier C (N = 950)
+    Mean WT contacts:       67.89
+    Mean MUT contacts:      67.62
+    Mean contacts retained: 67.32
+    Mean contacts lost:     0.57
+    Mean contacts gained:   0.30
+    Mean delta contacts:    -0.26
+
+[3] MUTATION-SITE LOCAL CONTACTS
+                           count      mean       std  min  50%  max
+mut_site_contacts_wt      1128.0  0.488475  1.079720  0.0  0.0  6.0
+mut_site_contacts_mut     1128.0  0.306738  0.794764  0.0  0.0  5.0
+mut_site_contacts_lost    1128.0  0.488475  1.079720  0.0  0.0  6.0
+mut_site_contacts_gained  1128.0  0.306738  0.794764  0.0  0.0  5.0

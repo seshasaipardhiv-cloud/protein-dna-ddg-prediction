@@ -1,0 +1,19 @@
+Loaded SASA/BSA targets dataset with 1128 records.
+
+[1] SASA & BSA REMODELING METRICS
+                    count        mean          std           min  50%           max
+delta_sasa_complex  885.0 -100.047363  3943.841048 -49669.490641  0.0  25298.978651
+delta_bsa           886.0  -11.992133   472.993643  -5960.338877  0.0   3035.877438
+delta_mut_res_sasa  886.0   -2.871387    19.944089   -143.800876  0.0    132.621708
+
+[2] SASA/BSA BY STRUCTURAL TIER
+
+  Tier: Tier A (N = 178)
+    Mean Delta SASA complex: -525.13 Å²
+    Mean Delta BSA:          -63.02 Å²
+    Mean Mutation-site ΔSASA:-0.75 Å²
+
+  Tier: Tier C (N = 950)
+    Mean Delta SASA complex: 6.97 Å²
+    Mean Delta BSA:          0.84 Å²
+    Mean Mutation-site ΔSASA:-3.40 Å²

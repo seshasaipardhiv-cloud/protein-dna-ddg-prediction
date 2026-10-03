@@ -1,0 +1,90 @@
+Loaded master target dataset with 1128 records.
+
+[1] OVERALL TARGET DISTRIBUTIONS
+                          count  missing_pct        mean          std           min       p25    median        p75           max  outlier_pct
+target                                                                                                                                       
+delta_contacts             1128     0.000000   -0.383865    23.736291   -280.000000  0.000000  0.000000   0.000000    188.000000    29.609929
+contacts_lost              1128     0.000000    9.733156    37.807041      0.000000  0.000000  0.000000   2.000000    466.000000    14.450355
+contacts_gained            1128     0.000000    9.349291    31.956942      0.000000  0.000000  0.000000   1.000000    244.000000    16.843972
+delta_hbonds               1128     0.000000   -0.335993     8.881037   -108.000000  0.000000  0.000000   0.000000     74.000000    25.000000
+hbonds_lost                1128     0.000000    4.281915    15.709100      0.000000  0.000000  0.000000   1.000000    188.000000    16.932624
+hbonds_gained              1128     0.000000    3.945922    12.636257      0.000000  0.000000  0.000000   0.000000    101.000000    20.124113
+ca_displacement             448    60.283688    0.309008     0.884711      0.000000  0.000000  0.000000   0.412459     16.200918     8.035714
+local_rmsd                  435    61.436170    4.616318    14.610024      0.000000  0.000000  0.000000   0.323904     88.194153    15.862069
+interface_rmsd             1044     7.446809    3.440779    14.147440      0.000000  0.000000  0.000000   0.000000     96.485741    16.954023
+delta_sasa_complex          885    21.542553 -100.047363  3943.841048 -49669.490641  0.000000  0.000000  26.387454  25298.978651    23.615819
+delta_bsa                   886    21.453901  -11.992133   472.993643  -5960.338877  0.000000  0.000000   3.160755   3035.877438    23.589165
+delta_min_dna_dist          398    64.716312    0.818504     8.496244    -39.638298 -0.199577  0.319452   2.013147     49.665306    14.572864
+delta_ca_phosphate_dist     394    65.070922    0.063077     1.209006    -12.182535  0.000000  0.000000   0.103081      3.543079    29.187817
+delta_major_groove_width    863    23.492908   -0.004569     0.086304     -0.424331  0.000000  0.000000   0.000000      0.737403    16.917729
+delta_minor_groove_width    863    23.492908    0.000321     0.104326     -0.735894  0.000000  0.000000   0.000000      0.656369    16.917729
+
+[2] TARGET DISTRIBUTIONS: EXPERIMENTAL (TIER A) VS COMPUTATIONAL (TIER C)
+
+  Target: ca_displacement
+    Tier A     (N=178 ): mean=0.778, median=0.558, std=1.269, max=16.201
+    Tier C     (N=270 ): mean=0.000, median=0.000, std=0.000, max=0.000
+
+  Target: local_rmsd
+    Tier A     (N=165 ): mean=12.170, median=0.586, std=21.734, max=88.194
+    Tier C     (N=270 ): mean=0.000, median=0.000, std=0.000, max=0.000
+
+  Target: delta_contacts
+    Tier A     (N=178 ): mean=-1.039, median=0.000, std=59.852, max=188.000
+    Tier C     (N=950 ): mean=-0.261, median=0.000, std=0.921, max=3.000
+
+  Target: contacts_lost
+    Tier A     (N=178 ): mean=58.663, median=26.000, std=78.966, max=466.000
+    Tier C     (N=950 ): mean=0.565, median=0.000, std=1.122, max=6.000
+
+  Target: contacts_gained
+    Tier A     (N=178 ): mean=57.624, median=30.500, std=60.964, max=244.000
+    Tier C     (N=950 ): mean=0.304, median=0.000, std=0.772, max=6.000
+
+  Target: delta_hbonds
+    Tier A     (N=178 ): mean=-1.343, median=-1.000, std=22.298, max=74.000
+    Tier C     (N=950 ): mean=-0.147, median=0.000, std=0.840, max=9.000
+
+[3] TARGET DISTRIBUTIONS: PROTEIN VS DNA MUTATIONS
+
+  Target: delta_contacts
+    DNA_Mutation       (N=450 ): mean=0.000, median=0.000, std=0.000
+    Protein_Mutation   (N=678 ): mean=-0.639, median=0.000, std=30.623
+
+  Target: delta_hbonds
+    DNA_Mutation       (N=450 ): mean=0.000, median=0.000, std=0.000
+    Protein_Mutation   (N=678 ): mean=-0.559, median=0.000, std=11.453
+
+  Target: delta_bsa
+    DNA_Mutation       (N=450 ): mean=0.000, median=0.000, std=0.000
+    Protein_Mutation   (N=436 ): mean=-24.369, median=3.237, std=674.432
+
+  Target: delta_major_groove_width
+    DNA_Mutation       (N=432 ): mean=0.000, median=0.000, std=0.000
+    Protein_Mutation   (N=431 ): mean=-0.009, median=0.000, std=0.122
+
+[4] TARGET DISTRIBUTIONS: INTERFACE VS NON-INTERFACE MUTATIONS
+
+  Target: ca_displacement
+    Interface       (N=245 ): mean=0.310, median=0.000, std=0.528
+    Non-Interface   (N=203 ): mean=0.308, median=0.000, std=1.181
+
+  Target: delta_contacts
+    Interface       (N=245 ): mean=-3.927, median=-1.000, std=43.922
+    Non-Interface   (N=883 ): mean=0.599, median=0.000, std=13.482
+
+  Target: contacts_lost
+    Interface       (N=245 ): mean=25.069, median=3.000, std=67.465
+    Non-Interface   (N=883 ): mean=5.478, median=0.000, std=21.996
+
+  Target: delta_hbonds
+    Interface       (N=245 ): mean=-1.184, median=0.000, std=16.867
+    Non-Interface   (N=883 ): mean=-0.101, median=0.000, std=4.671
+
+  Target: delta_min_dna_dist
+    Interface       (N=245 ): mean=0.645, median=0.555, std=7.931
+    Non-Interface   (N=153 ): mean=1.097, median=0.000, std=9.352
+
+[5] DERIVING STRUCTURAL PERTURBATION INDEX (SPI)
+  SPI derived successfully. Mean=7.424, Std=35.347
+  Updated master target dataset with SPI at data\structural\structural_target_dataset.parquet

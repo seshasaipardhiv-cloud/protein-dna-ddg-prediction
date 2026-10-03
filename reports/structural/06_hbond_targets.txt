@@ -1,0 +1,31 @@
+Loaded H-bond targets dataset with 1128 records.
+
+[1] HYDROGEN-BOND REMODELING METRICS
+                        count       mean        std    min   50%    max
+hbonds_wt              1128.0  26.937057  23.315713    0.0  24.0  188.0
+hbonds_mut             1128.0  26.601064  22.123002    0.0  24.0  184.0
+hbonds_retained        1128.0  22.655142  18.883918    0.0  20.0  140.0
+hbonds_lost            1128.0   4.281915  15.709100    0.0   0.0  188.0
+hbonds_gained          1128.0   3.945922  12.636257    0.0   0.0  101.0
+delta_hbonds           1128.0  -0.335993   8.881037 -108.0   0.0   74.0
+mut_site_hbonds_wt     1128.0   0.152482   0.540936    0.0   0.0    6.0
+mut_site_hbonds_mut    1128.0   0.078014   0.366202    0.0   0.0    4.0
+mut_site_delta_hbonds  1128.0  -0.074468   0.589576   -6.0   0.0    4.0
+
+[2] H-BOND REMODELING BY STRUCTURAL TIER
+
+  Tier: Tier A (N = 178)
+    Mean WT H-bonds:       46.63
+    Mean MUT H-bonds:      45.29
+    Mean H-bonds lost:     25.81
+    Mean H-bonds gained:   24.47
+    Mean delta H-bonds:    -1.34
+    Mutation-site delta HB: 0.07
+
+  Tier: Tier C (N = 950)
+    Mean WT H-bonds:       23.25
+    Mean MUT H-bonds:      23.10
+    Mean H-bonds lost:     0.25
+    Mean H-bonds gained:   0.10
+    Mean delta H-bonds:    -0.15
+    Mutation-site delta HB: -0.10

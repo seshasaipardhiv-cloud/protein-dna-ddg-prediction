@@ -1,0 +1,22 @@
+Loaded 1128 records from master target dataset.
+
+[1] CANDIDATE EXPERIMENTAL EVALUATION (N = 178)
+  Total candidate experimental pairs: 178
+  Verified clean experimental pairs:  177 (99.4%)
+  Excluded experimental pairs:        1
+  Exclusion breakdown:
+exclusion_reason
+high_global_rmsd_12.19A    1
+  Unique biological mutation events:  121
+  Unique WT complexes in benchmark:   59
+  Unique MUT complexes in benchmark:  62
+
+[2] AUXILIARY COMPUTATIONAL DATASET (N = 950)
+  Computational methods represented:
+software
+SidechainRefinementEngine (BioPython + SciPy L-BFGS-B)    500
+Restrained_Local_Rotamer_Relaxation (DNA)                 450
+
+[SAVED] Benchmark saved to data\structural\structural_experimental_benchmark.parquet
+[SAVED] Exclusions saved to data\structural\structural_experimental_exclusions.parquet
+[SAVED] Auxiliary computational dataset saved to data\structural\structural_auxiliary_computational.parquet

@@ -1,0 +1,24 @@
+Loaded 1128 records from target dataset.
+Loaded 30% sequence clusters for 287 complexes.
+Extracted 108 completely isolated structural connected components.
+Components with Experimental pairs: 24
+Components with Computational pairs only: 84
+
+[1] SPLIT PARTITION BREAKDOWN
+split_partition
+train_fold_0                    392
+train_fold_1                    204
+development_experimental_dev    152
+train_fold_2                    126
+excluded_homology_to_test        89
+train_fold_3                     70
+train_fold_4                     69
+final_experimental_test          26
+
+[2] FINAL EXPERIMENTAL TEST BENCHMARK
+  Test pairs count:    26
+  Test WT PDBs:        ['1A73', '1AAY', '1U0C', '2GIH', '3KXT', '3WTS', '3WTT', '6B0Q', '1CRX', '1OUQ', '1XNS', '2VS8']
+  Test MUT PDBs:       ['2O6M', '1JK1', '1U0D', '1TW8', '2GIE', '6A2I', '1HJC', '6B0R', '1XO0', '5AKM']
+
+[SAVED] Splits saved to data\structural\structural_splits.parquet
+[UPDATED] Updated master target dataset at data\structural\structural_target_dataset.parquet

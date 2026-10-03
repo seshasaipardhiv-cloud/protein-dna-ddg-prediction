@@ -1,0 +1,31 @@
+Loaded displacement targets dataset with 1128 records.
+
+[1] STRUCTURAL DISPLACEMENT METRICS
+                       count      mean        std           min           50%         max
+global_bb_rmsd         448.0  0.409902   0.909550  6.037792e-16  8.622195e-15   12.191404
+interface_rmsd        1044.0  3.440779  14.147440  0.000000e+00  0.000000e+00   96.485741
+local_rmsd             435.0  4.616318  14.610024  0.000000e+00  0.000000e+00   88.194153
+ca_displacement        448.0  0.309008   0.884711  0.000000e+00  0.000000e+00   16.200918
+neighbor_disp_mean     435.0  4.542103  14.457568  0.000000e+00  0.000000e+00   84.978188
+neighbor_disp_median   435.0  4.563869  14.639196  0.000000e+00  0.000000e+00   93.979668
+neighbor_disp_max      435.0  5.703897  17.273076  0.000000e+00  0.000000e+00  102.220573
+
+[2] DISPLACEMENT CONTRAST BY STRUCTURAL TIER
+
+  Tier: Tier A (N = 178)
+    global_bb_rmsd        : mean=1.032 Å, median=0.718 Å
+    interface_rmsd        : mean=20.295 Å, median=1.534 Å
+    local_rmsd            : mean=12.170 Å, median=0.586 Å
+    ca_displacement       : mean=0.778 Å, median=0.558 Å
+    neighbor_disp_mean    : mean=11.975 Å, median=0.508 Å
+    neighbor_disp_median  : mean=12.032 Å, median=0.467 Å
+    neighbor_disp_max     : mean=15.038 Å, median=1.142 Å
+
+  Tier: Tier C (N = 950)
+    global_bb_rmsd        : mean=0.000 Å, median=0.000 Å
+    interface_rmsd        : mean=0.000 Å, median=0.000 Å
+    local_rmsd            : mean=0.000 Å, median=0.000 Å
+    ca_displacement       : mean=0.000 Å, median=0.000 Å
+    neighbor_disp_mean    : mean=0.000 Å, median=0.000 Å
+    neighbor_disp_median  : mean=0.000 Å, median=0.000 Å
+    neighbor_disp_max     : mean=0.000 Å, median=0.000 Å

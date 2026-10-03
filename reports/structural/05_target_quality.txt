@@ -1,0 +1,20 @@
+Loaded target dataset with 1128 records.
+
+[1] QUALITY FLAG SUMMARY
+  Total records:                1128
+  Experimental pairs:           178 (15.8%)
+  Computational pairs:          950 (84.2%)
+  Alignment PASS:               446 (39.5%)
+  Mutation Site Resolved:       448 (39.7%)
+  Interface Mutations:          245 (21.7%)
+  Non-Interface Mutations:      883 (78.3%)
+
+[2] TARGET VALIDITY COVERAGE
+  Target A (Contacts):          1128 / 1128 (100.0%)
+  Target B (H-bonds):           1128 / 1128 (100.0%)
+  Target C (SASA/BSA):          885 / 1128 (78.5%)
+  Target D (Displacement):      435 / 1128 (38.6%)
+  Target E (Distances):         398 / 1128 (35.3%)
+  Target F (DNA Perturbation):  863 / 1128 (76.5%)
+
+[SAVED] Saved quality metadata to data\structural\structural_target_quality.parquet

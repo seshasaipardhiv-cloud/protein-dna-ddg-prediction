@@ -1,0 +1,23 @@
+Loaded master target dataset with 1128 records.
+
+==================================================
+[PART 1] LEAKAGE AUDIT (SECTION 21)
+==================================================
+  Check 1: Strict PDB non-overlap between train and test: PASS (overlap: 0)
+  Check 2: Complex non-overlap between train and test:   PASS (overlap: 0)
+  Check 3: Sequence cluster / Component non-overlap:     PASS (overlap: 0)
+  Check 4: No computational mutant of test WT in train:  PASS (leaked WT complexes: 0)
+  Check 5: No duplicate pairs across dataset:            PASS (duplicates: 0)
+
+==================================================
+[PART 2] STRUCTURAL VALIDATION BATTERY (SECTION 24)
+==================================================
+  Test 1: Identity Control (self-comparison):           PASS (RMSD=0.00000 A, Delta Contacts=0)
+  Test 2: Reverse Transition Symmetry:                  PASS (Fwd dContacts=-3, Rev dContacts=3, sum=0)
+  Test 3: Mutation-Site Coordinate Verification:        PASS (448/1128 resolved)
+  Test 4: Coordinate Integrity (no Inf coordinates):   PASS
+  Test 5: Contact Representation Consistency:           PASS
+  Test 6: Unique Canonical Pair Identifiers:            PASS
+  Test 7: Experimental/Computational Separation:        PASS (Test set tiers: ['Tier A'])
+
+OVERALL LEAKAGE & VALIDATION STATUS: ALL TESTS PASSED

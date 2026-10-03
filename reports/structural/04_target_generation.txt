@@ -1,0 +1,26 @@
+Loaded master inventory with 3001 entries.
+Found 3001 valid pairs with existing WT & MUT structure files.
+
+Aligning all valid pairs...
+  Processed 250/3001 pairs (8.3%)
+  Processed 500/3001 pairs (16.7%)
+  Processed 750/3001 pairs (25.0%)
+  Processed 1000/3001 pairs (33.3%)
+  Processed 1250/3001 pairs (41.7%)
+  Processed 1500/3001 pairs (50.0%)
+  Processed 1750/3001 pairs (58.3%)
+  Processed 2000/3001 pairs (66.6%)
+  Processed 2250/3001 pairs (75.0%)
+  Processed 2500/3001 pairs (83.3%)
+  Processed 2750/3001 pairs (91.6%)
+  Processed 3000/3001 pairs (100.0%)
+  Processed 3001/3001 pairs (100.0%)
+
+[SAVED] Saved structural alignment results to data\structural\structural_alignment_results.parquet
+
+Alignment Summary:
+  Total pairs: 3001
+  Successful:  2778 (92.6%)
+    Tier A: 178 / 178 (100.0%) | Mean RMSD: 8.748 Å
+    Tier C: 2600 / 2600 (100.0%) | Mean RMSD: 0.000 Å
+    Tier D: 0 / 223 (0.0%) | Mean RMSD: nan Å

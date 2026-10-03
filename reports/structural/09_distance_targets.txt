@@ -1,0 +1,28 @@
+Loaded distance targets dataset with 1128 records.
+
+[1] INTERACTION-DISTANCE METRICS
+                         count       mean        std        min       50%        max
+min_dna_dist_wt          398.0  11.108858  13.087221   2.212587  5.117033  60.452328
+min_dna_dist_mut         398.0  11.927362  12.818388   1.426144  6.497851  57.363289
+delta_min_dna_dist       398.0   0.818504   8.496244 -39.638298  0.319452  49.665306
+ca_phosphate_dist_wt     394.0  10.819425   6.957058   3.791426  8.641995  37.556942
+ca_phosphate_dist_mut    394.0  10.882502   6.746846   3.791426  8.861328  37.657814
+delta_ca_phosphate_dist  394.0   0.063077   1.209006 -12.182535  0.000000   3.543079
+
+[2] DISTANCE CHANGES BY STRUCTURAL TIER
+
+  Tier: Tier A (N = 178)
+    min_dna_dist_wt         : mean=18.233 Å, median=10.543 Å
+    min_dna_dist_mut        : mean=18.891 Å, median=13.152 Å
+    delta_min_dna_dist      : mean=0.658 Å, median=0.160 Å
+    ca_phosphate_dist_wt    : mean=13.062 Å, median=8.764 Å
+    ca_phosphate_dist_mut   : mean=13.202 Å, median=9.884 Å
+    delta_ca_phosphate_dist : mean=0.140 Å, median=0.141 Å
+
+  Tier: Tier C (N = 950)
+    min_dna_dist_wt         : mean=5.345 Å, median=3.631 Å
+    min_dna_dist_mut        : mean=6.293 Å, median=5.604 Å
+    delta_min_dna_dist      : mean=0.948 Å, median=0.548 Å
+    ca_phosphate_dist_wt    : mean=8.971 Å, median=8.584 Å
+    ca_phosphate_dist_mut   : mean=8.971 Å, median=8.584 Å
+    delta_ca_phosphate_dist : mean=0.000 Å, median=0.000 Å
