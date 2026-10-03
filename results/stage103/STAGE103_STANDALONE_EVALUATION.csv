@@ -1,0 +1,5 @@
+subset_name,n_features,features,mean_dev_sse,mean_dev_r2,passed_threshold_0_05
+Subset 1: Interface LLR Terms (Primary New Feature),2,"['rank_local_pmpnn_vanilla_llr_interface', 'rank_local_pmpnn_soluble_llr_interface']",1493.6361262070332,-0.0024360211145362243,False
+Subset 2: With-DNA LLR Terms,2,"['rank_local_pmpnn_vanilla_llr_with_dna', 'rank_local_pmpnn_soluble_llr_with_dna']",1504.9162803215129,-0.010006561629509525,False
+Subset 3: Without-DNA LLR Terms,2,"['rank_local_pmpnn_vanilla_llr_no_dna', 'rank_local_pmpnn_soluble_llr_no_dna']",1500.6102864729594,-0.007116645360913942,False
+Subset 4: All 6 Nucleic-Acid-Aware Features,6,"['rank_local_pmpnn_vanilla_llr_with_dna', 'rank_local_pmpnn_vanilla_llr_no_dna', 'rank_local_pmpnn_vanilla_llr_interface', 'rank_local_pmpnn_soluble_llr_with_dna', 'rank_local_pmpnn_soluble_llr_no_dna', 'rank_local_pmpnn_soluble_llr_interface']",1502.3266644893913,-0.00826857193749575,False
