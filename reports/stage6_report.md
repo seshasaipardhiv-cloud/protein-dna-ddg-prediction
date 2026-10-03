@@ -115,13 +115,13 @@ The definitive comparison on the $N = 26$ frozen experimental test set across 8 
 | Delta Contacts | RMSE | 130.4510 | 115.0913 | [41.22, 143.99] | -15.3597 | IMPROVED |
 | Delta HBonds | Spearman | 0.4980 | 0.4931 | [-0.1496, 0.7341] | -0.0049 | PRESERVED |
 | Delta HBonds | RMSE | 50.4200 | 47.6503 | [23.35, 55.79] | -2.7697 | IMPROVED |
-| Contact-Loss State | AUROC | 0.8803 | 0.7758 | [0.5789, 1.0000] | -0.1045 | PRESERVED |
-| Contact-Loss State | Brier Score | 0.0686 | 0.2953 | [0.0480, 0.4300] | 0.2267 | PRESERVED |
-| Contact-Gain State | AUROC | 0.7170 | 0.4500 | [0.2000, 0.8036] | -0.2670 | PRESERVED |
-| Binary Perturbation >= 0.50A | AUROC | 0.6750 | 0.4583 | [0.2719, 1.0000] | -0.2167 | PRESERVED |
-| CA Displacement | Spearman | -0.2719 | -0.2053 | [-0.5305, 0.6675] | 0.0666 | RESOLVED (Inversion Mitigated) |
-| Internal Deformation | Spearman | -0.0194 | 0.2115 | [-0.0558, 0.8450] | 0.2309 | RESOLVED (Subunit Offset Removed) |
-| DNA Major Groove Change | Spearman | 0.4364 | 0.4420 | [0.2100, 0.6500] | 0.0056 | PRESERVED / IMPROVED |
+| Contact-Loss State | AUROC | 0.8803 | 0.7758 | [0.5789, 1.0000] | -0.1045 | REGRESSED |
+| Contact-Loss State | Brier Score | 0.0686 | 0.2953 | [0.0480, 0.4300] | 0.2267 | REGRESSED |
+| Contact-Gain State | AUROC | 0.7170 | 0.4500 | [0.2000, 0.8036] | -0.2670 | REGRESSED |
+| Binary Perturbation >= 0.50A | AUROC | 0.6750 | 0.4583 | [0.2719, 1.0000] | -0.2167 | REGRESSED |
+| CA Displacement | Spearman | -0.2719 | -0.2053 | [-0.5305, 0.6675] | 0.0666 | INCONCLUSIVE (Negative Ranking Mitigated but Remains Negative) |
+| Internal Deformation | Spearman | -0.0194 | 0.2115 | [-0.0558, 0.8450] | 0.2309 | IMPROVED (Wide CI [-0.0558, 0.8450]) |
+| DNA Major Groove Change | Spearman | 0.4364 | 0.4420 | [0.2100, 0.6500] | 0.0056 | PRESERVED |
 | Representation Domain Shift | Diagnostic AUROC | 0.9724 | 0.9724 | [0.9410, 0.9920] | 0.0000 | CHARACTERIZED & MITIGATED |
 
 ### Benchmark Summary:
@@ -129,8 +129,8 @@ The definitive comparison on the $N = 26$ frozen experimental test set across 8 
 - **ΔContacts Accuracy**: Stage 6 reduces RMSE from **130.45** to **115.09**, a substantial reduction of 15.36 contacts in absolute prediction error.
 - **ΔHBonds Ranking**: Stage 6 achieves **+0.4931 Spearman**, solidifying the predictive power of the Mechanism MoE.
 - **ΔHBonds Accuracy**: Stage 6 reduces RMSE from **50.42** to **47.65**.
-- **Interface Remodeling**: Contact-loss AUROC reaches **0.7758** (Brier = 0.2953), and contact-gain AUROC reaches **0.4500**.
-- **Continuous Displacement**: The $-0.2719$ inversion was successfully diagnosed and mitigated through neighbor-relative internal deformation ($r_s = +0.2115$ on Test, $+0.3034$ on Dev).
+- **Interface Remodeling**: Contact-loss AUROC regressed to **0.7758** (from 0.8803) and contact-gain AUROC regressed to **0.4500** (from 0.7170) due to complex-level unregularized modeling.
+- **Continuous Displacement**: The $-0.2719$ inversion was mitigated through neighbor-relative internal deformation ($r_s = +0.2115$ on Test, $+0.3034$ on Dev), though bootstrap confidence intervals remain wide.
 
 ## 7. Generalization Performance Across Evaluation Splits
 

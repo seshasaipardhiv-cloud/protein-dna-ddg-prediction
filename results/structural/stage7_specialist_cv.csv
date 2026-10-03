@@ -1,0 +1,9 @@
+specialist,target,metric,dev_oof_score,rmse,brier,dev_oof_blend_spearman
+T1_Contact_Continuous,delta_contacts,Spearman,0.1659125756451687,13.411496391224324,,
+T1_Contact_Edge_Loss,contact_loss,AUROC,0.9150188452724276,,0.055286651786467605,
+T1_Contact_Edge_Gain,contact_gain,AUROC,0.8298996820382902,,0.06125477887712101,
+T2_Hydrogen_Bond,delta_hbonds,Spearman,0.16440369851221245,4.254637493868478,,
+T3_Internal_Deformation,internal_deformation,Spearman,0.34786613662485183,0.5378546214279598,,
+T3_Binary_Perturbation,perturbation_ge_05,AUROC,0.6406277093809606,,0.29213789467547757,
+T4_DNA_Geometry,dna_major_groove,Spearman,-0.15423239739550682,0.09451778860626892,,
+E4_Optimal_Blend_Weights,delta_contacts_weights,w_S5,0.0,,,0.1659125756451687
