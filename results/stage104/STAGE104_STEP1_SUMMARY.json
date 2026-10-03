@@ -1,0 +1,22 @@
+{
+  "step": "STEP 1 \u2014 Assemble the labeled pool",
+  "n_raw_records": 5837,
+  "n_mutations": 2093,
+  "n_complexes": 435,
+  "n_sources": 6,
+  "sources_list": [
+    "DEV_CURATED",
+    "PDA_MUTPRED_2026",
+    "PEMPNI",
+    "PNBACE_PROTEIN",
+    "SAMPDI_3Dv2_PROTEIN",
+    "STAGE84_POOL"
+  ],
+  "replicates_count": 1921,
+  "mean_replicate_sd": 0.6562406690797695,
+  "median_replicate_sd": 0.32003653496330703,
+  "sign_convention": "WT - MUT (\u0394G_WT - \u0394G_MUT, kcal/mol)",
+  "mutation_type": "protein",
+  "parquet_path": "artifacts/stage104/STAGE104_ALL_LABELED_POOL.parquet",
+  "csv_path": "artifacts/stage104/STAGE104_ALL_LABELED_POOL.csv"
+}
