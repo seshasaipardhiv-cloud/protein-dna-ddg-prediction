@@ -373,6 +373,11 @@ def main():
     log(f"  Target F (DNA Perturbation):       {df_inv['target_F_dna_perturbation'].sum()} valid pairs")
 
     # 8. Save Inventory
+    # Ensure consistent string types for parquet serialization
+    for col in ['pos', 'wt_chain', 'mut_chain', 'wt_pdb', 'mut_pdb', 'wt_aa', 'mut_aa', 'software', 'provenance', 'wt_path', 'mut_path']:
+        if col in df_inv.columns:
+            df_inv[col] = df_inv[col].fillna('').astype(str)
+
     out_dir = Path("data/structural")
     out_dir.mkdir(parents=True, exist_ok=True)
     parquet_path = out_dir / "structure_inventory.parquet"

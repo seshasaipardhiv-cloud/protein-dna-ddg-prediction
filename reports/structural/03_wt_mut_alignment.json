@@ -1,0 +1,18 @@
+{
+  "total_evaluated": 428,
+  "total_success": 428,
+  "by_tier": {
+    "Tier A": {
+      "count": 178,
+      "success": 178,
+      "mean_rmsd": 1.0316633053497337,
+      "median_rmsd": 0.7184495262134127
+    },
+    "Tier C": {
+      "count": 250,
+      "success": 250,
+      "mean_rmsd": 6.931156405791121e-15,
+      "median_rmsd": 5.610366373484259e-15
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "total_records": 3001,
+  "tier_counts": {
+    "Tier C": 2600,
+    "Tier D": 223,
+    "Tier A": 178
+  },
+  "experimental_count": 178,
+  "computational_count": 2823,
+  "paired_structures_count": 2778,
+  "target_feasibility": {
+    "target_A_contact_change": 2778,
+    "target_B_hbond_change": 2778,
+    "target_C_sasa_bsa_change": 2778,
+    "target_D_local_displacement": 2778,
+    "target_E_interaction_distance": 2778,
+    "target_F_dna_perturbation": 2778
+  }
+}

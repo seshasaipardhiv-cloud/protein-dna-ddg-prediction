@@ -1,0 +1,49 @@
+
+[1] PARSING AND INDEXING RAW PDB FILES
+  Indexed 705 unique raw PDB files.
+  Parsed 705 structures. Confirmed protein-DNA complexes: 690
+
+[2] IDENTIFYING TIER A (EXPERIMENTAL WT/MUT PAIRS)
+  Found 178 experimentally observed WT/MUT protein chain pairs!
+    1A73_A_98_H_Q_2O6M_A (WT: 1A73, MUT: 2O6M, mutation: H98Q)
+    1A73_B_98_H_Q_2O6M_A (WT: 1A73, MUT: 2O6M, mutation: H98Q)
+    1AAY_A_120_D_A_1JK1_A (WT: 1AAY, MUT: 1JK1, mutation: D120A)
+    1BDH_A_55_A_K_1BDI_A (WT: 1BDH, MUT: 1BDI, mutation: A55K)
+    1BDH_A_55_A_K_1PNR_A (WT: 1BDH, MUT: 1PNR, mutation: A55K)
+    1BDH_A_55_A_K_1QP0_A (WT: 1BDH, MUT: 1QP0, mutation: A55K)
+    1BDH_A_55_A_K_1QP4_A (WT: 1BDH, MUT: 1QP4, mutation: A55K)
+    1BDI_A_55_K_A_1QP7_A (WT: 1BDI, MUT: 1QP7, mutation: K55A)
+
+[3] IDENTIFYING TIER B (STRUCTURALLY SUPPORTED PAIRS)
+  Tier B pairs found: 0 (stricter alignment criteria applied in step 03)
+
+[4] INVENTORYING TIER C (COMPUTATIONALLY MODELED STRUCTURES)
+  Stage2 DNA mutation records: 450
+  Total Tier C records indexed: 2600
+
+[5] INVENTORYING TIER D (WT-ONLY MUTATIONS)
+  Tier D (WT-only) records: 223
+
+[6] MASTER STRUCTURAL INVENTORY SUMMARY
+  Total records in inventory: 3001
+  By Tier:
+tier
+Tier C    2600
+Tier D     223
+Tier A     178
+  Experimental vs Computational:
+experimental_flag
+False    2823
+True      178
+  Unique structural pairs: 3001
+
+[7] TARGET FEASIBILITY ASSESSMENT
+  Pairs with valid WT and MUT structure paths: 2778 / 3001 (92.6%)
+  Target A (Contact Change):         2778 valid pairs
+  Target B (H-bond Change):          2778 valid pairs
+  Target C (SASA/BSA Change):        2778 valid pairs
+  Target D (Local Displacement):     2778 valid pairs
+  Target E (Interaction Distance):   2778 valid pairs
+  Target F (DNA Perturbation):       2778 valid pairs
+
+[SAVED] Master inventory saved to data\structural\structure_inventory.parquet and data\structural\structure_inventory.csv

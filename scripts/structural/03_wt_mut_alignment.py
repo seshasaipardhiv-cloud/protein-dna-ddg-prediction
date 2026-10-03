@@ -247,6 +247,9 @@ def main():
             log(f"      Mean contacts gained: {s_grp['contacts_gained'].mean():.2f}")
 
     # Save QC results
+    for col in df_qc.select_dtypes(include='object').columns:
+        df_qc[col] = df_qc[col].fillna('').astype(str)
+
     out_dir = Path("data/structural")
     qc_parquet = out_dir / "03_alignment_qc.parquet"
     qc_csv = out_dir / "03_alignment_qc.csv"
