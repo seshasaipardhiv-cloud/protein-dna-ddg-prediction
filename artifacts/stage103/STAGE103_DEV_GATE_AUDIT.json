@@ -1,0 +1,40 @@
+{
+  "candidate_model": "Stage 103 Nucleic-Acid Inverse Folding Model",
+  "stage98_dev_sse": 1278.3824369898239,
+  "stage98_dev_r2": 0.142028917810766,
+  "stage103_dev_sse": 1275.4047266166995,
+  "stage103_dev_r2": 0.14402737251207698,
+  "delta_sse": -2.9777103731244097,
+  "delta_r2": 0.001998454701310992,
+  "gate1_delta_sse_le_neg15": {
+    "required": "<= -15.0",
+    "actual": -2.9777103731244097,
+    "passed": false
+  },
+  "gate2_bootstrap_ci": {
+    "required": "excludes zero",
+    "ci_95": [
+      -17.372165037550882,
+      14.331531491572502
+    ],
+    "median": -3.646173417113573,
+    "passed": false
+  },
+  "gate3_leave_top3_out": {
+    "required": "delta_sse < 0.0 without top 3 complexes",
+    "top_3_complexes": [
+      "2VWJ",
+      "3RN2",
+      "2MNA"
+    ],
+    "delta_sse_no_top3": 0.3204151748723234,
+    "passed": false
+  },
+  "gate4_mutation_type_breakdown": {
+    "required": "no degradation on subsets >= 100 muts",
+    "protein_delta_sse": -2.9777103731244097,
+    "passed": true
+  },
+  "overall_dev_gate_passed": false,
+  "benchmark_policy_action": "NO_BENCHMARK_RUN"
+}
