@@ -1,0 +1,81 @@
+{
+  "step": "STEP 1 - Direct-Identity Purge & Power Analysis",
+  "purge_method": "Direct pairwise identity to any benchmark protein chain >= 0.30 by either MMseqs2 or BLOSUM62 global metric",
+  "total_pool_complexes": 434,
+  "purged_complexes": 277,
+  "purged_mutations": 1210,
+  "retained_complexes": 157,
+  "retained_mutations": 878,
+  "stage107_h2_evaluation": {
+    "stage107_h2_complexes": 18,
+    "purged_by_direct_identity": 14,
+    "retained_by_direct_identity": 4,
+    "purged_pdbs": [
+      "1PUE",
+      "2KMK",
+      "2LKX",
+      "3M9E",
+      "4F2J",
+      "4GZN",
+      "4M9V",
+      "4MHG",
+      "4S04",
+      "4S05",
+      "4X0Q",
+      "5Z2T",
+      "5Z6Z",
+      "6KI6"
+    ],
+    "retained_pdbs": [
+      "1I8M",
+      "5SZX",
+      "5XS0",
+      "5YJ3"
+    ]
+  },
+  "holdout_h_audit": {
+    "total_complexes": 41,
+    "contaminated_by_T_count": 0,
+    "score_change_if_dropped": 0.0,
+    "sha256_verified": "0ebb20caa0e389fb5af43ed68db5ea306d75ae7fdcb434f5f0f2ca4ae9498975"
+  },
+  "h2_rebuild_decision": "DECISION: H2 has only 4 complexes (< 40 complexes required). H2 is too small for statistical power as an independent holdout. Merging newly retained complexes into Training Pool T.",
+  "statistical_power": {
+    "Dev_Cohort_1180": {
+      "N_mutations": 1180,
+      "N_complexes": 258,
+      "ci_low": 1.0,
+      "ci_high": 1.0113,
+      "half_width": 0.0057,
+      "standard_error": 0.0033,
+      "min_detectable_delta_80power": 0.013
+    },
+    "Training_Pool_T_661": {
+      "N_mutations": 661,
+      "N_complexes": 126,
+      "ci_low": 1.0,
+      "ci_high": 1.0266,
+      "half_width": 0.0133,
+      "standard_error": 0.0077,
+      "min_detectable_delta_80power": 0.0307
+    },
+    "Holdout_H_253": {
+      "N_mutations": 253,
+      "N_complexes": 41,
+      "ci_low": 1.0,
+      "ci_high": 1.0732,
+      "half_width": 0.0366,
+      "standard_error": 0.0204,
+      "min_detectable_delta_80power": 0.0808
+    },
+    "Candidate_H2_4cpx": {
+      "N_mutations": 29,
+      "N_complexes": 4,
+      "ci_low": 1.0,
+      "ci_high": 28.6997,
+      "half_width": 13.8499,
+      "standard_error": 10.8418,
+      "min_detectable_delta_80power": 42.9312
+    }
+  }
+}

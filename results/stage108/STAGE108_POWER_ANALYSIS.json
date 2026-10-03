@@ -1,0 +1,38 @@
+{
+  "Dev_Cohort_1180": {
+    "N_mutations": 1180,
+    "N_complexes": 258,
+    "ci_low": 1.0,
+    "ci_high": 1.0113,
+    "half_width": 0.0057,
+    "standard_error": 0.0033,
+    "min_detectable_delta_80power": 0.013
+  },
+  "Training_Pool_T_661": {
+    "N_mutations": 661,
+    "N_complexes": 126,
+    "ci_low": 1.0,
+    "ci_high": 1.0266,
+    "half_width": 0.0133,
+    "standard_error": 0.0077,
+    "min_detectable_delta_80power": 0.0307
+  },
+  "Holdout_H_253": {
+    "N_mutations": 253,
+    "N_complexes": 41,
+    "ci_low": 1.0,
+    "ci_high": 1.0732,
+    "half_width": 0.0366,
+    "standard_error": 0.0204,
+    "min_detectable_delta_80power": 0.0808
+  },
+  "Candidate_H2_4cpx": {
+    "N_mutations": 29,
+    "N_complexes": 4,
+    "ci_low": 1.0,
+    "ci_high": 28.6997,
+    "half_width": 13.8499,
+    "standard_error": 10.8418,
+    "min_detectable_delta_80power": 42.9312
+  }
+}

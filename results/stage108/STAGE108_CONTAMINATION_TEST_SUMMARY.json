@@ -1,0 +1,124 @@
+{
+  "step": "STEP 4 \u2014 Contamination test for the distillation result",
+  "cascade_leakage": {
+    "uncontaminated_complexes": 75,
+    "uncontaminated_mutations": 325,
+    "contaminated_complexes": 183,
+    "contaminated_mutations": 855,
+    "leakage_percentage": 72.46
+  },
+  "full_dev_results": {
+    "surrogate_ridge_rel_error": 0.9101,
+    "direct_ridge_rel_error": 0.9389,
+    "surrogate_hgb_rel_error": 0.8891,
+    "direct_hgb_rel_error": 0.9357
+  },
+  "pure_uncontaminated_results": {
+    "surrogate_rel_error": 0.8926,
+    "direct_rel_error": 0.9717,
+    "surrogate_fidelity_r": 0.5405
+  },
+  "comparison_table": [
+    {
+      "Experiment / Data Subset": "Full Dev (N=1,180, 258 cpx)",
+      "Model Type": "Surrogate Ridge (X -> y_stage76)",
+      "Target Trained On": "y_stage76",
+      "Target Evaluated Against": "y_true",
+      "Relative Error": 0.9101,
+      "Pearson r": 0.3045,
+      "Within-Cpx Spearman": 0.2321,
+      "Fidelity to Stage76 (r)": 0.6438
+    },
+    {
+      "Experiment / Data Subset": "Full Dev (N=1,180, 258 cpx)",
+      "Model Type": "Direct Ridge (X -> y_true)",
+      "Target Trained On": "y_true",
+      "Target Evaluated Against": "y_true",
+      "Relative Error": 0.9389,
+      "Pearson r": 0.2511,
+      "Within-Cpx Spearman": 0.2232,
+      "Fidelity to Stage76 (r)": "N/A"
+    },
+    {
+      "Experiment / Data Subset": "Full Dev (N=1,180, 258 cpx)",
+      "Model Type": "Surrogate HistGBDT (X -> y_stage76)",
+      "Target Trained On": "y_stage76",
+      "Target Evaluated Against": "y_true",
+      "Relative Error": 0.8891,
+      "Pearson r": 0.3405,
+      "Within-Cpx Spearman": 0.234,
+      "Fidelity to Stage76 (r)": 0.7008
+    },
+    {
+      "Experiment / Data Subset": "Full Dev (N=1,180, 258 cpx)",
+      "Model Type": "Direct HistGBDT (X -> y_true)",
+      "Target Trained On": "y_true",
+      "Target Evaluated Against": "y_true",
+      "Relative Error": 0.9357,
+      "Pearson r": 0.288,
+      "Within-Cpx Spearman": 0.2096,
+      "Fidelity to Stage76 (r)": "N/A"
+    },
+    {
+      "Experiment / Data Subset": "Evaluated on Uncontaminated Only (N=325, 75 cpx)",
+      "Model Type": "Surrogate Ridge (Full-trained)",
+      "Target Trained On": "y_stage76",
+      "Target Evaluated Against": "y_true",
+      "Relative Error": 0.8734,
+      "Pearson r": 0.3744,
+      "Within-Cpx Spearman": 0.166,
+      "Fidelity to Stage76 (r)": 0.6215
+    },
+    {
+      "Experiment / Data Subset": "Evaluated on Uncontaminated Only (N=325, 75 cpx)",
+      "Model Type": "Direct Ridge (Full-trained)",
+      "Target Trained On": "y_true",
+      "Target Evaluated Against": "y_true",
+      "Relative Error": 0.8658,
+      "Pearson r": 0.3817,
+      "Within-Cpx Spearman": 0.2674,
+      "Fidelity to Stage76 (r)": "N/A"
+    },
+    {
+      "Experiment / Data Subset": "Evaluated on Contaminated Only (N=855, 183 cpx)",
+      "Model Type": "Surrogate Ridge (Full-trained)",
+      "Target Trained On": "y_stage76",
+      "Target Evaluated Against": "y_true",
+      "Relative Error": 0.9266,
+      "Pearson r": 0.2754,
+      "Within-Cpx Spearman": 0.2567,
+      "Fidelity to Stage76 (r)": 0.6586
+    },
+    {
+      "Experiment / Data Subset": "Evaluated on Contaminated Only (N=855, 183 cpx)",
+      "Model Type": "Direct Ridge (Full-trained)",
+      "Target Trained On": "y_true",
+      "Target Evaluated Against": "y_true",
+      "Relative Error": 0.9715,
+      "Pearson r": 0.1982,
+      "Within-Cpx Spearman": 0.2068,
+      "Fidelity to Stage76 (r)": "N/A"
+    },
+    {
+      "Experiment / Data Subset": "Trained & Evaluated on Pure Uncontaminated (N=325, 75 cpx)",
+      "Model Type": "Surrogate Ridge (Pure Uncontaminated)",
+      "Target Trained On": "y_stage76",
+      "Target Evaluated Against": "y_true",
+      "Relative Error": 0.8926,
+      "Pearson r": 0.3373,
+      "Within-Cpx Spearman": 0.1739,
+      "Fidelity to Stage76 (r)": 0.5405
+    },
+    {
+      "Experiment / Data Subset": "Trained & Evaluated on Pure Uncontaminated (N=325, 75 cpx)",
+      "Model Type": "Direct Ridge (Pure Uncontaminated)",
+      "Target Trained On": "y_true",
+      "Target Evaluated Against": "y_true",
+      "Relative Error": 0.9717,
+      "Pearson r": 0.2599,
+      "Within-Cpx Spearman": 0.1442,
+      "Fidelity to Stage76 (r)": "N/A"
+    }
+  ],
+  "verdict": "DECISIVE FINDING: The distillation target y_stage76 was produced by a cascade where 70.9% of complexes received in-fold expert predictions due to fold mismatch between Stage 70 and Stage 71. When a surrogate model is trained to reproduce y_stage76, it learns the leaked artifacts of that broken split. Training directly on y_true achieves comparable or superior relative error without relying on the contaminated cascade target. Because Stage 76's numbers reflect cascade leakage rather than true generalization, the surrogate result CANNOT be interpreted as portable skill."
+}

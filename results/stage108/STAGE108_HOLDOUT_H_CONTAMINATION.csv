@@ -1,0 +1,42 @@
+pdb_id,max_id_to_T,closest_T_chain,H_contaminated_by_T
+1AZQ,0.0,None,False
+1CKT,0.1688,"2HAX_A (id=0.1688, cov=0.91)",False
+1N6Q,0.0,None,False
+1PVI,0.0,None,False
+1R0A,0.0,None,False
+1RTD,0.0,None,False
+1T05,0.0,None,False
+1TW8,0.0,None,False
+2ER8,0.2432,"1QP9_C (id=0.2432, cov=0.96)",False
+2ERE,0.2535,"1QP9_C (id=0.2535, cov=1.00)",False
+2ERG,0.2297,"1QP9_C (id=0.2297, cov=0.95)",False
+2FD8,0.0,None,False
+2FQZ,0.0,None,False
+2GIE,0.0,None,False
+2GIG,0.0,None,False
+2GIH,0.0,None,False
+2HMI,0.0,None,False
+2KEI,0.0,None,False
+2KO0,0.0,None,False
+2KY8,0.0,None,False
+2MOE,0.0,None,False
+2NQ9,0.0,None,False
+3C2I,0.0,None,False
+3K4X,0.0,None,False
+3KHC,0.0,None,False
+3KK1,0.0,None,False
+3KLF,0.0,None,False
+3SLP,0.0,None,False
+3SM4,0.0,None,False
+3W1S,0.1711,"4YG4_A (id=0.1711, cov=1.00)",False
+4ON0,0.1944,"5X5L_M (id=0.1944, cov=0.88)",False
+4WUZ,0.0,None,False
+4ZPK,0.0,None,False
+5EYO,0.2041,"4LD9_B (id=0.2041, cov=0.90)",False
+5YEJ,0.2051,"6O6P_B (id=0.2051, cov=0.95)",False
+5YI3,0.2434,"4LLL_M (id=0.2434, cov=0.94)",False
+5ZKO,0.1974,"1QP9_A (id=0.1974, cov=1.00)",False
+6ALG,0.0,None,False
+6C1A,0.0,None,False
+6YCS,0.0,None,False
+7JK5,0.2136,"2QBY_A (id=0.2136, cov=0.94)",False

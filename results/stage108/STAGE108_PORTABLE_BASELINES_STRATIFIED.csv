@@ -1,0 +1,31 @@
+Evaluation Protocol,Stratum,N_mutations,Model,Relative Error,MAE / MAD,Within-Cpx Spearman
+Single-Linkage 30% (Honest Zero-Homology),<30% identity to train,1841,Global Mean,1.0048,1.0306,0.0
+Single-Linkage 30% (Honest Zero-Homology),30-50% identity to train,0,Global Mean,N/A (0 pairs allowed across folds),N/A,N/A
+Single-Linkage 30% (Honest Zero-Homology),>=50% identity to train,0,Global Mean,N/A (0 pairs allowed across folds),N/A,N/A
+Single-Linkage 30% (Honest Zero-Homology),<30% identity to train,1841,Ridge (Inner CV),0.9609,1.0052,0.2302
+Single-Linkage 30% (Honest Zero-Homology),30-50% identity to train,0,Ridge (Inner CV),N/A (0 pairs allowed across folds),N/A,N/A
+Single-Linkage 30% (Honest Zero-Homology),>=50% identity to train,0,Ridge (Inner CV),N/A (0 pairs allowed across folds),N/A,N/A
+Single-Linkage 30% (Honest Zero-Homology),<30% identity to train,1841,HistGradientBoosting (Shallow),0.9738,1.0041,0.1628
+Single-Linkage 30% (Honest Zero-Homology),30-50% identity to train,0,HistGradientBoosting (Shallow),N/A (0 pairs allowed across folds),N/A,N/A
+Single-Linkage 30% (Honest Zero-Homology),>=50% identity to train,0,HistGradientBoosting (Shallow),N/A (0 pairs allowed across folds),N/A,N/A
+Single-Linkage 30% (Honest Zero-Homology),<30% identity to train,1841,LightGBM (Shallow),0.9654,0.9969,0.1769
+Single-Linkage 30% (Honest Zero-Homology),30-50% identity to train,0,LightGBM (Shallow),N/A (0 pairs allowed across folds),N/A,N/A
+Single-Linkage 30% (Honest Zero-Homology),>=50% identity to train,0,LightGBM (Shallow),N/A (0 pairs allowed across folds),N/A,N/A
+Single-Linkage 30% (Honest Zero-Homology),<30% identity to train,1841,Portable Stage 98 Two-Tower,0.9932,1.0261,0.1745
+Single-Linkage 30% (Honest Zero-Homology),30-50% identity to train,0,Portable Stage 98 Two-Tower,N/A (0 pairs allowed across folds),N/A,N/A
+Single-Linkage 30% (Honest Zero-Homology),>=50% identity to train,0,Portable Stage 98 Two-Tower,N/A (0 pairs allowed across folds),N/A,N/A
+Complex-ID GroupKFold (Homology across folds),<30% identity to train,679,Global Mean,1.0027,1.034,0.0
+Complex-ID GroupKFold (Homology across folds),<30% identity to train,679,Ridge (Inner CV),1.0036,1.0297,0.1949
+Complex-ID GroupKFold (Homology across folds),<30% identity to train,679,HistGradientBoosting (Shallow),1.0594,1.0595,0.1901
+Complex-ID GroupKFold (Homology across folds),<30% identity to train,679,LightGBM (Shallow),1.0508,1.056,0.1882
+Complex-ID GroupKFold (Homology across folds),<30% identity to train,679,Portable Stage 98 Two-Tower,1.0185,1.0241,0.1424
+Complex-ID GroupKFold (Homology across folds),30-50% identity to train,323,Global Mean,1.0299,1.0156,0.0
+Complex-ID GroupKFold (Homology across folds),30-50% identity to train,323,Ridge (Inner CV),0.9519,1.0244,0.1943
+Complex-ID GroupKFold (Homology across folds),30-50% identity to train,323,HistGradientBoosting (Shallow),0.8754,0.9353,0.317
+Complex-ID GroupKFold (Homology across folds),30-50% identity to train,323,LightGBM (Shallow),0.8825,0.9469,0.3288
+Complex-ID GroupKFold (Homology across folds),30-50% identity to train,323,Portable Stage 98 Two-Tower,0.9524,1.0304,0.3092
+Complex-ID GroupKFold (Homology across folds),>=50% identity to train,839,Global Mean,1.0085,1.0346,0.0
+Complex-ID GroupKFold (Homology across folds),>=50% identity to train,839,Ridge (Inner CV),1.0136,1.0228,0.1999
+Complex-ID GroupKFold (Homology across folds),>=50% identity to train,839,HistGradientBoosting (Shallow),0.9936,0.9982,0.2461
+Complex-ID GroupKFold (Homology across folds),>=50% identity to train,839,LightGBM (Shallow),0.9791,0.9867,0.2838
+Complex-ID GroupKFold (Homology across folds),>=50% identity to train,839,Portable Stage 98 Two-Tower,1.0271,1.0442,0.1696
