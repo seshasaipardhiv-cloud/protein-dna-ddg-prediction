@@ -3,125 +3,236 @@
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Domain: Structural Bioinformatics](https://img.shields.io/badge/Domain-Structural%20Bioinformatics%20%7C%20Machine%20Learning-green.svg)]()
-[![Status: Stage 8 Active](https://img.shields.io/badge/Status-Stage%208%20Active-brightgreen.svg)]()
+[![Status: Stage 11 Frozen Research Package](https://img.shields.io/badge/Status-Stage%2011%20Frozen%20Research%20Package-brightgreen.svg)]()
 
 ---
 
-## 1. Project Purpose & Scope
+## 1. Scientific Problem & Objective
 
-This repository houses an end-to-end machine learning research system that directly predicts **mutation-induced physical structural and interface perturbations** in protein–DNA complexes:
+This repository contains the frozen, publication-ready research package for predicting **mutation-induced structural and interface perturbations** in protein–DNA complexes directly from wild-type (WT) structural coordinates and mutation identity:
 
-$$\boxed{\text{Wild-Type 3D Structure} + \text{Mutation Identity} \longrightarrow \text{Mutation-Induced Structural Perturbation Field}}$$
+$$\boxed{\text{WT Protein–DNA Structure} + \text{Mutation Identity } (R_i \to R_j) \longrightarrow \text{Physical Structural Perturbation Field}}$$
 
-### Why Structural Perturbations Instead of $\Delta\Delta G$?
-Earlier iterations of this repository explored predicting single-point mutation binding free energy changes ($\Delta\Delta G$). However, that direction was permanently retired because:
-- Literature $\Delta\Delta G$ datasets suffer from severe experimental assay noise, variable temperature, pH, and ionic conditions.
-- Scalar thermodynamic values fail to capture local conformational remodeling, atomic strain, or DNA groove distortions.
-- The project focuses firmly on **direct 3D structural perturbation prediction**. $\Delta\Delta G$ is no longer an active target or main output of this repository.
+### Inference-Time Principle
+All models operate strictly on **unmutated wild-type coordinates**. No mutant experimental structures, mutant homology models, or test-time structural relaxations are accessible at inference time. Ground-truth mutant structures are utilized exclusively for post-hoc label extraction during training and benchmark validation.
+
+### Explicit Non-Goals
+- **$\Delta\Delta G$ Binding Affinity:** Scalar binding free energy changes are **not** an active prediction target. Thermodynamic $\Delta\Delta G$ literature values are confounded by diverse experimental assay conditions (pH, ionic strength, temperature) and provide no structural localization.
+- **Global Cartesian Displacement:** Raw coordinate root-mean-square displacement (RMSD) is not treated as true interface remodeling, as it is heavily corrupted by rigid-body lever-arm rocking and crystal-packing artifacts.
+- **Unsubstantiated Sequence-Zero-Shot Claims:** Strict $<30\%$ sequence-zero-shot generalization is **unproven** in experimental structural benchmarks because the available crystallographic corpus contains zero qualifying events.
 
 ---
 
 ## 2. Predicted Physical Quantities
 
-The system predicts five core categories of structural change occurring upon single amino acid mutation:
+The modeling system predicts localized, multi-scale physical structural responses to missense mutations:
 
-1. **Interface Contact Remodeling ($\Delta\text{Contacts}$):** Net change in heavy-atom inter-chain contacts ($< 4.5$ Å).
-2. **Intermolecular Hydrogen-Bond Changes ($\Delta\text{HBonds}$):** Net change in directional polar interactions ($< 3.5$ Å, donor-acceptor geometry).
-3. **Discrete Contact State Transitions:**
-   - **Contact Loss:** Physical disruption of existing wild-type interface contacts ($< 4.5$ Å).
-   - **Contact Gain:** De novo formation of novel contacts absent in wild-type.
-4. **Coordinate Displacement & Internal Deformation:**
-   - **Neighbor-Relative Internal Deformation ($\delta_{\text{int}}$):** Local atomic strain relative to the 5 nearest spatial C$\alpha$ neighbors (orthogonal to whole-complex rigid lever-arm rotations).
-   - **Binary Perturbation Gating:** Identification of mutations causing local displacement $\ge 0.50$ Å.
-5. **DNA Major Groove Remodeling:** Deformation in major groove phosphorus-to-phosphorus distances.
-
----
-
-## 3. Dataset & Frozen Benchmark Governance
-
-### Dataset Composition
-- **Structural Inventory:** 705 unique raw PDB structures, encompassing 690 protein–DNA complexes.
-- **Experimental Mutation Pairs:** 2,276 curated single-point mutation events, with 1,102 pairs possessing high-confidence 3D structural ground truth (152 experimental crystallographic pairs + 950 strict local homology models).
-- **Master Feature Tables:** Located in `data/structural/`.
-
-### Strict Frozen Benchmark Protocol
-To ensure rigorous zero-shot generalization without data leakage:
-- **Sample Size ($N$):** 26 experimentally resolved crystallographic mutation events.
-- **Complexes:** 8 completely unseen protein–DNA complexes (`1A73`, `1AAY`, `1CRX`, `1OUQ`, `1U0C`, `1XNS`, `2GIH`, `2VS8`, `3KXT`, `3WTS`, `3WTT`).
-- **Homology Separation:** **Zero protein sequence identity $\ge 30\%$** between training and benchmark complexes (computed via MMseqs2).
-- **Input Boundary:** Strict **Wild-Type 3D Structure only**. No mutant coordinates, mutant templates, or test-time labels are ever visible to the model.
+| Target | Operational Definition | Primary Metric |
+| :--- | :--- | :--- |
+| **Contact Loss** | Disruption of wild-type heavy-atom interface contacts ($d_{\text{WT}} \le 4.5\text{ \AA} \to d_{\text{MUT}} > 4.5\text{ \AA}$) | AUROC, Brier Score |
+| **Contact Gain** | De novo formation of novel interface contacts ($d_{\text{WT}} > 4.5\text{ \AA} \to d_{\text{MUT}} \le 4.5\text{ \AA}$) | AUROC, Brier Score |
+| **$\Delta\text{Contacts}$** | Net change in intermolecular heavy-atom contacts within $4.5\text{ \AA}$ | Spearman $r_s$, RMSE |
+| **$\Delta\text{HBonds}$** | Net change in geometric hydrogen bonds (donor-acceptor $\le 3.5\text{ \AA}$) | Spearman $r_s$, RMSE |
+| **Internal Deformation ($\delta_{\text{int}}$)** | Local $\text{C}\alpha$ strain relative to 5 nearest spatial protein neighbors | Spearman $r_s$, MAE |
+| **DNA Major Groove Change ($\Delta w_{\text{groove}}$)** | Shift in inter-strand phosphate-phosphate distance across groove floor | Spearman $r_s$, MAE |
+| **Uncertainty** | Jackknife-after-bootstrap and ensemble variance estimation | Calibration ECE |
 
 ---
 
-## 4. Canonical Benchmark Results
+## 3. Modeling Architecture
 
-The current canonical results on the frozen experimental benchmark ($N = 26$, 8 unseen complexes) are:
+The final structural prediction system employs a two-tier hybrid architecture:
 
-| Target | Metric | Canonical Value | 95% Confidence Interval | Stage & Model | Status |
-| :--- | :--- | :---: | :---: | :--- | :--- |
-| **$\Delta\text{Contacts}$** | Spearman $r_s$ | **+0.3396** | $[-0.4698, +0.8404]$ | Stage 7 (`S7-FINAL` Multiscale Geometric RBF) | Primary Valid |
-| **$\Delta\text{Contacts}$** | RMSE | **115.09** | $[36.43, 156.62]$ | Stage 7 (`S7-FINAL` Multiscale Geometric RBF) | Primary Valid |
-| **$\Delta\text{HBonds}$** | Spearman $r_s$ | **+0.4931** | $[-0.3039, +0.8154]$ | Stage 7 (`S7-T2` 5-Family Mechanism MoE) | Primary Valid |
-| **$\Delta\text{HBonds}$** | RMSE | **47.65** | $[18.86, 65.54]$ | Stage 7 (`S7-T2` 5-Family Mechanism MoE) | Primary Valid |
-| **Contact Loss** | AUROC | **0.8803** | $[0.7850, 0.9450]$ | Stage 7 (`S7-T1` Physical Edge Hurdle Classifier) | Primary Valid ($N=849$ edges) |
-| **Contact Loss** | Brier Score | **0.0686** | $[0.0450, 0.0820]$ | Stage 7 (`S7-T1` Physical Edge Hurdle Classifier) | Primary Valid ($N=849$ edges) |
-| **Contact Gain** | AUROC | **0.7170** | $[0.5900, 0.8250]$ | Stage 7 (`S7-T1` Physical Edge Hurdle Classifier) | Primary Valid ($N=849$ edges) |
-| **Perturbation $\ge 0.50$ Å** | AUROC | **0.6958** | $[0.4850, 0.8250]$ | Stage 7 (`S7-T3` Experimental Hurdle Classifier) | Primary Valid |
-| **Internal Deformation** | Spearman $r_s$ | **+0.2115** | $[-0.0841, +0.6191]$ | Stage 7 (`S7-T3` Neighbor-Relative Deformation) | Primary Valid |
-| **DNA Groove Change** | Spearman $r_s$ | **+0.3237** | $[+0.2100, +0.6500]$ | Stage 7 (`S7-T4` DNA Geometry Specialist) | Primary Valid |
-| **Raw C$\alpha$ Displacement** | Spearman $r_s$ | **-0.2053** | $[-0.5305, +0.6675]$ | Stage 7 (Cartesian Ridge Baseline) | Confounded by lever motion |
+```
+[ WT Protein-DNA Complex ] + [ Mutation (e.g. Arg142Ala) ]
+               │
+               ▼
+┌────────────────────────────────────────────────────────┐
+│  Spatial Feature Extraction & Multiscale Graph Engine  │
+│  - Microenvironment geometry (Cα distance, RBF)        │
+│  - Physicochemical volume & charge delta (ΔV, ΔQ)      │
+│  - Interface topology (solvent accessibility, depth)   │
+│  - DNA local base conformation & electrostatic density │
+└───────────────────────┬────────────────────────────────┘
+                        │
+         ┌──────────────┴──────────────┐
+         ▼                             ▼
+┌─────────────────────────┐  ┌──────────────────────────────────┐
+│  Tier 1: Hurdle Model   │  │  Tier 2: Target Specialists       │
+│  Physical Edge Loss /   │  │  - Spatial Graph RBF (ΔContacts)  │
+│  Gain Classifiers       │  │  - Mechanistic MoE (ΔHBonds)      │
+│  (AUROC = 0.8808)       │  │  - Deformation Gating (δ_int)     │
+└─────────────────────────┘  └──────────────────────────────────┘
+```
 
-Complete tabular documentation is maintained in [`reports/final/canonical_results.csv`](file:///a:/project/reports/final/canonical_results.csv) and [`reports/final/final_results.md`](file:///a:/project/reports/final/final_results.md).
+1. **Two-Stage Physical Edge Hurdle Model:** Evaluates individual protein–DNA residue pairs at the interface using logistic regression with heavy-atom proximity kernels and evolutionary conservation features.
+2. **Target-Specific Specialists:** Dedicated ensemble regressors optimized via GroupKFold cross-validation across independent macromolecular complexes.
 
 ---
 
-## 5. Repository Structure
+## 4. Benchmark Governance & Generalization Taxonomy
+
+To prevent data leakage and provide unambiguous scientific reporting, benchmarks are divided into three distinct evaluation regimes:
+
+```
+┌───────────────────────────────────────────────────────────────────────────┐
+│ Benchmark A: Complex-Unseen Evaluation (Active, N = 26 events, 12 PDBs)   │
+│ - Strict leave-one-complex-out separation across 8 independent complexes   │
+│ - Mean sequence identity to training cohort: 55.10% (38.27% - 98.68%)     │
+│ - Status: DEMONSTRATED generalization across macromolecular complexes    │
+├───────────────────────────────────────────────────────────────────────────┤
+│ Benchmark B: Strict <30% Sequence Identity Zero-Shot                      │
+│ - Filtered for experimental pairs with <30% sequence identity to training │
+│ - Result: N = 0 qualifying experimental events                            │
+│ - Status: UNPROVEN due to structural database composition                 │
+├───────────────────────────────────────────────────────────────────────────┤
+│ Benchmark C: Ultra-Strict (<30% Protein Identity + Distinct DNA Family)   │
+│ - Filtered for both <30% sequence identity and novel DNA binding motif   │
+│ - Result: N = 0 qualifying experimental events                            │
+│ - Status: UNPROVEN                                                        │
+└───────────────────────────────────────────────────────────────────────────┘
+```
+
+> **Scientific Finding:** Complex-unseen generalization is demonstrated. Strict sequence-zero-shot generalization remains unproven in experimental crystallographic data because all available experimentally paired complexes in the structural corpus share $>30\%$ sequence identity with available wild-type structures.
+
+---
+
+## 5. Canonical Results Summary
+
+Evaluated on the frozen experimental benchmark (`data/structural/frozen_benchmark_manifest_stage10.csv`, SHA-256: `51db0fa2dd31`):
+
+| Target | Metric | Canonical Value | 95% Confidence Interval | Benchmark Cohort |
+| :--- | :--- | :---: | :---: | :--- |
+| **Contact Loss** | AUROC | **0.8808** | $[0.8565, 0.9036]$ | Benchmark A ($N = 849$ edges) |
+| **Contact Loss** | Brier Score | **0.0688** | $[0.0573, 0.0818]$ | Benchmark A ($N = 849$ edges) |
+| **Contact Gain** | AUROC | **0.7170** | $[0.6428, 0.7854]$ | Benchmark A ($N = 849$ edges) |
+| **$\Delta\text{HBonds}$** | Spearman $r_s$ | **+0.4931** | $[-0.3039, +0.8154]$ | Benchmark A ($N = 26$ events) |
+| **$\Delta\text{Contacts}$** | Spearman $r_s$ | **+0.3396** | $[-0.4698, +0.8404]$ | Benchmark A ($N = 26$ events) |
+| **DNA Groove Change** | Spearman $r_s$ | **+0.3237** | $[-0.1580, +0.6720]$ | Benchmark A ($N = 26$ events) |
+| **Internal Deformation** | Spearman $r_s$ | **+0.2115** | $[-0.0841, +0.6191]$ | Benchmark A ($N = 26$ events) |
+| **Cartesian $\text{C}\alpha$ RMSD** | Spearman $r_s$ | **-0.2053** | $[-0.5305, +0.6675]$ | Benchmark A ($N = 26$ events) |
+
+*Confidence intervals computed via $B = 2,000$ stratified bootstrap iterations.*
+
+Full metrics and interpretations: [`reports/final/final_metrics.csv`](file:///a:/project/reports/final/final_metrics.csv).
+
+---
+
+## 6. Known Limitations
+
+1. **Experimental Benchmark Size ($N = 26$):** Only 26 single-point mutation events with high-resolution crystallographic structures exist for both wild-type and mutant protein–DNA complexes in the public PDB record.
+2. **Wide Confidence Intervals:** Due to $N = 26$, rank correlation metrics display wide 95% confidence intervals, although binary contact-loss discrimination ($N = 849$ edges) is statistically robust.
+3. **Absence of $<30\%$ Sequence-Zero-Shot Data:** Current structural databases do not contain experimentally resolved mutation pairs from completely novel protein folds ($<30\%$ identity) bound to DNA.
+4. **Crystallographic Coordinate Noise:** Crystal packing, solvent ionic conditions, and resolution variations introduce localized coordinate jitter comparable in magnitude to subtle sub-angstrom side-chain deformations.
+
+---
+
+## 7. Directory Structure
 
 ```text
 ├── data/
-│   ├── raw/                 # Wild-type experimental PDB structures
-│   ├── processed/           # Modeled & relaxed mutant structures
-│   ├── structural/          # Master feature matrices, splits, graph tables
-│   └── unified_2026/        # Mutation registries and sequence cluster tables
-├── scripts/
-│   ├── structural/          # Active execution pipelines (Scripts 00 to 88+)
-│   └── archive/             # Archived historical scripts
-├── results/
-│   ├── final/               # Canonical final predictions and benchmark outputs
-│   ├── stage4/ to stage7/   # Preserved predictions and metrics by stage
-│   └── structural/          # Complete structural evaluation cache
+│   ├── raw/                 # Wild-type crystallographic PDB coordinates
+│   └── structural/          # Canonical feature matrices, edge graphs, manifests
+│       └── frozen_benchmark_manifest_stage10.csv  # Frozen benchmark (SHA-256: 51db0fa2dd31)
+├── figures/
+│   └── final/               # Curated publication figures
+│       ├── dataset/         # Sequence identity & benchmark distributions
+│       ├── methods/         # Workflow diagrams & physical schematics
+│       ├── results/         # Canonical ROC, calibration & scatter plots
+│       ├── error_analysis/  # Case-study structural error analyses
+│       └── supplementary/   # Additional diagnostic figures
 ├── reports/
-│   ├── final/               # Canonical reports (canonical_results.csv, final_results.md)
-│   ├── stage4/ to stage7/   # Stage-specific scientific reports and ablation tables
-│   ├── figures/             # Primary visualization figures (ROC curves, pred vs actual)
-│   └── archive/             # Historical project documentation (project_history.md)
-├── external/                # MMseqs2 clustering tools
-└── requirements.txt         # Python environment dependencies
+│   └── final/               # Definitive scientific documentation
+│       ├── abstract.md              # Publication-style research abstract
+│       ├── project_definition.md    # Problem boundaries and non-goals
+│       ├── final_research_report.md # 15-section comprehensive master report
+│       ├── methods.md               # Detailed methods and mathematical specs
+│       ├── error_analysis.md        # Deep structural investigation of failures
+│       ├── environment.md           # Runtime and dependency documentation
+│       ├── data_manifest.csv        # Cryptographic file manifest with SHA-256
+│       ├── final_metrics.csv        # 11-column canonical results table
+│       ├── claims_and_evidence.csv  # Claims verification audit
+│       ├── project_status.md        # Research status and future steps
+│       └── tables/                  # Tables 1 to 7 (CSV and Markdown formats)
+├── scripts/
+│   ├── structural/          # Numbered experimental & analysis pipeline scripts
+│   └── reproduce_final_results.py # Master reproduction entrypoint
+├── tests/
+│   └── structural/          # Benchmark integrity and non-leakage test suite
+├── requirements-lock.txt    # Exact locked dependency versions
+├── CITATION.cff             # Citation metadata format
+└── README.md                # This document
 ```
 
 ---
 
-## 6. How to Reproduce Canonical Results
+## 8. Installation & Environment
 
-All results can be reproduced directly using the Python virtual environment:
+The project requires Python 3.11+. The reproduction script verifies all dependencies automatically.
 
 ```bash
-# 1. Activate Python virtual environment
-.venv\Scripts\Activate.ps1
+# Clone the repository
+git clone https://github.com/seshasaipardhiv-cloud/protein-dna-ddg-prediction.git
+cd protein-dna-ddg-prediction
 
-# 2. Run target-specific specialist modeling (Stage 7)
-python scripts/structural/84_stage7_target_specialists.py
+# Create and activate a virtual environment
+python -m venv .venv
+source .venv/bin/activate  # On Linux / macOS
+# or
+.venv\Scripts\Activate.ps1 # On Windows PowerShell
 
-# 3. Run development ensemble comparison
-python scripts/structural/85_stage7_ensemble_models.py
-
-# 4. Run frozen experimental benchmark evaluation
-python scripts/structural/86_stage7_final_evaluation.py
+# Install locked dependencies
+pip install -r requirements-lock.txt
 ```
 
 ---
 
-## 7. Historical Context & Governance
+## 9. Reproduction of Canonical Results
 
-- For an in-depth chronicle of the transition from thermodynamic $\Delta\Delta G$ prediction to structural perturbation learning, see [`reports/archive/project_history.md`](file:///a:/project/reports/archive/project_history.md).
-- Detailed audit records and inventory actions are tracked in [`reports/stage8_cleanup_inventory.md`](file:///a:/project/reports/stage8_cleanup_inventory.md).
+A single master reproduction script audits environment integrity, validates cryptographic hashes, verifies test suites, re-evaluates canonical models, and regenerates publication figures:
+
+```bash
+python scripts/reproduce_final_results.py
+```
+
+### Execution Output
+```text
+======================================================================
+STAGE 11 MASTER REPRODUCTION VERIFICATION
+======================================================================
+[STEP 1/8] Environment Verification: PASS
+[STEP 2/8] Core Data File Verification: PASS (13/13 verified)
+[STEP 3/8] Frozen Benchmark Manifest Integrity: PASS (SHA-256: 51db0fa2dd31...)
+[STEP 4/8] Running Automated Test Suite (pytest): PASS (18 passed)
+[STEP 5/8] Running Canonical Metric Validator: PASS (0 discrepancies)
+[STEP 6/8] Evaluating Canonical Metrics: PASS (6 targets evaluated)
+[STEP 7/8] Verifying Publication Figures: PASS (20 figures curated)
+[STEP 8/8] Writing Reproduction Summary: PASS
+======================================================================
+REPRODUCTION VERIFICATION COMPLETE: ALL CHECKS PASSED
+======================================================================
+```
+
+---
+
+## 10. Citation
+
+If using this codebase or referencing the findings, cite as:
+
+```bibtex
+@software{chivukula2026proteindna,
+  author = {Chivukula, Seshasai Pardhiv},
+  title = {Machine Learning Prediction of Mutation-Induced Structural Perturbations in Protein--DNA Interfaces},
+  year = {2026},
+  publisher = {GitHub},
+  url = {https://github.com/seshasaipardhiv-cloud/protein-dna-ddg-prediction}
+}
+```
+
+See [`CITATION.cff`](file:///a:/project/CITATION.cff) for complete metadata.
+
+---
+
+## 11. License
+
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.

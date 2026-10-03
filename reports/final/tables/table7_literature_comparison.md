@@ -1,0 +1,10 @@
+# Table 7: Comparative Methodological Landscape in Protein-DNA Interface Modeling
+
+| Method / Tool | Primary Task | Target Type | Requires Mutant Structure at Inference? | Task Alignment to Current Work | Comparable Benchmark Available? |
+| --- | --- | --- | --- | --- | --- |
+| FoldX (Guerois et al., 2002) | Energy minimization & sidechain repacking | Modeled PDB coordinates & ΔΔG (kcal/mol) | Yes (Generates mutant coordinates via rotamer search) | Different Task (Physical force field, not ML structural field prediction) | No directly comparable public benchmark |
+| mCSM-NA (Pires & Ascher, 2017) | Graph-based signature prediction | Binding affinity change ΔΔG (kcal/mol) | No (Uses WT graph + mutation spec) | Different Target (Thermodynamic scalar vs. 3D structural remodeling field) | No (mCSM-NA evaluates ΔΔG, not contact/groove changes) |
+| PremPDI (Zhang et al., 2020) | Molecular mechanics + statistical potentials | Binding free energy change ΔΔG (kcal/mol) | No (Generates implicit model for scoring) | Different Target (Thermodynamic affinity change) | No (Affinity benchmark, not co-crystal structural remodeling) |
+| AlphaFold-Multimer (Evans et al., 2022) | De novo complex structure prediction | Full 3D atomic coordinates from sequence | No (Takes mutant sequence as input) | Different Regime (Full complex co-folding; prone to identical backbone for point mutants) | No standard point-mutation interface remodeling benchmark |
+| RoseTTAFold2NA (Baek et al., 2023) | Protein-DNA/RNA complex structure prediction | Full 3D atomic coordinates from sequence | No (Takes full protein + nucleic acid sequence) | Different Regime (End-to-end de novo folding; not specialized for subtle localized perturbation fields) | No directly matched benchmark |
+| Current Stage 10/11 Framework | Direct interface perturbation field prediction | ΔContacts, ΔHBonds, Contact Loss/Gain, Groove Width, Δd_ij | No (Strictly WT crystal structure + mutation identity) | Active Target (Direct structural perturbation prediction) | Frozen Benchmark A (N=26 experimental co-crystal pairs) |

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark, please cite it as below."
+title: "Machine Learning Prediction of Mutation-Induced Structural Perturbations in Protein-DNA Interfaces"
+version: 1.0.0
+date-released: 2026-10-04
+repository-code: "https://github.com/seshasaipardhiv-cloud/protein-dna-ddg-prediction"
+license: "MIT"
+type: software
+authors:
+  - given-names: "Sesha Sai Pardhiv"
+    family-names: "Cloud"
+    email: "seshasaipardhiv@gmail.com"
+abstract: "A machine learning research package for predicting 3D structural and interface perturbations (contact loss/gain, hydrogen bond changes, DNA groove width modulations, and local perturbation fields) at protein-DNA interfaces directly from wild-type crystal structures and mutation identities."
+keywords:
+  - "protein-dna interactions"
+  - "structural perturbation"
+  - "interface remodeling"
+  - "contact loss"
+  - "machine learning"
+  - "structural biology"
