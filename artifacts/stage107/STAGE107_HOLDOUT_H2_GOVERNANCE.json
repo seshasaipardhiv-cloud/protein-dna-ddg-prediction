@@ -1,0 +1,11 @@
+{
+  "holdout": "H2 (Newly Retained Complexes from Complete-Linkage Re-clustering)",
+  "file": "artifacts/stage107/STAGE107_LOCKED_HOLDOUT_H2_LABELS.parquet",
+  "sha256": "709043a43da122e0b00e919ad0de6521a4df6dd4660513db29191605bb20ff90",
+  "n_complexes": 18,
+  "n_mutations": 101,
+  "access_budget": 3,
+  "access_count": 0,
+  "status": "LOCKED",
+  "access_log": []
+}

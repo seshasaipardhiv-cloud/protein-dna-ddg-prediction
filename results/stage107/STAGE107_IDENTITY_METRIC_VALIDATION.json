@@ -1,0 +1,85 @@
+{
+  "step": "STEP 1 - Valid Sequence Identity Metric",
+  "aligner": "Biopython PairwiseAligner (BLOSUM62, open=-11, extend=-1, mode=global)",
+  "denominator_definition": "Alignment length aln.shape[1] (total columns in global alignment including gaps)",
+  "coverage_requirement": "c.aligned / min(len1, len2) >= 0.50",
+  "validation_identical_pair": 1.0,
+  "shuffled_pairs_200": {
+    "new_metric_mean": 0.09831380485274392,
+    "new_metric_max": 0.20707070707070707,
+    "old_stage105_mean": 0.09270842076231375,
+    "old_stage105_max": 0.24104046242774552,
+    "old_stage106_mean": 0.26048995782510664,
+    "old_stage106_max": 0.3310344827586208,
+    "passed_less_than_0_25": true
+  },
+  "known_homolog_pairs": [
+    {
+      "pair": "10MH_A vs 1SKM_A",
+      "len1": 327,
+      "len2": 327,
+      "identities": 327,
+      "aln_len": 327,
+      "coverage": 1.0,
+      "identity": 1.0
+    },
+    {
+      "pair": "1BP7_A vs 1G9Z_A",
+      "len1": 152,
+      "len2": 152,
+      "identities": 152,
+      "aln_len": 152,
+      "coverage": 1.0,
+      "identity": 1.0
+    },
+    {
+      "pair": "1H88_A vs 1HJB_A",
+      "len1": 70,
+      "len2": 66,
+      "identities": 66,
+      "aln_len": 70,
+      "coverage": 1.0,
+      "identity": 0.9429
+    },
+    {
+      "pair": "1H88_A vs 1IO4_A",
+      "len1": 70,
+      "len2": 63,
+      "identities": 63,
+      "aln_len": 70,
+      "coverage": 1.0,
+      "identity": 0.9
+    },
+    {
+      "pair": "1H88_A vs 1NWQ_A",
+      "len1": 70,
+      "len2": 60,
+      "identities": 46,
+      "aln_len": 70,
+      "coverage": 1.0,
+      "identity": 0.6571
+    }
+  ],
+  "dev_strata_distribution": {
+    "<30%": {
+      "mutations": 382,
+      "percentage": 32.37,
+      "complexes": 84
+    },
+    "30-50%": {
+      "mutations": 205,
+      "percentage": 17.37,
+      "complexes": 38
+    },
+    "50-70%": {
+      "mutations": 18,
+      "percentage": 1.53,
+      "complexes": 3
+    },
+    ">=70%": {
+      "mutations": 575,
+      "percentage": 48.73,
+      "complexes": 133
+    }
+  }
+}
