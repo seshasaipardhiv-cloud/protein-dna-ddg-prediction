@@ -1,0 +1,7 @@
+Model,Cohort,N,SSE,SST,R2,MAE,RMSE
+"Portable Stage98 (Retrained on T, Grouped CV)",Training Pool T (OOF),661,444.754,385.9788,-0.152276,0.5039,0.8203
+Portable Stage98 (Two-Tower Operators),Locked Holdout H,253,185.4522,158.379,-0.17094,0.5682,0.8562
+Trivial Baseline 1: Global Mean (T mean),Locked Holdout H,253,165.4779,158.379,-0.044823,0.5347,0.8087
+Trivial Baseline 2: Per-Source Mean,Locked Holdout H,253,176.2433,158.379,-0.112795,0.5204,0.8346
+Trivial Baseline 3: Ridge (Simple Physico-chemical),Locked Holdout H,253,162.6507,158.379,-0.026972,0.5294,0.8018
+Trivial Baseline 4: LightGBM (Simple Physico-chemical),Locked Holdout H,253,165.025,158.379,-0.041963,0.5399,0.8076

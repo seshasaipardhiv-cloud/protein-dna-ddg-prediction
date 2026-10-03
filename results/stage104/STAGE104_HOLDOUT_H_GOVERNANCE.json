@@ -6,7 +6,14 @@
     "Every evaluation must be logged with timestamp, model name, and incremented counter"
   ],
   "max_budget": 3,
-  "access_count": 0,
+  "access_count": 1,
   "labels_sha256": "0ebb20caa0e389fb5af43ed68db5ea306d75ae7fdcb434f5f0f2ca4ae9498975",
-  "access_log": []
+  "access_log": [
+    {
+      "access_index": 1,
+      "timestamp": "2026-10-03T07:00:27Z",
+      "evaluator": "scripts/stage104/40_honest_baselines.py",
+      "description": "Step 5 honest baseline evaluation on locked Holdout H"
+    }
+  ]
 }
