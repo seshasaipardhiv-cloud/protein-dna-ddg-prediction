@@ -1,8 +1,8 @@
 {
   "step": "STEP 1 \u2014 Assemble the labeled pool",
   "n_raw_records": 5837,
-  "n_mutations": 2093,
-  "n_complexes": 435,
+  "n_mutations": 2088,
+  "n_complexes": 434,
   "n_sources": 6,
   "sources_list": [
     "DEV_CURATED",
@@ -12,9 +12,9 @@
     "SAMPDI_3Dv2_PROTEIN",
     "STAGE84_POOL"
   ],
-  "replicates_count": 1921,
-  "mean_replicate_sd": 0.6562406690797695,
-  "median_replicate_sd": 0.32003653496330703,
+  "replicates_count": 1916,
+  "mean_replicate_sd": 0.6564699397695617,
+  "median_replicate_sd": 0.3200365349633071,
   "sign_convention": "WT - MUT (\u0394G_WT - \u0394G_MUT, kcal/mol)",
   "mutation_type": "protein",
   "parquet_path": "artifacts/stage104/STAGE104_ALL_LABELED_POOL.parquet",

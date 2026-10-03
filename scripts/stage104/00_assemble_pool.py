@@ -109,8 +109,8 @@ def main():
 
     # 4. Combine all records
     all_recs = pd.concat([dev_records, s84_records, obs_records], ignore_index=True)
-    # Harmonize PDB aliases (1HJB vs IHJB)
-    all_recs['pdb_id'] = all_recs['pdb_id'].apply(lambda p: '1HJB' if p == 'IHJB' else p)
+    # Harmonize PDB aliases (1HJB vs IHJB, 4L0Z vs 4LOZ)
+    all_recs['pdb_id'] = all_recs['pdb_id'].replace({'IHJB': '1HJB', '4LOZ': '4L0Z'})
     
     all_recs['mut_key'] = (
         all_recs['pdb_id'] + '_' + 
