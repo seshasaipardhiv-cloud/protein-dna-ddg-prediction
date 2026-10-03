@@ -1,0 +1,80 @@
+{
+  "step": "STAGE109 STEP 4: One Pre-Specified Model Variant (Within-Complex Centered Ridge)",
+  "protocol": "5 repeats x 5 folds grouped by 30% single-linkage clusters (129 clusters)",
+  "models": [
+    {
+      "Model": "Global Mean Baseline",
+      "SSE": 1905.81,
+      "Relative_Error": 1.0048,
+      "MSE": 1.0352,
+      "Within_Complex_Spearman": 0.0
+    },
+    {
+      "Model": "Raw Ridge (Stage 108 Protocol)",
+      "SSE": 1805.8,
+      "Relative_Error": 0.952,
+      "MSE": 0.9809,
+      "Within_Complex_Spearman": 0.2006
+    },
+    {
+      "Model": "Within-Complex Centered Ridge",
+      "SSE": 1872.72,
+      "Relative_Error": 0.9873,
+      "MSE": 1.0172,
+      "Within_Complex_Spearman": 0.194
+    }
+  ],
+  "paired_difference_vs_raw_ridge": {
+    "diff_rel_error": {
+      "mean": 0.03518970852106498,
+      "std": 0.010485520764192487,
+      "ci_low": 0.014988760195220888,
+      "ci_high": 0.056126272088665004,
+      "excludes_zero": true,
+      "p_val": 1.0
+    },
+    "diff_mse": {
+      "mean": 0.0364544347925614,
+      "std": 0.01253203793049683,
+      "ci_low": 0.013551899012377775,
+      "ci_high": 0.06262211160584989,
+      "excludes_zero": true,
+      "p_val": 1.0
+    },
+    "diff_within_spearman": {
+      "mean": -0.01872299763174839,
+      "std": 0.021658953756070055,
+      "ci_low": -0.06337473265039026,
+      "ci_high": 0.023256383301303966,
+      "excludes_zero": false,
+      "p_val": 0.193
+    }
+  },
+  "paired_difference_vs_global_mean": {
+    "diff_rel_error": {
+      "mean": -0.017720036933965476,
+      "std": 0.0061898043213501905,
+      "ci_low": -0.030263870224529976,
+      "ci_high": -0.006476380855634812,
+      "excludes_zero": true,
+      "p_val": 0.0005
+    },
+    "diff_mse": {
+      "mean": -0.01800705882210525,
+      "std": 0.006189552755712198,
+      "ci_low": -0.031101319005708953,
+      "ci_high": -0.0069183117070586424,
+      "excludes_zero": true,
+      "p_val": 0.0005
+    },
+    "diff_within_spearman": {
+      "mean": 0.16551783181634094,
+      "std": 0.03758977038060951,
+      "ci_low": 0.08654016667953265,
+      "ci_high": 0.23765638678756587,
+      "excludes_zero": true,
+      "p_val": 1.0
+    }
+  },
+  "verdict": "Does the centered variant beat raw Ridge? NO. The paired difference in relative error is +0.0352 [95% CI: +0.0150, +0.0561], which strictly excludes zero."
+}

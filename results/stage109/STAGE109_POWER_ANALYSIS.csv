@@ -1,0 +1,5 @@
+Cohort,N_complexes,SE_paired_rel_err,MDE_80power_alpha05,MDE_percentage_points
+Holdout H,41,0.047447,0.132925,13.29
+Training Pool T,130,0.026646,0.07465,7.46
+Pooled Dev + T,287,0.017933,0.050241,5.02
+Future Large Cohort,600,0.012403,0.034748,3.47

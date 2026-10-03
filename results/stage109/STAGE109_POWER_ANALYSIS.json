@@ -1,0 +1,69 @@
+{
+  "basis": {
+    "n_0": 287,
+    "se_0": 0.017933098873163373,
+    "ci_95": [
+      -0.0829644823955625,
+      -0.012668026550370423
+    ],
+    "z_alpha_005": 1.959963984540054,
+    "z_beta_80": 0.8416212335729143,
+    "crit_factor": 2.8015852181129683
+  },
+  "cohort_power": [
+    {
+      "Cohort": "Holdout H",
+      "N_complexes": 41,
+      "SE_paired_rel_err": 0.047447,
+      "MDE_80power_alpha05": 0.132925,
+      "MDE_percentage_points": 13.29
+    },
+    {
+      "Cohort": "Training Pool T",
+      "N_complexes": 130,
+      "SE_paired_rel_err": 0.026646,
+      "MDE_80power_alpha05": 0.07465,
+      "MDE_percentage_points": 7.46
+    },
+    {
+      "Cohort": "Pooled Dev + T",
+      "N_complexes": 287,
+      "SE_paired_rel_err": 0.017933,
+      "MDE_80power_alpha05": 0.050241,
+      "MDE_percentage_points": 5.02
+    },
+    {
+      "Cohort": "Future Large Cohort",
+      "N_complexes": 600,
+      "SE_paired_rel_err": 0.012403,
+      "MDE_80power_alpha05": 0.034748,
+      "MDE_percentage_points": 3.47
+    }
+  ],
+  "sample_size_requirements": [
+    {
+      "Target_Improvement_Delta": 0.02,
+      "Target_Percentage_Points": "2.0%",
+      "Complexes_Needed_Exact": 1811.1,
+      "Complexes_Needed_Ceil": 1812
+    },
+    {
+      "Target_Improvement_Delta": 0.03,
+      "Target_Percentage_Points": "3.0%",
+      "Complexes_Needed_Exact": 804.9,
+      "Complexes_Needed_Ceil": 805
+    },
+    {
+      "Target_Improvement_Delta": 0.05,
+      "Target_Percentage_Points": "5.0%",
+      "Complexes_Needed_Exact": 289.8,
+      "Complexes_Needed_Ceil": 290
+    }
+  ],
+  "power_on_holdout_h": {
+    "delta_0.02": 6.2,
+    "delta_0.03": 9.21,
+    "delta_0.05": 18.24
+  },
+  "holdout_h_verdict": "With N = 41 complexes, the standard error of a paired relative error difference is SE = 0.0474. The minimum detectable improvement at 80% power (alpha=0.05) is MDE = 0.1329 (13.3 percentage points). The power to detect realistic improvements on H is critically deficient: only 6.2% power for delta=0.02, 9.21% power for delta=0.03, and 18.24% power for delta=0.05. Because the entire signal of Ridge over the global mean is only ~0.04 to 0.05, another H access CANNOT answer any useful scientific question about model improvements, and risks burning the final holdout access on statistical noise."
+}
