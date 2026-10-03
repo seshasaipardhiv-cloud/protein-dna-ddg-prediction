@@ -31,6 +31,7 @@ All evaluations are performed on the canonical manifest ($N = 26$ experimental p
 | **Internal Deformation** | Spearman | -0.0194 | +0.2115 | +0.2115 | +0.0538 | **-0.1862** | $[-0.7282, +0.2215]$ |
 | **DNA Groove Change** | Spearman | +0.4364 | +0.4420 | +0.3237 | +0.3196 | **+0.4697** | $[-0.2228, +0.7857]$ |
 | **Edge Contact-Loss** | AUROC | 0.8803 | 0.7758 | 0.8803 | 0.8803 | **0.8808** | $[0.8583, 0.9312]$ |
+
 | **Edge Contact-Loss** | Brier | 0.0686 | 0.2953 | 0.0686 | 0.0686 | **0.0688** | $[0.0436, 0.0862]$ |
 | **Edge Contact-Gain** | AUROC | 0.7170 | 0.4500 | 0.7170 | 0.7170 | **0.6876** | $[0.5994, 0.9552]$ |
 
