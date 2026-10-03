@@ -1,0 +1,109 @@
+{
+  "strata_performance": [
+    {
+      "Stratum": "<30%",
+      "N_mutations": 373,
+      "N_complexes": 80,
+      "SSE": 368.15,
+      "SST_stratum": 424.0045,
+      "R2_vs_stratum_mean": 0.1317,
+      "R2_95CI": "[0.0048, 0.2274]",
+      "MAE": 0.6856,
+      "MAE_95CI": "[0.5908, 0.7996]",
+      "Pearson_r": 0.3661,
+      "Pearson_95CI": "[0.2252, 0.4938]",
+      "Within_Complex_Spearman": 0.2871,
+      "Spearman_95CI": "[0.1792, 0.4239]",
+      "N_complexes_with_ge4_muts": 47
+    },
+    {
+      "Stratum": "30-50%",
+      "N_mutations": 209,
+      "N_complexes": 41,
+      "SSE": 194.9778,
+      "SST_stratum": 246.4427,
+      "R2_vs_stratum_mean": 0.2088,
+      "R2_95CI": "[-0.0355, 0.3230]",
+      "MAE": 0.6964,
+      "MAE_95CI": "[0.5445, 0.8841]",
+      "Pearson_r": 0.4593,
+      "Pearson_95CI": "[0.2378, 0.6174]",
+      "Within_Complex_Spearman": 0.3769,
+      "Spearman_95CI": "[0.1091, 0.5138]",
+      "N_complexes_with_ge4_muts": 21
+    },
+    {
+      "Stratum": "50-70%",
+      "N_mutations": 23,
+      "N_complexes": 4,
+      "SSE": 7.4527,
+      "SST_stratum": 12.3093,
+      "R2_vs_stratum_mean": 0.3946,
+      "R2_95CI": "[-0.9152, 0.7113]",
+      "MAE": 0.4772,
+      "MAE_95CI": "[0.2400, 0.5214]",
+      "Pearson_r": 0.6728,
+      "Pearson_95CI": "[-0.9967, 0.9468]",
+      "Within_Complex_Spearman": 0.1446,
+      "Spearman_95CI": "[-1.0000, 0.4000]",
+      "N_complexes_with_ge4_muts": 2
+    },
+    {
+      "Stratum": ">=70%",
+      "N_mutations": 575,
+      "N_complexes": 133,
+      "SSE": 707.802,
+      "SST_stratum": 789.3352,
+      "R2_vs_stratum_mean": 0.1033,
+      "R2_95CI": "[0.0333, 0.1664]",
+      "MAE": 0.7371,
+      "MAE_95CI": "[0.6348, 0.8669]",
+      "Pearson_r": 0.332,
+      "Pearson_95CI": "[0.2489, 0.4216]",
+      "Within_Complex_Spearman": 0.3132,
+      "Spearman_95CI": "[0.1272, 0.4103]",
+      "N_complexes_with_ge4_muts": 48
+    }
+  ],
+  "split_comparison": [
+    {
+      "Evaluation_Protocol": "Original Stage 98 (PDB GroupKFold)",
+      "SSE": 1278.3824,
+      "Delta_SSE_vs_Original_S98": 0.0,
+      "R2": 0.142029,
+      "MAE": 0.7085,
+      "Pearson_r": 0.3797,
+      "Within_Complex_Spearman": 0.3113
+    },
+    {
+      "Evaluation_Protocol": "Stage 98 Operator Retrained (cluster_30 GroupKFold, on S97 prior)",
+      "SSE": 1282.8803,
+      "Delta_SSE_vs_Original_S98": 4.4978,
+      "R2": 0.13901,
+      "MAE": 0.7106,
+      "Pearson_r": 0.3759,
+      "Within_Complex_Spearman": 0.3132
+    },
+    {
+      "Evaluation_Protocol": "Standalone Two-Tower Retrained (cluster_30 GroupKFold, direct on y)",
+      "SSE": 1510.7706,
+      "Delta_SSE_vs_Original_S98": 232.3882,
+      "R2": -0.013936,
+      "MAE": 0.7917,
+      "Pearson_r": 0.2518,
+      "Within_Complex_Spearman": 0.17
+    },
+    {
+      "Evaluation_Protocol": "Stage 97 Prior (PDB GroupKFold)",
+      "SSE": 1281.6622,
+      "Delta_SSE_vs_Original_S98": 3.2798,
+      "R2": 0.139828,
+      "MAE": 0.71,
+      "Pearson_r": 0.3768,
+      "Within_Complex_Spearman": 0.3226
+    }
+  ],
+  "monotonically_decreasing_r2": false,
+  "monotonically_decreasing_pearson": false,
+  "timestamp": "2026-10-03 12:54:52"
+}

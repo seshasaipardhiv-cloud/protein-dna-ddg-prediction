@@ -1,0 +1,5 @@
+Evaluation_Protocol,SSE,Delta_SSE_vs_Original_S98,R2,MAE,Pearson_r,Within_Complex_Spearman
+Original Stage 98 (PDB GroupKFold),1278.3824,0.0,0.142029,0.7085,0.3797,0.3113
+"Stage 98 Operator Retrained (cluster_30 GroupKFold, on S97 prior)",1282.8803,4.4978,0.13901,0.7106,0.3759,0.3132
+"Standalone Two-Tower Retrained (cluster_30 GroupKFold, direct on y)",1510.7706,232.3882,-0.013936,0.7917,0.2518,0.17
+Stage 97 Prior (PDB GroupKFold),1281.6622,3.2798,0.139828,0.71,0.3768,0.3226
