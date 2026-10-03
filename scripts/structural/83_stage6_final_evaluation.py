@@ -139,7 +139,7 @@ def main():
     gamma = 2.5
     c_ret = 1.0 / (1.0 + np.exp(-gamma * (sim - 0.55)))
     c_ret[sim < 0.35] = 0.0
-    r_prior_dc = test_df["RETRIEVAL_delta_contacts_top1"].fillna(0.0).values
+    r_prior_dc = test_df["RETRIEVAL_dcontacts_top1"].fillna(0.0).values
     stage6_pred_dc = (1.0 - 0.25 * c_ret) * test_preds_dc_scaled + (0.25 * c_ret) * r_prior_dc
 
     # Target 2: Delta HBonds (Stage 6 Champion)
@@ -156,7 +156,7 @@ def main():
         else:
             test_preds_hb_moe += probs_test[:, k] * base_reg_hb.predict(X_test_s)
 
-    r_prior_hb = test_df["RETRIEVAL_delta_hbonds_top1"].fillna(0.0).values
+    r_prior_hb = test_df["RETRIEVAL_dhbonds_top1"].fillna(0.0).values
     stage6_pred_hb = (1.0 - 0.20 * c_ret) * test_preds_hb_moe + (0.20 * c_ret) * r_prior_hb
 
     # Target 3: C-alpha Displacement & Decomposed Internal Deformation
