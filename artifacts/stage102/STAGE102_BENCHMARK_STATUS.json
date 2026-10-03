@@ -1,0 +1,8 @@
+{
+  "stage": 102,
+  "dev_gate_passed": false,
+  "benchmark_executed": false,
+  "benchmark_access_count": 21,
+  "result": "no benchmark run",
+  "reason": "Dev gate failed (\u0394SSE=-1.0414 vs required <= -15.0; 95% CI spans zero)."
+}
