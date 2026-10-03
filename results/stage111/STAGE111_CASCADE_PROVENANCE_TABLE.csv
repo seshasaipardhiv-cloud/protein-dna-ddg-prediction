@@ -1,0 +1,17 @@
+expert,script,git_commit,split,fold_sizes,matches_saved_col,status
+pred_a_maml,scripts/stage70_four_axis_breakthrough/14_train_maml_mutation_law.py,dc5138e02,GroupKFold(n_splits=5),"[236, 236, 236, 236, 236]","NO (Mismatch: [170, 223, 257, 246, 284])",VERIFIED
+pred_a_reptile,scripts/stage70_four_axis_breakthrough/15_train_reptile_mutation_law.py,dc5138e02,GroupKFold(n_splits=5),"[236, 236, 236, 236, 236]",NO (Mismatch),VERIFIED
+pred_a_anp,scripts/stage70_four_axis_breakthrough/16_train_neural_process.py,dc5138e02,GroupKFold(n_splits=5),"[236, 236, 236, 236, 236]",NO (Mismatch),VERIFIED
+pred_a_proto,scripts/stage70_four_axis_breakthrough/17_train_mutation_prototype_memory.py,dc5138e02,GroupKFold(n_splits=5),"[236, 236, 236, 236, 236]",NO (Mismatch),VERIFIED
+pred_b_pair,scripts/stage70_four_axis_breakthrough/19_train_pairwise_energy_model.py,dc5138e02,GroupKFold(n_splits=5),"[236, 236, 236, 236, 236]",NO (Mismatch),VERIFIED
+pred_b_cycle,scripts/stage70_four_axis_breakthrough/20_train_cycle_consistency.py,dc5138e02,GroupKFold(n_splits=5),"[236, 236, 236, 236, 236]",NO (Mismatch),VERIFIED
+pred_b_rev,scripts/stage70_four_axis_breakthrough/21_train_reverse_mutation_model.py,dc5138e02,GroupKFold(n_splits=5),"[236, 236, 236, 236, 236]",NO (Mismatch),VERIFIED
+pred_b_tensor,scripts/stage70_four_axis_breakthrough/22_train_mutation_environment_tensor.py,dc5138e02,GroupKFold(n_splits=5),"[236, 236, 236, 236, 236]",NO (Mismatch),VERIFIED
+pred_b_land,scripts/stage70_four_axis_breakthrough/23_train_landscape_completion.py,dc5138e02,GroupKFold(n_splits=5),"[236, 236, 236, 236, 236]",NO (Mismatch),VERIFIED
+pred_c_protein,scripts/stage70_four_axis_breakthrough/09_train_protein_encoder.py,dc5138e02,GroupKFold(n_splits=5),"[236, 236, 236, 236, 236]",NO (Mismatch),VERIFIED
+pred_c_dna,scripts/stage70_four_axis_breakthrough/10_train_dna_encoder.py,dc5138e02,GroupKFold(n_splits=5),"[236, 236, 236, 236, 236]",NO (Mismatch),VERIFIED
+pred_c_iface,scripts/stage70_four_axis_breakthrough/11_train_interface_encoder.py,dc5138e02,GroupKFold(n_splits=5),"[236, 236, 236, 236, 236]",NO (Mismatch),VERIFIED
+pred_c_diff,scripts/stage70_four_axis_breakthrough/12_train_wt_mut_difference_encoder.py,dc5138e02,GroupKFold(n_splits=5),"[236, 236, 236, 236, 236]",NO (Mismatch),VERIFIED
+pred_d_het,scripts/stage70_four_axis_breakthrough/33_train_heteroscedastic_experts.py,dc5138e02,GroupKFold(n_splits=5),"[236, 236, 236, 236, 236]",NO (Mismatch),VERIFIED
+pred_d_cross,scripts/stage70_four_axis_breakthrough/31_train_cross_partner_expert.py,dc5138e02,GroupKFold(n_splits=5),"[236, 236, 236, 236, 236]",NO (Mismatch),VERIFIED
+pred_s66,[UNRECOVERABLE] Missing from git history,pruned,Fixed 'fold' column from stage34,"[170, 223, 257, 246, 284]",YES (Original saved column),UNVERIFIED

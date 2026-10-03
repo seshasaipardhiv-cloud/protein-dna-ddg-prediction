@@ -1,0 +1,19 @@
+{
+  "step": "STEP 1 \u2014 Label Repair",
+  "dev_mutations": 1180,
+  "t_mutations": 661,
+  "t_fresh_mutations": 107,
+  "t_fresh_complexes": 29,
+  "t_fresh_repaired_variance": 1.4411052668355315,
+  "t_fresh_repaired_mean": -0.4253271028037383,
+  "t_fresh_repaired_std": 1.200460439512911,
+  "t_fresh_cancellation_constant": -0.135,
+  "rows_dropped_undetermined_sign": 1,
+  "noise_audit": {
+    "independent_replicate_pairs": 319,
+    "mean_replicate_sd": 0.21221935987027007,
+    "median_replicate_sd": 0.02073644135332774,
+    "implied_noise_variance": 0.32570601842895697,
+    "noise_to_total_ratio": 0.2579405643296792
+  }
+}
