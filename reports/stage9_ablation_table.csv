@@ -1,0 +1,11 @@
+model_architecture,dc_spearman,dc_rmse,dc_mae,hb_spearman,hb_rmse,hb_mae
+1. Stage 8 Baseline (Ridge L2),-0.0358,16.7575,9.0225,0.1539,5.2881,2.8512
+2. Robust Huber Loss,0.1185,12.8612,3.2833,0.0426,3.9072,1.1056
+3. Invariant Geometric Model,0.1185,12.8612,3.2833,0.0426,3.9072,1.1056
+4. Oligomer-Aware Model,0.1185,12.8612,3.2833,0.0426,3.9072,1.1056
+5. Normalized Auxiliary Model,0.1445,12.1071,2.8632,0.1829,3.8475,1.0426
+6. Structural Regime Specialists,0.1185,12.8612,3.2833,0.0426,3.9072,1.1056
+7. Random Forest,0.0238,14.0787,3.8978,-0.0127,4.3279,1.5107
+8. Gradient Boosting,-0.0999,13.4504,3.5807,-0.0234,4.0992,1.3366
+9. Non-Neural Zero Baseline,,12.2311,2.6278,,3.851,1.0395
+10. Combined Stage 9 Champion,0.158,12.3746,3.0446,0.1417,3.8512,1.0516

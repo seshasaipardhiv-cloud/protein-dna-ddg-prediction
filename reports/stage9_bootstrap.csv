@@ -1,0 +1,8 @@
+target,metric,value,ci_low,ci_high
+Delta Contacts,Spearman,0.1946,-0.8547,0.8156
+Delta Contacts,RMSE,129.8639,38.8826,157.7045
+Delta HBonds,Spearman,0.1371,-0.8144,0.7285
+Internal Deformation,Spearman,-0.1862,-0.7282,0.2215
+DNA Major Groove Change,Spearman,0.4697,-0.2228,0.7857
+Edge Contact-Loss,AUROC,0.8808,0.8583,0.9312
+Edge Contact-Gain,AUROC,0.6876,0.5994,0.9552
