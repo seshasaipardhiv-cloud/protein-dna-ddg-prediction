@@ -1,0 +1,55 @@
+target,metric,stage,N,complex_count,exact_complex_list,value,bootstrap_ci,evaluation_script,benchmark_manifest_hash
+Delta Contacts,Spearman,Stage 5,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",0.2442,"[-0.5460, 0.8779]",scripts/structural/69_stage5_final_evaluation.py,d537a0454d5a
+Delta Contacts,RMSE,Stage 5,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",133.7313,"[37.2068, 161.7872]",scripts/structural/69_stage5_final_evaluation.py,d537a0454d5a
+Delta Contacts,MAE,Stage 5,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",90.8767,"[20.6185, 126.0661]",scripts/structural/69_stage5_final_evaluation.py,d537a0454d5a
+Delta Contacts,Spearman,Stage 6,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",0.3396,"[-0.5199, 0.8822]",scripts/structural/83_stage6_final_evaluation.py,d537a0454d5a
+Delta Contacts,RMSE,Stage 6,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",115.0913,"[38.1684, 147.3092]",scripts/structural/83_stage6_final_evaluation.py,d537a0454d5a
+Delta Contacts,MAE,Stage 6,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",81.3048,"[22.7594, 120.3122]",scripts/structural/83_stage6_final_evaluation.py,d537a0454d5a
+Delta Contacts,Spearman,Stage 7,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",0.3396,"[-0.5199, 0.8822]",scripts/structural/86_stage7_final_evaluation.py,d537a0454d5a
+Delta Contacts,RMSE,Stage 7,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",115.0913,"[38.1684, 147.3092]",scripts/structural/86_stage7_final_evaluation.py,d537a0454d5a
+Delta Contacts,MAE,Stage 7,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",81.3048,"[22.7594, 120.3122]",scripts/structural/86_stage7_final_evaluation.py,d537a0454d5a
+Delta Contacts,Spearman,Stage 8,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",0.3289,"[-0.5206, 0.8560]",scripts/structural/89_stage8_final_evaluation.py,d537a0454d5a
+Delta Contacts,RMSE,Stage 8,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",115.3285,"[38.7357, 147.3842]",scripts/structural/89_stage8_final_evaluation.py,d537a0454d5a
+Delta Contacts,MAE,Stage 8,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",82.0411,"[23.9267, 120.4708]",scripts/structural/89_stage8_final_evaluation.py,d537a0454d5a
+Delta HBonds,Spearman,Stage 5,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",0.498,"[-0.3272, 0.7859]",scripts/structural/69_stage5_final_evaluation.py,d537a0454d5a
+Delta HBonds,RMSE,Stage 5,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",50.4154,"[20.8745, 59.4730]",scripts/structural/69_stage5_final_evaluation.py,d537a0454d5a
+Delta HBonds,MAE,Stage 5,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",37.2877,"[14.4513, 48.3925]",scripts/structural/69_stage5_final_evaluation.py,d537a0454d5a
+Delta HBonds,Spearman,Stage 6,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",0.4931,"[-0.1485, 0.7498]",scripts/structural/83_stage6_final_evaluation.py,d537a0454d5a
+Delta HBonds,RMSE,Stage 6,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",47.6503,"[21.6397, 56.1029]",scripts/structural/83_stage6_final_evaluation.py,d537a0454d5a
+Delta HBonds,MAE,Stage 6,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",35.6682,"[15.3170, 47.3355]",scripts/structural/83_stage6_final_evaluation.py,d537a0454d5a
+Delta HBonds,Spearman,Stage 7,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",0.4931,"[-0.1485, 0.7498]",scripts/structural/86_stage7_final_evaluation.py,d537a0454d5a
+Delta HBonds,RMSE,Stage 7,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",47.6503,"[21.6397, 56.1029]",scripts/structural/86_stage7_final_evaluation.py,d537a0454d5a
+Delta HBonds,MAE,Stage 7,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",35.6682,"[15.3170, 47.3355]",scripts/structural/86_stage7_final_evaluation.py,d537a0454d5a
+Delta HBonds,Spearman,Stage 8,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",0.5793,"[-0.0979, 0.7818]",scripts/structural/89_stage8_final_evaluation.py,d537a0454d5a
+Delta HBonds,RMSE,Stage 8,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",48.0469,"[21.3070, 56.6153]",scripts/structural/89_stage8_final_evaluation.py,d537a0454d5a
+Delta HBonds,MAE,Stage 8,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",35.9568,"[14.9632, 47.6910]",scripts/structural/89_stage8_final_evaluation.py,d537a0454d5a
+Internal Deformation,Spearman,Stage 6,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",0.2115,"[-0.0907, 0.8370]",scripts/structural/83_stage6_final_evaluation.py,d537a0454d5a
+Internal Deformation,RMSE,Stage 6,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",3.1995,"[0.5687, 6.8162]",scripts/structural/83_stage6_final_evaluation.py,d537a0454d5a
+Internal Deformation,MAE,Stage 6,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",1.2651,"[0.4578, 3.4360]",scripts/structural/83_stage6_final_evaluation.py,d537a0454d5a
+Internal Deformation,Spearman,Stage 7,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",0.2115,"[-0.0907, 0.8370]",scripts/structural/86_stage7_final_evaluation.py,d537a0454d5a
+Internal Deformation,RMSE,Stage 7,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",3.1995,"[0.5687, 6.8162]",scripts/structural/86_stage7_final_evaluation.py,d537a0454d5a
+Internal Deformation,MAE,Stage 7,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",1.2651,"[0.4578, 3.4360]",scripts/structural/86_stage7_final_evaluation.py,d537a0454d5a
+Internal Deformation,Spearman,Stage 8,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",0.0538,"[-0.3100, 0.6174]",scripts/structural/89_stage8_final_evaluation.py,d537a0454d5a
+Internal Deformation,RMSE,Stage 8,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",3.2286,"[0.7542, 6.8727]",scripts/structural/89_stage8_final_evaluation.py,d537a0454d5a
+Internal Deformation,MAE,Stage 8,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",1.3304,"[0.5394, 3.6335]",scripts/structural/89_stage8_final_evaluation.py,d537a0454d5a
+DNA Major Groove Change,Spearman,Stage 7,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",0.3237,"[-0.4361, 0.6654]",scripts/structural/86_stage7_final_evaluation.py,d537a0454d5a
+DNA Major Groove Change,RMSE,Stage 7,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",0.2899,"[0.2076, 0.3901]",scripts/structural/86_stage7_final_evaluation.py,d537a0454d5a
+DNA Major Groove Change,MAE,Stage 7,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",0.2394,"[0.1673, 0.3510]",scripts/structural/86_stage7_final_evaluation.py,d537a0454d5a
+DNA Major Groove Change,Spearman,Stage 8,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",0.3196,"[-0.4020, 0.6974]",scripts/structural/89_stage8_final_evaluation.py,d537a0454d5a
+DNA Major Groove Change,RMSE,Stage 8,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",0.2825,"[0.2018, 0.3758]",scripts/structural/89_stage8_final_evaluation.py,d537a0454d5a
+DNA Major Groove Change,MAE,Stage 8,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",0.237,"[0.1670, 0.3423]",scripts/structural/89_stage8_final_evaluation.py,d537a0454d5a
+Raw Ca Displacement,Spearman,Stage 5,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",-0.2719,"[-0.5846, 0.7366]",scripts/structural/69_stage5_final_evaluation.py,d537a0454d5a
+Raw Ca Displacement,RMSE,Stage 5,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",3.1513,"[0.4156, 6.8471]",scripts/structural/69_stage5_final_evaluation.py,d537a0454d5a
+Raw Ca Displacement,MAE,Stage 5,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",1.0779,"[0.2961, 3.4107]",scripts/structural/69_stage5_final_evaluation.py,d537a0454d5a
+Raw Ca Displacement,Spearman,Stage 6,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",-0.2053,"[-0.5342, 0.8244]",scripts/structural/83_stage6_final_evaluation.py,d537a0454d5a
+Raw Ca Displacement,RMSE,Stage 6,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",3.2308,"[0.5455, 6.7324]",scripts/structural/83_stage6_final_evaluation.py,d537a0454d5a
+Raw Ca Displacement,MAE,Stage 6,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",1.3876,"[0.3875, 3.3248]",scripts/structural/83_stage6_final_evaluation.py,d537a0454d5a
+Raw Ca Displacement,Spearman,Stage 7,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",-0.2053,"[-0.5342, 0.8244]",scripts/structural/86_stage7_final_evaluation.py,d537a0454d5a
+Raw Ca Displacement,RMSE,Stage 7,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",3.2308,"[0.5455, 6.7324]",scripts/structural/86_stage7_final_evaluation.py,d537a0454d5a
+Raw Ca Displacement,MAE,Stage 7,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",1.3876,"[0.3875, 3.3248]",scripts/structural/86_stage7_final_evaluation.py,d537a0454d5a
+Raw Ca Displacement,Spearman,Stage 8,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",-0.204,"[-0.5612, 0.8322]",scripts/structural/89_stage8_final_evaluation.py,d537a0454d5a
+Raw Ca Displacement,RMSE,Stage 8,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",3.2811,"[0.5807, 6.7877]",scripts/structural/89_stage8_final_evaluation.py,d537a0454d5a
+Raw Ca Displacement,MAE,Stage 8,26,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",1.4264,"[0.3680, 3.3677]",scripts/structural/89_stage8_final_evaluation.py,d537a0454d5a
+Edge Contact-Loss,AUROC,Stage 8,849,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",0.8803,"[0.8583, 0.9312]",scripts/structural/89_stage8_final_evaluation.py,d537a0454d5a
+Edge Contact-Loss,Brier Score,Stage 8,849,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",0.0686,"[0.0436, 0.0862]",scripts/structural/89_stage8_final_evaluation.py,d537a0454d5a
+Edge Contact-Gain,AUROC,Stage 8,849,12,"1A73, 1AAY, 1CRX, 1OUQ, 1U0C, 1XNS, 2GIH, 2VS8, 3KXT, 3WTS, 3WTT, 6B0Q",0.717,"[0.5994, 0.9552]",scripts/structural/89_stage8_final_evaluation.py,d537a0454d5a
