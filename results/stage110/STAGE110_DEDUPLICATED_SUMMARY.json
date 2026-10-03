@@ -1,0 +1,367 @@
+{
+  "Dev-Only Rows (N=736)": {
+    "n_mutations": 736,
+    "n_complexes": 161,
+    "label_mean": -0.5536121042472826,
+    "label_variance": 1.3347750947148431,
+    "sst": 982.3944697101246,
+    "models": {
+      "Global Mean Baseline": {
+        "sse": 987.0960633889811,
+        "mse": 1.3411631296045938,
+        "rel_err": 1.004785851125815,
+        "within_spearman": 0.0,
+        "paired_vs_mean": {
+          "diff_rel_error": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "p_better": 0.5
+          }
+        }
+      },
+      "Ridge": {
+        "sse": 902.8911852110294,
+        "mse": 1.226754327732377,
+        "rel_err": 0.9190719339833476,
+        "within_spearman": 0.24989587012193523,
+        "paired_vs_mean": {
+          "diff_rel_error": {
+            "mean": -0.08491832623599398,
+            "ci_low": -0.12833317694792068,
+            "ci_high": -0.04240437086478137,
+            "p_better": 1.0
+          },
+          "diff_mse": {
+            "mean": -0.11389764640892985,
+            "ci_low": -0.1946519504011436,
+            "ci_high": -0.05072894247724051,
+            "p_better": 1.0
+          },
+          "diff_spearman": {
+            "mean": 0.24894714769829493,
+            "ci_low": 0.13575008493716134,
+            "ci_high": 0.3519786164589214
+          }
+        }
+      },
+      "LightGBM": {
+        "sse": 896.9719847119607,
+        "mse": 1.2187119357499465,
+        "rel_err": 0.91304665525716,
+        "within_spearman": 0.27454325207582936,
+        "paired_vs_mean": {
+          "diff_rel_error": {
+            "mean": -0.09040495340213772,
+            "ci_low": -0.14312130618569643,
+            "ci_high": -0.04015053215330453,
+            "p_better": 1.0
+          },
+          "diff_mse": {
+            "mean": -0.121405490946013,
+            "ci_low": -0.21098295548951532,
+            "ci_high": -0.048537965517285925,
+            "p_better": 1.0
+          },
+          "diff_spearman": {
+            "mean": 0.2737400155316816,
+            "ci_low": 0.1596018255678195,
+            "ci_high": 0.38060576255889483
+          }
+        }
+      }
+    }
+  },
+  "T_overlap in Dev (N=444)": {
+    "n_mutations": 444,
+    "n_complexes": 97,
+    "label_mean": -0.7379746617567567,
+    "label_variance": 1.1220699379162618,
+    "sst": 498.19905243482026,
+    "models": {
+      "Global Mean Baseline": {
+        "sse": 516.5049563409995,
+        "mse": 1.1632994512184673,
+        "rel_err": 1.0367441564104023,
+        "within_spearman": 0.0,
+        "paired_vs_mean": {
+          "diff_rel_error": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "p_better": 0.5
+          }
+        }
+      },
+      "Ridge": {
+        "sse": 493.6256163125486,
+        "mse": 1.1117694061093437,
+        "rel_err": 0.9908200625835795,
+        "within_spearman": 0.18335930694939354,
+        "paired_vs_mean": {
+          "diff_rel_error": {
+            "mean": -0.045989398689952464,
+            "ci_low": -0.10492053085831589,
+            "ci_high": 0.007656928661555154,
+            "p_better": 0.957
+          },
+          "diff_mse": {
+            "mean": -0.051777075699858524,
+            "ci_low": -0.11722144082256106,
+            "ci_high": 0.0076886711927811385,
+            "p_better": 0.957
+          },
+          "diff_spearman": {
+            "mean": 0.18330186952037014,
+            "ci_low": 0.05533856176498285,
+            "ci_high": 0.3095623152417382
+          }
+        }
+      },
+      "LightGBM": {
+        "sse": 497.21274956881797,
+        "mse": 1.1198485350649052,
+        "rel_err": 0.9980202634646091,
+        "within_spearman": 0.07568782425881318,
+        "paired_vs_mean": {
+          "diff_rel_error": {
+            "mean": -0.03943497807307513,
+            "ci_low": -0.11914360352108892,
+            "ci_high": 0.030878288220976297,
+            "p_better": 0.867
+          },
+          "diff_mse": {
+            "mean": -0.04269882445938343,
+            "ci_low": -0.11913395960802534,
+            "ci_high": 0.03025332061845127,
+            "p_better": 0.867
+          },
+          "diff_spearman": {
+            "mean": 0.07493705465164356,
+            "ci_low": -0.06962879918608156,
+            "ci_high": 0.22363874102034131
+          }
+        }
+      }
+    }
+  },
+  "All on Dev Complexes (N=1290)": {
+    "n_mutations": 1290,
+    "n_complexes": 258,
+    "label_mean": -0.5813715182527132,
+    "label_variance": 1.1736176737130508,
+    "sst": 1513.9667990898356,
+    "models": {
+      "Global Mean Baseline": {
+        "sse": 1522.5507770012769,
+        "mse": 1.1802719201560286,
+        "rel_err": 1.0056698587555564,
+        "within_spearman": 0.0,
+        "paired_vs_mean": {
+          "diff_rel_error": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "p_better": 0.5
+          }
+        }
+      },
+      "Ridge": {
+        "sse": 1424.0241222253053,
+        "mse": 1.1038946683917095,
+        "rel_err": 0.9405913809215619,
+        "within_spearman": 0.21874424012448054,
+        "paired_vs_mean": {
+          "diff_rel_error": {
+            "mean": -0.06525766670573017,
+            "ci_low": -0.09916457598436952,
+            "ci_high": -0.03201580403482449,
+            "p_better": 1.0
+          },
+          "diff_mse": {
+            "mean": -0.07685359981033614,
+            "ci_low": -0.1246150131899808,
+            "ci_high": -0.03482916771774688,
+            "p_better": 1.0
+          },
+          "diff_spearman": {
+            "mean": 0.22013850633338103,
+            "ci_low": 0.14296077534257523,
+            "ci_high": 0.29672903085234154
+          }
+        }
+      },
+      "LightGBM": {
+        "sse": 1431.7101973060355,
+        "mse": 1.1098528661287097,
+        "rel_err": 0.9456681600724329,
+        "within_spearman": 0.17442284835282626,
+        "paired_vs_mean": {
+          "diff_rel_error": {
+            "mean": -0.06027305543121083,
+            "ci_low": -0.1049851582458785,
+            "ci_high": -0.019905515544837604,
+            "p_better": 1.0
+          },
+          "diff_mse": {
+            "mean": -0.07093836016547901,
+            "ci_low": -0.12959326965010676,
+            "ci_high": -0.022070050788885503,
+            "p_better": 1.0
+          },
+          "diff_spearman": {
+            "mean": 0.17686911202802685,
+            "ci_low": 0.09154189590650642,
+            "ci_high": 0.26330120944583757
+          }
+        }
+      }
+    }
+  },
+  "T_fresh (N=107)": {
+    "n_mutations": 107,
+    "n_complexes": 29,
+    "label_mean": -0.135,
+    "label_variance": 1.727937146366118e-33,
+    "sst": 1.8488927466117464e-31,
+    "models": {
+      "Global Mean Baseline": {
+        "sse": 18.53629023565433,
+        "mse": 0.17323635734256385,
+        "rel_err": Infinity,
+        "within_spearman": 0.0,
+        "paired_vs_mean": {
+          "diff_rel_error": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "p_better": 0.5
+          }
+        }
+      },
+      "Ridge": {
+        "sse": 21.37201601185974,
+        "mse": 0.1997384674005583,
+        "rel_err": Infinity,
+        "within_spearman": 0.0,
+        "paired_vs_mean": {
+          "diff_rel_error": {
+            "mean": null,
+            "ci_low": null,
+            "ci_high": null,
+            "p_better": null
+          },
+          "diff_mse": {
+            "mean": 0.030701528402097576,
+            "ci_low": -0.02697557919063432,
+            "ci_high": 0.09997822292251869,
+            "p_better": 0.184
+          },
+          "diff_spearman": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        }
+      },
+      "LightGBM": {
+        "sse": 25.445032078787616,
+        "mse": 0.23780403811951042,
+        "rel_err": Infinity,
+        "within_spearman": 0.0,
+        "paired_vs_mean": {
+          "diff_rel_error": {
+            "mean": null,
+            "ci_low": null,
+            "ci_high": null,
+            "p_better": null
+          },
+          "diff_mse": {
+            "mean": 0.06966603923818206,
+            "ci_low": -0.025871180729881846,
+            "ci_high": 0.17693394530250076,
+            "p_better": 0.0775
+          },
+          "diff_spearman": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0
+          }
+        }
+      }
+    }
+  },
+  "Pooled Deduplicated Total (N=1397)": {
+    "n_mutations": 1397,
+    "n_complexes": 287,
+    "label_mean": -0.5471827190737294,
+    "label_variance": 1.0978191611192956,
+    "sst": 1533.653368083656,
+    "models": {
+      "Global Mean Baseline": {
+        "sse": 1541.087067236931,
+        "mse": 1.1031403487737517,
+        "rel_err": 1.004847052996443,
+        "within_spearman": 0.0,
+        "paired_vs_mean": {
+          "diff_rel_error": {
+            "mean": 0.0,
+            "ci_low": 0.0,
+            "ci_high": 0.0,
+            "p_better": 0.5
+          }
+        }
+      },
+      "Ridge": {
+        "sse": 1445.396138237165,
+        "mse": 1.0346429049657586,
+        "rel_err": 0.9424529481803499,
+        "within_spearman": 0.21874424012448054,
+        "paired_vs_mean": {
+          "diff_rel_error": {
+            "mean": -0.062362468106920206,
+            "ci_low": -0.09712996590071245,
+            "ci_high": -0.030660590636286462,
+            "p_better": 1.0
+          },
+          "diff_mse": {
+            "mean": -0.06880833267990244,
+            "ci_low": -0.11297703580257239,
+            "ci_high": -0.02999750877486608,
+            "p_better": 1.0
+          },
+          "diff_spearman": {
+            "mean": 0.21941872976017976,
+            "ci_low": 0.14263433972413642,
+            "ci_high": 0.2960500641871897
+          }
+        }
+      },
+      "LightGBM": {
+        "sse": 1457.155229384823,
+        "mse": 1.0430602930456858,
+        "rel_err": 0.9501203203469507,
+        "within_spearman": 0.17442284835282626,
+        "paired_vs_mean": {
+          "diff_rel_error": {
+            "mean": -0.05476275426018837,
+            "ci_low": -0.09837657566825131,
+            "ci_high": -0.013996351752179679,
+            "p_better": 0.9965
+          },
+          "diff_mse": {
+            "mean": -0.06049114194621531,
+            "ci_low": -0.11452979785924441,
+            "ci_high": -0.015070695690681831,
+            "p_better": 0.9965
+          },
+          "diff_spearman": {
+            "mean": 0.17539580879068115,
+            "ci_low": 0.09014886177254137,
+            "ci_high": 0.2608315970821897
+          }
+        }
+      }
+    }
+  }
+}

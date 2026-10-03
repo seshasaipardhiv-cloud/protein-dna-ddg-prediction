@@ -1,0 +1,16 @@
+{
+  "dev_mutations": 1180,
+  "dev_complexes": 258,
+  "t_mutations": 661,
+  "t_complexes": 126,
+  "shared_mutations": 444,
+  "shared_complexes": 97,
+  "pooled_raw_rows": 1841,
+  "duplicate_rows_in_pool": 444,
+  "unique_mutations_in_pool": 1397,
+  "t_fresh_mutations": 107,
+  "t_fresh_complexes": 29,
+  "t_fresh_label_variance": 1.727937146366118e-33,
+  "t_fresh_between_share": 0.0,
+  "label_decision": "DEV_CURATED y_true retained for all shared mutations"
+}
