@@ -1,0 +1,50 @@
+======================================================================
+ENVIRONMENT AUDIT: STRUCTURAL PERTURBATION PREDICTION
+======================================================================
+
+[1] SYSTEM & PYTHON
+  OS: Windows 10 (10.0.26300)
+  Machine: AMD64, Architecture: 64bit
+  Python executable: C:\Users\sesha\AppData\Local\Programs\Python\Python311\python.exe
+  Python version: 3.11.9
+
+[2] HARDWARE RESOURCES
+  CPU Count (logical): 16
+  RAM Total: 15.71 GB, Available: 2.01 GB
+  Disk Total: 35.61 GB, Free: 6.87 GB
+  GPU (nvidia-smi): NVIDIA GeForce RTX 5050 Laptop GPU, 8151 MiB, 7910 MiB, 610.74
+
+[3] PYTHON PACKAGES (STRUCTURAL & ML)
+  [OK] numpy             : 2.4.6
+  [OK] scipy             : 1.17.1
+  [OK] pandas            : 3.0.6
+  [OK] Bio               : 1.88
+  [OK] freesasa          : installed (no __version__)
+  [OK] sklearn           : 1.9.1
+  [OK] lightgbm          : 4.7.0
+  [OK] xgboost           : 3.2.0
+  [MISSING] catboost      : Not installed
+  [MISSING] torch         : Not installed
+  [MISSING] torch_geometric: Not installed
+  [OK] pyarrow           : 25.0.1
+  [OK] networkx          : 3.6.1
+  [OK] matplotlib        : 3.11.2
+  [OK] seaborn           : 0.13.2
+
+[4] BIOPYTHON CAPABILITIES
+  [OK] Bio.PDB core modules available (PDBParser, MMCIFParser, Superimposer, NeighborSearch)
+
+[5] FREESASA CAPABILITIES
+  [OK] freesasa Classifier operational
+
+[6] EXTERNAL BINARIES
+  [NOT FOUND] mmseqs  : Not in PATH
+  [NOT FOUND] dssp    : Not in PATH
+  [NOT FOUND] mkdssp  : Not in PATH
+  [NOT FOUND] foldx   : Not in PATH
+  [NOT FOUND] rosetta : Not in PATH
+  [NOT FOUND] obabel  : Not in PATH
+  [NOT FOUND] blastp  : Not in PATH
+  [NOT FOUND] clustalo: Not in PATH
+  [LOCAL] mmseqs binary present at external\mmseqs\bin\mmseqs.exe
+          version output: 8cc5ce367b5638c4306c2d7cfc652dd099a4643f

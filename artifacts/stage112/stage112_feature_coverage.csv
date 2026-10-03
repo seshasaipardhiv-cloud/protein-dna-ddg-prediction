@@ -1,0 +1,6 @@
+block,n_features,mean_coverage_pct
+f1,6,100.0
+f2,8,100.0
+f3,4,95.6
+f4,2,94.6
+f5,10,100.0

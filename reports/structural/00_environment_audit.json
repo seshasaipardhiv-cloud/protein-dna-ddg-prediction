@@ -1,0 +1,66 @@
+{
+  "os": "Windows 10",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "packages": {
+    "numpy": {
+      "installed": true,
+      "version": "2.4.6"
+    },
+    "scipy": {
+      "installed": true,
+      "version": "1.17.1"
+    },
+    "pandas": {
+      "installed": true,
+      "version": "3.0.6"
+    },
+    "Bio": {
+      "installed": true,
+      "version": "1.88"
+    },
+    "freesasa": {
+      "installed": true,
+      "version": "installed (no __version__)"
+    },
+    "sklearn": {
+      "installed": true,
+      "version": "1.9.1"
+    },
+    "lightgbm": {
+      "installed": true,
+      "version": "4.7.0"
+    },
+    "xgboost": {
+      "installed": true,
+      "version": "3.2.0"
+    },
+    "catboost": {
+      "installed": false,
+      "version": null
+    },
+    "torch": {
+      "installed": false,
+      "version": null
+    },
+    "torch_geometric": {
+      "installed": false,
+      "version": null
+    },
+    "pyarrow": {
+      "installed": true,
+      "version": "25.0.1"
+    },
+    "networkx": {
+      "installed": true,
+      "version": "3.6.1"
+    },
+    "matplotlib": {
+      "installed": true,
+      "version": "3.11.2"
+    },
+    "seaborn": {
+      "installed": true,
+      "version": "0.13.2"
+    }
+  }
+}

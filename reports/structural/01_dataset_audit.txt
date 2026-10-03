@@ -1,0 +1,31 @@
+
+[1] PDB FILE REPOSITORY INVENTORY
+  data/raw/pdb                  : 448 PDB files
+  data/raw/expanded_pdbs        : 258 PDB files
+  Total unique raw WT PDB complexes: 705
+  processed_structures_relaxed  : 976 files (data/processed/structures/relaxed_mutant)
+  processed_structures_raw      : 976 files (data/processed/structures/raw_mutant)
+  processed_expanded_relaxed    : 1174 files (data/processed/structures_expanded/relaxed_mutant)
+  processed_expanded_raw        : 1174 files (data/processed/structures_expanded/raw_mutant)
+  pempni_mt                     : 636 files (data/temp/PEMPNI/MT_PDB)
+  stage4_mutant_pdbs            : 390 files (data/unified_2026/stage4/mutant_pdbs)
+
+[2] MUTATION DATASETS AUDIT
+  Dataset: stage111_dedup_pool        | Rows: 1397   | Cols: 78
+  Dataset: stage2_registry            | Rows: 2276   | Cols: 25
+  Dataset: canonical_clean_train_pool | Rows: 1300   | Cols: 25
+  Dataset: pronab_derived_raw         | Rows: 1584   | Cols: 6
+
+[3] STRUCTURAL MAPPING & AUDIT
+  Analyzing stage2 mutant modeling registry (2276 mutations)...
+  Columns: ['mutation_id', 'complex_id', 'pdb_id', 'chain_id', 'mutation_type', 'mutation_canonical', 'wt_entity', 'pos', 'mut_entity', 'has_local_pdb', 'local_pdb_path', 'modeling_method', 'clash_score_before', 'clash_score_after', 'bond_geometry_error', 'local_rmsd', 'interface_rmsd', 'mutation_site_rmsd', 'protein_backbone_rmsd', 'dna_backbone_rmsd', 'mutation_local_quality_flag', 'interface_quality_flag', 'partition', 'target_label_available_at_generation', 'target_informed']
+  Mutation Types: {'protein_single_point': 1826, 'dna_single_base_pair': 450}
+  WT PDB present in repository: 2265 / 2276 (99.5%)
+  MUT structure found: 2265 / 2276 (99.5%)
+  MUT structure sources: {'registry_local_pdb': 1436, 'expanded_relaxed_rotamer_lbfgs': 439, 'stage4_modeled': 390, nan: 11}
+
+  Analyzing stage111 deduplicated pool (1397 mutations)...
+  WT PDB coverage: 1397 / 1397 (100.0%)
+  MUT structure coverage: 1174 / 1397 (84.0%)
+
+[SAVED] Saved audit table to data\structural\01_dataset_audit_mutations.parquet and .csv
