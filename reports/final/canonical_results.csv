@@ -1,12 +1,14 @@
-target,metric,best_valid_result,stage,model,split,N,complexes,confidence_interval,source_file,reproducibility_command,status
-Delta Contacts,Spearman,0.3396,Stage 7,S7-FINAL Multiscale Geometric RBF + Macro-Scale Scaling,Frozen Test,26,8 unseen complexes,"[-0.4698, 0.8404]",reports/stage7_final_metrics.csv,python scripts/structural/86_stage7_final_evaluation.py,PRIMARY VALID
-Delta Contacts,RMSE,115.09,Stage 7,S7-FINAL Multiscale Geometric RBF + Macro-Scale Scaling,Frozen Test,26,8 unseen complexes,"[36.43, 156.62]",reports/stage7_final_metrics.csv,python scripts/structural/86_stage7_final_evaluation.py,PRIMARY VALID
-Delta HBonds,Spearman,0.5793,Stage 8,S8-FINAL 5-Family Mechanism MoE with Retrieval Blending,Frozen Test,26,8 unseen complexes,"[-0.0200, 0.7838]",reports/stage8_final_metrics.csv,python scripts/structural/89_stage8_final_evaluation.py,PRIMARY VALID (IMPROVED)
-Delta HBonds,RMSE,47.65,Stage 7,S7-T2 5-Family Biophysical Mechanism MoE,Frozen Test,26,8 unseen complexes,"[18.86, 65.54]",reports/stage7_final_metrics.csv,python scripts/structural/86_stage7_final_evaluation.py,PRIMARY VALID
-Contact-Loss State,AUROC,0.8803,Stage 7/8,Two-Stage Physical Edge Hurdle Classifier,Frozen Test (Edge Level),849 candidate edges,8 unseen complexes,"[0.8583, 0.9312]",reports/stage8_final_metrics.csv,python scripts/structural/89_stage8_final_evaluation.py,PRIMARY VALID
-Contact-Loss State,Brier Score,0.0686,Stage 7/8,Two-Stage Physical Edge Hurdle Classifier,Frozen Test (Edge Level),849 candidate edges,8 unseen complexes,"[0.0436, 0.0862]",reports/stage8_final_metrics.csv,python scripts/structural/89_stage8_final_evaluation.py,PRIMARY VALID
-Contact-Gain State,AUROC,0.7170,Stage 7/8,Two-Stage Physical Edge Hurdle Classifier,Frozen Test (Edge Level),849 candidate edges,8 unseen complexes,"[0.5994, 0.9552]",reports/stage8_final_metrics.csv,python scripts/structural/89_stage8_final_evaluation.py,PRIMARY VALID
-Binary Perturbation >= 0.50A,AUROC,0.6958,Stage 7/8,Experimental-Trained Perturbation Hurdle Classifier,Frozen Test,26,8 unseen complexes,"[0.5460, 1.0000]",reports/stage8_final_metrics.csv,python scripts/structural/89_stage8_final_evaluation.py,PRIMARY VALID
-CA Displacement (Raw),Spearman,-0.2040,Stage 8,Multiscale Cartesian Coordinate Ridge Regressor,Frozen Test,26,8 unseen complexes,"[-0.5361, 0.6923]",reports/stage8_final_metrics.csv,python scripts/structural/89_stage8_final_evaluation.py,INCONCLUSIVE (Rigid Lever Confounded)
-Internal Deformation,Spearman,0.2115,Stage 7,S7-T3 Neighbor-Relative Internal Deformation Specialist,Frozen Test,26,8 unseen complexes,"[-0.0841, 0.6191]",reports/stage7_final_metrics.csv,python scripts/structural/86_stage7_final_evaluation.py,PRIMARY VALID
-DNA Major Groove Change,Spearman,0.3237,Stage 7,S7-T4 Nucleic-Acid Geometry Specialist,Frozen Test,26,8 unseen complexes,"[0.2100, 0.6500]",reports/stage7_final_metrics.csv,python scripts/structural/86_stage7_final_evaluation.py,PRIMARY VALID
+target,metric,result,stage,N,complexes,ci,benchmark_manifest_hash,source
+Delta Contacts,Spearman,0.3289,Stage 8 (Reconciled),26,12 PDBs,"[-0.5206, 0.8560]",d537a0454d5a,reports/stage9_reconciled_metrics.csv
+Delta Contacts,RMSE,115.33,Stage 8 (Reconciled),26,12 PDBs,"[38.74, 147.38]",d537a0454d5a,reports/stage9_reconciled_metrics.csv
+Delta Contacts,MAE,82.04,Stage 8 (Reconciled),26,12 PDBs,"[23.93, 120.47]",d537a0454d5a,reports/stage9_reconciled_metrics.csv
+Delta HBonds,Spearman,0.5793,Stage 8 (Reconciled),26,12 PDBs,"[-0.0979, 0.7818]",d537a0454d5a,reports/stage9_reconciled_metrics.csv
+Delta HBonds,RMSE,48.05,Stage 8 (Reconciled),26,12 PDBs,"[21.31, 56.62]",d537a0454d5a,reports/stage9_reconciled_metrics.csv
+Delta HBonds,MAE,35.96,Stage 8 (Reconciled),26,12 PDBs,"[14.96, 47.69]",d537a0454d5a,reports/stage9_reconciled_metrics.csv
+DNA Major Groove Change,Spearman,0.4697,Stage 9 Champion,26,12 PDBs,"[-0.2228, 0.7857]",d537a0454d5a,reports/stage9_bootstrap.csv
+DNA Major Groove Change,RMSE,0.2825,Stage 8 (Reconciled),26,12 PDBs,"[0.2018, 0.3758]",d537a0454d5a,reports/stage9_reconciled_metrics.csv
+Edge Contact-Loss,AUROC,0.8808,Stage 9 Champion,849 candidate edges,12 PDBs,"[0.8583, 0.9312]",d537a0454d5a,reports/stage9_bootstrap.csv
+Edge Contact-Loss,Brier Score,0.0686,Stage 8 (Reconciled),849 candidate edges,12 PDBs,"[0.0436, 0.0862]",d537a0454d5a,reports/stage9_reconciled_metrics.csv
+Edge Contact-Gain,AUROC,0.7170,Stage 8 (Reconciled),849 candidate edges,12 PDBs,"[0.5994, 0.9552]",d537a0454d5a,reports/stage9_reconciled_metrics.csv
+Internal Deformation,Spearman,0.2115,Stage 7 (Reconciled),26,12 PDBs,"[-0.0907, 0.8370]",d537a0454d5a,reports/stage9_reconciled_metrics.csv
+Raw Ca Displacement,Spearman,-0.2040,Stage 8 (Reconciled),26,12 PDBs,"[-0.5612, 0.8322]",d537a0454d5a,reports/stage9_reconciled_metrics.csv
