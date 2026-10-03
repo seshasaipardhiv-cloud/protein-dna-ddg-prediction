@@ -1,0 +1,17 @@
+{
+  "pipeline_name": "Stage 98 Two-Tower Gated Thermodynamic Operators",
+  "computable_features": [
+    "Physicochemical deltas (volume, charge, donors, acceptors, hbond, hydropathy, burial, crowding)",
+    "Hydration Operator TW (h_release, h_gain, entropy_proxy, bridges_capacity, buried_water, hydration_reorg, water network rewiring, bridge paths, conductivity)",
+    "DNA Indirect Readout Operator TD (groove width, roll, twist, phosphate spacing, curvature, deformation energy, propagation amplitude, dinuc roll coupling)",
+    "Electrostatic Propagation Operator TE (Debye-Huckel potential, local, mid, and global screened Coulomb fields, DNA polyanion backbone attraction/repulsion)",
+    "Allosteric Coupling Operator TA (propagated impact, path disruption, interface reachability, diffusive energy)",
+    "Operator Interaction Cross-Terms (water x elec, water x DNA, elec x DNA deform, allostery x packing)",
+    "Symmetric Structural and Chemical Context Z_CTX (burial, min base dist, min phosphate dist, water shell occupancies, crowding)"
+  ],
+  "uncomputable_legacy_components": [
+    "Historical prediction cascades: y_stage76, y_stage97, residual_s76, residual_s97",
+    "Reason: y_stage76 relies on frozen pre-saved prediction CSVs/numpy arrays from an unbroken chain of stages (Stage 40 -> 66 -> 73 -> 75 -> 76). These arrays exist strictly for dev (1180) and benchmark (976) and cannot be evaluated on arbitrary unseen complexes."
+  ],
+  "action_taken": "Built 'Portable Stage 98': Retain 100% of computable biophysical operator channels and structural features. Drop the uncomputable legacy residual prediction chain (y_stage76/y_stage97). Retrain Portable Stage 98 directly on Training Pool T to predict ddg_mean (WT - MUT)."
+}
