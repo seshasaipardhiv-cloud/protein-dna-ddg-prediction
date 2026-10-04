@@ -1,0 +1,24 @@
+STAGE 13 – PDB UNIVERSE SUMMARY
+Generated: 2026-10-04T06:17:32.317539Z
+============================================================
+
+Total unique PDB IDs       : 768
+With DNA signal            : 757
+X-ray or cryo-EM           : 389
+Resolution <= 3.5 Å        : 376
+Already in Stage 12 set    : 108
+
+Source breakdown:
+source
+structure_registry     767
+structure_inventory      1
+
+Method breakdown:
+experimental_method
+X-RAY               387
+PENDING_DOWNLOAD    356
+NMR                  22
+CRYO-EM               2
+                      1
+
+SHA-256 universe file: edd5ca59030e
