@@ -1,0 +1,33 @@
+{
+  "historical_stage": 76,
+  "model_name": "Stage 76 Counterfactual Mechanism Graph + Extreme-Tail Causal Transport + Meta-Uncertainty Calibration + Stage 75 Residual Boost",
+  "dataset": "Official Frozen Benchmark (N = 976 mutations, 93 complexes, SST = 1444.0118)",
+  "benchmark": "Official Blind Benchmark (976 / 93)",
+  "n_samples": 976,
+  "n_complexes": 93,
+  "sst": 1444.0118,
+  "metrics": {
+    "capital_r2": 0.30009940509810684,
+    "sse": 1010.6647178653536,
+    "rmse_kcal_mol": 1.0176036207484735,
+    "mae_kcal_mol": 0.705073453417125,
+    "pearson_r": 0.5499094960401334
+  },
+  "dataset_definition": "976 single-point mutations across 93 non-homologous protein-DNA complexes from ProNiT/SAMPDI curated literature with experimental affinity measurements.",
+  "source_files": [
+    "results/stage76/STAGE76_RESULT.json",
+    "results/stage76/STAGE76_REPORT.md",
+    "results/stage76/STAGE76_PREDICTIONS.csv",
+    "results/stage76/STAGE76_RESULT.txt"
+  ],
+  "git_commits": [
+    "fe976b730a4510d4db86eac4f8be9ce532e73852",
+    "4b80ec6f4d77e210b7b88c5256437f7711ddf51a",
+    "43c3e376358a7232344317b2ae81f0dce9723e6b"
+  ],
+  "primary_git_commit": "fe976b730a4510d4db86eac4f8be9ce532e73852",
+  "reproduction_command": "python scripts/stage76/99_final_benchmark.py",
+  "used_original_976_93_blind_benchmark": true,
+  "caveats": "The 976/93 blind benchmark evaluated sequence- and complex-blind literature ddG measurements using unrelaxed WT crystal structures without experimental mutant crystal coordinates. In contrast, the current structural project uses experimentally resolved WT->MUT co-crystal pairs (252 safe pairs, 100 with experimental ddG). The two evaluation regimes differ in target definition, dataset scope, and structural input; comparisons between them must be classified as NOT_DIRECTLY_COMPARABLE and treated as HISTORICAL_REFERENCE_ONLY.",
+  "verdict_history": "Stage 76 won on 58 of 93 complexes vs Stage 75 (p = 0.0110). In Stage 94, an extensive residual amplitude transport attempt was rejected (REJECT_STAGE94_STAGE76_REMAINS_CHAMPION), permanently locking Stage 76 as the historical champion of the thermodynamic line."
+}
