@@ -1,0 +1,109 @@
+STAGE 13 – NOVELTY ASSESSMENT REPORT
+Generated: 2026-10-04T06:24:02.765338Z
+============================================================
+
+STAGE 12 FROZEN BASELINE
+----------------------------------------
+  Total pairs   : 121
+  Unique PDBs   : 108
+  Quality tiers : {'SILVER': 91, 'GOLD': 49, 'BRONZE': 37, 'REJECTED': 1}
+
+STAGE 13 NOVEL CANDIDATES
+----------------------------------------
+  PASS candidates (raw)          : 700
+  With ≥1 novel PDB              : 596
+  Genuinely novel (corroborated) : 137
+  After bio-deduplication        : 68
+
+  Provisional tier breakdown:
+provisional_tier_final
+BRONZE*    42
+PENDING    19
+GOLD*       6
+SILVER*     1
+
+  By discovery method:
+discovery_method
+B_prefix_family      59
+C_biokey_affinity     8
+D_seqadv              1
+
+EXTENDED POOL (Stage 12 + Stage 13)
+----------------------------------------
+  Total entries          : 246
+  Stage 12 frozen        : 178
+  Stage 13 novel         : 68
+
+NOVEL PAIRS DETAIL:
+wt_pdb mut_pdb provisional_tier_final  discovery_method  confidence_score  wt_resolution_A  mut_resolution_A        bio_key
+  2VS8    1T9I                  GOLD*          D_seqadv              0.60             2.10              1.60            ???
+  1BDH    4QLC                PENDING C_biokey_affinity              0.65              NaN               NaN           A55K
+  3QNO    3SUN                PENDING C_biokey_affinity              0.65              NaN               NaN          A567Y
+  2GIH    2GIG                  GOLD* C_biokey_affinity              0.65              NaN              1.83          F138Q
+  1PNR    6KKS                SILVER* C_biokey_affinity              0.65             2.70              2.15           K55A
+  6B0Q    6B0O                  GOLD* C_biokey_affinity              0.65              NaN              1.55          M342R
+  1CRX    2HOF                  GOLD* C_biokey_affinity              0.65             2.40               NaN          R173K
+  2FMP    4WCG                  GOLD* C_biokey_affinity              0.65             1.65              1.50          R258A
+  3NCI    3SQ2                  GOLD* C_biokey_affinity              0.65             1.79              2.10          Y567A
+  1A73    1A02                BRONZE*   B_prefix_family              0.30             1.80              2.70 pair_1A73_1A02
+  1AAY    1A02                BRONZE*   B_prefix_family              0.30             1.60              2.70 pair_1AAY_1A02
+  1B69    1BDT                BRONZE*   B_prefix_family              0.30              NaN              2.50 pair_1B69_1BDT
+  1BDH    1B69                PENDING   B_prefix_family              0.30              NaN               NaN pair_1BDH_1B69
+  1BDI    1B69                PENDING   B_prefix_family              0.30              NaN               NaN pair_1BDI_1B69
+  1BDV    1B69                PENDING   B_prefix_family              0.30              NaN               NaN pair_1BDV_1B69
+  1BPY    1B69                BRONZE*   B_prefix_family              0.30             2.20               NaN pair_1BPY_1B69
+  1CKQ    1CLQ                BRONZE*   B_prefix_family              0.30             1.85              2.70 pair_1CKQ_1CLQ
+  1CRX    1CLQ                BRONZE*   B_prefix_family              0.30             2.40              2.70 pair_1CRX_1CLQ
+  1EMH    1EFA                BRONZE*   B_prefix_family              0.30             1.80              2.60 pair_1EMH_1EFA
+  1EMH    1EWQ                BRONZE*   B_prefix_family              0.30             1.80              2.20 pair_1EMH_1EWQ
+  1H89    1HJC                BRONZE*   B_prefix_family              0.30             2.45              2.65 pair_1H89_1HJC
+  1JFS    1JFT                PENDING   B_prefix_family              0.30              NaN               NaN pair_1JFS_1JFT
+  1JFT    1JK1                BRONZE*   B_prefix_family              0.30              NaN              1.90 pair_1JFT_1JK1
+  1JH9    1JFT                PENDING   B_prefix_family              0.30              NaN               NaN pair_1JH9_1JFT
+  1L5U    1LO1                BRONZE*   B_prefix_family              0.30             1.95               NaN pair_1L5U_1LO1
+  1N6Q    1NG9                BRONZE*   B_prefix_family              0.30             3.00               NaN pair_1N6Q_1NG9
+  1NJZ    1NG9                BRONZE*   B_prefix_family              0.30             2.00               NaN pair_1NJZ_1NG9
+  1NK0    1NG9                BRONZE*   B_prefix_family              0.30             1.70               NaN pair_1NK0_1NG9
+  1P8K    1PAR                BRONZE*   B_prefix_family              0.30              NaN              2.60 pair_1P8K_1PAR
+  1PNR    1P8K                BRONZE*   B_prefix_family              0.30             2.70               NaN pair_1PNR_1P8K
+  1T9I    1T05                BRONZE*   B_prefix_family              0.30             1.60              3.00 pair_1T9I_1T05
+  1T9I    1TW8                BRONZE*   B_prefix_family              0.30             1.60              2.80 pair_1T9I_1TW8
+  1T9J    1T05                BRONZE*   B_prefix_family              0.30              NaN              3.00 pair_1T9J_1T05
+  1T9J    1TW8                BRONZE*   B_prefix_family              0.30              NaN              2.80 pair_1T9J_1TW8
+  2GIG    2GIE                BRONZE*   B_prefix_family              0.30             1.83              2.60 pair_2GIG_2GIE
+  2HDD    2HOF                BRONZE*   B_prefix_family              0.30             1.90               NaN pair_2HDD_2HOF
+  2HDD    2HOS                BRONZE*   B_prefix_family              0.30             1.90               NaN pair_2HDD_2HOS
+  2HDD    2HOT                BRONZE*   B_prefix_family              0.30             1.90               NaN pair_2HDD_2HOT
+  2HHU    2HOF                PENDING   B_prefix_family              0.30              NaN               NaN pair_2HHU_2HOF
+  2HHU    2HOS                PENDING   B_prefix_family              0.30              NaN               NaN pair_2HHU_2HOS
+  2HHU    2HOT                PENDING   B_prefix_family              0.30              NaN               NaN pair_2HHU_2HOT
+  2HOF    2HMI                BRONZE*   B_prefix_family              0.30              NaN              2.80 pair_2HOF_2HMI
+  2HOF    2HR1                BRONZE*   B_prefix_family              0.30              NaN              1.96 pair_2HOF_2HR1
+  2HOS    2HMI                BRONZE*   B_prefix_family              0.30              NaN              2.80 pair_2HOS_2HMI
+  2HOS    2HR1                BRONZE*   B_prefix_family              0.30              NaN              1.96 pair_2HOS_2HR1
+  2HOT    2HMI                BRONZE*   B_prefix_family              0.30              NaN              2.80 pair_2HOT_2HMI
+  2HOT    2HR1                BRONZE*   B_prefix_family              0.30              NaN              1.96 pair_2HOT_2HR1
+  3Q8L    3Q05                BRONZE*   B_prefix_family              0.30             2.32               NaN pair_3Q8L_3Q05
+  3QNN    3Q05                PENDING   B_prefix_family              0.30              NaN               NaN pair_3QNN_3Q05
+  3QNO    3Q05                PENDING   B_prefix_family              0.30              NaN               NaN pair_3QNO_3Q05
+  3SM4    3SQ2                BRONZE*   B_prefix_family              0.30             1.88              2.10 pair_3SM4_3SQ2
+  3SM4    3SUN                BRONZE*   B_prefix_family              0.30             1.88               NaN pair_3SM4_3SUN
+  3SM4    3SUO                BRONZE*   B_prefix_family              0.30             1.88               NaN pair_3SM4_3SUO
+  3SM4    3SUQ                BRONZE*   B_prefix_family              0.30             1.88               NaN pair_3SM4_3SUQ
+  3SQ2    3SUP                BRONZE*   B_prefix_family              0.30             2.10               NaN pair_3SQ2_3SUP
+  3SUN    3SUP                PENDING   B_prefix_family              0.30              NaN               NaN pair_3SUN_3SUP
+  3SUO    3SUP                PENDING   B_prefix_family              0.30              NaN               NaN pair_3SUO_3SUP
+  3SUQ    3SUP                PENDING   B_prefix_family              0.30              NaN               NaN pair_3SUQ_3SUP
+  4KLD    4KUD                BRONZE*   B_prefix_family              0.30             1.92               NaN pair_4KLD_4KUD
+  4RDU    4R64                BRONZE*   B_prefix_family              0.30             1.85              2.20 pair_4RDU_4R64
+  4RDU    4R65                BRONZE*   B_prefix_family              0.30             1.85              1.95 pair_4RDU_4R65
+  4RDU    4R66                BRONZE*   B_prefix_family              0.30             1.85              2.25 pair_4RDU_4R66
+  4WCG    4WUZ                BRONZE*   B_prefix_family              0.30             1.50              2.38 pair_4WCG_4WUZ
+  5GAT    5GKF                PENDING   B_prefix_family              0.30              NaN               NaN pair_5GAT_5GKF
+  6AMK    6A2I                PENDING   B_prefix_family              0.30              NaN               NaN pair_6AMK_6A2I
+  6B0O    6B0R                BRONZE*   B_prefix_family              0.30             1.55               NaN pair_6B0O_6B0R
+  6B0Q    6BWY                PENDING   B_prefix_family              0.30              NaN               NaN pair_6B0Q_6BWY
+  6BWY    6B0R                PENDING   B_prefix_family              0.30              NaN               NaN pair_6BWY_6B0R
+
+SHA-256 novel file   : e74cf4e7aa9a
+SHA-256 extended pool: 71cd2548dba5

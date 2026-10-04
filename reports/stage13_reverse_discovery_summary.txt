@@ -1,0 +1,78 @@
+STAGE 13 – REVERSE DISCOVERY SUMMARY
+Generated: 2026-10-04T06:19:59.184862Z
+============================================================
+
+Stage 12 known pairs              : 121
+Universe PDB entries              : 768
+Novel candidate pairs discovered  : 740
+
+By discovery method:
+discovery_method
+B_prefix_family      556
+C_biokey_affinity    108
+D_seqadv              76
+
+Confidence distribution:
+count    740.000000
+mean       0.381892
+std        0.142979
+min        0.300000
+25%        0.300000
+50%        0.300000
+75%        0.300000
+max        0.650000
+
+Top 50 highest-confidence candidates:
+stage13_candidate_id wt_pdb_candidate mut_pdb_candidate  discovery_method  confidence_score                                         notes
+           S13C_0000             6B0Q              6B0O C_biokey_affinity              0.65 Affinity DB PDB for mutation M342R of WT 6B0Q
+           S13C_0001             4KLD              4WCG C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 4KLD
+           S13C_0002             4KLD              3C2M C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 4KLD
+           S13C_0003             4KLD              2PXI C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 4KLD
+           S13C_0004             4KLD              2ISP C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 4KLD
+           S13C_0005             4KLD              2ISO C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 4KLD
+           S13C_0006             4KLD              2FMS C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 4KLD
+           S13C_0007             4KLD              2FMP C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 4KLD
+           S13C_0008             4KLD              1BPY C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 4KLD
+           S13C_0009             4GAT              5GAT C_biokey_affinity              0.65  Affinity DB PDB for mutation L22V of WT 4GAT
+           S13C_0010             3C2M              4WCG C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 3C2M
+           S13C_0011             3C2M              2PXI C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 3C2M
+           S13C_0012             3C2M              2ISP C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 3C2M
+           S13C_0013             3C2M              2ISO C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 3C2M
+           S13C_0014             3C2M              2FMS C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 3C2M
+           S13C_0015             3C2M              2FMP C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 3C2M
+           S13C_0016             3C2M              1BPY C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 3C2M
+           S13C_0017             2PXI              4WCG C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 2PXI
+           S13C_0018             2PXI              2ISP C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 2PXI
+           S13C_0019             2PXI              2ISO C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 2PXI
+           S13C_0020             2PXI              2FMS C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 2PXI
+           S13C_0021             2PXI              2FMP C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 2PXI
+           S13C_0022             2PXI              1BPY C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 2PXI
+           S13C_0023             2ISP              4WCG C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 2ISP
+           S13C_0024             2ISP              2ISO C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 2ISP
+           S13C_0025             2ISP              2FMS C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 2ISP
+           S13C_0026             2ISP              2FMP C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 2ISP
+           S13C_0027             2ISP              1BPY C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 2ISP
+           S13C_0028             2ISO              4WCG C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 2ISO
+           S13C_0029             2ISO              2FMS C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 2ISO
+           S13C_0030             2ISO              2FMP C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 2ISO
+           S13C_0031             2ISO              1BPY C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 2ISO
+           S13C_0032             2FMS              4WCG C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 2FMS
+           S13C_0033             2FMS              2FMP C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 2FMS
+           S13C_0034             2FMS              1BPY C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 2FMS
+           S13C_0035             2FMP              4WCG C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 2FMP
+           S13C_0036             2FMP              1BPY C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 2FMP
+           S13C_0037             1XNS              2HOF C_biokey_affinity              0.65 Affinity DB PDB for mutation R173K of WT 1XNS
+           S13C_0038             1XNS              1OUQ C_biokey_affinity              0.65 Affinity DB PDB for mutation R173K of WT 1XNS
+           S13C_0039             1XNS              1CRX C_biokey_affinity              0.65 Affinity DB PDB for mutation R173K of WT 1XNS
+           S13C_0040             1R0A              1N6Q C_biokey_affinity              0.65 Affinity DB PDB for mutation C258Q of WT 1R0A
+           S13C_0041             1QSY              1QSS C_biokey_affinity              0.65 Affinity DB PDB for mutation E348A of WT 1QSY
+           S13C_0042             1OUQ              2HOF C_biokey_affinity              0.65 Affinity DB PDB for mutation R173K of WT 1OUQ
+           S13C_0043             1OUQ              1CRX C_biokey_affinity              0.65 Affinity DB PDB for mutation R173K of WT 1OUQ
+           S13C_0044             1NK0              1NJZ C_biokey_affinity              0.65 Affinity DB PDB for mutation D598A of WT 1NK0
+           S13C_0045             1NK0              1L5U C_biokey_affinity              0.65 Affinity DB PDB for mutation D598A of WT 1NK0
+           S13C_0046             1NJZ              1L5U C_biokey_affinity              0.65 Affinity DB PDB for mutation D598A of WT 1NJZ
+           S13C_0047             1CRX              2HOF C_biokey_affinity              0.65 Affinity DB PDB for mutation R173K of WT 1CRX
+           S13C_0048             1BPY              4WCG C_biokey_affinity              0.65 Affinity DB PDB for mutation R258A of WT 1BPY
+           S13C_0049             3WTT              3WTS C_biokey_affinity              0.65  Affinity DB PDB for mutation K94L of WT 3WTT
+
+SHA-256 candidates file: fe7570ea5e3e
