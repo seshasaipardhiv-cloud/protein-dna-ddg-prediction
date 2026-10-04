@@ -50,5 +50,5 @@ The legacy benchmark comprised 976 single-point mutations across 93 non-homologo
 1. **No Co-Crystal Mutant Coordinates:** The legacy 976/93 benchmark did not possess experimentally resolved mutant crystal structures; it evaluated energetic consequences using WT structural coordinates and sequence/homology features.
 2. **Current Paradigm:** The ongoing structural perturbation program evaluates experimentally resolved WT$\rightarrow$MUT structural pairs (252 safe pairs, 100 with experimental $\Delta\Delta G$).
 3. **Mandatory Reporting Directive:** The historical Stage 76 champion is preserved as an immutable baseline reference. Any comparison between the legacy 976-case benchmark and models trained on the paired structural dataset MUST be classified as:
-   $$\textbf{NOT\_DIRECTLY\_COMPARABLE / HISTORICAL\_REFERENCE\_ONLY}$$
+   **NOT_DIRECTLY_COMPARABLE / HISTORICAL_REFERENCE_ONLY**
    under no circumstances should a claim of "outperforming the legacy champion" be asserted without identical benchmark, target, split, and sample composition.

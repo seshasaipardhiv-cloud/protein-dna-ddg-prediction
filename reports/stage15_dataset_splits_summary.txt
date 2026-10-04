@@ -1,0 +1,23 @@
+STAGE 15 DATASET PARTITIONING AND SPLIT AUDIT SUMMARY
+======================================================
+Total Validated Safe Pairs:          252
+- GOLD:                              96
+- SILVER:                            119
+- BRONZE:                            37
+
+Reserved Strict Benchmark D Pool:    17
+- GOLD in Benchmark D:               13
+- SILVER in Benchmark D:             4
+- Status:                            FROZEN & RESERVED UNTIL FINAL EVALUATION
+
+Development Modeling Cohort:         235
+- Complex-Held-Out Folds (Split A):  5 folds
+- Family-Held-Out Folds (Split B):   5 folds
+
+Dataset M1 (Gold/Silver):            215
+Dataset M2 (Extended with weights):  252
+Dataset M3 (Structure + ddG):        100
+
+Input Features Extracted:            56
+Zero Frozen Benchmark Leakage:       CONFIRMED (Zero overlap with frozen test PDBs)
+======================================================
