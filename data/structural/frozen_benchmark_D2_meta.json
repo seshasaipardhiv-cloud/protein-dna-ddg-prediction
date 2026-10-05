@@ -1,0 +1,8 @@
+{
+  "manifest_path": "data\\structural\\frozen_benchmark_D2_manifest.csv",
+  "row_count": 17,
+  "unique_complexes": 10,
+  "sha256": "758fd9b0b17727dc931c408a4c6742ec91c4a959c1ce7d5a82f9c1ad05862fe8",
+  "frozen_stage": "Stage 16",
+  "selection_criteria": "Sequence-unseen < 30% identity to training pool, no mutation overlap, no structure overlap"
+}

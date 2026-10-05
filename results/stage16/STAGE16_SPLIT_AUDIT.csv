@@ -1,0 +1,5 @@
+Split_Strategy,event_overlap_pct,complex_overlap_pct,family_overlap_pct
+1. Pair-Level Random Split,80.45714285714286,87.16545195790927,90.08547008547009
+2. Biological-Event Grouped,0.0,50.76649958228906,75.0
+3. WT-Complex Grouped (Standard),54.73015873015873,0.0,76.82539682539684
+4. Family-Level Grouped (<30% Id),0.0,0.0,0.0
