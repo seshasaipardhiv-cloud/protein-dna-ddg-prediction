@@ -1,0 +1,4 @@
+eval_split,target,spearman_rho,p_value,cov_68_pct,cov_95_pct,mae_100,mae_75,mae_50,mae_25,selective_gain_pct
+WT-Complex Grouped CV,Internal Deformation 8A,0.5733,0.0,30.4,55.8,0.7429,0.5171,0.3447,0.3122,58.0
+Family-Grouped CV,Internal Deformation 8A,0.5275,0.0,19.8,46.5,1.0728,0.9256,0.7089,0.3401,68.3
+Benchmark D4 (Frozen),Internal Deformation 8A,0.6436,0.002199,0.0,25.0,1.4297,1.0868,0.9895,0.7648,46.5

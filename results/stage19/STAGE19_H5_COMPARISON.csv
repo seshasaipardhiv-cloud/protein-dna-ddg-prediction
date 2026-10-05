@@ -1,0 +1,6 @@
+model_id,model_name,target,MAE,RMSE,R2,Pearson_r,Spearman_rho,uncertainty_rho
+L0,Old Frozen H5 (Stage 18 Dev),Internal Deformation 8A,0.5848,0.9615,0.6349,0.7996,0.6471,
+L1,Retrained H5 (Expanded Dev),Internal Deformation 8A,0.7451,1.1897,0.441,0.6983,0.5921,
+L2,B4 Local-Field Baseline,Internal Deformation 8A,0.7451,1.1897,0.441,0.6983,0.5921,
+L3,Hurdle Contact Model,Delta Contacts,9.2827,13.5864,0.2137,0.4624,0.3226,
+L4,Expanded H5 + Ensemble,Internal Deformation 8A,0.7714,1.2073,0.4244,0.6853,0.5592,0.6194

@@ -1,0 +1,6 @@
+evaluation_set,model_id,model_training,target,MAE,RMSE,R2,Pearson_r,Spearman_rho,AUROC,AUPRC
+BENCHMARK_D4,L0_Old_Frozen_H5,Stage 18 Dev (N=234),Internal Deformation 8A,1.3619,1.7081,-1.3116,0.1672,0.1099,,
+BENCHMARK_D4,L1_Retrained_Expanded_H5,Stage 19 Expanded Dev (N=303),Internal Deformation 8A,1.1249,1.528,-0.8499,0.0865,0.4039,,
+BENCHMARK_D4,L4_Expanded_H5_Ensemble,Stage 19 Expanded Dev (N=303),Internal Deformation 8A,1.4297,1.6619,-1.1884,0.0257,0.0241,,
+BENCHMARK_D4,L0_Old_Frozen_H5,Stage 18 Dev (N=234),Delta Contacts Remodeling,8.0124,9.7728,0.027,0.3927,0.5136,0.7105,0.9787
+BENCHMARK_D4,L1_Retrained_Expanded_H5,Stage 19 Expanded Dev (N=303),Delta Contacts Remodeling,9.7666,11.3856,-0.3206,0.3848,0.4533,0.9474,0.9947

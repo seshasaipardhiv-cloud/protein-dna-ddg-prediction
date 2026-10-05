@@ -1,0 +1,23 @@
+{
+  "benchmark_id": "BENCHMARK_D4",
+  "sample_size": 20,
+  "unique_wt_complexes": 20,
+  "unique_mut_complexes": 13,
+  "unique_biological_events": 20,
+  "quality_tier_distribution": {
+    "GOLD": 20
+  },
+  "protein_family_distribution": {
+    "Polymerase": 18,
+    "Homeodomain": 1,
+    "DNA-Binding Protein": 1
+  },
+  "mean_internal_deformation": 0.6497850000000001,
+  "mean_ca_displacement": 0.25574,
+  "target_definitions": {
+    "internal_deformation": "8A local neighborhood centroid-relative deformation (repaired Stage 16)",
+    "ca_displacement": "Kabsch-aligned C-alpha displacement at mutation site",
+    "delta_contacts": "MUT minus WT residue-pair contacts (4.5A)",
+    "delta_hbonds": "MUT minus WT polar heavy-atom pairs (3.5A)"
+  }
+}
