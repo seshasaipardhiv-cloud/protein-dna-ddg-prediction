@@ -1,0 +1,7 @@
+scale,embed_dim,n_heads,n_blocks,trainable_parameters,params_per_observation,evaluation_scheme,MAE,RMSE,R2,Pearson_r,Spearman_rho
+Small-A,128,4,4,594564,1962.3,WT_Complex_CV,0.7665,1.1962,0.4349,0.6618,0.6059
+Small-A,128,4,4,594564,1962.3,Family_Grouped_CV,0.8328,1.3422,0.2886,0.5452,0.5998
+Small-B,192,6,6,1909828,6303.1,WT_Complex_CV,0.7273,1.1809,0.4493,0.6775,0.5946
+Small-B,192,6,6,1909828,6303.1,Family_Grouped_CV,0.7888,1.4396,0.1815,0.4884,0.6638
+Small-C,256,8,6,3373828,11134.7,WT_Complex_CV,0.6704,1.1316,0.4943,0.7159,0.6597
+Small-C,256,8,6,3373828,11134.7,Family_Grouped_CV,0.8006,1.3948,0.2316,0.5206,0.6318

@@ -1,0 +1,5 @@
+evaluation_set,model_architecture,overall_MAE,mean_uncertainty_sigma,uncertainty_error_spearman_rho,MAE_retention_20pct,MAE_retention_50pct,MAE_retention_80pct
+Development_Pool,ViT_Ensemble_Small_A,0.4799,0.1066,0.5502,0.0898,0.1427,0.4098
+Development_Pool,H5_Consolidated_Ensemble,0.5266,0.2651,0.6287,0.353,0.2127,0.3553
+Benchmark_D4,ViT_Ensemble_Small_A,0.8735,0.0787,0.8406,0.0366,0.0727,0.3617
+Benchmark_D4,H5_Consolidated_Ensemble,1.3438,0.5102,0.5263,0.9162,0.8406,1.2017

@@ -1,0 +1,272 @@
+{
+  "model_id": "H5_Consolidated_Hybrid_Structural_Model",
+  "role": "INCUMBENT_BASELINE",
+  "benchmark_stage": 20,
+  "frozen_status": "LOCKED",
+  "baseline_commit_s18": "d85963fbc",
+  "baseline_commit_s19": "a26783f",
+  "frozen_hashes": {
+    "stage10": "51db0fa2dd313af61339f5dface4b19f6749740bedc57eaf0cee182e4bd9163f",
+    "D2": "758fd9b0b17727dc931c408a4c6742ec91c4a959c1ce7d5a82f9c1ad05862fe8",
+    "D3": "8bffadd3c24063587fac3d18c710e81a0e17b4ef884783f78f3b2eadfb715e28",
+    "D4": "4d06314ea713e102e7e8ae43da30c7c0fc2528f366043f75eab17fffe3a59e2c"
+  },
+  "historical_stage76_champion": {
+    "R2": 0.300099,
+    "RMSE": 1.0176,
+    "MAE": 0.7051,
+    "Pearson_r": 0.5499,
+    "status": "PERMANENTLY_FROZEN"
+  },
+  "inference_boundary": {
+    "allowed": "WT protein-DNA 3D coordinates + mutation identity (residue, chain, position, mutant AA)",
+    "forbidden": [
+      "mutant coordinates",
+      "mutant distances",
+      "mutant contact graph",
+      "mutant residue geometry",
+      "mutant-derived features",
+      "target-derived normalization",
+      "D4 labels",
+      "future structural information",
+      "WT->MUT coordinate differences"
+    ]
+  },
+  "feature_specification": {
+    "interface_features_count": 76,
+    "interface_features": [
+      "INPUT_MUT_delta_aromatic",
+      "INPUT_MUT_delta_charge",
+      "INPUT_MUT_delta_flexibility",
+      "INPUT_MUT_delta_h_acceptors",
+      "INPUT_MUT_delta_h_donors",
+      "INPUT_MUT_delta_hydro",
+      "INPUT_MUT_delta_mw",
+      "INPUT_MUT_delta_polarity",
+      "INPUT_MUT_delta_vol",
+      "INPUT_MUT_mut_aromatic",
+      "INPUT_MUT_mut_charge",
+      "INPUT_MUT_mut_flexibility",
+      "INPUT_MUT_mut_h_acceptors",
+      "INPUT_MUT_mut_h_donors",
+      "INPUT_MUT_mut_hydro",
+      "INPUT_MUT_mut_mw",
+      "INPUT_MUT_mut_polarity",
+      "INPUT_MUT_mut_vol",
+      "INPUT_MUT_wt_aromatic",
+      "INPUT_MUT_wt_charge",
+      "INPUT_MUT_wt_flexibility",
+      "INPUT_MUT_wt_h_acceptors",
+      "INPUT_MUT_wt_h_donors",
+      "INPUT_MUT_wt_hydro",
+      "INPUT_MUT_wt_mw",
+      "INPUT_MUT_wt_polarity",
+      "INPUT_MUT_wt_vol",
+      "INPUT_RBF_dna_dist_c12",
+      "INPUT_RBF_dna_dist_c16",
+      "INPUT_RBF_dna_dist_c3",
+      "INPUT_RBF_dna_dist_c5",
+      "INPUT_RBF_dna_dist_c8",
+      "INPUT_SCALE_A_acidic_5A",
+      "INPUT_SCALE_A_aromatic_5A",
+      "INPUT_SCALE_A_basic_5A",
+      "INPUT_SCALE_A_pack_12A",
+      "INPUT_SCALE_A_pack_16A",
+      "INPUT_SCALE_A_pack_3A",
+      "INPUT_SCALE_A_pack_5A",
+      "INPUT_SCALE_A_pack_8A",
+      "INPUT_SCALE_B_hbond_contact_ratio",
+      "INPUT_SCALE_B_interface_contact_density",
+      "INPUT_SCALE_C_complex_contact_capacity",
+      "INPUT_SCALE_C_complex_scale_factor",
+      "INPUT_SCALE_C_total_nodes",
+      "INPUT_WT_ca_phosphate_dist",
+      "INPUT_WT_contacts_total",
+      "INPUT_WT_hbonds_total",
+      "INPUT_WT_is_interface",
+      "INPUT_WT_major_groove_width",
+      "INPUT_WT_min_dna_dist",
+      "INPUT_WT_mut_site_contacts",
+      "INPUT_WT_mut_site_hbonds",
+      "INPUT_chain_count",
+      "INPUT_is_dna_mutation",
+      "INPUT_is_oligomer",
+      "INPUT_mut_delta_aromatic",
+      "INPUT_mut_delta_charge",
+      "INPUT_mut_delta_hydro",
+      "INPUT_mut_delta_mw",
+      "INPUT_mut_delta_polarity",
+      "INPUT_mut_delta_vol",
+      "INPUT_wt_b_factor",
+      "INPUT_wt_dna_base_min_dist",
+      "INPUT_wt_dna_min_dist",
+      "INPUT_wt_mut_site_interface_contacts",
+      "INPUT_wt_nbr_residues_12A",
+      "INPUT_wt_nbr_residues_16A",
+      "INPUT_wt_nbr_residues_4A",
+      "INPUT_wt_nbr_residues_8A",
+      "INPUT_wt_packing_12A",
+      "INPUT_wt_packing_6A",
+      "INPUT_wt_packing_8A",
+      "INPUT_wt_residue_depth",
+      "INPUT_wt_solvent_exposure",
+      "INPUT_wt_total_interface_contacts"
+    ],
+    "edge_features_count": 37,
+    "edge_features": [
+      "INPUT_d_is_base_contact",
+      "INPUT_d_is_gc",
+      "INPUT_d_is_phosphate_contact",
+      "INPUT_d_is_purine",
+      "INPUT_d_is_sugar_contact",
+      "INPUT_dist_decay_delta_charge",
+      "INPUT_dist_decay_delta_hydro",
+      "INPUT_dist_decay_delta_vol",
+      "INPUT_mut_delta_aromatic",
+      "INPUT_mut_delta_charge",
+      "INPUT_mut_delta_h_acceptors",
+      "INPUT_mut_delta_h_donors",
+      "INPUT_mut_delta_hydro",
+      "INPUT_mut_delta_mw",
+      "INPUT_mut_delta_polarity",
+      "INPUT_mut_delta_vol",
+      "INPUT_p_aromatic",
+      "INPUT_p_charge",
+      "INPUT_p_dist_to_centroid",
+      "INPUT_p_dist_to_mutation",
+      "INPUT_p_h_acceptors",
+      "INPUT_p_h_donors",
+      "INPUT_p_hydro",
+      "INPUT_p_is_mut_site",
+      "INPUT_p_mw",
+      "INPUT_p_packing_10A",
+      "INPUT_p_packing_6A",
+      "INPUT_p_polarity",
+      "INPUT_p_vol",
+      "INPUT_wt_ca_p_distance",
+      "INPUT_wt_d_coordination",
+      "INPUT_wt_edge_multiplicity",
+      "INPUT_wt_is_backbone_contact",
+      "INPUT_wt_is_sidechain_backbone",
+      "INPUT_wt_is_sidechain_base",
+      "INPUT_wt_min_distance",
+      "INPUT_wt_p_coordination"
+    ],
+    "preprocessing": {
+      "imputation": "fillna(0.0)",
+      "normalization": "Decision-tree rank invariant / standard scaled where appropriate"
+    }
+  },
+  "training_data": {
+    "development_n": 303,
+    "development_source": "data/structural/stage19_expanded_safe_pairs.parquet",
+    "development_source_sha256": "5789b00d2a09bee2183b8ea2f6930f6517a247e61463a19313961ebe50ba6bad",
+    "complexes_count": 67,
+    "families_count": 8,
+    "quality_tier": "100% Verified Structural Data"
+  },
+  "grouping_procedure": {
+    "scheme_1": "WT-complex grouped cross-validation (group = WT_PDB)",
+    "scheme_2": "Family-grouped cross-validation (group = protein_family)",
+    "leakage_constraint": "All mutation instances belonging to the same WT complex or protein family must remain in the same fold."
+  },
+  "random_seeds": {
+    "primary_seed": 42,
+    "cv_seed": 42,
+    "ensemble_seed_formula": "42 + b * 17"
+  },
+  "model_parameters": {
+    "geometry_branch": {
+      "algorithm": "HistGradientBoostingRegressor",
+      "loss": "squared_error",
+      "max_iter": 100,
+      "max_leaf_nodes": 15,
+      "min_samples_leaf": 10,
+      "random_state": 42
+    },
+    "edge_loss_branch": {
+      "algorithm": "HistGradientBoostingClassifier",
+      "max_iter": 100,
+      "max_leaf_nodes": 15,
+      "min_samples_leaf": 20,
+      "class_weight": "balanced",
+      "random_state": 42,
+      "calibration": "Platt Scaling (LogisticRegression on logit(p_raw), C=1.0)"
+    },
+    "edge_gain_branch": {
+      "algorithm": "HistGradientBoostingClassifier",
+      "max_iter": 100,
+      "max_leaf_nodes": 15,
+      "min_samples_leaf": 20,
+      "class_weight": "balanced",
+      "random_state": 42,
+      "calibration": "Platt Scaling (LogisticRegression on logit(p_raw), C=1.0)"
+    },
+    "hurdle_branch": {
+      "stage_A_classifier": {
+        "algorithm": "HistGradientBoostingClassifier",
+        "max_iter": 100,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 10,
+        "random_state": 42
+      },
+      "stage_B_regressor": {
+        "algorithm": "HistGradientBoostingRegressor",
+        "max_iter": 100,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 5,
+        "random_state": 42
+      }
+    },
+    "aggregation": {
+      "formula": "Delta_C = (0.25 * Rate_calibrated_edge + 0.75 * (P_remodeling * Conditional_rate)) * N_WT_contacts",
+      "weight_edge": 0.25,
+      "weight_hurdle": 0.75
+    }
+  },
+  "calibration": {
+    "method": "Platt Scaling (LogisticRegression on logit(p_raw))",
+    "fit_scope": "Development out-of-fold predictions only"
+  },
+  "hurdle_aggregation": {
+    "formula": "Delta_C = (0.25 * Rate_calibrated_edge + 0.75 * (P_remodeling * Conditional_rate)) * N_WT_contacts",
+    "weight_edge": 0.25,
+    "weight_hurdle": 0.75
+  },
+  "uncertainty_procedure": {
+    "method": "10-member bagged bootstrap ensemble",
+    "n_estimators": 10,
+    "seed_formula": "42 + b * 17",
+    "outputs": [
+      "mean_prediction",
+      "epistemic_standard_deviation"
+    ]
+  },
+  "incumbent_demonstrated_metrics": {
+    "dev_wt_complex_cv": {
+      "internal_deformation_8A": {
+        "R2": 0.46,
+        "Pearson_r": 0.689,
+        "MAE": 0.179,
+        "RMSE": 0.287
+      }
+    },
+    "dev_family_grouped_cv": {
+      "internal_deformation_8A": {
+        "R2": 0.158,
+        "Pearson_r": 0.435,
+        "MAE": 0.229,
+        "RMSE": 0.358
+      }
+    },
+    "prospective_D4": {
+      "internal_deformation_8A": {
+        "MAE": 0.1341,
+        "RMSE": 0.1983,
+        "R2": 0.3129,
+        "Pearson_r": 0.6186,
+        "Spearman_rho": 0.6271
+      }
+    }
+  }
+}
