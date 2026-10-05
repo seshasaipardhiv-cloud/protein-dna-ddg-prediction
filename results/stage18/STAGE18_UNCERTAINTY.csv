@@ -1,0 +1,5 @@
+cv_scheme,target,N_total,mean_uncertainty,rho_err_unc,p_val_err_unc,coverage_68pct_nominal,coverage_95pct_nominal,mae_full_100pct,rmse_full_100pct,mae_top_75pct,rmse_top_75pct,mae_top_50pct,rmse_top_50pct,mae_top_25pct,rmse_top_25pct,gain_mae_50pct,gain_mae_25pct
+WT-Complex CV,Deformation_8A,234,0.4772,0.673,3.1456969315477783e-32,0.4231,0.6838,0.7811,1.2013,0.628,1.0486,0.3323,0.7618,0.2022,0.3393,0.5746,0.7412
+WT-Complex CV,Delta_Contacts,234,5.9931,0.6412,1.696980581301425e-28,0.1624,0.4744,14.9901,21.2848,10.2146,14.1275,8.3455,13.109,5.1806,7.8804,0.4433,0.6544
+Family-Grouped CV,Deformation_8A,234,0.6577,0.4733,1.8224980006579725e-14,0.3205,0.5897,1.2335,1.6359,1.0771,1.5008,0.941,1.3884,0.537,1.056,0.2371,0.5646
+Family-Grouped CV,Delta_Contacts,234,7.0323,0.4077,8.769561937516425e-11,0.1325,0.3675,18.256,24.5362,15.4431,20.9826,12.4486,16.2484,9.7849,11.1805,0.3181,0.464
