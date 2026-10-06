@@ -1,0 +1,10 @@
+question_id,audit_item,verdict,details
+1,Ensemble Training Methodology,VERIFIED_CLEAN,"5 members trained independently on N=303 development pool using seeds [42, 59, 76, 93, 110] with AdamW (lr=3e-4, weight_decay=1e-4)."
+2,Absence of D4 Labels in Training,VERIFIED_CLEAN,Training data was strictly dev_records. d4_records passed only under torch.no_grad() for forward prediction.
+3,No D4 Calibration or Temperature Scaling,VERIFIED_CLEAN,Epistemic uncertainty sigma is pure sample standard deviation across 5 model predictions: sigma = std(y_pred_m). Zero scaling fitted on D4.
+4,Pre-registration of Retention Thresholds,VERIFIED_CLEAN,"Thresholds [0.2, 0.5, 0.8, 1.0] were fixed function defaults in compute_selective_mae, not tuned on D4."
+5,Single-Evaluation Policy on D4,VERIFIED_CLEAN,D4 uncertainty script executed in one-shot prospective mode without iterative hyperparameter refinement.
+6,Absence of D4-Derived Normalization,VERIFIED_CLEAN,"All token features use fixed physical constants (distances/20.0, B-factor/100.0, length/500.0). Zero empirical dataset parameters."
+7,Statistical Sample Size Caveat,SAMPLE_SIZE_CAVEAT,"Rank correlation rho = +0.8406 is mathematically valid, but on N=20 the 95% bootstrap CI is [+0.582, +0.949]. High sample variance."
+8,50% Cutoff Pre-registration,VERIFIED_CLEAN,50% retention evaluated the top 10 lowest-uncertainty samples. MAE dropped from 0.8735 A to 0.0727 A. Clean selective ordering.
+9,Ensemble Diversity Verification,VERIFIED_CLEAN,Verified models have distinct parameter weights initialized from distinct PyTorch seed states and shuffled mini-batches.

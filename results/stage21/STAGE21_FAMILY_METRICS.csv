@@ -1,0 +1,10 @@
+evaluation_scheme,model_name,geom_config,model_config,MAE,RMSE,R2,Pearson_r,Spearman_rho
+Family_Grouped_CV,H5_Consolidated_Baseline,N/A,H5,1.0669,1.5101,0.0994,0.3903,0.3656
+Family_Grouped_CV,V20_Stage20_ViT_V0,G0,V0,0.7757,1.3424,0.2883,0.5825,0.6403
+Family_Grouped_CV,G0_Baseline_ViT,G0,V3,0.8221,1.4846,0.1296,0.453,0.5803
+Family_Grouped_CV,G1_Distance_Bias,G1,V3,0.8219,1.4601,0.1581,0.4534,0.5827
+Family_Grouped_CV,G2_Dist_Seq_Bias,G2,V3,0.8083,1.4299,0.1925,0.4849,0.5999
+Family_Grouped_CV,G3_Dist_Role_Bias,G3,V3,0.8124,1.4437,0.1769,0.4759,0.6012
+Family_Grouped_CV,G4_Full_Geometry_ViT,G4,V3,0.8373,1.4632,0.1544,0.4477,0.5849
+Family_Grouped_CV,G0_V0_SingleHead,G0,V0,0.7974,1.4369,0.1846,0.4972,0.5961
+Family_Grouped_CV,G4_V0_SingleHead,G4,V0,0.7864,1.4209,0.2027,0.4969,0.5758

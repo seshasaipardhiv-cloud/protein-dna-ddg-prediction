@@ -1,0 +1,5 @@
+radius_A,is_canonical,mean_tokens,mean_pairwise_dist_A,num_dist_bins,num_pair_roles,num_seq_bins
+4.0,False,4.0,2.63,5,4,6
+8.0,True,12.4,6.53,5,4,6
+12.0,False,36.0,11.0,5,4,6
+16.0,False,73.7,14.87,5,4,6

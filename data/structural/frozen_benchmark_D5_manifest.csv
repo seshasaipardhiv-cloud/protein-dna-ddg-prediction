@@ -1,0 +1,2 @@
+pair_id,biological_event_id,benchmark_id,WT_PDB,MUT_PDB,protein_chain_WT,mutation_position,mutation_original_residue,mutation_new_residue,status,governance_decision
+D5_NONE,NONE,D5,NONE,NONE,NONE,0,X,X,DO_NOT_MANUFACTURE,"Discovered 9 defensible experimental observations, which is below the pre-registered minimum threshold of 12. In strict adherence to Section 21 governance, Benchmark D5 is NOT manufactured to prevent leakage or synthetic benchmark generation."
