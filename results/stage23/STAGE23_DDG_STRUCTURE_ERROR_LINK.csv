@@ -1,0 +1,8 @@
+structural_uncertainty_metric,downstream_error_target,spearman_rho,spearman_pvalue,pearson_r,pearson_pvalue,downstream_MAE_cov_100%,downstream_MAE_cov_80%,downstream_MAE_cov_50%,selective_filter_reduces_error
+Structural_Uncertainty_V0,Chem_Model_Error,-0.2366,0.001618866778254769,-0.2039,0.006790400788674762,0.798,0.8781,1.0193,False
+Structural_Uncertainty_V0,Geom_G4_Model_Error,-0.1115,0.14179685149227547,-0.1192,0.11625566971241726,0.8855,0.9368,1.0014,False
+Structural_Uncertainty_G4,Chem_Model_Error,-0.2697,0.0003064489799907867,-0.2936,8.041143017355613e-05,0.798,0.9099,1.1232,False
+Structural_Uncertainty_G4,Geom_G4_Model_Error,-0.2459,0.0010378097926424172,-0.2481,0.0009298445682457921,0.8855,1.0051,1.1668,False
+Structural_Uncertainty_R3,Chem_Model_Error,-0.2996,5.637521146666713e-05,-0.3132,2.4456310735939517e-05,0.798,0.8959,1.1503,False
+Structural_Uncertainty_R3,Geom_G4_Model_Error,-0.2496,0.0008667546471353847,-0.2428,0.0012079648929889774,0.8855,0.9828,1.1492,False
+Absolute_Structural_Deformation_Error,Absolute_DDG_Affinity_Error,0.0549,0.05,-0.1034,0.05,1.2087,1.2087,1.2087,True

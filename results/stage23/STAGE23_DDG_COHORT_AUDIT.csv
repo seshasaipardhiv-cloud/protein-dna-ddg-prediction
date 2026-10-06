@@ -1,0 +1,7 @@
+cohort_slice,N,unique_complexes,target_definition,sign_convention,unit_normalized,target_clipped,mean_ddg,std_ddg,var_ddg,median_ddg,iqr_ddg,min_ddg,max_ddg,skew_ddg,frac_gold,frac_silver,frac_bronze,condition_number,max_cv_coef_norm,mean_huber_cv_mae,max_huber_fold_mae
+Stage22_Naive_Slice_N50,50,19,ddg_kcal_per_mol,pos_destabilizing_neg_stabilizing,True,False,-0.1074,1.9454,3.7845,0.04,2.59,-3.45,3.56,0.1377,0.36,0.56,0.08,3422.16,67.54,6.0974,15.9125
+Stage22_Naive_Slice_N75,75,26,ddg_kcal_per_mol,pos_destabilizing_neg_stabilizing,True,False,-0.0449,1.6973,2.8808,0.0,1.43,-3.45,3.56,0.1803,0.4,0.4,0.2,3609.92,23.6,1.9346,2.6274
+Stage22_Naive_Slice_N100,100,30,ddg_kcal_per_mol,pos_destabilizing_neg_stabilizing,True,False,-0.0458,1.6594,2.7538,0.08,1.43,-3.45,3.56,0.0544,0.45,0.4,0.15,3047.82,12.45,1.762,2.2017
+Stage22_Naive_Slice_N125,125,36,ddg_kcal_per_mol,pos_destabilizing_neg_stabilizing,True,False,-0.1157,1.4977,2.243,0.0,1.15,-3.45,3.56,0.1914,0.56,0.32,0.12,2996.91,7.6,1.3869,1.9818
+Stage22_Naive_Slice_N150,150,41,ddg_kcal_per_mol,pos_destabilizing_neg_stabilizing,True,False,-0.1392,1.3735,1.8866,-0.035,1.0275,-3.45,3.56,0.2552,0.6333,0.2667,0.1,3028.77,3.19,0.9659,1.4632
+Stage22_Naive_Slice_N175,175,54,ddg_kcal_per_mol,pos_destabilizing_neg_stabilizing,True,False,-0.1555,1.2784,1.6343,-0.18,0.925,-3.45,3.56,0.3075,0.6857,0.2286,0.0857,2472.1,1.06,0.8021,1.0716

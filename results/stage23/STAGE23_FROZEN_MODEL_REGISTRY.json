@@ -1,0 +1,137 @@
+{
+    "metadata": {
+        "stage": 23,
+        "governance": "IMMUTABLE_STAGE23_MODEL_REGISTRY",
+        "purpose": "Lock canonical models and specialists before blind validation and DDG forensics",
+        "created_at_utc": "2026-10-07T00:00:00Z",
+        "benchmark_hashes": {
+            "stage10": {
+                "path": "a:\\project\\data\\structural\\frozen_benchmark_manifest_stage10.csv",
+                "sha256": "51db0fa2dd313af61339f5dface4b19f6749740bedc57eaf0cee182e4bd9163f",
+                "matches_expected": true
+            },
+            "D2": {
+                "path": "a:\\project\\data\\structural\\frozen_benchmark_D2_manifest.csv",
+                "sha256": "758fd9b0b17727dc931c408a4c6742ec91c4a959c1ce7d5a82f9c1ad05862fe8",
+                "matches_expected": true
+            },
+            "D3": {
+                "path": "a:\\project\\data\\structural\\frozen_benchmark_D3_manifest.csv",
+                "sha256": "8bffadd3c24063587fac3d18c710e81a0e17b4ef884783f78f3b2eadfb715e28",
+                "matches_expected": true
+            },
+            "D4": {
+                "path": "a:\\project\\data\\structural\\frozen_benchmark_D4_manifest.csv",
+                "sha256": "4d06314ea713e102e7e8ae43da30c7c0fc2528f366043f75eab17fffe3a59e2c",
+                "matches_expected": true
+            },
+            "D5": {
+                "path": "a:\\project\\data\\structural\\frozen_benchmark_D5_manifest.csv",
+                "sha256": "9571f096c14e4edc4d4a387062535385d9a0508570a7b0dd25002988037ffeea",
+                "matches_expected": true
+            }
+        },
+        "historical_stage76_champion": {
+            "R2": 0.30009940509810684,
+            "RMSE": 1.0176036207484735,
+            "MAE": 0.705073453417125,
+            "Pearson_r": 0.5499094960401334,
+            "status": "PERMANENTLY_FROZEN"
+        }
+    },
+    "models": {
+        "Model_V0": {
+            "role": "Canonical Structural Generalization Model",
+            "architecture": "Structure-ViT Small-A",
+            "positional_encoding": "P2 (Radial distance from mutation site)",
+            "model_parameters": {
+                "embed_dim": 128,
+                "n_heads": 4,
+                "n_blocks": 4,
+                "mlp_ratio": 2,
+                "dropout": 0.1,
+                "parameter_count": 594561
+            },
+            "training_data": "303 development experimental structural pairs",
+            "seed": 42,
+            "target": "8A internal deformation (smooth L1)",
+            "secondary_targets": [
+                "Ca displacement",
+                "Contact loss logits",
+                "Contact gain logits"
+            ],
+            "inference_contract": "WT-only crystal coordinates + mutation identity (zero mutant coordinates)",
+            "generalization_benchmark": {
+                "Family_Grouped_R2": 0.2883,
+                "Family_Grouped_MAE": 0.8561,
+                "Family_Grouped_Pearson": 0.5825,
+                "Family_Grouped_Spearman": 0.6172
+            }
+        },
+        "Model_G4": {
+            "role": "Geometry-Aware Interface Specialist",
+            "architecture": "Geometry-ViT Small-A (G4 configuration)",
+            "geometric_inductive_biases": [
+                "5 Euclidean distance bins ([0,4), [4,8), [8,12), [12,16), >=16 A)",
+                "Pairwise sequence separation bins",
+                "4 Pairwise structural role categories (Special, Prot-Prot, Prot-DNA, DNA-DNA)",
+                "Radial distance embedding"
+            ],
+            "model_parameters": {
+                "embed_dim": 128,
+                "n_heads": 4,
+                "n_blocks": 4,
+                "mlp_ratio": 2,
+                "dropout": 0.1,
+                "geom_config": "G4",
+                "parameter_count": 594656
+            },
+            "training_data": "303 development experimental structural pairs",
+            "seed": 42,
+            "inference_contract": "WT-only crystal coordinates + mutation identity",
+            "specialist_benchmark": {
+                "WT_Complex_R2": 0.5053,
+                "WT_Complex_MAE": 0.6779,
+                "WT_Complex_Pearson": 0.7211,
+                "Family_Grouped_R2": 0.2027
+            }
+        },
+        "Model_H5": {
+            "role": "Legacy Tabular Structural Specialist",
+            "architecture": "HistGradientBoostingRegressor (Ensemble of trees)",
+            "feature_count": 76,
+            "feature_categories": [
+                "Mutation chemistry deltas (9 features)",
+                "WT interface context (6 features)",
+                "Multiscale contact density and local field (61 features)"
+            ],
+            "training_data": "303 development experimental structural pairs",
+            "seed": 42,
+            "inference_contract": "WT crystal structure + mutation identity",
+            "benchmark": {
+                "WT_Complex_R2": 0.334,
+                "WT_Complex_MAE": 0.8142,
+                "Family_Grouped_R2": 0.1412
+            }
+        },
+        "Model_R3": {
+            "role": "Regime-Aware Gradient-Boosting Router Ensemble",
+            "architecture": "Multi-Output Gradient Boosting Regressor (Softmax Gating)",
+            "input_descriptors": "27 WT-only biological regime descriptors (R1 Proximity, R2 Chemistry, R3 Size, R4 Burial, R5 Geometry)",
+            "specialists_routed": [
+                "Model_V0",
+                "Model_G4",
+                "Model_H5"
+            ],
+            "stacking_protocol": "Strict out-of-fold stacking (no in-sample training)",
+            "routing_equation": "y_hat = w_V0 * y_V0 + w_G4 * y_G4 + w_H5 * y_H5, with sum(w_i) = 1",
+            "benchmark": {
+                "WT_Complex_R2": 0.5491,
+                "WT_Complex_MAE": 0.6707,
+                "WT_Complex_Pearson": 0.742,
+                "Family_Grouped_R2": 0.253,
+                "Family_Grouped_MAE": 0.9025
+            }
+        }
+    }
+}
