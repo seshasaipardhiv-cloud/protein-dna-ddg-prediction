@@ -1,0 +1,6 @@
+model_name,cohort_N,unique_complexes,MAE,RMSE,R2,Pearson_r,Spearman_rho,Delta_MAE_vs_Chem,Delta_MAE_95_CI,p_val_MAE,Delta_Pearson,p_val_Pearson,fold_MAE_mean,fold_MAE_std,fold_R2_mean,fold_R2_std,fold_Pearson_mean,fold_Pearson_std,promoted_for_downstream
+Model_A_Chemistry_Only,175,54,0.8021,1.2617,0.0259,0.1666,0.2723,0.0,"[0.000, 0.000]",1.0,0.0,1.0,0.8021,0.2723,-0.0358,0.0884,0.1962,0.1668,False
+Model_B_Chem_Plus_V0,175,54,0.8994,1.2809,-0.0039,0.1991,0.3294,0.0969,"[0.033, 0.160]",0.002,0.0334,0.529,0.8994,0.1807,-0.3968,0.684,0.2406,0.139,False
+Model_C_Chem_Plus_G4,175,54,0.8416,1.2474,0.048,0.3125,0.4343,0.0395,"[-0.031, 0.114]",0.273,0.1469,0.017,0.8416,0.1722,-0.2246,0.4491,0.4387,0.2392,False
+Model_D_Chem_Plus_Ensemble,175,54,0.8409,1.256,0.0348,0.2847,0.3649,0.0384,"[-0.035, 0.108]",0.301,0.1195,0.067,0.8409,0.188,-0.2195,0.4446,0.3444,0.2101,False
+Historical_Stage76_Champion_Reference,976,93,0.7051,1.0176,0.3001,0.5499,0.0,0.0,N/A_NOT_DIRECTLY_COMPARABLE,1.0,0.0,1.0,0.7051,0.0,0.3001,0.0,0.5499,0.0,False

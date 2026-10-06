@@ -1,0 +1,5 @@
+benchmark,model_name,role,sample_count,MAE,RMSE,R2,Pearson_r,Spearman_rho,status
+D4_Historical_Reference,Specialist_H5,Legacy Interface Baseline,20,1.1249,1.528,-0.8499,0.0865,0.4039,Frozen Baseline
+D4_Historical_Reference,Specialist_V0,Canonical Generalization ViT,20,0.9186,1.9043,-1.8733,0.0932,0.5699,Frozen Specialist
+D4_Historical_Reference,Specialist_G4,Local Geometry ViT,20,0.916,1.8529,-1.7203,0.1092,0.5504,Frozen Specialist
+D4_Historical_Reference,Stage22_Regime_Ensemble,Regime-Aware Router Ensemble,20,0.8995,1.7612,-1.458,0.1142,0.5788,Frozen Multi-Specialist Ensemble
