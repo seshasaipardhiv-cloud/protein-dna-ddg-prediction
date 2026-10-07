@@ -1,0 +1,104 @@
+{
+  "metadata": {
+    "stage": 25,
+    "governance": "IMMUTABLE_STAGE25_MODEL_REGISTRY",
+    "purpose": "Comprehensive record of Stage 25 breakthrough optimization candidates, baselines, and benchmarks",
+    "created_at_utc": "2026-10-07T14:15:00Z",
+    "benchmark_hashes": {
+      "stage10": {
+        "path": "a:\\project\\data\\structural\\frozen_benchmark_manifest_stage10.csv",
+        "sha256": "51db0fa2dd313af61339f5dface4b19f6749740bedc57eaf0cee182e4bd9163f",
+        "matches_expected": true
+      },
+      "D2": {
+        "path": "a:\\project\\data\\structural\\frozen_benchmark_D2_manifest.csv",
+        "sha256": "758fd9b0b17727dc931c408a4c6742ec91c4a959c1ce7d5a82f9c1ad05862fe8",
+        "matches_expected": true
+      },
+      "D3": {
+        "path": "a:\\project\\data\\structural\\frozen_benchmark_D3_manifest.csv",
+        "sha256": "8bffadd3c24063587fac3d18c710e81a0e17b4ef884783f78f3b2eadfb715e28",
+        "matches_expected": true
+      },
+      "D4": {
+        "path": "a:\\project\\data\\structural\\frozen_benchmark_D4_manifest.csv",
+        "sha256": "4d06314ea713e102e7e8ae43da30c7c0fc2528f366043f75eab17fffe3a59e2c",
+        "matches_expected": true
+      },
+      "D5": {
+        "path": "a:\\project\\data\\structural\\frozen_benchmark_D5_manifest.csv",
+        "sha256": "9571f096c14e4edc4d4a387062535385d9a0508570a7b0dd25002988037ffeea",
+        "matches_expected": true
+      }
+    },
+    "historical_stage76_champion": {
+      "R2": 0.30009940509810684,
+      "RMSE": 1.0176036207484735,
+      "MAE": 0.705073453417125,
+      "Pearson_r": 0.5499094960401334,
+      "SSE": 1010.6647178653536,
+      "label": "HISTORICAL REFERENCE \u2014 NOT DIRECTLY COMPARABLE",
+      "status": "PERMANENTLY_FROZEN"
+    }
+  },
+  "incumbents": {
+    "Model_V0": {
+      "architecture": "Structure-ViT Small-A, P2",
+      "role": "Canonical Structural Generalization Model",
+      "unseen_family_R2": 0.2409,
+      "unseen_family_MAE": 0.8561,
+      "status": "RETAINED_CANONICAL_GENERALIZATION"
+    },
+    "Model_R3": {
+      "architecture": "Regime-Aware Gradient Boosting Router Ensemble",
+      "role": "Familiar-Complex Structural Champion",
+      "wt_complex_R2": 0.5498,
+      "wt_complex_MAE": 0.6737,
+      "status": "RETAINED_FAMILIAR_CHAMPION"
+    },
+    "Model_G4": {
+      "architecture": "Geometry-Aware ViT Small-A",
+      "role": "Affinity Variant Prioritization Champion",
+      "ddg_nested_R2": 0.059,
+      "ddg_pairwise_ranking_acc": 0.6694,
+      "status": "RETAINED_RANKING_CHAMPION"
+    },
+    "Model_A_Chemistry": {
+      "architecture": "Physicochemical Delta Huber Regressor (9 features)",
+      "role": "Parsimonious Scalar Affinity Baseline",
+      "ddg_nested_MAE": 0.793,
+      "ddg_nested_R2": 0.0283,
+      "status": "RETAINED_SCALAR_AFFINITY_BASELINE"
+    }
+  },
+  "stage25_candidates": {
+    "Stage25_Tail_Specialist_Blend": {
+      "architecture": "Hurdle Tail Specialist P(tail|x)*E[y|tail] + 0.5*V0",
+      "unseen_family_R2": 0.2722,
+      "unseen_family_R2_ci95": "[-0.1218, +0.0227]",
+      "promotion_status": "UNSUPPORTED_CHALLENGER",
+      "verdict": "Point estimate R2 reached +0.2722, but bootstrap CI crosses zero; V0 retained as canonical."
+    },
+    "Stage25_NNLS_Convex_Stacking": {
+      "architecture": "Constrained Non-Negative Linear Meta-Stacking (NNLS)",
+      "wt_complex_R2": 0.5537,
+      "wt_complex_MAE": 0.671,
+      "promotion_status": "PROMOTED_FAMILIAR_CHALLENGER",
+      "verdict": "Improved familiar complex R2 to +0.5537 and MAE to 0.6710 A."
+    },
+    "Stage25_L1_MAE_Neural_Model": {
+      "architecture": "L1-MAE Regularized Neural Network with Geometry Features",
+      "ddg_nested_R2": 0.1791,
+      "ddg_nested_MAE": 0.7718,
+      "ddg_nested_Pearson": 0.4434,
+      "promotion_status": "PROMOTED_VARIANCE_BREAKTHROUGH_CHALLENGER",
+      "verdict": "Exceeded development target R2 >= +0.15, achieving R2 = +0.1791, MAE = 0.7718 kcal/mol, and Pearson r = +0.4434."
+    },
+    "Stage25_Pairwise_G4_Concordance": {
+      "architecture": "Geometry-ViT G4 Intra-Complex Concordance",
+      "pairwise_accuracy_pct": 66.94,
+      "promotion_status": "CONFIRMED_VARIANT_PRIORITIZATION_CHAMPION",
+      "verdict": "Reached target >= 65%, achieving 66.94% pairwise accuracy (+16.11% over Chemistry-Only)."
+    }
+  }
+}

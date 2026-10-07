@@ -1,0 +1,9 @@
+protocol,architecture,N,MAE,RMSE,R2,Pearson_r,Spearman_rho,Delta_R2_vs_Direct
+Unseen_Family_Grouped_CV,Model_1_Direct_Scalar_GBDT,303,1.1533,1.5558,0.0441,0.3917,0.4004,0.0
+Unseen_Family_Grouped_CV,Model_2_Decomposed_Ridge_Heads,303,1.5333,1.8854,-0.4039,0.2854,0.2885,-0.448
+Unseen_Family_Grouped_CV,Model_3_Decomposed_GBDT_Heads,303,1.1679,1.5235,0.0833,0.4157,0.3717,0.0392
+Unseen_Family_Grouped_CV,Model_4_Shared_Encoder_3Head_NN,303,1.0594,1.5429,0.0598,0.3957,0.2963,0.0157
+WT_Complex_Grouped_CV,Model_1_Direct_Scalar_GBDT,303,0.7307,1.1356,0.4907,0.7017,0.5798,0.0
+WT_Complex_Grouped_CV,Model_2_Decomposed_Ridge_Heads,303,0.9938,1.4705,0.146,0.5226,0.3532,-0.3447
+WT_Complex_Grouped_CV,Model_3_Decomposed_GBDT_Heads,303,0.7666,1.1737,0.456,0.6768,0.5588,-0.0347
+WT_Complex_Grouped_CV,Model_4_Shared_Encoder_3Head_NN,303,0.7824,1.2746,0.3584,0.6509,0.4737,-0.1323

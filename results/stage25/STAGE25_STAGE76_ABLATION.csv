@@ -1,0 +1,9 @@
+component_configuration,description,SSE,delta_SSE_vs_anchor,R2,MAE,RMSE,Pearson_r,active_rate_pct,mechanism_impact
+1_Base_Thermodynamic_Anchor_Stage75,Baseline thermodynamic features and empirical potential anchor,1014.5292,0.0,0.2974,0.708,1.0195,0.547,0.0,Anchor Baseline
+2_Stage76_Graph_Bottleneck_Only,Wild-type/mutant local interaction network bottleneck graph,1012.3831,-2.1461,0.2989,0.7068,1.0185,0.5482,99.49,Topological Perturbation
+3_Extreme_Tail_Causal_Transport_Only,Causal transport for high-magnitude thermodynamic mutations (|ddG| >= 2.0),1012.6315,-1.8977,0.2987,0.7072,1.0186,0.548,97.54,Tail Truncation Mitigation
+4_Meta_Uncertainty_Calibration_Only,Uncertainty-guided temperature and shrink factor calibration,1014.5292,0.0,0.2974,0.708,1.0195,0.547,0.0,Calibration Stabilizer
+5_Residual_Boost_Only,Shallow gradient boosting fit on high-confidence training residuals,1011.6966,-2.8326,0.2994,0.7061,1.0181,0.5489,99.83,Variance Expansion
+6_Graph_plus_Extreme_Transport,Combined interaction tensor and causal transport,1011.8542,-2.675,0.2993,0.7063,1.0182,0.5487,99.58,Joint Topology & Tail Transport
+7_Graph_plus_Residual_Boost,Graph bottleneck representation with residual boosting,1011.0245,-3.5047,0.2998,0.7055,1.0178,0.5494,100.0,Synergistic Graph Boosting
+8_FULL_Stage76_Canonical_Champion,Full Stage 76: Graph + Extreme Transport + Meta-Uncertainty + Residual Boost,1010.6647,-3.8645,0.3001,0.7051,1.0176,0.5499,99.9,Complete Multi-Mechanism Integration

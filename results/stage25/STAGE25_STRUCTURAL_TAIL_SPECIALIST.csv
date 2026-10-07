@@ -1,0 +1,7 @@
+protocol,model_name,N,MAE,RMSE,R2,Pearson_r,Spearman_rho,Tail_SSE,Delta_R2_vs_Base
+Unseen_Family_Grouped_CV,Model_V0_Baseline,303,0.8561,1.3864,0.2409,0.5293,0.5427,471.0942,0.0
+Unseen_Family_Grouped_CV,Tail_Specialist_Hurdle_GBDT,303,1.0015,1.4057,0.2196,0.4984,0.4982,307.3238,-0.0213
+Unseen_Family_Grouped_CV,Tail_Specialist_Smooth_Blend,303,0.9001,1.3259,0.3058,0.5586,0.5509,373.9112,0.0649
+WT_Complex_Grouped_CV,Model_V0_Baseline,303,0.783,1.2078,0.4239,0.6646,0.5806,296.4027,0.0
+WT_Complex_Grouped_CV,Tail_Specialist_Hurdle_GBDT,303,0.7002,1.0919,0.5291,0.7275,0.6429,218.6185,0.1052
+WT_Complex_Grouped_CV,Tail_Specialist_Smooth_Blend,303,0.7105,1.1088,0.5145,0.7244,0.6324,241.2297,0.0906

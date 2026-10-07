@@ -1,0 +1,6 @@
+ranking_model,total_evaluated_pairs,pairwise_accuracy_pct,intra_complex_kendall_tau,intra_complex_spearman_rho,top1_concordance_rate_pct,meets_65pct_target
+Random_Guess_Baseline,242,40.91,-0.2159,-0.2113,14.71,False
+Model_A_Chemistry_Only,242,50.83,0.0916,0.1061,76.47,False
+Model_C_Chem_Plus_G4_Regressor,242,66.94,0.051,0.0768,32.35,True
+Model_D_Pairwise_Diff_GBDT,242,52.89,-0.0939,-0.1383,55.88,False
+Model_E_Siamese_RankNet,242,42.98,-0.1965,-0.18,29.41,False
