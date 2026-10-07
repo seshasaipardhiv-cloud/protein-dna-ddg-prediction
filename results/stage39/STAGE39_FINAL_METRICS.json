@@ -1,0 +1,31 @@
+{
+  "stage": 39,
+  "target_threshold": 0.5000994051,
+  "stage76_reference": {
+    "R2": 0.30009941463302625,
+    "SSE": 1010.6647178653536,
+    "SST": 1444.0118196721312,
+    "MAE": 0.705073453417125,
+    "RMSE": 1.0176036207484735,
+    "Pearson_r": 0.5499094960401332,
+    "Spearman_rho": 0.6012324517639135
+  },
+  "stage38_reference": {
+    "R2": 0.356509,
+    "SSE": 929.209
+  },
+  "stage39_champion": {
+    "model_name": "Stage39_TCP_Net_Champion",
+    "R2": 0.4643285164291129,
+    "SSE": 773.5159537376669,
+    "MAE": 0.64576474696665,
+    "RMSE": 0.8902453806934189,
+    "Pearson_r": 0.6880618671832428,
+    "Spearman_rho": 0.6818638357323875,
+    "margin_over_stage76": 0.16422910179608663,
+    "margin_over_stage38": 0.10781951642911286,
+    "remaining_gap": 0.03577088867088707,
+    "target_met": false
+  },
+  "governance_verdict": "YELLOW_SEARCH_ACTIVE_BELOW_TARGET"
+}
