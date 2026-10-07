@@ -1,0 +1,2 @@
+stage,model_name,R2,SSE,MAE,RMSE,Pearson_r,Spearman_rho,margin_over_stage76,status
+32,Stage32_Multiscale_Interface_Evolutionary_Boost,0.304067,1004.936,0.705443,1.014716,0.55193,0.601703,0.003967,CLEAN_GENUINE_IMPROVEMENT
