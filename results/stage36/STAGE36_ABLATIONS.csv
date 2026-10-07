@@ -1,0 +1,6 @@
+Ablation,R2,SSE,dSSE_vs_S76
+Full CSE-ATH Champion,0.341063,951.5125,-59.1522
+Without CSC (Complex Sensitivity),0.33239,964.0367,-46.628
+Without CCD-Expert (ESM Core Tail),0.289793,1025.5466,14.8819
+Without HAR-Head (Interfacial Hydration),0.341056,951.5226,-59.1421
+Anchor Only (Stage 76 Frozen),0.300099,1010.6647,0.0

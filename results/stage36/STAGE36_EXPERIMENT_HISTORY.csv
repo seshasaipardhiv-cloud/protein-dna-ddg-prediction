@@ -1,0 +1,4 @@
+track,exp_id,bench_R2,bench_SSE,bench_MAE,bench_Pearson,error_correlation_with_s76
+Track1_Complex_Sensitivity_Calibrator,EXP36_01_CSC_Head,0.296479,1015.8919,0.704069,0.554769,0.9997
+Track2_Stage35_ATH_Net_Reference,EXP36_02_Stage35_ATH_Net,0.33239,964.0367,0.711724,0.578346,0.9632
+Track3_CSE_ATH_Net_Champion,EXP36_03_CSE_ATH_Champion,0.341063,951.5125,0.701902,0.586909,0.9787
