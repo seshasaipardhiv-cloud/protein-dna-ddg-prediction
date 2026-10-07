@@ -1,0 +1,5 @@
+track,exp_id,bench_R2,bench_SSE,bench_MAE,bench_Pearson,error_correlation_with_s76
+Track1_Hydration_Allostery_Residual,EXP35_01_HAR_Head,0.302871,1006.6631,0.709534,0.551657,0.9987
+Track2_Catastrophic_Core_Disruption,EXP35_02_CCD_Expert,0.329238,968.5881,0.711212,0.575561,0.9878
+Track3_Repulsion_Relief_Detector,EXP35_03_ERR_Head,0.297359,1014.6217,0.707521,0.548522,0.997
+Track4_ATH_Net_Full_Fusion,EXP35_04_ATH_Net_Champion,0.33239,964.0367,0.711724,0.578346,0.9861
