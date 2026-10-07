@@ -1,0 +1,11 @@
+{
+  "manifest_name": "Stage 28 Cryptographically Frozen Blind Holdout",
+  "timestamp_created": "2026-10-07T15:23:54.521138Z",
+  "dataset_path": "a:\\project\\results\\stage28\\STAGE28_BLIND_HOLDOUT_SET.csv",
+  "sha256_hash": "e8da11ae12aa064c52857d9b9c260d424e99e6900b7860bfb22f31aa3d59ac6d",
+  "sample_size_N": 200,
+  "provenance_pool": "data/unified_2026/protein_mutations_gold.csv",
+  "overlap_with_training_cohort": 0,
+  "status": "CRYPTOGRAPHICALLY_FROZEN_PRE_MODEL_SELECTION",
+  "firewall_rule": "NO_PREDICTION_GENERATION_UNTIL_FINAL_MODEL_FREEZE"
+}

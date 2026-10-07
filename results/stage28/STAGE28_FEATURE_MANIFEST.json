@@ -1,0 +1,81 @@
+{
+  "manifest_name": "Stage 28 Clean-Room Pre-Experimental Feature Manifest",
+  "total_clean_features": 27,
+  "inference_boundary": "STRICTLY_AVAILABLE_BEFORE_EXPERIMENT (WT_ONLY + IN_SILICO_MUTATION)",
+  "feature_categories": {
+    "chemistry_base": [
+      "INPUT_MUT_delta_mw",
+      "INPUT_MUT_delta_vol",
+      "INPUT_MUT_delta_hydro",
+      "INPUT_MUT_delta_charge",
+      "INPUT_MUT_delta_polarity",
+      "INPUT_MUT_delta_aromatic",
+      "INPUT_MUT_delta_h_donors",
+      "INPUT_MUT_delta_h_acceptors",
+      "INPUT_MUT_delta_flexibility"
+    ],
+    "chemistry_extended": [
+      "abs_delta_vol",
+      "abs_delta_charge",
+      "charge_inversion"
+    ],
+    "wt_structural_context": [
+      "INPUT_WT_contacts_total",
+      "INPUT_WT_min_dna_dist"
+    ],
+    "auxiliary_structural_predictions": [
+      "g4_pred_deform",
+      "g4_pred_ca",
+      "g4_prob_loss",
+      "g4_prob_gain",
+      "g4_sigma",
+      "v0_pred_deform",
+      "v0_sigma",
+      "r3_pred_deform"
+    ],
+    "counterfactual_interactions": [
+      "cf_charge_x_wt_contacts",
+      "cf_vol_x_dna_dist",
+      "cf_hydro_x_prob_loss",
+      "cf_deform_x_prob_loss",
+      "cf_charge_x_prob_loss"
+    ]
+  },
+  "prohibited_features_verified_excluded": [
+    "delta_contacts",
+    "contacts_lost",
+    "contacts_gained",
+    "delta_hbonds",
+    "ca_displacement",
+    "internal_deformation"
+  ],
+  "feature_list": [
+    "INPUT_MUT_delta_mw",
+    "INPUT_MUT_delta_vol",
+    "INPUT_MUT_delta_hydro",
+    "INPUT_MUT_delta_charge",
+    "INPUT_MUT_delta_polarity",
+    "INPUT_MUT_delta_aromatic",
+    "INPUT_MUT_delta_h_donors",
+    "INPUT_MUT_delta_h_acceptors",
+    "INPUT_MUT_delta_flexibility",
+    "abs_delta_vol",
+    "abs_delta_charge",
+    "charge_inversion",
+    "INPUT_WT_contacts_total",
+    "INPUT_WT_min_dna_dist",
+    "g4_pred_deform",
+    "g4_pred_ca",
+    "g4_prob_loss",
+    "g4_prob_gain",
+    "g4_sigma",
+    "v0_pred_deform",
+    "v0_sigma",
+    "r3_pred_deform",
+    "cf_charge_x_wt_contacts",
+    "cf_vol_x_dna_dist",
+    "cf_hydro_x_prob_loss",
+    "cf_deform_x_prob_loss",
+    "cf_charge_x_prob_loss"
+  ]
+}

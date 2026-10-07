@@ -1,0 +1,8 @@
+control_id,description,R2,MAE,collapsed
+Baseline_Clean_Deployable,Intact clean model,-0.2111,0.9853,False
+Control_1_Randomized_Targets,Targets shuffled across observations,0.0262,0.8457,False
+Control_2_Shuffled_Mutations,Mutation identity shuffled,-0.1417,0.9257,True
+Control_3_Shuffled_Chemistry,All chemistry features shuffled,-0.1084,0.9057,True
+Control_4_Shuffled_Structures,All structural and auxiliary features shuffled,-0.0703,0.8708,True
+Control_5_Pure_Noise,20 Gaussian noise features,-0.1376,0.8858,True
+Control_6_Constant_Mean,Constant mean predictor,0.0,0.8187,True
