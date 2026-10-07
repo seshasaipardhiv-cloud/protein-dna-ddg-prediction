@@ -1,0 +1,13 @@
+modality,protocol,model_name,mean_R2,std_R2,median_R2,ci95_R2_low,ci95_R2_high,mean_MAE,std_MAE,mean_Pearson,ci95_MAE_low,ci95_MAE_high
+Structural_8A_Deformation,Family_Grouped_CV,Model_V0_Canonical,0.2409,0.0,0.2409,0.2409,0.2409,0.8561,0.0,0.5293,,
+Structural_8A_Deformation,Family_Grouped_CV,Model_R3_Ensemble,0.2454,0.0,0.2454,0.2454,0.2454,0.8697,0.0,0.5167,,
+Structural_8A_Deformation,Family_Grouped_CV,Model_G4_Geometry,0.0283,0.0,0.0283,0.0283,0.0283,0.9308,0.0,0.3432,,
+Structural_8A_Deformation,Family_Grouped_CV,Stage24_Router_C_GBDT,0.2605,0.0,0.2605,0.2605,0.2605,0.8857,0.0,0.5268,,
+Structural_8A_Deformation,WT_Complex_CV,Model_V0_Canonical,0.4239,0.0,0.4239,0.4239,0.4239,0.783,0.0,0.6646,,
+Structural_8A_Deformation,WT_Complex_CV,Model_R3_Ensemble,0.5498,0.0,0.5498,0.5498,0.5498,0.6737,0.0,0.7442,,
+Structural_8A_Deformation,WT_Complex_CV,Model_G4_Geometry,0.5053,0.0,0.5053,0.5053,0.5053,0.6882,0.0,0.7242,,
+Structural_8A_Deformation,WT_Complex_CV,Stage24_Router_C_GBDT,0.5206,0.0,0.5206,0.5206,0.5206,0.6885,0.0,0.7235,,
+Affinity_DDG_kcal_per_mol,WT_Complex_Outer_Holdout,Model_A_Chemistry_Only,0.0273,0.0,0.0273,0.0273,0.0273,0.798,0.0,0.1699,0.798,0.798
+Affinity_DDG_kcal_per_mol,WT_Complex_Outer_Holdout,Model_B_Chem_Plus_V0,0.0374,0.0,0.0374,0.0374,0.0374,0.8574,0.0,0.2314,0.8574,0.8574
+Affinity_DDG_kcal_per_mol,WT_Complex_Outer_Holdout,Model_C_Chem_Plus_G4,-0.0902,0.0,-0.0902,-0.0902,-0.0902,0.8855,0.0,0.1587,0.8855,0.8855
+Affinity_DDG_kcal_per_mol,WT_Complex_Outer_Holdout,Model_D_Chem_Plus_Ensemble,-0.0042,0.0,-0.0042,-0.0042,-0.0042,0.858,0.0,0.2381,0.858,0.858

@@ -1,0 +1,6 @@
+ranking_model,total_evaluated_pairs,pairwise_accuracy,mean_intra_complex_kendall_tau,mean_intra_complex_spearman_rho
+Random_Guess_Baseline,242,0.4091,-0.2159,-0.2113
+Model_A_Chemistry_Only,242,0.5124,0.1007,0.1102
+Model_B_Chem_Plus_V0,242,0.562,-0.1564,-0.1529
+Model_C_Chem_Plus_G4,242,0.6281,0.1375,0.162
+Model_E_Pairwise_RankNet_G4,242,0.3347,-0.3589,-0.4155
