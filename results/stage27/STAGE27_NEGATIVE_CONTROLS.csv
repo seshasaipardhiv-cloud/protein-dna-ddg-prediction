@@ -1,0 +1,8 @@
+control_id,description,R2,MAE,collapsed
+Baseline_Contaminated,Intact Stage 26 candidate,0.5966,0.4885,False
+Control_A_Randomized_Targets,Target ddG shuffled across observations,-0.1208,0.9519,True
+Control_B_Shuffled_Mutations,Chemistry and mutation features permuted,0.4923,0.5659,False
+Control_C_Shuffled_Structures,All structural and geometry features permuted,0.3052,0.6236,False
+Control_D_Randomized_Families,Family labels randomized,0.5966,0.4885,False
+Control_E_Pure_Noise_Features,20 uncorrelated Gaussian random features,-0.1892,0.9196,True
+Control_F_Dummy_Constant_Mean,Constant mean predictor,0.0,0.8187,True

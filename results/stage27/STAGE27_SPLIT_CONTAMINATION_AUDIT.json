@@ -1,0 +1,223 @@
+{
+  "audit_name": "Stage 27 Train/Test Split Contamination Forensic Audit",
+  "cohort_size": 175,
+  "unique_biological_mutations": 112,
+  "unique_wt_complexes": 54,
+  "protocols_audited": {
+    "Stage26_Familiar_Mutation_CV": {
+      "description": "5-Fold cross-validation with random row shuffling on 175 co-crystal pairs",
+      "verdict": "COMPROMISED_BY_HOMODIMER_CHAIN_LEAKAGE",
+      "total_cross_fold_mutation_leakage_events": 65,
+      "is_valid_independent_evaluation": false,
+      "folds": [
+        {
+          "fold": 0,
+          "train_size": 140,
+          "test_size": 35,
+          "pair_id_overlap": 0,
+          "biological_mutation_overlap_count": 12,
+          "biological_mutation_overlap_keys": [
+            "3NCI_A_567.0_Y_A",
+            "3HT3_A_713.0_P_V",
+            "3SUO_A_567.0_A_Y",
+            "1PNR_A_55.0_K_A",
+            "3HT3_D_713.0_P_V",
+            "4IVZ_F_37.0_F_Y",
+            "1BDV_D_10.0_V_F",
+            "3QNO_A_567.0_A_Y",
+            "1JH9_A_147.0_R_W",
+            "3QNN_A_567.0_A_Y",
+            "2I9K_A_124.0_A_F",
+            "3UFD_E_37.0_Y_F"
+          ],
+          "wt_complex_overlap_count": 18,
+          "status": "FATAL_MUTATION_LEAKAGE"
+        },
+        {
+          "fold": 1,
+          "train_size": 140,
+          "test_size": 35,
+          "pair_id_overlap": 0,
+          "biological_mutation_overlap_count": 14,
+          "biological_mutation_overlap_keys": [
+            "3NHG_A_565.0_G_S",
+            "3NCI_A_567.0_Y_A",
+            "3HT3_A_713.0_P_V",
+            "3HT3_D_713.0_P_V",
+            "1BDI_A_55.0_K_A",
+            "1BDH_A_55.0_A_K",
+            "1BDV_D_10.0_V_F",
+            "3LZI_A_567.0_A_Y",
+            "1JH9_A_147.0_R_W",
+            "1JFS_A_147.0_F_W",
+            "3SUP_A_567.0_A_Y",
+            "3QNN_A_567.0_A_Y",
+            "2I9K_A_124.0_A_F",
+            "1JFT_A_147.0_A_W"
+          ],
+          "wt_complex_overlap_count": 22,
+          "status": "FATAL_MUTATION_LEAKAGE"
+        },
+        {
+          "fold": 2,
+          "train_size": 140,
+          "test_size": 35,
+          "pair_id_overlap": 0,
+          "biological_mutation_overlap_count": 13,
+          "biological_mutation_overlap_keys": [
+            "3NHG_A_565.0_G_S",
+            "3HT3_A_713.0_P_V",
+            "3SUO_A_567.0_A_Y",
+            "3NDK_A_567.0_A_Y",
+            "3UFD_A_37.0_Y_F",
+            "1BDH_A_55.0_A_K",
+            "3LZI_A_567.0_A_Y",
+            "1BDV_B_10.0_V_F",
+            "3QNO_A_567.0_A_Y",
+            "1JH9_A_147.0_R_W",
+            "3QNN_A_567.0_A_Y",
+            "2I9K_A_124.0_A_F",
+            "3LZJ_A_567.0_A_Y"
+          ],
+          "wt_complex_overlap_count": 21,
+          "status": "FATAL_MUTATION_LEAKAGE"
+        },
+        {
+          "fold": 3,
+          "train_size": 140,
+          "test_size": 35,
+          "pair_id_overlap": 0,
+          "biological_mutation_overlap_count": 14,
+          "biological_mutation_overlap_keys": [
+            "3NHG_A_565.0_G_S",
+            "3NCI_A_567.0_Y_A",
+            "3NDK_A_567.0_A_Y",
+            "3UFD_A_37.0_Y_F",
+            "4IVZ_A_37.0_F_Y",
+            "3SQ2_A_567.0_Y_A",
+            "4IVZ_F_37.0_F_Y",
+            "1BDH_A_55.0_A_K",
+            "3LZI_A_567.0_A_Y",
+            "1BDV_B_10.0_V_F",
+            "3QNO_A_567.0_A_Y",
+            "1BDI_A_55.0_K_A",
+            "3LZJ_A_567.0_A_Y",
+            "1JFT_A_147.0_A_W"
+          ],
+          "wt_complex_overlap_count": 21,
+          "status": "FATAL_MUTATION_LEAKAGE"
+        },
+        {
+          "fold": 4,
+          "train_size": 140,
+          "test_size": 35,
+          "pair_id_overlap": 0,
+          "biological_mutation_overlap_count": 12,
+          "biological_mutation_overlap_keys": [
+            "3NCI_A_567.0_Y_A",
+            "1PNR_A_55.0_K_A",
+            "3NDK_A_567.0_A_Y",
+            "4IVZ_A_37.0_F_Y",
+            "3UFD_A_37.0_Y_F",
+            "3SQ2_A_567.0_Y_A",
+            "1BDH_A_55.0_A_K",
+            "1JFT_A_147.0_A_W",
+            "1JFS_A_147.0_F_W",
+            "3SUP_A_567.0_A_Y",
+            "3LZJ_A_567.0_A_Y",
+            "3UFD_E_37.0_Y_F"
+          ],
+          "wt_complex_overlap_count": 20,
+          "status": "FATAL_MUTATION_LEAKAGE"
+        }
+      ]
+    },
+    "Holdout_A_Complex": {
+      "description": "5-Fold GroupKFold strictly partitioned by WT_PDB",
+      "verdict": "CLEAN_UNSEEN_COMPLEX_PARTITION",
+      "folds": [
+        {
+          "fold": 0,
+          "train_size": 140,
+          "test_size": 35,
+          "biological_mutation_overlap": 0,
+          "wt_complex_overlap": 0,
+          "status": "CLEAN"
+        },
+        {
+          "fold": 1,
+          "train_size": 140,
+          "test_size": 35,
+          "biological_mutation_overlap": 0,
+          "wt_complex_overlap": 0,
+          "status": "CLEAN"
+        },
+        {
+          "fold": 2,
+          "train_size": 140,
+          "test_size": 35,
+          "biological_mutation_overlap": 0,
+          "wt_complex_overlap": 0,
+          "status": "CLEAN"
+        },
+        {
+          "fold": 3,
+          "train_size": 140,
+          "test_size": 35,
+          "biological_mutation_overlap": 0,
+          "wt_complex_overlap": 0,
+          "status": "CLEAN"
+        },
+        {
+          "fold": 4,
+          "train_size": 140,
+          "test_size": 35,
+          "biological_mutation_overlap": 0,
+          "wt_complex_overlap": 0,
+          "status": "CLEAN"
+        }
+      ]
+    },
+    "Holdout_B_Family": {
+      "description": "5-Fold GroupKFold strictly partitioned by structural family cluster",
+      "verdict": "CLEAN_UNSEEN_FAMILY_PARTITION",
+      "folds": [
+        {
+          "fold": 0,
+          "train_size": 77,
+          "test_size": 98,
+          "family_cluster_overlap": 0,
+          "status": "CLEAN"
+        },
+        {
+          "fold": 1,
+          "train_size": 155,
+          "test_size": 20,
+          "family_cluster_overlap": 0,
+          "status": "CLEAN"
+        },
+        {
+          "fold": 2,
+          "train_size": 156,
+          "test_size": 19,
+          "family_cluster_overlap": 0,
+          "status": "CLEAN"
+        },
+        {
+          "fold": 3,
+          "train_size": 156,
+          "test_size": 19,
+          "family_cluster_overlap": 0,
+          "status": "CLEAN"
+        },
+        {
+          "fold": 4,
+          "train_size": 156,
+          "test_size": 19,
+          "family_cluster_overlap": 0,
+          "status": "CLEAN"
+        }
+      ]
+    }
+  }
+}

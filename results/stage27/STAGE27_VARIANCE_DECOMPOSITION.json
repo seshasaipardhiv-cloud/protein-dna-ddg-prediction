@@ -1,0 +1,23 @@
+{
+  "audit_name": "Target Variance ANOVA Decomposition",
+  "cohort_175_cocrystal": {
+    "N": 175,
+    "n_groups": 54,
+    "SST": 286.01,
+    "SSB": 282.6711,
+    "SSW": 3.3389,
+    "between_percentage": 98.83,
+    "within_percentage": 1.17,
+    "interpretation": "98.83% of variance is inter-laboratory complex baseline offset; only 1.17% is true within-complex mutation variance. Unseen-complex holdouts cannot learn complex offsets, bounding uncalibrated scalar R\u00b2."
+  },
+  "cohort_stage76_benchmark": {
+    "N": 976,
+    "n_groups": 93,
+    "SST": 1444.0118,
+    "SSB": 345.1484,
+    "SSW": 1098.8635,
+    "between_percentage": 23.9,
+    "within_percentage": 76.1,
+    "interpretation": "76.10% of variance is within-complex mutation perturbation; 23.90% is between complexes. Models predicting relative mutational effects against a standardized WT anchor succeed."
+  }
+}

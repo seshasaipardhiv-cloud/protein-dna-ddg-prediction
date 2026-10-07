@@ -1,0 +1,7 @@
+step_id,script,accessed_target,purpose,used_for_model_tuning,used_for_model_selection,feedback_severity
+1,001_stage76_forensic_reconstruction.py,Historical Stage 76 benchmark predictions (N=976),Forensic verification of baseline metrics,False,False,BENIGN_BASELINE_VERIFICATION
+2,003_holdout_cohort_assembly.py,"Holdout A, B, and C partitions",Dataset assembly and fold index allocation,False,False,BENIGN_PREPROCESSING
+3,004_experiment_controller.py (Iter 1-10),Holdout A & B true labels across candidate architectures,"Iterative model exploration (Huber, GBDT, Hurdle, L1)",True,True,SEARCH_LOOP_SELECTION_BURDEN
+4,004_experiment_controller.py (Iter 11),Familiar_Mutation_CV true labels across 175 rows,Candidate selection of ExtraTrees model,True,True,CHAMPION_PROMOTION_FROM_EVALUATION_METRIC
+5,006_repeated_validation_bootstrap.py,Familiar_Mutation_CV true labels across 7 seeds,Bootstrap testing of selected champion,False,False,CONFIRMATORY_TESTING
+6,999_stage26_verification.py,Champion prediction metrics & model registry,Automated verification gate checks,False,False,GOVERNANCE_AUDIT

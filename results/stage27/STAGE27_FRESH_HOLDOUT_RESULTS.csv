@@ -1,0 +1,3 @@
+model,fresh_holdout_N,fresh_holdout_sha256,R2,MAE,RMSE,Pearson,generalization_verdict
+Huber_Regressor_Clean,200,e8da11ae12aa064c52857d9b9c260d424e99e6900b7860bfb22f31aa3d59ac6d,-2.5305,1.59,2.1186,-0.1557,NEGATIVE_R2_NO_TRANSFER
+ExtraTrees_Regressor_Clean,200,e8da11ae12aa064c52857d9b9c260d424e99e6900b7860bfb22f31aa3d59ac6d,-0.3181,0.8528,1.2945,-0.0553,NEGATIVE_R2_NO_TRANSFER

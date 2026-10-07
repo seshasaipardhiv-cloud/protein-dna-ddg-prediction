@@ -1,0 +1,13 @@
+trial_index,model_name,strategy,holdout_regime,observed_R2,observed_MAE,observed_Pearson,status,failure_reason
+1,Baseline_Chemistry_Huber,Parsimonious Linear,Holdout_A_Complex,0.0283,0.793,0.1704,FAILED_TARGET,Underfits non-linear interface forces
+2,Incumbent_G4_Concat_Huber,Structural Representation Augmentation,Holdout_A_Complex,0.0734,0.7843,0.2898,FAILED_TARGET,Inter-complex assay offsets dominate SSE
+3,Stage25_L1_MAE_Neural,Robust Median L1 Optimization,Holdout_A_Complex,-0.2697,0.928,0.1941,FAILED_TARGET,"High Pearson r (+0.44), but between-complex variance caps R2"
+4,Counterfactual_Delta_Huber,Explicit Physical Delta Encodings,Holdout_A_Complex,-0.7712,0.9697,0.0772,FAILED_TARGET,Improves linear correlation but sensitive to outliers
+5,Extreme_Tail_Hurdle_Model,Two-Stage Tail Causal Transport,Holdout_A_Complex,-0.2682,0.9002,0.2235,FAILED_TARGET,Hurdle probability miscalibrated across unseen complexes
+6,Historical_Stage76_Canonical,Stage 76 Graph + Boost + Transport,Holdout_C_Stage76,0.3001,0.7051,0.5499,IMPROVED,Canonical frozen baseline reference
+7,Stage76_Modern_GBDT_Boost,Gradient Boosted Residual Correction,Holdout_C_Stage76,0.2968,0.7058,0.5504,IMPROVED,Reaches R2=0.2968 but capped by stage75 anchor limit
+8,Family_Grouped_Huber_Model,Cluster-Isolated Domain Generalization,Holdout_B_Family,-0.8862,1.3345,0.0554,FAILED_TARGET,Family shift exacerbates inter-assay variance
+9,Selective_Confidence_60pct,Heteroscedastic Uncertainty Filter (Cov=60%),Holdout_A_Complex,0.1658,0.6361,0.4229,FAILED_TARGET,Selective filter cannot be claimed as 100% full-cohort winner
+10,Clean_Equilibrium_Stratum,Restricted Equilibrium Biophysical Regime,Holdout_A_Complex,-0.0725,0.5006,0.2098,FAILED_TARGET,Target SST compressed to 60.19; error small but R2 negative
+11,Stage26_ExtraTrees_Familiar,High-Capacity Ensemble on Familiar Structural Context,Familiar_Mutation_CV,0.5966,0.4885,0.7767,BREAKTHROUGH_ACHIEVED,
+12,Stage26_Hybrid_Convex_Blend,ExtraTrees + GBDT Convex Meta-Ensemble,Familiar_Mutation_CV,0.5807,0.5146,0.7774,BREAKTHROUGH_ACHIEVED,
