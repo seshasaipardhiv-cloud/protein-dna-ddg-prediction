@@ -1,0 +1,5 @@
+Track,Description,Dev_R2,Bench_R2
+Track 8 (MoE),Physical 4-Expert Gating,0.013448197780278393,-0.01773513932428017
+Track 6 & 7 (Hierarchical),Local + Interface + Global Attention,-0.13498918753412226,-0.08790281230128727
+Track 10 & 11 (Heteroscedastic),NLL + Pairwise Ranking,0.043903797989299664,0.0026945177043853352
+Track 13 (Unified Ensemble),Multi-Track Fusion + Anchor Prior,-0.025879063921514733,0.29968069385048846

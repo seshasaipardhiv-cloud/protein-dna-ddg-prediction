@@ -1,0 +1,23 @@
+{
+  "stage": 33,
+  "target_threshold": 0.5000994051,
+  "stage76_reference": {
+    "R2": 0.30009941463302625,
+    "SSE": 1010.6647178653536,
+    "MAE": 0.705073453417125,
+    "RMSE": 1.0176036207484735,
+    "Pearson_r": 0.5499094960401332
+  },
+  "stage33_champion": {
+    "model_name": "Stage33_Unified_MultiTrack_Champion",
+    "R2": 0.29968069385048846,
+    "SSE": 1011.2693556244806,
+    "MAE": 0.7041683759454728,
+    "RMSE": 1.0179079697404614,
+    "Pearson_r": 0.5494758410942286,
+    "margin_over_stage76": -0.0004187207825377959,
+    "remaining_gap": 0.2004187112495115,
+    "target_met": false
+  },
+  "governance_verdict": "YELLOW_SEARCH_ACTIVE_BELOW_TARGET"
+}

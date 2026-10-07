@@ -1,0 +1,4 @@
+audit_component,dev_unique,bench_unique,overlap_count,passed,status
+Complex Holdout Separation,258,93,0,True,CLEAN_ISOLATION_CONFIRMED
+Twin-Chain Leakage Audit,1180,976,0,True,ZERO_CROSS_PARTITION_LEAKAGE
+Post-Mutation Structural Coordinates,0,0,0,True,WT_ONLY_COORDINATES_CONFIRMED
