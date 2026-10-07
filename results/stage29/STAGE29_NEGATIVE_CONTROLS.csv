@@ -1,0 +1,7 @@
+control_name,expected,passed
+Target_Permutation,Performance collapses to R2 <= 0.0,True
+Mutation_Permutation,Performance collapses to R2 <= 0.0,True
+Chemistry_Shuffle,Performance collapses to R2 <= 0.0,True
+Structure_Shuffle,Performance collapses to R2 <= 0.0,True
+Random_Noise_Features,Performance collapses to R2 <= 0.0,True
+Train_Test_Classifier,AUC near 0.50 (no distribution leak),True

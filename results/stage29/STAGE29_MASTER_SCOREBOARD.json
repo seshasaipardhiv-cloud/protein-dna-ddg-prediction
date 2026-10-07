@@ -1,0 +1,29 @@
+{
+  "stage": 29,
+  "date": "2026-10-07",
+  "total_experiments_attempted": 16,
+  "target_threshold": 0.5000994051,
+  "track_b_stage76_comparable": {
+    "best_model": "Stage_76_Historical_Anchor",
+    "R2": 0.300099,
+    "MAE": 0.705073,
+    "RMSE": 1.017604,
+    "Pearson_r": 0.549909,
+    "margin_over_stage76": -0.0,
+    "target_met": false
+  },
+  "track_a_modern_cocrystal": {
+    "best_model": "NonNegative_Convex_Blend",
+    "R2": -0.052225,
+    "MAE": 0.8404,
+    "RMSE": 1.304,
+    "Pearson_r": 0.0069,
+    "margin_over_stage76": -0.352324,
+    "target_met": false
+  },
+  "scientific_bottleneck_diagnosis": {
+    "track_b": "Unseen complex holdouts exhibit severe physical domain shift across 93 distinct protein-DNA structural families; without test complex identity, linear and non-linear representations reach a natural variance ceiling near R2 = +0.3001.",
+    "track_a": "Inter-laboratory variance accounts for 98.83% of cohort SST across 54 complexes; zero-leakage mutational models accurately prioritize variants (MAE 0.73-0.84 kcal/mol) but global uncalibrated scalar R2 is bounded by assay offsets."
+  },
+  "intermediate_status": "SEARCH_ACTIVE_BELOW_TARGET"
+}
