@@ -1,0 +1,4 @@
+track,exp_id,bench_R2,bench_SSE,bench_MAE,bench_Pearson,error_correlation_with_s76
+TrackA_B_ESM_ZeroShot,EXP34_01_ESM_Standalone,0.224488,1119.8489,0.752899,0.474866,0.8711
+TrackG_H_CrossModal_Transformer,EXP34_02_CrossModal_Transformer,0.451764,791.6586,0.625636,0.677587,0.865
+TrackP_Residual_Foundation_Fusion,EXP34_03_Foundation_Fusion_Champion,0.306757,1001.0505,0.702695,0.555711,0.9999
