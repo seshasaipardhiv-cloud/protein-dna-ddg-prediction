@@ -1,0 +1,30 @@
+{
+  "stage": 38,
+  "target_threshold": 0.5000994051,
+  "stage76_reference": {
+    "R2": 0.30009941463302625,
+    "SSE": 1010.6647178653536,
+    "MAE": 0.705073453417125,
+    "RMSE": 1.0176036207484735,
+    "Pearson_r": 0.5499094960401332,
+    "Spearman_rho": 0.6012324517639135
+  },
+  "stage37_reference": {
+    "R2": 0.345286,
+    "SSE": 945.4152
+  },
+  "stage38_champion": {
+    "model_name": "Stage38_NCC_Net_Champion",
+    "R2": 0.3565087635016311,
+    "SSE": 929.2089513590795,
+    "MAE": 0.6971616944238976,
+    "RMSE": 0.9757347753371997,
+    "Pearson_r": 0.6003953921520323,
+    "Spearman_rho": 0.630981018381718,
+    "margin_over_stage76": 0.056409348868604825,
+    "margin_over_stage37": 0.011222763501631094,
+    "remaining_gap": 0.14359064159836887,
+    "target_met": false
+  },
+  "governance_verdict": "YELLOW_SEARCH_ACTIVE_BELOW_TARGET"
+}

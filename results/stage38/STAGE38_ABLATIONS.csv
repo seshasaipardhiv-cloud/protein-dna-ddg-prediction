@@ -1,0 +1,6 @@
+Ablation,R2,SSE,dSSE_vs_S76
+Full NCC-Net Champion,0.356509,929.209,-81.4558
+Without Cavity Penalty (HCP),0.349732,938.9952,-71.6695
+Without Clash Penalty (ECP),0.355189,931.1148,-79.5499
+Without Slope Scaling (Stage 37 MBI),0.345286,945.4152,-65.2495
+Anchor Only (Stage 76 Frozen),0.300099,1010.6647,0.0
