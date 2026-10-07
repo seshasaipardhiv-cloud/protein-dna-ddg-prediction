@@ -1,0 +1,16 @@
+{
+  "track": "Track_B_Stage76_Comparable",
+  "anchor_champion": "Stage_76_Historical_Anchor",
+  "anchor_R2": 0.300099,
+  "anchor_MAE": 0.705073,
+  "anchor_RMSE": 1.017604,
+  "anchor_Pearson": 0.549909,
+  "mae_champion": "CORAL_Domain_Alignment_Ridge",
+  "mae_champion_R2": 0.2995,
+  "mae_champion_MAE": 0.7024,
+  "mae_champion_RMSE": 1.018,
+  "mae_champion_Pearson": 0.5482,
+  "evaluation": "93-Complex Unseen Holdout (N=976)",
+  "features": "Counterfactual Mechanism Graph + CORAL Representation Alignment",
+  "status": "TRACK_B_DUAL_CHAMPION_CHECKPOINT"
+}

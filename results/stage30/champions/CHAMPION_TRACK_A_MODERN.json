@@ -1,0 +1,11 @@
+{
+  "track": "Track_A_Modern_CoCrystal",
+  "model_name": "Convex_Consensus_Blend_Huber_SVR",
+  "R2": -0.0241,
+  "MAE": 0.8294,
+  "RMSE": 1.2865,
+  "Pearson": 0.0618,
+  "evaluation": "5-Fold GroupKFold on biological_mutation_key (N=175)",
+  "features": "Clean Pre-Experimental Manifest (27 features)",
+  "status": "TRACK_A_CHAMPION_CHECKPOINT"
+}

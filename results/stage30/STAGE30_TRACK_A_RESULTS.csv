@@ -1,0 +1,11 @@
+hypothesis_id,model_name,n_features,R2,MAE,RMSE,Pearson_r,Spearman_rho,target_met
+A01,Parsimonious_Ridge_Baseline,9,-0.172659,0.950146,1.384387,-0.090109,-0.044583,False
+A02,Huber_Chemistry_WT_Context,11,-0.070806,0.83415,1.3229,-0.0331,0.087871,False
+A03,SVR_Biophysical_RBF,14,-0.043451,0.870676,1.305893,0.148505,0.160635,False
+A04,Regularized_ExtraTrees_Forest,27,-0.089692,0.865591,1.334515,0.071947,-0.012832,False
+A05,Quantile_HistGB_Regressor,27,-0.089304,0.868315,1.334277,-0.14047,-0.087339,False
+A06,Monotonic_GBDT_Biophysics,14,-0.046002,0.858271,1.307488,-0.062197,-0.122706,False
+A07,Deep_MLP_Weight_Decay,11,-0.193721,0.905103,1.396764,-0.247023,-0.172186,False
+A08,CFTensor_Ridge_Direct,5,-0.172731,0.947135,1.384429,-0.108174,-0.1739,False
+A09,OOF_Residual_Stacking_Huber,16,-0.097359,0.851675,1.339202,-0.071859,0.040848,False
+A10,Convex_Consensus_Blend_Huber_SVR,27,-0.024099,0.829389,1.293727,0.061807,0.096137,False
