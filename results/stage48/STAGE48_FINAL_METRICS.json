@@ -1,0 +1,34 @@
+{
+  "stage": 48,
+  "target_threshold": 0.5000994051,
+  "stage76_reference": {
+    "R2": 0.30009941463302625,
+    "SSE": 1010.6647178653536,
+    "SST": 1444.0118196721312,
+    "MAE": 0.705073453417125,
+    "RMSE": 1.0176036207484735,
+    "Pearson_r": 0.5499094960401333,
+    "Spearman_rho": 0.6012324517639135
+  },
+  "previous_stage47_peak": 0.336863,
+  "stage48_mdq_tpn_champion": {
+    "model_name": "Stage48_Full_MDQ_EGNN_TPN_Champion",
+    "protocol": "SINGLE_SAMPLE_INDUCTIVE",
+    "R2": 0.3369051475212549,
+    "SSE": 957.5168045430561,
+    "MAE": 0.7045108018507747,
+    "RMSE": 0.9904858907307755,
+    "Pearson_r": 0.5814011266037842,
+    "Spearman_rho": 0.6258898886327703,
+    "delta_r2_vs_s76": 0.03680573288822864,
+    "delta_r2_vs_s47": 4.2147521254864984e-05,
+    "delta_r2_vs_s46": 0.0003251475212548982,
+    "delta_r2_vs_s45": 0.0009231475212548856,
+    "delta_r2_vs_s43": 0.003517147521254871,
+    "antisymmetry_conserved": true,
+    "transitivity_conserved": true,
+    "self_test_passed": true
+  },
+  "governance_verdict": "TARGET_NOT_ACHIEVED \u2014 PERSISTENT RESEARCH CONTINUES",
+  "clean_gap_remaining": 0.16319425757874506
+}
