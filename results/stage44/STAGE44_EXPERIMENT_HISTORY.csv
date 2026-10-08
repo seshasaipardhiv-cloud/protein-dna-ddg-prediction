@@ -1,0 +1,6 @@
+exp_id,desc,dev_r2,bench_r2,bench_sse
+EXP_01_BASE,Stage 76 Frozen Anchor,0.139644,0.300099,1010.6647
+EXP_02_ESM,ESM-2 Multi-Component Potential,0.141512,0.327433,971.1948
+EXP_03_EARG,Edge-Aware Relational Graph Potential,0.148017,0.30081,1009.639
+EXP_04_EARG_ESM,EARG + ESM State Potential,0.148017,0.323973,976.1914
+EXP_05_CHAMPION,Full EARG-TPN Inductive Model,0.150264,0.334109,961.5549

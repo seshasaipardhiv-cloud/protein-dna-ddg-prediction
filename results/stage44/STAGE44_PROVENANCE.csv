@@ -1,0 +1,8 @@
+feature_family,source_artifact,modality,zero_leakage_status,notes
+Historical Anchor (y_stage76),results/stage30/STAGE30_STAGE76_BENCH.parquet,Multi-stage hierarchical ensemble,PASS - Frozen Anchor,Historical benchmark anchor evaluated under zero-shot complex split
+ESM-2 Multi-Component Representation,data/processed/esm_embeddings.npz,"ESM-2 650M representation norm, cosine similarity, Hadamard coupling",PASS - Pre-experimental foundation model,Derived strictly from WT and in silico mutated sequence without target access
+Relational Phosphate-Residue Edge,artifacts/stage102/STAGE102_FEATURES.parquet,"Electrostatic field, Debye-Huckel potential, phosphate distance",PASS - Wild-type interface geometry,Relational Coulombic edge between mutated residue and DNA backbone
+Relational Base-Residue Edge,artifacts/stage102/STAGE102_FEATURES.parquet,"Base proximity, groove width, groove deformation",PASS - Wild-type crystal geometry,Relational major/minor groove contact and hydrogen bond edge
+Relational Interfacial Hydration Shell Edge,artifacts/stage102/STAGE102_FEATURES.parquet,"Water-DNA bridges, 2-hop water paths, clustering, hydration density",PASS - Crystallographic interface hydration,Relational edge connecting residue to interfacial water bridge network
+DNA Duplex Mechanical Strain Edge,artifacts/stage102/STAGE102_FEATURES.parquet,"Duplex roll, twist, curvature, phosphate spacing, deformation energy",PASS - Wild-type DNA geometry,Relational edge capturing intra-DNA conformational flexibility
+In Silico Counterfactual Thermodynamic States,Synthesized per-query at inference time,Thermodynamic State Potential: F(S_MUT | C) - F(S_WT | C),PASS - Zero test partner access,Counterfactual states generated strictly from single input query
