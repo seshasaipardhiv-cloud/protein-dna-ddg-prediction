@@ -1,0 +1,6 @@
+feature_family,source_artifact,modality,zero_leakage_status,notes
+Historical Anchor (y_stage76),results/stage30/STAGE30_STAGE76_BENCH.parquet,Multi-stage hierarchical ensemble,PASS - Frozen Anchor,Historical benchmark anchor evaluated under zero-shot complex split
+ESM-2 Foundation Representation,data/processed/esm_embeddings.npz,ESM-2 650M representation norm perturbation,PASS - Pre-experimental foundation model,Derived strictly from WT and in silico mutated sequence without target access
+DNA Mechanical & Structural Fields,artifacts/stage102/STAGE102_FEATURES.parquet,"Duplex roll, twist, curvature, phosphate spacing",PASS - Wild-type DNA geometry,Derived from pre-experimental wild-type PDB coordinates
+Interfacial Hydration Network,artifacts/stage102/STAGE102_FEATURES.parquet,"Water clustering, 2-hop water bridges, density",PASS - Crystallographic interface hydration,Computed from WT crystal waters
+In Silico Counterfactual States,Synthesized per-query at inference time,Thermodynamic State Potential: F(S_MUT) - F(S_WT),PASS - Zero test partner access,Counterfactual states generated strictly from single input query

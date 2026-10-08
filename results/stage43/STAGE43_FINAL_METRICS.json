@@ -1,0 +1,31 @@
+{
+  "stage": 43,
+  "target_threshold": 0.5000994051,
+  "stage76_reference": {
+    "R2": 0.30009941463302625,
+    "SSE": 1010.6647178653536,
+    "SST": 1444.0118196721312,
+    "MAE": 0.705073453417125,
+    "RMSE": 1.0176036207484735,
+    "Pearson_r": 0.5499094960401333,
+    "Spearman_rho": 0.6012324517639135
+  },
+  "previous_stage32_peak": 0.301383,
+  "stage43_tpn_champion": {
+    "model_name": "Stage43_Full_TPN_Champion",
+    "protocol": "SINGLE_SAMPLE_INDUCTIVE",
+    "R2": 0.3333882826113288,
+    "SSE": 962.5951990411795,
+    "MAE": 0.7109817489240523,
+    "RMSE": 0.993109043755062,
+    "Pearson_r": 0.5794413917757133,
+    "Spearman_rho": 0.6200151452572005,
+    "delta_r2_vs_s76": 0.03328886797830255,
+    "delta_r2_vs_s32": 0.03200528261132879,
+    "antisymmetry_conserved": true,
+    "transitivity_conserved": true,
+    "self_test_passed": true
+  },
+  "governance_verdict": "TARGET_NOT_ACHIEVED \u2014 PERSISTENT RESEARCH CONTINUES",
+  "clean_gap_remaining": 0.16671112248867115
+}

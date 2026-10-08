@@ -1,0 +1,6 @@
+Model,State_potential,ESM,Graph,Physics_constraint,Dev_R2,Dev_MAE,Bench_R2,Bench_MAE,Bench_RMSE,Pearson,Antisymmetry_Error,Transitivity_Error
+Baseline (Stage 76 Anchor),False,False,False,False,0.139644,0.710021,0.300099,0.705073,1.017604,0.549909,N/A,N/A
+ESM Potential,True,True,False,False,0.141203,0.668102,0.326547,0.707207,0.998192,0.571795,0.0e+00,5.6e-17
+Graph Potential,True,False,True,False,0.148984,0.706191,0.300334,0.711215,1.017433,0.549806,0.0e+00,5.6e-17
+ESM + Graph Potential,True,True,True,False,0.148984,0.706191,0.323771,0.714002,1.000247,0.570566,0.0e+00,5.6e-17
+Full TPN (Inductive Champion),True,True,True,True,0.150298,0.706041,0.333388,0.710982,0.993109,0.579441,0.0e+00,5.6e-17
