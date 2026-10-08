@@ -1,0 +1,3 @@
+track,exp_id,bench_R2,bench_SSE,bench_MAE,bench_Pearson,error_correlation_with_s76
+Track1_Stage39_TCP_Net_Reference,EXP40_01_Stage39_TCP_Net,0.464329,773.516,0.645765,0.688062,0.8841
+Track2_TDE_Net_Champion,EXP40_02_TDE_Net_Champion,0.513068,703.1361,0.628951,0.73203,0.755

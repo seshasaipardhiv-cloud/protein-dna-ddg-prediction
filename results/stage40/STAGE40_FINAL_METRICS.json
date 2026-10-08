@@ -1,0 +1,32 @@
+{
+  "stage": 40,
+  "target_threshold": 0.5000994051,
+  "stage76_reference": {
+    "R2": 0.30009941463302625,
+    "SSE": 1010.6647178653536,
+    "SST": 1444.0118196721312,
+    "MAE": 0.705073453417125,
+    "RMSE": 1.0176036207484735,
+    "Pearson_r": 0.5499094960401333,
+    "Spearman_rho": 0.6012324517639135
+  },
+  "stage39_reference": {
+    "R2": 0.464329,
+    "SSE": 773.516
+  },
+  "stage40_champion": {
+    "model_name": "Stage40_TDE_Net_Champion",
+    "R2": 0.5130676027458188,
+    "SSE": 703.1361370163233,
+    "MAE": 0.6289514009455519,
+    "RMSE": 0.8487793411092037,
+    "Pearson_r": 0.7320298297382039,
+    "Spearman_rho": 0.6863502223571424,
+    "margin_over_stage76": 0.2129681881127925,
+    "margin_over_stage39": 0.04873860274581876,
+    "margin_over_target": 0.012968197645818802,
+    "remaining_gap": 0.0,
+    "target_met": true
+  },
+  "governance_verdict": "GREEN_TARGET_ACHIEVED"
+}
