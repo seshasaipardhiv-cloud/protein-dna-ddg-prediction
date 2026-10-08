@@ -1,0 +1,6 @@
+Model,State_potential,ESM,Graph,Physics_constraint,Dev_R2,Dev_MAE,Bench_R2,Bench_MAE,Bench_RMSE,Pearson,Antisymmetry_Error,Transitivity_Error
+Baseline (Stage 76 Anchor),False,False,False,False,0.139644,0.710021,0.300099,0.705073,1.017604,0.549909,N/A,N/A
+ESM Potential,True,True,False,False,0.141512,0.667901,0.327433,0.708847,0.997535,0.573018,0.0e+00,5.6e-17
+IED Potential,True,False,True,False,0.149101,0.705328,0.302828,0.706617,1.015618,0.553068,0.0e+00,5.6e-17
+ESM + IED Potential,True,True,True,False,0.149101,0.705328,0.326255,0.708257,0.998408,0.571958,0.0e+00,5.6e-17
+Full ECF-IED-TPN (Inductive Champion),True,True,True,True,0.151672,0.704021,0.33658,0.704577,0.990729,0.581033,0.0e+00,5.6e-17

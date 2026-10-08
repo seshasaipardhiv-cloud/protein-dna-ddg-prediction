@@ -1,0 +1,11 @@
+{
+  "stage": 46,
+  "governance_standard": "CLEAN_ROOM_INDUCTIVE_ZERO_LEAKAGE",
+  "complex_overlap": 0,
+  "mutation_signature_overlap": 0,
+  "benchmark_label_peeking_prohibited": true,
+  "all_hyperparameters_dev_derived": true,
+  "inference_protocol": "SINGLE_SAMPLE_INDUCTIVE",
+  "batch_pairing_permitted": false,
+  "verdict": "PASS"
+}
