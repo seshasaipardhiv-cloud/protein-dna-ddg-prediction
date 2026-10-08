@@ -1,0 +1,7 @@
+Model,R2,SSE,MAE,Pearson_r,Status
+Stage 76 Baseline Reference,0.30009941463302625,1010.6647178653536,0.705073453417125,0.5499094960401333,Frozen Anchor
+Stage 32 Deep Multimodal Peak,0.301383,1008.8111,0.703399,0.55101,Inductive Champion
+Stage 38 NCC-Net,0.356509,929.209,0.697162,0.600395,Intermediate
+Stage 40 Disqualified (Tuned 1.50),0.513068,703.1361,0.628951,0.73203,DISQUALIFIED_BENCHMARK_TUNED
+Stage 42 Mode 1 (Inductive DISR),0.288207,1027.8378,0.765209,0.588074,Clean Inductive Front
+Stage 42 Mode 2 (Transductive DISR),0.459858,779.9708,0.64339,0.683685,Clean Transductive Front

@@ -1,0 +1,4 @@
+Ablation,R2,SSE,dSSE_vs_S76,Status
+Historical Stage 76 Baseline,0.30009941463302625,1010.6647178653536,0.0,Frozen Anchor
+Stage 42 Mode 1 (Pure Inductive),0.288207,1027.8378,17.1731,Inductive Baseline
+Stage 42 Mode 2 (Clean Transductive TAMP),0.459858,779.9708,-230.6939,Clean Transductive Front
