@@ -1,0 +1,6 @@
+exp_id,desc,dev_r2,bench_r2,bench_sse
+EXP_01_BASE,Stage 76 Frozen Anchor,0.139644,0.300099,1010.6647
+EXP_02_ESM,ESM-2 Multi-Component Potential,0.141512,0.327433,971.1948
+EXP_03_ASPN,Atomic Steric & Rotamer Potential,0.149405,0.302511,1007.1829
+EXP_04_ASPN_ESM,ASPN + ESM State Potential,0.149405,0.325756,973.6162
+EXP_05_CHAMPION,Full SE(3)-ASPN Inductive Model,0.152094,0.335982,958.8497

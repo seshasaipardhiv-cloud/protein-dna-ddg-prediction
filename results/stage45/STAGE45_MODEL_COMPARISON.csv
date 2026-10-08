@@ -1,0 +1,9 @@
+Model,R2,SSE,MAE,Pearson_r,Protocol,Status
+Stage 76 Baseline Anchor,0.30009941463302625,1010.6647178653536,0.705073453417125,0.5499094960401333,Single-sample Inductive,Frozen Anchor
+Stage 32 Deep Multimodal Peak,0.301383,1008.8111,0.703399,0.55101,Single-sample Inductive,Historical Peak
+Stage 43 Full TPN Champion,0.333388,962.5952,0.710982,0.579441,Single-sample Inductive,Stage 43 Peak
+Stage 44 Full EARG-TPN Champion,0.334109,961.5549,0.706922,0.579193,Single-sample Inductive,Stage 44 Peak
+Stage 42 Mode 1 (Inductive),0.288207,1027.8378,0.705886,0.548483,Single-sample Inductive,Clean Inductive Front
+Stage 42 Mode 2 (Transductive TAMP),0.459858,779.9708,0.642145,0.686121,Transductive Batch Pair,NOT DIRECTLY COMPARABLE
+Stage 40 (Disqualified),0.513068,703.1361,0.628951,0.73203,Benchmark-Tuned,DISQUALIFIED
+Stage 45 Full SE(3)-ASPN Champion,0.33598212594291677,958.8496586119888,0.7054365202097075,0.5806484497833589,Single-sample Inductive,NEW INDUCTIVE PEAK
