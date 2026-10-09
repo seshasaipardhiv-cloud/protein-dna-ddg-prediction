@@ -19,6 +19,7 @@ def test_stage44_artifacts_exist():
         "STAGE44_EXTERNAL_OVERLAP_AUDIT.csv",
         "STAGE44_EXPERIMENT_HISTORY.csv",
         "STAGE44_ABLATIONS.csv",
+        "STAGE44_13_ABLATIONS.csv",
         "STAGE44_OOF_PREDICTIONS.parquet",
         "STAGE44_THERMODYNAMIC_CONSTRAINTS.csv",
         "STAGE44_LEAKAGE_AUDIT.json",
@@ -86,3 +87,11 @@ def test_stage44_governance_verdict():
     # but strictly below target. Uncompromising integrity requires declaring TARGET_NOT_ACHIEVED.
     assert metrics["stage44_earg_tpn_champion"]["R2"] < metrics["target_threshold"]
     assert "TARGET_NOT_ACHIEVED" in metrics["governance_verdict"]
+
+def test_stage44_13_point_ablation_matrix():
+    ablations_df = pd.read_csv(RESULTS_DIR / "STAGE44_13_ABLATIONS.csv")
+    assert len(ablations_df) == 13, f"Expected 13 ablations, found {len(ablations_df)}"
+    # Verify required ablation IDs
+    for i in range(1, 14):
+        assert i in ablations_df['Ablation_ID'].values, f"Missing ablation ID {i}"
+
