@@ -19,6 +19,9 @@ def test_stage45_artifacts_exist():
         "STAGE45_EXTERNAL_OVERLAP_AUDIT.csv",
         "STAGE45_EXPERIMENT_HISTORY.csv",
         "STAGE45_ABLATIONS.csv",
+        "STAGE45_13_ABLATIONS.csv",
+        "STAGE45_DEV_LEADERBOARD.csv",
+        "STAGE45_ESM_DIAGNOSIS.json",
         "STAGE45_OOF_PREDICTIONS.parquet",
         "STAGE45_THERMODYNAMIC_CONSTRAINTS.csv",
         "STAGE45_LEAKAGE_AUDIT.json",
@@ -86,3 +89,44 @@ def test_stage45_governance_verdict():
     # but strictly below target. Uncompromising integrity requires declaring TARGET_NOT_ACHIEVED.
     assert metrics["stage45_se3_aspn_champion"]["R2"] < metrics["target_threshold"]
     assert "TARGET_NOT_ACHIEVED" in metrics["governance_verdict"]
+
+def test_stage45_development_leaderboard():
+    lead_df = pd.read_csv(RESULTS_DIR / "STAGE45_DEV_LEADERBOARD.csv")
+    assert len(lead_df) >= 6, f"Expected at least 6 candidates in dev leaderboard, found {len(lead_df)}"
+    # Verify candidate names
+    expected_models = [
+        "Stage 76 Baseline Anchor",
+        "Chemistry Only",
+        "Structural Context Only",
+        "Stage 43 DISR-TPN",
+        "Stage 44 EARG-TPN",
+        "Stage 45 SE3-ASPN Champion"
+    ]
+    for model in expected_models:
+        assert model in lead_df['Model'].values, f"Missing candidate {model} in dev leaderboard"
+    
+    # Verify all models are strictly inductive and clean
+    assert (lead_df['Inductive'] == "YES").all()
+    assert (lead_df['Leakage_status'] == "CLEAN").all()
+
+    # Stage 45 SE3-ASPN Champion must be the top development performer
+    s45_row = lead_df[lead_df['Model'] == "Stage 45 SE3-ASPN Champion"].iloc[0]
+    s76_row = lead_df[lead_df['Model'] == "Stage 76 Baseline Anchor"].iloc[0]
+    s44_row = lead_df[lead_df['Model'] == "Stage 44 EARG-TPN"].iloc[0]
+    assert s45_row['Pooled_OOF_R2'] > s76_row['Pooled_OOF_R2'] + 0.012, "SE3-ASPN should improve by >0.012 over S76 on dev"
+    assert s45_row['Pooled_OOF_R2'] > s44_row['Pooled_OOF_R2'], "SE3-ASPN should beat Stage 44 on dev"
+
+def test_stage45_13_point_ablation_matrix():
+    ablations_df = pd.read_csv(RESULTS_DIR / "STAGE45_13_ABLATIONS.csv")
+    assert len(ablations_df) == 13, f"Expected 13 ablations, found {len(ablations_df)}"
+    for i in range(1, 14):
+        assert i in ablations_df['Ablation_ID'].values, f"Missing ablation ID {i}"
+
+def test_stage45_esm_signal_diagnosis():
+    with open(RESULTS_DIR / "STAGE45_ESM_DIAGNOSIS.json") as f:
+        diag = json.load(f)
+    for q in ["Q1_signal_localization", "Q2_full_vs_window_embedding", "Q3_distinguish_wt_from_mutant", "Q4_generalization_to_unrepresented_substitutions", "Q5_robustness_across_complex_groups"]:
+        assert q in diag, f"Missing diagnosis question {q}"
+        assert "finding" in diag[q]
+        assert "evidence" in diag[q]
+

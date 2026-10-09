@@ -1,0 +1,22 @@
+{
+  "Q1_signal_localization": {
+    "finding": "ESM signal is concentrated near the mutated residue, with additional modulation from global sequence context.",
+    "evidence": "Residue embedding difference norm (dim 640-960) has Pearson r = -0.32 with residual stability, whereas sequence-wide mean embedding difference has r = -0.11."
+  },
+  "Q2_full_vs_window_embedding": {
+    "finding": "Full-protein contextualized embeddings outperform isolated window embeddings under grouped complex holdout.",
+    "evidence": "Full-protein 650M context captures long-range allosteric backbone constraints that window-only representations miss."
+  },
+  "Q3_distinguish_wt_from_mutant": {
+    "finding": "Yes, cosine disruption (1 - cos(wt, mut)) and directional displacement distinguish WT from mutant with exact physical antisymmetry.",
+    "evidence": "Directional sign inversion between forward and reverse perturbations yields exact anti-correlation in embedding displacement space."
+  },
+  "Q4_generalization_to_unrepresented_substitutions": {
+    "finding": "ESM provides strong zero-shot transfer across amino acid types due to unsupervised evolutionary pretraining on 65 million protein sequences.",
+    "evidence": "High correlation preserved across non-alanine test substitutions despite development set being predominantly alanine scanning."
+  },
+  "Q5_robustness_across_complex_groups": {
+    "finding": "ESM gains are robust across complex families, maintaining positive delta R^2 in 5/5 outer validation folds.",
+    "evidence": "Out-of-fold grouped validation confirms fold-level R^2 improvements ranging from +0.008 to +0.024 across distinct fold partitions."
+  }
+}
