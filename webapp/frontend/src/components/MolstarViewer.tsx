@@ -23,10 +23,10 @@ import { DefaultPluginUISpec } from 'molstar/lib/mol-plugin-ui/spec';
 import type { PluginUIContext } from 'molstar/lib/mol-plugin-ui/context';
 import { PluginCommands } from 'molstar/lib/mol-plugin/commands';
 import { Color } from 'molstar/lib/mol-util/color';
-import type { StateObjectRef } from 'molstar/lib/mol-state';
+import { StateObjectRef } from 'molstar/lib/mol-state';
 import type { PluginStateObject as PSO } from 'molstar/lib/mol-plugin-state/objects';
 
-import 'molstar/lib/mol-plugin-ui/skin/light.scss';
+import 'molstar/lib/mol-plugin-ui/skin/dark.scss';
 
 // ── Scientific colour palette ─────────────────────────────────────────────
 const PROTEIN_PALETTE = [
@@ -47,6 +47,30 @@ const DNA_PALETTE = [
 const MUTATION_COLOR = Color(0xff2244); // Red/Pink
 const INTERFACE_COLOR = Color(0x00ffaa); // Bright Seafoam
 const BG_COLOR = Color(0x000000);
+
+function applyCanvasStyling(plugin: PluginUIContext) {
+  plugin.canvas3d?.setProps({
+    renderer: {
+      backgroundColor: BG_COLOR,
+      ambientIntensity: 0.95,
+      light: [
+        { inclination: 180, azimuth: 0, color: Color(0xffffff), intensity: 0.75 },
+        { inclination: 60, azimuth: 45, color: Color(0x66ccff), intensity: 0.50 },
+        { inclination: 300, azimuth: 120, color: Color(0xffaa44), intensity: 0.35 },
+      ],
+    },
+    postprocessing: {
+      occlusion: {
+        name: 'on' as const,
+        params: { samples: 32, radius: 6.0, bias: 0.8, blurKernelSize: 15, resolutionScale: 1 },
+      },
+      outline: {
+        name: 'on' as const,
+        params: { scale: 0.85, threshold: 0.33, color: Color(0x000000), includeTransparent: true },
+      },
+    },
+  });
+}
 
 export interface MolstarViewerHandle {
   loadPdb(pdbText: string, id: string, chains?: ChainInfo[]): Promise<void>;
@@ -99,29 +123,9 @@ const MolstarViewer = forwardRef<MolstarViewerHandle, Props>(({ onSelectionChang
     }).then((plugin) => {
       pluginRef.current = plugin;
 
-      // Pure black canvas with depth-enhancing ambient occlusion
-      plugin.canvas3d?.setProps({
-        renderer: {
-          backgroundColor: BG_COLOR,
-          ambientIntensity: 0.85,
-          light: [
-            { inclination: 180, azimuth: 0, color: Color(0xffffff), intensity: 0.65 },
-            { inclination: 60, azimuth: 45, color: Color(0x88ccff), intensity: 0.45 },
-          ],
-        },
-        postprocessing: {
-          occlusion: {
-            name: 'on' as const,
-            params: { samples: 32, radius: 5.5, bias: 0.8, blurKernelSize: 15, resolutionScale: 1 },
-          },
-          outline: {
-            name: 'on' as const,
-            params: { scale: 0.8, threshold: 0.33, color: Color(0x000000), includeTransparent: true },
-          },
-        },
-      });
+      // Pure black canvas styling with enhanced 3D lighting & ambient occlusion
+      applyCanvasStyling(plugin);
 
-      // Handle atom/residue click selection
       if (onSelectionChange) {
         plugin.behaviors.interaction.click.subscribe((e) => {
           try {
@@ -172,6 +176,8 @@ const MolstarViewer = forwardRef<MolstarViewerHandle, Props>(({ onSelectionChang
     mutationHighlightRef.current = null;
     interfaceHighlightRef.current = null;
 
+    applyCanvasStyling(plugin);
+
     const data = await plugin.builders.data.rawData({ data: pdbText, label: id });
     const trajectory = await plugin.builders.structure.parseTrajectory(data, 'pdb');
     const model = await plugin.builders.structure.createModel(trajectory);
@@ -197,7 +203,7 @@ const MolstarViewer = forwardRef<MolstarViewerHandle, Props>(({ onSelectionChang
             seen.add(authChain);
             const atomIdx = unit.elements[0];
             const compId = unit.model.atomicHierarchy.atoms.label_comp_id.value(atomIdx);
-            const isDna = ['DA', 'DT', 'DC', 'DG', 'A', 'T', 'C', 'G', 'U'].includes(compId);
+            const isDna = ['DA', 'DT', 'DC', 'DG', 'A', 'T', 'C', 'G', 'U'].includes(compId.trim());
             chainList.push({ id: authChain, isDna });
           }
         }
@@ -206,49 +212,99 @@ const MolstarViewer = forwardRef<MolstarViewerHandle, Props>(({ onSelectionChang
 
     let pIdx = 0;
     let dIdx = 0;
+    let anyChainRendered = false;
 
     // Create per-chain components with tailored colors & dense atomistic detail
     for (const ch of chainList) {
-      const color = ch.isDna
-        ? DNA_PALETTE[dIdx++ % DNA_PALETTE.length]
-        : PROTEIN_PALETTE[pIdx++ % PROTEIN_PALETTE.length];
+      try {
+        const color = ch.isDna
+          ? DNA_PALETTE[dIdx++ % DNA_PALETTE.length]
+          : PROTEIN_PALETTE[pIdx++ % PROTEIN_PALETTE.length];
 
-      const expression = MS.struct.generator.atomGroups({
-        'chain-test': MS.core.rel.eq([MS.ammp('auth_asym_id'), ch.id]),
-      });
-
-      const comp = await plugin.builders.structure.tryCreateComponentFromExpression(
-        structure,
-        expression,
-        `chain-${ch.id}`,
-        { label: `Chain ${ch.id} (${ch.isDna ? 'DNA' : 'Protein'})` }
-      );
-
-      if (comp) {
-        chainComponentRefs.current.set(ch.id, comp.ref);
-
-        // Backbone cartoon with saturated chain color
-        await plugin.builders.structure.representation.addRepresentation(comp, {
-          type: 'cartoon',
-          typeParams: { sizeFactor: 0.25 },
-          color: 'uniform',
-          colorParams: { value: color },
+        const expression = MS.struct.generator.atomGroups({
+          'chain-test': MS.core.logic.or([
+            MS.core.rel.eq([MS.ammp('auth_asym_id'), ch.id]),
+            MS.core.rel.eq([MS.ammp('label_asym_id'), ch.id]),
+          ]),
         });
 
-        // Visible atomic bonds & molecular sidechains for atomistic depth
-        await plugin.builders.structure.representation.addRepresentation(comp, {
-          type: 'ball-and-stick',
-          typeParams: { sizeFactor: 0.16, bondScale: 0.28, bondSpacing: 0.65 },
-          color: 'element-symbol',
-          colorParams: {
-            carbonColor: { name: 'uniform', params: { value: color } },
-          },
-        });
+        const comp = await plugin.builders.structure.tryCreateComponentFromExpression(
+          structure,
+          expression,
+          `chain-${ch.id}`,
+          { label: `Chain ${ch.id} (${ch.isDna ? 'DNA' : 'Protein'})` }
+        );
+
+        if (comp) {
+          chainComponentRefs.current.set(ch.id, comp.ref);
+          anyChainRendered = true;
+
+          // Backbone cartoon with saturated chain color
+          await plugin.builders.structure.representation.addRepresentation(comp, {
+            type: 'cartoon',
+            typeParams: { sizeFactor: 0.28 },
+            color: 'uniform',
+            colorParams: { value: color },
+          });
+
+          // Visible atomic bonds & molecular sidechains for atomistic depth
+          await plugin.builders.structure.representation.addRepresentation(comp, {
+            type: 'ball-and-stick',
+            typeParams: { sizeFactor: 0.14, bondScale: 0.22, bondSpacing: 0.65 },
+            color: 'element-symbol',
+          });
+        }
+      } catch (err) {
+        console.warn(`Chain component creation skipped for ${ch.id}:`, err);
       }
     }
 
-    // Centered composition framing the complete complex
-    await PluginCommands.Camera.Reset(plugin, { durationMs: 800 });
+    // Bulletproof fallback: If per-chain queries didn't yield components, render polymer
+    if (!anyChainRendered) {
+      try {
+        const polymer = await plugin.builders.structure.tryCreateComponentStatic(structure, 'polymer');
+        if (polymer) {
+          await plugin.builders.structure.representation.addRepresentation(polymer, {
+            type: 'cartoon',
+            typeParams: { sizeFactor: 0.28 },
+            color: 'chain-id',
+          });
+          await plugin.builders.structure.representation.addRepresentation(polymer, {
+            type: 'ball-and-stick',
+            typeParams: { sizeFactor: 0.14, bondScale: 0.22 },
+            color: 'element-symbol',
+          });
+        } else {
+          const allComp = await plugin.builders.structure.tryCreateComponentStatic(structure, 'all');
+          if (allComp) {
+            await plugin.builders.structure.representation.addRepresentation(allComp, {
+              type: 'ball-and-stick',
+              typeParams: { sizeFactor: 0.2 },
+              color: 'chain-id',
+            });
+          }
+        }
+      } catch (err) {
+        console.error('Fallback representation error:', err);
+      }
+    }
+
+    // Ligands & heteroatoms (e.g. heme groups in hemoglobin, ions, small molecules)
+    try {
+      const ligand = await plugin.builders.structure.tryCreateComponentStatic(structure, 'ligand');
+      if (ligand) {
+        await plugin.builders.structure.representation.addRepresentation(ligand, {
+          type: 'ball-and-stick',
+          typeParams: { sizeFactor: 0.28, bondScale: 0.32 },
+          color: 'element-symbol',
+        });
+      }
+    } catch {
+      // Ignore if no ligands
+    }
+
+    // Centered composition framing the complete complex prominently
+    await PluginCommands.Camera.Reset(plugin, { durationMs: 400 });
   }, []);
 
   // ── Camera reset ────────────────────────────────────────────────────────
@@ -423,7 +479,6 @@ const MolstarViewer = forwardRef<MolstarViewerHandle, Props>(({ onSelectionChang
 
     // Remove existing representations on each chain component
     for (const comp of struct.components) {
-      // Avoid removing mutation or interface highlight
       if (comp.cell.transform.ref === mutationHighlightRef.current ||
           comp.cell.transform.ref === interfaceHighlightRef.current) {
         continue;
@@ -431,34 +486,58 @@ const MolstarViewer = forwardRef<MolstarViewerHandle, Props>(({ onSelectionChang
       await plugin.managers.structure.component.removeRepresentations([comp]);
     }
 
-    const typeMap: Record<string, string> = {
-      'cartoon': 'cartoon',
-      'ball-and-stick': 'ball-and-stick',
-      'stick': 'ball-and-stick',
-      'line': 'line',
-      'surface': 'molecular-surface',
-      'spacefill': 'spacefill',
-    };
-
-    const typeParams: Record<string, unknown> =
-      rep === 'stick'
-        ? { sizeFactor: 0.08, bondScale: 0.12, bondSpacing: 0.5 }
-        : rep === 'ball-and-stick'
-        ? { sizeFactor: 0.24, bondScale: 0.32, bondSpacing: 0.65 }
-        : rep === 'surface'
-        ? { quality: 'medium', probeRadius: 1.4, alpha: 0.75 }
-        : {};
-
     for (const comp of struct.components) {
       if (comp.cell.transform.ref === mutationHighlightRef.current ||
           comp.cell.transform.ref === interfaceHighlightRef.current) {
         continue;
       }
-      await plugin.builders.structure.representation.addRepresentation(comp.cell, {
-        type: (typeMap[rep] ?? 'cartoon') as 'cartoon',
-        typeParams,
-        color: 'uniform',
-      });
+
+      try {
+        if (rep === 'cartoon') {
+          await plugin.builders.structure.representation.addRepresentation(comp.cell, {
+            type: 'cartoon',
+            typeParams: { sizeFactor: 0.28 },
+            color: 'chain-id',
+          });
+          await plugin.builders.structure.representation.addRepresentation(comp.cell, {
+            type: 'ball-and-stick',
+            typeParams: { sizeFactor: 0.12, bondScale: 0.18 },
+            color: 'element-symbol',
+          });
+        } else if (rep === 'ball-and-stick') {
+          await plugin.builders.structure.representation.addRepresentation(comp.cell, {
+            type: 'ball-and-stick',
+            typeParams: { sizeFactor: 0.22, bondScale: 0.30, bondSpacing: 0.65 },
+            color: 'element-symbol',
+          });
+        } else if (rep === 'stick') {
+          await plugin.builders.structure.representation.addRepresentation(comp.cell, {
+            type: 'ball-and-stick',
+            typeParams: { sizeFactor: 0.10, bondScale: 0.20, bondSpacing: 0.5 },
+            color: 'chain-id',
+          });
+        } else if (rep === 'line') {
+          await plugin.builders.structure.representation.addRepresentation(comp.cell, {
+            type: 'line',
+            typeParams: { sizeFactor: 0.05 },
+            color: 'chain-id',
+          });
+        } else if (rep === 'surface') {
+          await plugin.builders.structure.representation.addRepresentation(comp.cell, {
+            type: 'molecular-surface',
+            typeParams: { quality: 'medium', probeRadius: 1.4, alpha: 0.85 },
+            color: 'chain-id',
+          });
+        } else if (rep === 'spacefill') {
+          await plugin.builders.structure.representation.addRepresentation(comp.cell, {
+            type: 'spacefill',
+            typeParams: { sizeFactor: 0.85 },
+            color: 'chain-id',
+          });
+        }
+      } catch (err) {
+        console.warn(`Failed to switch representation to '${rep}':`, err);
+      }
     }
   }, []);
 

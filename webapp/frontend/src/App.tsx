@@ -78,12 +78,6 @@ export default function App() {
   // ── Selection Inspector ──
   const [selection, setSelection] = useState<{ chain: string; resseq: number; resname: string } | null>(null);
 
-  // ── Initial Health & Examples Check ──
-  useEffect(() => {
-    api.health().then(() => setBackendOnline(true)).catch(() => setBackendOnline(false));
-    api.getExamples().then(setExamples).catch(console.warn);
-  }, []);
-
   // ── Structure Loaded Handler ──
   const handleStructureLoad = useCallback(async (result: StructureLoadResult, example?: ExamplePair | null) => {
     setStructure(result);
@@ -96,14 +90,35 @@ export default function App() {
       highlightMutation: false,
       showContacts: false,
       showHBonds: false,
+      representation: 'cartoon',
     }));
 
     if (viewerRef.current) {
       const label = result.pdb_id || result.filename || 'structure';
-      await viewerRef.current.loadPdb(result.pdb_text, label, result.summary.chains);
+      try {
+        await viewerRef.current.loadPdb(result.pdb_text, label, result.summary.chains);
+      } catch (err) {
+        console.error('Failed to load PDB into viewer:', err);
+      }
     }
     setActiveTab('mutate');
   }, []);
+
+  // ── Initial Health, Examples Check & Auto-load Primary Complex ──
+  useEffect(() => {
+    api.health().then(() => setBackendOnline(true)).catch(() => setBackendOnline(false));
+    api.getExamples().then((exs) => {
+      setExamples(exs);
+      if (exs && exs.length > 0) {
+        const first = exs[0];
+        setIsLoadingStructure(true);
+        api.fetchStructure(first.WT_PDB)
+          .then((res) => handleStructureLoad(res, first))
+          .catch((err) => console.warn('Auto-load initial complex:', err))
+          .finally(() => setIsLoadingStructure(false));
+      }
+    }).catch(console.warn);
+  }, [handleStructureLoad]);
 
   // ── Viewer Controls Handlers ──
   const handleRepChange = useCallback((rep: RepresentationType) => {

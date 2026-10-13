@@ -118,14 +118,28 @@ export default function MutationPanel({
   const proteinChains = chains.filter((c) => c.chain_type === 'protein');
   const dnaChains = chains.filter((c) => c.chain_type === 'dna');
 
-  // Pre-fill fields when an example complex is selected
+  // Pre-fill fields when an example or custom complex is selected
   useEffect(() => {
-    if (activeExample && structure && structure.pdb_id === activeExample.WT_PDB) {
+    if (!structure) return;
+    if (activeExample && structure.pdb_id === activeExample.WT_PDB) {
       setMutationType('protein');
       setChain(activeExample.chain || 'A');
       setResseq(String(activeExample.resseq || 567));
       setOrigCode(activeExample.orig || 'A');
       setNewCode(activeExample.mut || 'Y');
+    } else {
+      // Find first available chain with residues
+      const targetChain = proteinChains[0] || chains[0];
+      if (targetChain && targetChain.residues && targetChain.residues.length > 0) {
+        const firstRes = targetChain.residues[0];
+        setMutationType(targetChain.chain_type === 'dna' ? 'dna' : 'protein');
+        setChain(targetChain.chain_id);
+        setResseq(String(firstRes.resseq));
+        setOrigCode(firstRes.one_letter);
+        setNewCode(firstRes.one_letter === 'A' ? 'G' : 'A');
+      }
+      setError(null);
+      setResult(null);
     }
   }, [activeExample, structure]);
 
