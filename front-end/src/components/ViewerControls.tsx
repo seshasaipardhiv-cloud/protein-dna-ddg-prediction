@@ -10,36 +10,40 @@
  *  - Technical molecular color legend
  */
 
-import { RotateCcw, Maximize2, Eye, EyeOff, Layers, Activity } from 'lucide-react';
+import { RotateCcw, Maximize2, Eye, EyeOff, Layers, Activity, Play, Pause } from 'lucide-react';
 import type { ViewerSettings, ChainInfo, RepresentationType } from '../types/api';
 
 const REPRESENTATIONS: { key: RepresentationType; label: string }[] = [
-  { key: 'cartoon', label: 'Cartoon' },
+  { key: 'cartoon', label: 'Cartoon + Sticks' },
   { key: 'ball-and-stick', label: 'Ball + Stick' },
-  { key: 'stick', label: 'Sticks' },
+  { key: 'stick', label: 'Sidechain Sticks' },
   { key: 'line', label: 'Wireframe' },
-  { key: 'surface', label: 'Surface' },
+  { key: 'surface', label: 'Surface Envelope' },
   { key: 'spacefill', label: 'Spacefill' },
 ];
 
 interface Props {
   settings: ViewerSettings;
   chains: ChainInfo[];
+  isSpinning?: boolean;
   onResetCamera: () => void;
   onRepChange: (r: RepresentationType) => void;
   onToggleChain: (chainId: string) => void;
   onToggleHBonds: () => void;
   onToggleContacts: () => void;
+  onToggleSpin?: () => void;
 }
 
 export default function ViewerControls({
   settings,
   chains,
+  isSpinning,
   onResetCamera,
   onRepChange,
   onToggleChain,
   onToggleHBonds,
   onToggleContacts,
+  onToggleSpin,
 }: Props) {
   return (
     <div
@@ -60,22 +64,31 @@ export default function ViewerControls({
         <div className="label-micro" style={{ marginBottom: 6, display: 'flex', alignItems: 'center', gap: 4 }}>
           <span>Camera</span>
         </div>
-        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 4 }}>
+        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: 4 }}>
           <button
             className="btn btn-ghost"
-            style={{ fontSize: 10, padding: '5px 4px' }}
+            style={{ fontSize: 9, padding: '5px 2px' }}
             onClick={onResetCamera}
             title="Reset viewport orientation"
           >
-            <RotateCcw size={11} /> Reset
+            <RotateCcw size={10} /> Reset
           </button>
           <button
             className="btn btn-ghost"
-            style={{ fontSize: 10, padding: '5px 4px' }}
+            style={{ fontSize: 9, padding: '5px 2px' }}
             onClick={onResetCamera}
             title="Fit molecule to frame"
           >
-            <Maximize2 size={11} /> Fit
+            <Maximize2 size={10} /> Fit
+          </button>
+          <button
+            className={`btn ${isSpinning ? 'btn-lime' : 'btn-ghost'}`}
+            style={{ fontSize: 9, padding: '5px 2px' }}
+            onClick={onToggleSpin}
+            title="Toggle 360° cinematic auto-spin"
+          >
+            {isSpinning ? <Pause size={10} /> : <Play size={10} />}
+            {isSpinning ? 'Pause' : 'Spin'}
           </button>
         </div>
       </div>

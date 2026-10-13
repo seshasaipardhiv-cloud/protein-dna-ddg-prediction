@@ -81,6 +81,7 @@ export interface MolstarViewerHandle {
   setChainVisibility(chainId: string, visible: boolean): void;
   highlightMutation(chain: string, resseq: number, show: boolean): void;
   toggleInterfaceHighlight(show: boolean): void;
+  toggleSpin(spin: boolean): void;
 }
 
 interface Props {
@@ -96,6 +97,7 @@ const MolstarViewer = forwardRef<MolstarViewerHandle, Props>(({ onSelectionChang
   // References to structure and per-chain component cells
   const structureRef = useRef<StateObjectRef<PSO.Molecule.Structure> | null>(null);
   const chainComponentRefs = useRef<Map<string, string>>(new Map());
+  const chainColorMap = useRef<Map<string, Color>>(new Map());
   const mutationHighlightRef = useRef<string | null>(null);
   const interfaceHighlightRef = useRef<string | null>(null);
 
@@ -182,6 +184,7 @@ const MolstarViewer = forwardRef<MolstarViewerHandle, Props>(({ onSelectionChang
 
     await plugin.clear();
     chainComponentRefs.current.clear();
+    chainColorMap.current.clear();
     mutationHighlightRef.current = null;
     interfaceHighlightRef.current = null;
 
@@ -246,6 +249,7 @@ const MolstarViewer = forwardRef<MolstarViewerHandle, Props>(({ onSelectionChang
 
         if (comp) {
           chainComponentRefs.current.set(ch.id, comp.ref);
+          chainColorMap.current.set(ch.id, color);
           anyChainRendered = true;
 
           // Backbone cartoon with saturated chain color
@@ -501,12 +505,22 @@ const MolstarViewer = forwardRef<MolstarViewerHandle, Props>(({ onSelectionChang
         continue;
       }
 
+      // Determine the chain color for this component
+      let chainColor = Color(0x00d4ff);
+      for (const [chId, refStr] of chainComponentRefs.current.entries()) {
+        if (refStr === comp.cell.transform.ref) {
+          chainColor = chainColorMap.current.get(chId) || chainColor;
+          break;
+        }
+      }
+
       try {
         if (rep === 'cartoon') {
           await plugin.builders.structure.representation.addRepresentation(comp.cell, {
             type: 'cartoon',
             typeParams: { sizeFactor: 0.28 },
-            color: 'chain-id',
+            color: 'uniform',
+            colorParams: { value: chainColor },
           });
           await plugin.builders.structure.representation.addRepresentation(comp.cell, {
             type: 'ball-and-stick',
@@ -523,30 +537,49 @@ const MolstarViewer = forwardRef<MolstarViewerHandle, Props>(({ onSelectionChang
           await plugin.builders.structure.representation.addRepresentation(comp.cell, {
             type: 'ball-and-stick',
             typeParams: { sizeFactor: 0.10, bondScale: 0.20, bondSpacing: 0.5 },
-            color: 'chain-id',
+            color: 'uniform',
+            colorParams: { value: chainColor },
           });
         } else if (rep === 'line') {
           await plugin.builders.structure.representation.addRepresentation(comp.cell, {
             type: 'line',
             typeParams: { sizeFactor: 0.05 },
-            color: 'chain-id',
+            color: 'uniform',
+            colorParams: { value: chainColor },
           });
         } else if (rep === 'surface') {
           await plugin.builders.structure.representation.addRepresentation(comp.cell, {
             type: 'molecular-surface',
             typeParams: { quality: 'medium', probeRadius: 1.4, alpha: 0.85 },
-            color: 'chain-id',
+            color: 'uniform',
+            colorParams: { value: chainColor },
           });
         } else if (rep === 'spacefill') {
           await plugin.builders.structure.representation.addRepresentation(comp.cell, {
             type: 'spacefill',
             typeParams: { sizeFactor: 0.85 },
-            color: 'chain-id',
+            color: 'uniform',
+            colorParams: { value: chainColor },
           });
         }
       } catch (err) {
         console.warn(`Failed to switch representation to '${rep}':`, err);
       }
+    }
+  }, []);
+
+  // ── Toggle 3D Camera Spin ────────────────────────────────────────────────
+  const toggleSpin = useCallback((spin: boolean) => {
+    const plugin = pluginRef.current;
+    if (!plugin?.canvas3d) return;
+    try {
+      plugin.canvas3d.setProps({
+        trackball: {
+          animate: spin ? { name: 'spin', params: { speed: 0.65 } } : { name: 'off', params: {} },
+        },
+      });
+    } catch (e) {
+      console.warn('toggleSpin failed:', e);
     }
   }, []);
 
@@ -558,6 +591,7 @@ const MolstarViewer = forwardRef<MolstarViewerHandle, Props>(({ onSelectionChang
     setChainVisibility,
     highlightMutation,
     toggleInterfaceHighlight,
+    toggleSpin,
   }));
 
   return (

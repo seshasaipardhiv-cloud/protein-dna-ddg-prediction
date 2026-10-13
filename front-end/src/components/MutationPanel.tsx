@@ -29,10 +29,17 @@ import type { StructureLoadResult, PredictionResult, ExamplePair } from '../type
 
 const AA_LIST = 'ACDEFGHIKLMNPQRSTVWY'.split('');
 const DNA_BASES = ['A', 'T', 'C', 'G'];
+const AA3TO1: Record<string, string> = {
+  ALA: 'A', ARG: 'R', ASN: 'N', ASP: 'D', CYS: 'C',
+  GLN: 'Q', GLU: 'E', GLY: 'G', HIS: 'H', ILE: 'I',
+  LEU: 'L', LYS: 'K', MET: 'M', PHE: 'F', PRO: 'P',
+  SER: 'S', THR: 'T', TRP: 'W', TYR: 'Y', VAL: 'V',
+};
 
 interface Props {
   structure: StructureLoadResult | null;
   activeExample?: ExamplePair | null;
+  targetedSelection?: { chain: string; resseq: number; resname: string } | null;
   onMutationHighlight: (chain: string, resseq: number, show: boolean) => void;
   onFocusResidue: (chain: string, resseq: number) => void;
 }
@@ -96,6 +103,7 @@ function ScientificMetricRow({
 export default function MutationPanel({
   structure,
   activeExample,
+  targetedSelection,
   onMutationHighlight,
   onFocusResidue,
 }: Props) {
@@ -118,9 +126,23 @@ export default function MutationPanel({
   const proteinChains = chains.filter((c) => c.chain_type === 'protein');
   const dnaChains = chains.filter((c) => c.chain_type === 'dna');
 
-  // Pre-fill fields when an example or custom complex is selected
+  // Pre-fill fields when an example, custom complex, or 3D reticle selection is targeted
   useEffect(() => {
     if (!structure) return;
+    if (targetedSelection) {
+      const isDna = dnaChains.some((c) => c.chain_id === targetedSelection.chain);
+      setMutationType(isDna ? 'dna' : 'protein');
+      setChain(targetedSelection.chain);
+      setResseq(String(targetedSelection.resseq));
+      const code = isDna
+        ? (targetedSelection.resname.replace(/D/i, '') || 'A')
+        : (AA3TO1[targetedSelection.resname.toUpperCase()] || targetedSelection.resname);
+      setOrigCode(code);
+      setNewCode(code === 'A' ? (isDna ? 'T' : 'G') : 'A');
+      setError(null);
+      setResult(null);
+      return;
+    }
     if (activeExample && structure.pdb_id === activeExample.WT_PDB) {
       setMutationType('protein');
       setChain(activeExample.chain || 'A');
@@ -141,7 +163,7 @@ export default function MutationPanel({
       setError(null);
       setResult(null);
     }
-  }, [activeExample, structure]);
+  }, [activeExample, structure, targetedSelection]);
 
   function handleTypeSwitch(type: 'protein' | 'dna') {
     setMutationType(type);
@@ -503,6 +525,51 @@ export default function MutationPanel({
             </div>
             <span className="badge-tech badge-lime">PIPELINE VERIFIED</span>
           </div>
+
+          {/* Quick Hero Stat Trio */}
+          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: 6 }}>
+            <div style={{ background: 'var(--bg-panel-elevated)', border: '1px solid var(--border-default)', borderRadius: 'var(--radius-xs)', padding: '8px', textAlign: 'center' }}>
+              <div className="label-micro" style={{ marginBottom: 2 }}>ΔContacts</div>
+              <div style={{ fontFamily: 'var(--font-mono)', fontSize: 16, fontWeight: 700, color: (result.empirical_data?.targets.delta_contacts ?? 0) < 0 ? 'var(--accent-red)' : 'var(--accent-lime)' }}>
+                {result.empirical_data?.targets.delta_contacts != null
+                  ? `${result.empirical_data.targets.delta_contacts > 0 ? '+' : ''}${result.empirical_data.targets.delta_contacts}`
+                  : (result.model_predictions.H5_tabular?.delta_contacts != null ? `${result.model_predictions.H5_tabular.delta_contacts > 0 ? '+' : ''}${result.model_predictions.H5_tabular.delta_contacts}` : 'N/A')}
+              </div>
+              <div style={{ fontSize: 8, color: 'var(--text-muted)', fontFamily: 'var(--font-mono)' }}>Net Interfacial</div>
+            </div>
+
+            <div style={{ background: 'var(--bg-panel-elevated)', border: '1px solid var(--border-default)', borderRadius: 'var(--radius-xs)', padding: '8px', textAlign: 'center' }}>
+              <div className="label-micro" style={{ marginBottom: 2 }}>ΔHBonds</div>
+              <div style={{ fontFamily: 'var(--font-mono)', fontSize: 16, fontWeight: 700, color: (result.empirical_data?.targets.delta_hbonds ?? 0) < 0 ? 'var(--accent-red)' : 'var(--accent-amber)' }}>
+                {result.empirical_data?.targets.delta_hbonds != null
+                  ? `${result.empirical_data.targets.delta_hbonds > 0 ? '+' : ''}${result.empirical_data.targets.delta_hbonds}`
+                  : 'N/A'}
+              </div>
+              <div style={{ fontSize: 8, color: 'var(--text-muted)', fontFamily: 'var(--font-mono)' }}>Geometric Pairs</div>
+            </div>
+
+            <div style={{ background: 'var(--bg-panel-elevated)', border: '1px solid var(--border-default)', borderRadius: 'var(--radius-xs)', padding: '8px', textAlign: 'center' }}>
+              <div className="label-micro" style={{ marginBottom: 2 }}>8Å Strain</div>
+              <div style={{ fontFamily: 'var(--font-mono)', fontSize: 16, fontWeight: 700, color: 'var(--accent-lime)' }}>
+                {result.empirical_data?.targets.internal_deformation_8A != null
+                  ? `${result.empirical_data.targets.internal_deformation_8A.toFixed(2)}Å`
+                  : (result.model_predictions.H5_tabular?.internal_deformation_8A != null ? `${result.model_predictions.H5_tabular.internal_deformation_8A.toFixed(2)}Å` : 'N/A')}
+              </div>
+              <div style={{ fontSize: 8, color: 'var(--text-muted)', fontFamily: 'var(--font-mono)' }}>Internal Deform</div>
+            </div>
+          </div>
+
+          {/* Quick Reticle Focus CTA */}
+          <button
+            className="btn btn-ghost"
+            style={{ fontSize: 10, padding: '5px 8px', width: '100%' }}
+            onClick={() => {
+              onMutationHighlight(result.mutation.chain, result.mutation.residue_number, true);
+              onFocusResidue(result.mutation.chain, result.mutation.residue_number);
+            }}
+          >
+            <Sparkles size={11} style={{ color: 'var(--accent-lime)' }} /> FOCUS 3D RETICLE ON MUTATION SITE
+          </button>
 
           {result.warnings.map((w, idx) => (
             <div

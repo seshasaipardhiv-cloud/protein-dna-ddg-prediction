@@ -55,6 +55,11 @@ export default function App() {
   const [isLoadingStructure, setIsLoadingStructure] = useState(false);
   const [activeExample, setActiveExample] = useState<ExamplePair | null>(null);
 
+  // ── Real Atomic Interactions & Live Telemetry ──
+  const [interactions, setInteractions] = useState<{ n_contacts: number; n_hbonds: number } | null>(null);
+  const [isSpinning, setIsSpinning] = useState(false);
+  const [targetForMutation, setTargetForMutation] = useState<{ chain: string; resseq: number; resname: string } | null>(null);
+
   // ── UI States ──
   const [panelOpen, setPanelOpen] = useState(true);
   const [activeTab, setActiveTab] = useState<AppTab>('load');
@@ -83,6 +88,7 @@ export default function App() {
     setStructure(result);
     setMutantStructure(null);
     setSelection(null);
+    setTargetForMutation(null);
     setActiveExample(example ?? null);
     setSettings((prev) => ({
       ...prev,
@@ -92,6 +98,15 @@ export default function App() {
       showHBonds: false,
       representation: 'cartoon',
     }));
+
+    // Fetch real BioPython interface interactions
+    if (result.pdb_id) {
+      api.computeInteractions({ pdb_id: result.pdb_id })
+        .then((res) => setInteractions({ n_contacts: res.n_contacts, n_hbonds: res.n_hbonds }))
+        .catch(() => setInteractions(null));
+    } else {
+      setInteractions(null);
+    }
 
     const label = result.pdb_id || result.filename || 'structure';
     if (viewerRef.current) {
@@ -165,6 +180,26 @@ export default function App() {
 
   const handleFocusResidue = useCallback((chain: string, resseq: number) => {
     viewerRef.current?.focusResidue(chain, resseq);
+  }, []);
+
+  const handleToggleSpin = useCallback(() => {
+    setIsSpinning((prev) => {
+      const next = !prev;
+      viewerRef.current?.toggleSpin(next);
+      return next;
+    });
+  }, []);
+
+  const handleTargetInMutation = useCallback((sel: { chain: string; resseq: number; resname: string }) => {
+    setTargetForMutation(sel);
+    setActiveTab('mutate');
+  }, []);
+
+  const handleSwitchStructure = useCallback(async (res: StructureLoadResult) => {
+    if (viewerRef.current) {
+      const label = res.pdb_id || res.filename || 'structure';
+      await viewerRef.current.loadPdb(res.pdb_text, label, res.summary.chains);
+    }
   }, []);
 
   // ── Tab Config ──
@@ -377,8 +412,8 @@ export default function App() {
             </div>
           )}
 
-          {/* Viewport Top-Right: Active Overlays Badge */}
-          {(settings.showContacts || settings.showHBonds || settings.highlightMutation) && (
+          {/* Viewport Top-Right: Active Overlays & Live Telemetry Badge */}
+          {structure && (
             <div
               className="hud-panel"
               style={{
@@ -391,9 +426,28 @@ export default function App() {
                 gap: 6,
               }}
             >
-              {settings.highlightMutation && <span className="badge-tech badge-red">MUTATION HIGHLIGHT</span>}
-              {settings.showContacts && <span className="badge-tech badge-lime">CONTACTS ACTIVE</span>}
-              {settings.showHBonds && <span className="badge-tech badge-gold">H-BONDS ACTIVE</span>}
+              {interactions && (
+                <>
+                  <button
+                    className={`badge-tech ${settings.showContacts ? 'badge-lime' : 'badge-neutral'}`}
+                    style={{ cursor: 'pointer', border: 'none' }}
+                    onClick={handleToggleContacts}
+                    title="Toggle interface contacts highlight"
+                  >
+                    CONTACTS: {interactions.n_contacts}
+                  </button>
+                  <button
+                    className={`badge-tech ${settings.showHBonds ? 'badge-gold' : 'badge-neutral'}`}
+                    style={{ cursor: 'pointer', border: 'none' }}
+                    onClick={handleToggleHBonds}
+                    title="Toggle hydrogen bonds highlight"
+                  >
+                    H-BONDS: {interactions.n_hbonds}
+                  </button>
+                </>
+              )}
+              {isSpinning && <span className="badge-tech badge-lime">SPIN ACTIVE</span>}
+              {settings.highlightMutation && <span className="badge-tech badge-red">MUTATION RETICLE</span>}
             </div>
           )}
 
@@ -455,11 +509,13 @@ export default function App() {
               <ViewerControls
                 settings={settings}
                 chains={chains}
+                isSpinning={isSpinning}
                 onResetCamera={() => viewerRef.current?.resetCamera()}
                 onRepChange={handleRepChange}
                 onToggleChain={handleToggleChain}
                 onToggleHBonds={handleToggleHBonds}
                 onToggleContacts={handleToggleContacts}
+                onToggleSpin={handleToggleSpin}
               />
             </div>
           )}
@@ -474,20 +530,35 @@ export default function App() {
                 right: 14,
                 zIndex: 30,
                 transition: 'bottom 0.2s',
-                minWidth: 160,
+                minWidth: 190,
               }}
             >
-              <div className="label-micro" style={{ marginBottom: 4 }}>Reticle Target</div>
-              <div style={{ fontFamily: 'var(--font-mono)', fontSize: 13, fontWeight: 700, color: 'var(--accent-lime)' }}>
-                {selection.chain}:{selection.resname} {selection.resseq}
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 4 }}>
+                <span className="label-micro" style={{ color: 'var(--accent-lime)' }}>Reticle Target</span>
+                <span className="badge-tech badge-neutral" style={{ fontSize: 8 }}>INSPECTED</span>
               </div>
-              <button
-                className="btn btn-ghost"
-                style={{ fontSize: 10, padding: '3px 8px', marginTop: 6, width: '100%' }}
-                onClick={() => handleFocusResidue(selection.chain, selection.resseq)}
-              >
-                FOCUS CAMERA
-              </button>
+              <div style={{ fontFamily: 'var(--font-mono)', fontSize: 13, fontWeight: 700, color: 'var(--text-primary)', marginBottom: 2 }}>
+                {selection.chain}:{selection.resname} #{selection.resseq}
+              </div>
+              <div style={{ fontSize: 9, color: 'var(--text-muted)', fontFamily: 'var(--font-mono)', marginBottom: 8 }}>
+                {chains.find((c) => c.chain_id === selection.chain)?.chain_type === 'dna' ? 'DNA Nucleotide' : 'Protein Residue'}
+              </div>
+              <div style={{ display: 'flex', gap: 6 }}>
+                <button
+                  className="btn btn-ghost"
+                  style={{ fontSize: 9, padding: '4px 6px', flex: 1 }}
+                  onClick={() => handleFocusResidue(selection.chain, selection.resseq)}
+                >
+                  <Maximize2 size={10} /> Focus
+                </button>
+                <button
+                  className="btn btn-lime"
+                  style={{ fontSize: 9, padding: '4px 6px', flex: 1 }}
+                  onClick={() => handleTargetInMutation(selection)}
+                >
+                  <Zap size={10} /> Mutate
+                </button>
+              </div>
             </div>
           )}
 
@@ -640,6 +711,7 @@ export default function App() {
                   <MutationPanel
                     structure={structure}
                     activeExample={activeExample}
+                    targetedSelection={targetForMutation}
                     onMutationHighlight={handleMutationHighlight}
                     onFocusResidue={handleFocusResidue}
                   />
@@ -654,6 +726,7 @@ export default function App() {
                         await viewerRef.current.loadPdb(r.pdb_text, r.pdb_id || 'mutant', r.summary.chains);
                       }
                     }}
+                    onSwitchStructure={handleSwitchStructure}
                   />
                 )}
 
