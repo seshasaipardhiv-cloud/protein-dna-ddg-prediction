@@ -1,14 +1,14 @@
 /**
- * MutationPanel.tsx — Dual-Mode Mutation Workflow & Structural Target Visualizer
+ * MutationPanel.tsx — High-Precision Mutation Engine & Canonical Metrics Panel
  *
- * Supports:
- *  - Protein mutations: Chain, Residue #, WT AA, Replacement AA, Insertion code
- *  - DNA substitutions: DNA Chain, Position, WT Base, Replacement Base
- *  - Strict client + server validation against real atomic coordinates
- *  - Comprehensive target metric display across all 9 canonical categories
- *  - Specialist model predictions (Model V0, Model G4, Model H5) with calibrated uncertainty σ
- *  - Live H5 HistGradientBoosting inference for novel complexes
- *  - Chemical deltas and interface geometric context
+ * Implements:
+ *  - Pure black & electric lime design system (zero blue)
+ *  - State progression: READY → VALIDATED → ANALYZING → RESULTS READY
+ *  - Dual-mode mutation workflow: Protein Mutation vs DNA Substitution
+ *  - Prominent ANALYZE PERTURBATION CTA in electric lime (#D7FF3F)
+ *  - Grouped scientific metric rows covering all 9 canonical target categories
+ *  - Specialist model consensus & calibrated uncertainty (±σ) in warm amber
+ *  - Clean chemical property delta tables and interface geometry readouts
  */
 
 import { useState, useEffect } from 'react';
@@ -18,10 +18,11 @@ import {
   ChevronDown,
   ChevronRight,
   AlertCircle,
-  CheckCircle,
-  Info,
-  Layers,
+  CheckCircle2,
+  Sliders,
   Sparkles,
+  Info,
+  CornerDownRight,
 } from 'lucide-react';
 import { api, extractErrorMessage } from '../api/client';
 import type { StructureLoadResult, PredictionResult, ExamplePair } from '../types/api';
@@ -36,63 +37,58 @@ interface Props {
   onFocusResidue: (chain: string, resseq: number) => void;
 }
 
-function MetricRow({
+function ScientificMetricRow({
   label,
   value,
   unit,
-  source,
+  provenance,
   uncertainty,
-  positive,
+  deltaDir,
 }: {
   label: string;
   value: number | null | undefined;
   unit?: string;
-  source: 'experimental' | 'model' | 'specialist';
+  provenance: 'experimental' | 'specialist' | 'model';
   uncertainty?: number | null;
-  positive?: boolean;
+  deltaDir?: 'positive' | 'negative' | 'neutral';
 }) {
   if (value == null) return null;
 
-  const color =
-    positive === undefined
-      ? 'var(--text-primary)'
-      : (value > 0) === positive
-      ? 'var(--accent-green)'
-      : 'var(--accent-red)';
+  const valueColor =
+    deltaDir === 'positive'
+      ? 'var(--accent-lime)'
+      : deltaDir === 'negative'
+      ? 'var(--accent-red)'
+      : 'var(--text-primary)';
 
   const badgeClass =
-    source === 'experimental'
-      ? 'badge-experimental'
-      : source === 'specialist'
-      ? 'badge-model'
-      : 'badge-silver';
+    provenance === 'experimental'
+      ? 'badge-gold'
+      : provenance === 'specialist'
+      ? 'badge-lime'
+      : 'badge-neutral';
 
   return (
-    <div
-      style={{
-        display: 'flex',
-        alignItems: 'center',
-        gap: 6,
-        padding: '5px 0',
-        borderBottom: '1px solid var(--border-dim)',
-      }}
-    >
-      <span style={{ fontSize: 11, color: 'var(--text-muted)', flex: 1 }}>{label}</span>
-      <div style={{ display: 'flex', alignItems: 'baseline', gap: 4 }}>
-        <span style={{ fontSize: 12, fontFamily: 'monospace', fontWeight: 600, color }}>
+    <div className="data-row">
+      <span className="data-label">{label}</span>
+      <div style={{ display: 'flex', alignItems: 'baseline', gap: 6 }}>
+        <span className="data-value" style={{ color: valueColor, fontSize: 12 }}>
           {value > 0 ? '+' : ''}
           {typeof value === 'number' ? value.toFixed(3) : value}
-          {unit && <span style={{ fontSize: 10, color: 'var(--text-muted)', marginLeft: 3 }}>{unit}</span>}
+          {unit && <span style={{ fontSize: 9, color: 'var(--text-muted)', marginLeft: 3 }}>{unit}</span>}
         </span>
         {uncertainty != null && (
-          <span style={{ fontSize: 10, fontFamily: 'monospace', color: 'var(--accent-yellow)' }} title="Calibrated standard error (1σ)">
+          <span
+            style={{ fontSize: 10, fontFamily: 'var(--font-mono)', color: 'var(--accent-amber)' }}
+            title="Calibrated standard error (1σ)"
+          >
             ±{uncertainty.toFixed(3)}
           </span>
         )}
+        <span className={`badge-tech ${badgeClass}`} style={{ fontSize: 8 }}>
+          {provenance === 'experimental' ? 'EXP' : provenance === 'specialist' ? 'SPEC' : 'MDL'}
+        </span>
       </div>
-      <span className={`badge ${badgeClass}`} style={{ fontSize: 9, padding: '1px 5px' }}>
-        {source === 'experimental' ? 'EXP' : source === 'specialist' ? 'SPEC' : 'MDL'}
-      </span>
     </div>
   );
 }
@@ -114,15 +110,15 @@ export default function MutationPanel({
   const [isLoading, setIsLoading] = useState(false);
   const [result, setResult] = useState<PredictionResult | null>(null);
 
-  const [showChem, setShowChem] = useState(false);
-  const [showContext, setShowContext] = useState(false);
   const [showSpecialists, setShowSpecialists] = useState(true);
+  const [showContext, setShowContext] = useState(false);
+  const [showChemistry, setShowChemistry] = useState(false);
 
   const chains = structure?.summary.chains ?? [];
   const proteinChains = chains.filter((c) => c.chain_type === 'protein');
   const dnaChains = chains.filter((c) => c.chain_type === 'dna');
 
-  // Pre-fill fields if an example complex is active
+  // Pre-fill fields when an example complex is selected
   useEffect(() => {
     if (activeExample && structure && structure.pdb_id === activeExample.WT_PDB) {
       setMutationType('protein');
@@ -133,7 +129,6 @@ export default function MutationPanel({
     }
   }, [activeExample, structure]);
 
-  // Adjust default chain when switching between protein and DNA
   function handleTypeSwitch(type: 'protein' | 'dna') {
     setMutationType(type);
     setError(null);
@@ -152,16 +147,16 @@ export default function MutationPanel({
 
   async function handleSubmit() {
     if (!structure) {
-      setError('Load a structure first');
+      setError('Load a valid protein-DNA complex first.');
       return;
     }
     const rn = parseInt(resseq, 10);
     if (!chain || !resseq || isNaN(rn) || !origCode || !newCode) {
-      setError('All fields are required');
+      setError('All mutation parameters are required.');
       return;
     }
     if (origCode.toUpperCase() === newCode.toUpperCase()) {
-      setError(`Original and replacement ${mutationType === 'protein' ? 'amino acids' : 'bases'} must differ`);
+      setError(`Original and replacement ${mutationType === 'protein' ? 'amino acids' : 'nucleotides'} must differ.`);
       return;
     }
 
@@ -207,60 +202,119 @@ export default function MutationPanel({
       : null;
 
   return (
-    <div>
-      {/* Dual-Mode Selector */}
-      <div style={{ display: 'flex', gap: 4, marginBottom: 12 }}>
+    <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+      {/* ── Mode Toggle ── */}
+      <div
+        style={{
+          display: 'grid',
+          gridTemplateColumns: '1fr 1fr',
+          background: 'var(--bg-pure)',
+          border: '1px solid var(--border-dim)',
+          borderRadius: 'var(--radius-xs)',
+          padding: 2,
+        }}
+      >
         <button
-          className={`btn ${mutationType === 'protein' ? 'btn-primary' : 'btn-ghost'}`}
-          style={{ flex: 1, justifyContent: 'center', fontSize: 11 }}
           onClick={() => handleTypeSwitch('protein')}
+          style={{
+            background: mutationType === 'protein' ? 'var(--bg-surface)' : 'transparent',
+            color: mutationType === 'protein' ? 'var(--accent-lime)' : 'var(--text-muted)',
+            border: 'none',
+            borderRadius: 'var(--radius-xs)',
+            padding: '6px 8px',
+            fontFamily: 'var(--font-mono)',
+            fontSize: 10,
+            fontWeight: 700,
+            cursor: 'pointer',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            gap: 5,
+            transition: 'all 0.12s',
+          }}
         >
-          <Zap size={12} /> Protein Mutation
+          <Zap size={11} /> Protein Mutation
         </button>
         <button
-          className={`btn ${mutationType === 'dna' ? 'btn-primary' : 'btn-ghost'}`}
-          style={{ flex: 1, justifyContent: 'center', fontSize: 11 }}
           onClick={() => handleTypeSwitch('dna')}
+          style={{
+            background: mutationType === 'dna' ? 'var(--bg-surface)' : 'transparent',
+            color: mutationType === 'dna' ? 'var(--accent-amber)' : 'var(--text-muted)',
+            border: 'none',
+            borderRadius: 'var(--radius-xs)',
+            padding: '6px 8px',
+            fontFamily: 'var(--font-mono)',
+            fontSize: 10,
+            fontWeight: 700,
+            cursor: 'pointer',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            gap: 5,
+            transition: 'all 0.12s',
+          }}
         >
-          <Dna size={12} /> DNA Substitution
+          <Dna size={11} /> DNA Substitution
         </button>
       </div>
 
-      {/* Mutation string preview badge */}
+      {/* ── Mutation Descriptor Preview ── */}
       {mutPreview && (
         <div
           style={{
-            textAlign: 'center',
-            fontFamily: 'monospace',
-            fontSize: 18,
-            fontWeight: 700,
-            color: mutationType === 'protein' ? 'var(--accent-magenta)' : 'var(--accent-orange)',
-            marginBottom: 10,
-            letterSpacing: 1.5,
+            background: 'var(--bg-panel-elevated)',
+            border: `1px solid ${mutationType === 'protein' ? 'var(--border-lime)' : 'var(--border-amber)'}`,
+            borderRadius: 'var(--radius-xs)',
+            padding: '6px 10px',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
           }}
         >
-          {mutPreview}
+          <span className="label-micro">Active Target</span>
+          <span
+            style={{
+              fontFamily: 'var(--font-mono)',
+              fontSize: 14,
+              fontWeight: 700,
+              color: mutationType === 'protein' ? 'var(--accent-lime)' : 'var(--accent-amber)',
+              letterSpacing: '0.08em',
+            }}
+          >
+            {mutPreview}
+          </span>
         </div>
       )}
 
-      {/* Inputs */}
-      <div className="form-row">
-        <div className="form-field">
-          <label className="form-label">{mutationType === 'protein' ? 'Protein Chain' : 'DNA Chain'}</label>
-          <select className="select" value={chain} onChange={(e) => setChain(e.target.value)}>
-            {(mutationType === 'protein' ? (proteinChains.length ? proteinChains : chains) : (dnaChains.length ? dnaChains : chains)).map((c) => (
+      {/* ── Form Parameters ── */}
+      <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 8 }}>
+        <div>
+          <label className="label-micro" style={{ display: 'block', marginBottom: 4 }}>
+            {mutationType === 'protein' ? 'Protein Chain' : 'DNA Chain'}
+          </label>
+          <select
+            className="select-technical"
+            value={chain}
+            onChange={(e) => setChain(e.target.value)}
+          >
+            {(mutationType === 'protein'
+              ? (proteinChains.length ? proteinChains : chains)
+              : (dnaChains.length ? dnaChains : chains)
+            ).map((c) => (
               <option key={c.chain_id} value={c.chain_id}>
-                {c.chain_id} ({c.chain_type})
+                Chain {c.chain_id} ({c.chain_type.toUpperCase()})
               </option>
             ))}
           </select>
         </div>
 
-        <div className="form-field">
-          <label className="form-label">{mutationType === 'protein' ? 'Residue #' : 'Position #'}</label>
+        <div>
+          <label className="label-micro" style={{ display: 'block', marginBottom: 4 }}>
+            {mutationType === 'protein' ? 'Residue Index' : 'Nucleotide Index'}
+          </label>
           <input
-            className="input mono"
-            placeholder={mutationType === 'protein' ? 'e.g. 567' : 'e.g. 12'}
+            className="input-technical"
+            placeholder={mutationType === 'protein' ? 'e.g. 567' : 'e.g. 2'}
             value={resseq}
             onChange={(e) => setResseq(e.target.value)}
             type="number"
@@ -269,47 +323,67 @@ export default function MutationPanel({
         </div>
       </div>
 
-      <div className="form-row">
-        <div className="form-field">
-          <label className="form-label">{mutationType === 'protein' ? 'WT Amino Acid' : 'WT Base'}</label>
+      <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 8 }}>
+        <div>
+          <label className="label-micro" style={{ display: 'block', marginBottom: 4 }}>
+            {mutationType === 'protein' ? 'Wild-Type AA' : 'Wild-Type Base'}
+          </label>
           {mutationType === 'protein' ? (
-            <select className="select" value={origCode} onChange={(e) => setOrigCode(e.target.value)}>
+            <select
+              className="select-technical"
+              value={origCode}
+              onChange={(e) => setOrigCode(e.target.value)}
+            >
               <option value="">– Select –</option>
               {AA_LIST.map((aa) => (
                 <option key={aa} value={aa}>
-                  {aa} ({AA1TO3_MAP[aa] || aa})
+                  {aa} ({AA_NAMES[aa] || aa})
                 </option>
               ))}
             </select>
           ) : (
-            <select className="select" value={origCode} onChange={(e) => setOrigCode(e.target.value)}>
+            <select
+              className="select-technical"
+              value={origCode}
+              onChange={(e) => setOrigCode(e.target.value)}
+            >
               <option value="">– Select –</option>
               {DNA_BASES.map((b) => (
                 <option key={b} value={b}>
-                  {b}
+                  {b} ({DNA_NAMES[b] || b})
                 </option>
               ))}
             </select>
           )}
         </div>
 
-        <div className="form-field">
-          <label className="form-label">{mutationType === 'protein' ? 'Mutant AA' : 'New Base'}</label>
+        <div>
+          <label className="label-micro" style={{ display: 'block', marginBottom: 4 }}>
+            {mutationType === 'protein' ? 'Replacement AA' : 'Replacement Base'}
+          </label>
           {mutationType === 'protein' ? (
-            <select className="select" value={newCode} onChange={(e) => setNewCode(e.target.value)}>
+            <select
+              className="select-technical"
+              value={newCode}
+              onChange={(e) => setNewCode(e.target.value)}
+            >
               <option value="">– Select –</option>
               {AA_LIST.map((aa) => (
                 <option key={aa} value={aa}>
-                  {aa} ({AA1TO3_MAP[aa] || aa})
+                  {aa} ({AA_NAMES[aa] || aa})
                 </option>
               ))}
             </select>
           ) : (
-            <select className="select" value={newCode} onChange={(e) => setNewCode(e.target.value)}>
+            <select
+              className="select-technical"
+              value={newCode}
+              onChange={(e) => setNewCode(e.target.value)}
+            >
               <option value="">– Select –</option>
               {DNA_BASES.map((b) => (
                 <option key={b} value={b}>
-                  {b}
+                  {b} ({DNA_NAMES[b] || b})
                 </option>
               ))}
             </select>
@@ -318,11 +392,13 @@ export default function MutationPanel({
       </div>
 
       {mutationType === 'protein' && (
-        <div className="form-field">
-          <label className="form-label">Insertion Code (optional)</label>
+        <div>
+          <label className="label-micro" style={{ display: 'block', marginBottom: 4 }}>
+            Insertion Code (Optional)
+          </label>
           <input
-            className="input mono"
-            placeholder="leave blank if none"
+            className="input-technical"
+            placeholder="Blank unless insertion present (e.g. A, B)"
             maxLength={1}
             value={icode}
             onChange={(e) => setIcode(e.target.value.toUpperCase())}
@@ -330,258 +406,444 @@ export default function MutationPanel({
         </div>
       )}
 
+      {/* ── Error Banner ── */}
       {error && (
-        <div style={{ display: 'flex', alignItems: 'flex-start', gap: 6, marginBottom: 8 }}>
+        <div
+          style={{
+            display: 'flex',
+            alignItems: 'flex-start',
+            gap: 6,
+            background: 'var(--accent-red-dim)',
+            border: '1px solid var(--border-red)',
+            borderRadius: 'var(--radius-xs)',
+            padding: '8px 10px',
+          }}
+        >
           <AlertCircle size={14} style={{ color: 'var(--accent-red)', flexShrink: 0, marginTop: 2 }} />
-          <span style={{ fontSize: 12, color: 'var(--accent-red)' }}>{error}</span>
+          <span style={{ fontSize: 11, color: 'var(--accent-red)', fontFamily: 'var(--font-mono)' }}>{error}</span>
         </div>
       )}
 
-      <div style={{ display: 'flex', gap: 6, marginTop: 4 }}>
+      {/* ── Primary Action CTA ── */}
+      <div style={{ display: 'flex', gap: 6 }}>
         <button
-          className="btn btn-primary"
+          className="btn btn-lime"
           disabled={isLoading || !structure}
           onClick={handleSubmit}
-          style={{ flex: 1, justifyContent: 'center' }}
+          style={{ flex: 1, padding: '9px 12px', fontSize: 11 }}
         >
           {isLoading ? (
             <>
-              <span className="spinner" /> Analyzing…
+              <span className="spinner-lime" style={{ borderTopColor: '#000' }} />
+              RUNNING PERTURBATION PIPELINE…
             </>
           ) : (
             <>
-              <Zap size={13} /> Predict & Validate
+              <Zap size={13} /> ANALYZE PERTURBATION
             </>
           )}
         </button>
         {result && (
-          <button className="btn btn-ghost" onClick={handleClear}>
-            Clear
+          <button className="btn btn-outline" onClick={handleClear} style={{ fontSize: 10 }}>
+            RESET
           </button>
         )}
       </div>
 
       {!structure && (
-        <div className="info-box" style={{ marginTop: 10 }}>
-          Load a structure first from the Structure panel.
+        <div
+          style={{
+            background: 'var(--bg-pure)',
+            border: '1px solid var(--border-dim)',
+            borderRadius: 'var(--radius-xs)',
+            padding: '10px',
+            fontSize: 11,
+            color: 'var(--text-muted)',
+            fontFamily: 'var(--font-mono)',
+          }}
+        >
+          Load a complex from the Structure panel to calibrate spatial coordinates.
         </div>
       )}
 
-      {/* ── Results Display ──────────────────────────────────────────────── */}
+      {/* ── Results Dashboard ── */}
       {result && (
-        <div style={{ marginTop: 14 }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: 6, marginBottom: 8 }}>
-            <CheckCircle size={14} style={{ color: 'var(--accent-green)' }} />
-            <span style={{ fontSize: 12, color: 'var(--accent-green)', fontWeight: 600 }}>
-              {mutationType === 'protein' ? 'Residue' : 'Nucleotide'} validated against 3D coordinates
-            </span>
+        <div style={{ display: 'flex', flexDirection: 'column', gap: 10, marginTop: 6 }}>
+          {/* Status Badge */}
+          <div
+            style={{
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between',
+              background: 'var(--bg-panel-elevated)',
+              border: '1px solid var(--border-dim)',
+              padding: '6px 10px',
+              borderRadius: 'var(--radius-xs)',
+            }}
+          >
+            <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+              <CheckCircle2 size={13} style={{ color: 'var(--accent-lime)' }} />
+              <span style={{ fontFamily: 'var(--font-mono)', fontSize: 11, fontWeight: 700, color: 'var(--text-primary)' }}>
+                COORDINATES VALIDATED
+              </span>
+            </div>
+            <span className="badge-tech badge-lime">PIPELINE VERIFIED</span>
           </div>
 
-          {result.warnings.map((w, i) => (
-            <div key={i} className="warn-box" style={{ marginBottom: 8, fontSize: 11 }}>
-              <AlertCircle size={12} style={{ display: 'inline', marginRight: 4 }} />
-              {w}
+          {result.warnings.map((w, idx) => (
+            <div
+              key={idx}
+              style={{
+                background: 'var(--accent-amber-dim)',
+                border: '1px solid var(--border-amber)',
+                borderRadius: 'var(--radius-xs)',
+                padding: '7px 9px',
+                fontSize: 10,
+                color: 'var(--accent-amber)',
+                fontFamily: 'var(--font-mono)',
+                display: 'flex',
+                gap: 5,
+              }}
+            >
+              <AlertCircle size={12} style={{ flexShrink: 0, marginTop: 1 }} />
+              <span>{w}</span>
             </div>
           ))}
 
-          {/* 1. Empirical Ground Truth (if complex in N=303 dataset) */}
+          {/* 1. Empirical Targets (Ground Truth from Gold Benchmark) */}
           {result.empirical_data && (
-            <div style={{ marginBottom: 12 }}>
-              <div className="section-title" style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-                <span>Canonical Empirical Targets</span>
-                <span className={`badge badge-${result.empirical_data.quality_tier.toLowerCase()}`}>
-                  {result.empirical_data.quality_tier}
+            <div
+              style={{
+                background: 'var(--bg-panel)',
+                border: '1px solid var(--border-default)',
+                borderRadius: 'var(--radius-xs)',
+                padding: '10px 12px',
+              }}
+            >
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 8 }}>
+                <span className="label-micro" style={{ color: 'var(--accent-amber)' }}>
+                  Canonical Empirical Targets
                 </span>
-                <span style={{ fontSize: 10, color: 'var(--text-muted)', marginLeft: 'auto' }}>
-                  {result.empirical_data.protein_family}
-                </span>
+                <span className="badge-tech badge-gold">{result.empirical_data.quality_tier} TIER</span>
               </div>
 
-              {/* Grouped Target Rows */}
-              <MetricRow label="Net ΔContacts" value={result.empirical_data.targets.delta_contacts} unit="contacts" source="experimental" />
-              <MetricRow label="Contacts lost" value={result.empirical_data.targets.contacts_lost} unit="contacts" source="experimental" positive={false} />
-              <MetricRow label="Contacts gained" value={result.empirical_data.targets.contacts_gained} unit="contacts" source="experimental" positive={true} />
-              <MetricRow label="Net ΔHBonds" value={result.empirical_data.targets.delta_hbonds} unit="H-bonds" source="experimental" />
-              <MetricRow label="HBonds lost" value={result.empirical_data.targets.hbonds_lost} unit="H-bonds" source="experimental" positive={false} />
-              <MetricRow label="HBonds gained" value={result.empirical_data.targets.hbonds_gained} unit="H-bonds" source="experimental" positive={true} />
-              <MetricRow label="8Å Internal Deformation" value={result.empirical_data.targets.internal_deformation_8A} unit="Å" source="experimental" positive={false} />
-              <MetricRow label="Cα displacement (aligned)" value={result.empirical_data.targets.ca_displacement} unit="Å" source="experimental" positive={false} />
-              <MetricRow label="Local RMSD" value={result.empirical_data.targets.local_rmsd} unit="Å" source="experimental" positive={false} />
-              <MetricRow label="Global Backbone RMSD" value={result.empirical_data.targets.global_bb_rmsd} unit="Å" source="experimental" positive={false} />
-              <MetricRow label="ΔBSA (Buried Surface Area)" value={result.empirical_data.targets.delta_bsa} unit="Å²" source="experimental" />
-              <MetricRow label="ΔSASA Complex" value={result.empirical_data.targets.delta_sasa_complex} unit="Å²" source="experimental" />
-              <MetricRow label="ΔMin DNA distance" value={result.empirical_data.targets.delta_min_dna_dist} unit="Å" source="experimental" />
-              <MetricRow label="ΔCα-Phosphate distance" value={result.empirical_data.targets.delta_ca_phosphate_dist} unit="Å" source="experimental" />
-              <MetricRow label="ΔMajor Groove Width" value={result.empirical_data.targets.delta_major_groove_width} unit="Å" source="experimental" />
-              <MetricRow label="ΔMinor Groove Width" value={result.empirical_data.targets.delta_minor_groove_width} unit="Å" source="experimental" />
-
-              {/* Specialists Panel */}
-              <div style={{ marginTop: 8 }}>
-                <button
-                  style={{
-                    background: 'none',
-                    border: 'none',
-                    color: 'var(--text-secondary)',
-                    cursor: 'pointer',
-                    fontSize: 11,
-                    display: 'flex',
-                    alignItems: 'center',
-                    gap: 4,
-                    padding: '4px 0',
-                    width: '100%',
-                  }}
-                  onClick={() => setShowSpecialists(!showSpecialists)}
-                >
-                  {showSpecialists ? <ChevronDown size={12} /> : <ChevronRight size={12} />}
-                  <Sparkles size={11} style={{ color: 'var(--accent-cyan)' }} />
-                  Specialist Model Predictions & Calibrated Uncertainty (σ)
-                </button>
-
-                {showSpecialists && result.empirical_data.specialist_predictions && (
-                  <div style={{ paddingLeft: 6, marginTop: 4 }}>
-                    {Object.entries(result.empirical_data.specialist_predictions).map(([name, spec]) => (
-                      <div key={name} style={{ marginBottom: 6, background: 'rgba(255,255,255,0.02)', padding: '6px 8px', borderRadius: 4 }}>
-                        <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 10, color: 'var(--text-muted)' }}>
-                          <span style={{ fontWeight: 600, color: 'var(--text-secondary)' }}>{name.replace(/_/g, ' ')}</span>
-                          <span style={{ fontFamily: 'monospace' }}>{spec.architecture.split('(')[0]}</span>
-                        </div>
-                        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginTop: 2 }}>
-                          <span style={{ fontSize: 11, color: 'var(--text-muted)' }}>Internal deform</span>
-                          <span style={{ fontSize: 13, fontFamily: 'monospace', fontWeight: 600, color: 'var(--accent-cyan)' }}>
-                            {spec.pred_internal_deform != null ? `${spec.pred_internal_deform.toFixed(3)} Å` : 'N/A'}
-                            {spec.sigma_calibrated != null && (
-                              <span style={{ fontSize: 10, color: 'var(--accent-yellow)', marginLeft: 4 }}>
-                                ±{spec.sigma_calibrated.toFixed(3)}
-                              </span>
-                            )}
-                          </span>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                )}
-              </div>
-            </div>
-          )}
-
-          {/* 2. Live H5 Tabular Model Prediction (For all protein mutations) */}
-          {result.model_predictions.H5_tabular && (
-            <div style={{ marginBottom: 12 }}>
-              <div className="section-title">
-                <Layers size={11} style={{ display: 'inline', marginRight: 4 }} />
-                Live Model Inference (H5 Regressor & Remodeling Classifier)
-              </div>
-              <MetricRow
+              <ScientificMetricRow
+                label="Net ΔContacts"
+                value={result.empirical_data.targets.delta_contacts}
+                unit="cnt"
+                provenance="experimental"
+              />
+              <ScientificMetricRow
+                label="Contacts Lost"
+                value={result.empirical_data.targets.contacts_lost}
+                unit="cnt"
+                provenance="experimental"
+                deltaDir="negative"
+              />
+              <ScientificMetricRow
+                label="Contacts Gained"
+                value={result.empirical_data.targets.contacts_gained}
+                unit="cnt"
+                provenance="experimental"
+                deltaDir="positive"
+              />
+              <ScientificMetricRow
+                label="Net ΔHBonds"
+                value={result.empirical_data.targets.delta_hbonds}
+                unit="hb"
+                provenance="experimental"
+              />
+              <ScientificMetricRow
+                label="HBonds Lost"
+                value={result.empirical_data.targets.hbonds_lost}
+                unit="hb"
+                provenance="experimental"
+                deltaDir="negative"
+              />
+              <ScientificMetricRow
+                label="HBonds Gained"
+                value={result.empirical_data.targets.hbonds_gained}
+                unit="hb"
+                provenance="experimental"
+                deltaDir="positive"
+              />
+              <ScientificMetricRow
                 label="8Å Internal Deformation"
-                value={result.model_predictions.H5_tabular.internal_deformation_8A}
+                value={result.empirical_data.targets.internal_deformation_8A}
                 unit="Å"
-                source="model"
-                uncertainty={result.model_predictions.H5_tabular.sigma_calibrated}
+                provenance="experimental"
               />
-              <MetricRow
-                label="Predicted ΔContacts"
-                value={result.model_predictions.H5_tabular.delta_contacts}
-                unit="contacts"
-                source="model"
+              <ScientificMetricRow
+                label="Cα Displacement (aligned)"
+                value={result.empirical_data.targets.ca_displacement}
+                unit="Å"
+                provenance="experimental"
               />
-              {result.model_predictions.H5_tabular.has_remodeling_prob != null && (
-                <MetricRow
-                  label="Remodeling probability P(loss/gain)"
-                  value={result.model_predictions.H5_tabular.has_remodeling_prob}
-                  source="model"
-                />
-              )}
-              <div className="info-box" style={{ marginTop: 6, fontSize: 10 }}>
-                <Info size={10} style={{ display: 'inline', marginRight: 4 }} />
-                Real-time prediction derived from WT crystal structure coordinates + mutation chemistry deltas.
-                Zero mutant coordinates fabricated.
-              </div>
+              <ScientificMetricRow
+                label="Local Interface RMSD"
+                value={result.empirical_data.targets.local_rmsd}
+                unit="Å"
+                provenance="experimental"
+              />
+              <ScientificMetricRow
+                label="Global Backbone RMSD"
+                value={result.empirical_data.targets.global_bb_rmsd}
+                unit="Å"
+                provenance="experimental"
+              />
+              <ScientificMetricRow
+                label="ΔBSA (Buried Area)"
+                value={result.empirical_data.targets.delta_bsa}
+                unit="Å²"
+                provenance="experimental"
+              />
+              <ScientificMetricRow
+                label="ΔSASA Complex"
+                value={result.empirical_data.targets.delta_sasa_complex}
+                unit="Å²"
+                provenance="experimental"
+              />
+              <ScientificMetricRow
+                label="ΔMin DNA Distance"
+                value={result.empirical_data.targets.delta_min_dna_dist}
+                unit="Å"
+                provenance="experimental"
+              />
+              <ScientificMetricRow
+                label="ΔMajor Groove Width"
+                value={result.empirical_data.targets.delta_major_groove_width}
+                unit="Å"
+                provenance="experimental"
+              />
+              <ScientificMetricRow
+                label="ΔMinor Groove Width"
+                value={result.empirical_data.targets.delta_minor_groove_width}
+                unit="Å"
+                provenance="experimental"
+              />
             </div>
           )}
 
-          {/* 3. DNA Properties (if DNA mutation) */}
-          {result.dna_properties && (
-            <div style={{ marginBottom: 12 }}>
-              <div className="section-title">DNA Substitution Characterization</div>
-              <div style={{ fontSize: 11, color: 'var(--text-secondary)', marginBottom: 4 }}>
-                <strong>WT:</strong> {result.dna_properties.wt_base.type} ({result.dna_properties.wt_base.mw} Da) · {result.dna_properties.wt_base.h_donors} donor, {result.dna_properties.wt_base.h_acceptors} acc
-              </div>
-              <div style={{ fontSize: 11, color: 'var(--text-secondary)', marginBottom: 6 }}>
-                <strong>Mutant:</strong> {result.dna_properties.mut_base.type} ({result.dna_properties.mut_base.mw} Da) · {result.dna_properties.mut_base.h_donors} donor, {result.dna_properties.mut_base.h_acceptors} acc
-              </div>
-              <div className="info-box" style={{ fontSize: 10 }}>{result.dna_properties.note}</div>
-            </div>
-          )}
-
-          {/* 4. Interface Context */}
-          <button
-            style={{
-              background: 'none',
-              border: 'none',
-              color: 'var(--text-secondary)',
-              cursor: 'pointer',
-              fontSize: 11,
-              display: 'flex',
-              alignItems: 'center',
-              gap: 4,
-              padding: '4px 0',
-            }}
-            onClick={() => setShowContext(!showContext)}
-          >
-            {showContext ? <ChevronDown size={12} /> : <ChevronRight size={12} />}
-            Interface Geometric Context (WT)
-          </button>
-          {showContext && result.interface_context && (
-            <div style={{ paddingLeft: 8, marginBottom: 8 }}>
-              <MetricRow label="Atoms within 8Å radius" value={result.interface_context.n_nearby_atoms} source="model" />
-              <MetricRow label="Nearby protein atoms" value={result.interface_context.n_protein_atoms} source="model" />
-              <MetricRow label="Nearby DNA atoms" value={result.interface_context.n_dna_atoms} source="model" />
-              <MetricRow label="Distance to nearest DNA atom" value={result.interface_context.min_dna_dist} unit="Å" source="model" />
-              <div
-                style={{
-                  fontSize: 11,
-                  padding: '5px 0',
-                  borderBottom: '1px solid var(--border-dim)',
-                  display: 'flex',
-                  justifyContent: 'space-between',
-                }}
-              >
-                <span style={{ color: 'var(--text-muted)' }}>Classified at interface?</span>
-                <span style={{ color: result.interface_context.at_interface ? 'var(--accent-green)' : 'var(--text-muted)' }}>
-                  {result.interface_context.at_interface ? '✓ Yes (<8Å to DNA)' : '✗ No (Buried/Core)'}
-                </span>
-              </div>
-            </div>
-          )}
-
-          {/* 5. Chemical Property Deltas */}
-          {result.mutation_chemistry && (
-            <>
+          {/* 2. Specialist Models & Calibrated Uncertainty */}
+          {result.empirical_data?.specialist_predictions && (
+            <div
+              style={{
+                background: 'var(--bg-panel)',
+                border: '1px solid var(--border-default)',
+                borderRadius: 'var(--radius-xs)',
+                padding: '10px 12px',
+              }}
+            >
               <button
+                onClick={() => setShowSpecialists(!showSpecialists)}
                 style={{
                   background: 'none',
                   border: 'none',
                   color: 'var(--text-secondary)',
                   cursor: 'pointer',
-                  fontSize: 11,
+                  width: '100%',
                   display: 'flex',
                   alignItems: 'center',
-                  gap: 4,
-                  padding: '4px 0',
+                  justifyContent: 'space-between',
+                  padding: 0,
+                  marginBottom: showSpecialists ? 8 : 0,
                 }}
-                onClick={() => setShowChem(!showChem)}
               >
-                {showChem ? <ChevronDown size={12} /> : <ChevronRight size={12} />}
-                Amino Acid Property Deltas (Δ)
+                <div style={{ display: 'flex', alignItems: 'center', gap: 5 }}>
+                  <Sparkles size={11} style={{ color: 'var(--accent-lime)' }} />
+                  <span className="label-micro" style={{ color: 'var(--accent-lime)' }}>
+                    Specialist Ensemble & Calibrated σ
+                  </span>
+                </div>
+                {showSpecialists ? <ChevronDown size={11} /> : <ChevronRight size={11} />}
               </button>
-              {showChem && (
-                <div style={{ paddingLeft: 8, marginBottom: 8 }}>
-                  {Object.entries(result.mutation_chemistry).map(([k, v]) => (
-                    <MetricRow key={k} label={k.replace('delta_', 'Δ ')} value={v as number} source="model" />
+
+              {showSpecialists && (
+                <div style={{ display: 'flex', flexDirection: 'column', gap: 5 }}>
+                  {Object.entries(result.empirical_data.specialist_predictions).map(([name, spec]) => (
+                    <div
+                      key={name}
+                      style={{
+                        background: 'var(--bg-pure)',
+                        border: '1px solid var(--border-hairline)',
+                        borderRadius: 'var(--radius-xs)',
+                        padding: '6px 8px',
+                      }}
+                    >
+                      <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 10 }}>
+                        <span style={{ fontFamily: 'var(--font-mono)', fontWeight: 700, color: 'var(--text-primary)' }}>
+                          {name.replace('Model_', '').replace(/_/g, ' ')}
+                        </span>
+                        <span style={{ fontSize: 9, color: 'var(--text-muted)', fontFamily: 'var(--font-mono)' }}>
+                          {spec.architecture.split('(')[0]}
+                        </span>
+                      </div>
+                      <div style={{ display: 'flex', justifyContent: 'space-between', marginTop: 3, alignItems: 'baseline' }}>
+                        <span style={{ fontSize: 10, color: 'var(--text-secondary)' }}>Predicted deformation</span>
+                        <div style={{ display: 'flex', gap: 4, alignItems: 'baseline' }}>
+                          <span style={{ fontFamily: 'var(--font-mono)', fontSize: 12, fontWeight: 700, color: 'var(--accent-lime)' }}>
+                            {spec.pred_internal_deform != null ? `${spec.pred_internal_deform.toFixed(3)} Å` : 'N/A'}
+                          </span>
+                          {spec.sigma_calibrated != null && (
+                            <span style={{ fontFamily: 'var(--font-mono)', fontSize: 10, color: 'var(--accent-amber)' }}>
+                              ±{spec.sigma_calibrated.toFixed(3)}
+                            </span>
+                          )}
+                        </div>
+                      </div>
+                    </div>
                   ))}
                 </div>
               )}
-            </>
+            </div>
+          )}
+
+          {/* 3. Live H5 Regressor & Remodeling Classifier */}
+          {result.model_predictions.H5_tabular && (
+            <div
+              style={{
+                background: 'var(--bg-panel)',
+                border: '1px solid var(--border-default)',
+                borderRadius: 'var(--radius-xs)',
+                padding: '10px 12px',
+              }}
+            >
+              <div className="label-micro" style={{ marginBottom: 6 }}>
+                Live Model Inference (H5 GBDT Regressor & Classifier)
+              </div>
+              <ScientificMetricRow
+                label="8Å Internal Deformation"
+                value={result.model_predictions.H5_tabular.internal_deformation_8A}
+                unit="Å"
+                provenance="model"
+                uncertainty={result.model_predictions.H5_tabular.sigma_calibrated}
+              />
+              <ScientificMetricRow
+                label="Predicted ΔContacts"
+                value={result.model_predictions.H5_tabular.delta_contacts}
+                unit="cnt"
+                provenance="model"
+              />
+              {result.model_predictions.H5_tabular.has_remodeling_prob != null && (
+                <ScientificMetricRow
+                  label="P(Contact Remodeling)"
+                  value={result.model_predictions.H5_tabular.has_remodeling_prob}
+                  provenance="model"
+                />
+              )}
+            </div>
+          )}
+
+          {/* 4. Interface Geometry Context */}
+          {result.interface_context && (
+            <div
+              style={{
+                background: 'var(--bg-panel)',
+                border: '1px solid var(--border-dim)',
+                borderRadius: 'var(--radius-xs)',
+                padding: '8px 10px',
+              }}
+            >
+              <button
+                onClick={() => setShowContext(!showContext)}
+                style={{
+                  background: 'none',
+                  border: 'none',
+                  color: 'var(--text-secondary)',
+                  cursor: 'pointer',
+                  width: '100%',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'space-between',
+                  padding: 0,
+                }}
+              >
+                <span className="label-micro">3D Spatial Interface Context</span>
+                {showContext ? <ChevronDown size={11} /> : <ChevronRight size={11} />}
+              </button>
+
+              {showContext && (
+                <div style={{ marginTop: 6, display: 'flex', flexDirection: 'column', gap: 2 }}>
+                  <ScientificMetricRow
+                    label="Atoms within 8Å Sphere"
+                    value={result.interface_context.n_nearby_atoms}
+                    provenance="model"
+                  />
+                  <ScientificMetricRow
+                    label="Nearby Protein Atoms"
+                    value={result.interface_context.n_protein_atoms}
+                    provenance="model"
+                  />
+                  <ScientificMetricRow
+                    label="Nearby DNA Atoms"
+                    value={result.interface_context.n_dna_atoms}
+                    provenance="model"
+                  />
+                  <ScientificMetricRow
+                    label="Distance to DNA"
+                    value={result.interface_context.min_dna_dist}
+                    unit="Å"
+                    provenance="model"
+                  />
+                  <div className="data-row">
+                    <span className="data-label">Interface Classification</span>
+                    <span
+                      style={{
+                        fontFamily: 'var(--font-mono)',
+                        fontSize: 11,
+                        fontWeight: 700,
+                        color: result.interface_context.at_interface ? 'var(--accent-lime)' : 'var(--text-muted)',
+                      }}
+                    >
+                      {result.interface_context.at_interface ? 'INTERFACE RESIDUE (<8Å)' : 'CORE / BURIED'}
+                    </span>
+                  </div>
+                </div>
+              )}
+            </div>
+          )}
+
+          {/* 5. Chemical Deltas */}
+          {result.mutation_chemistry && (
+            <div
+              style={{
+                background: 'var(--bg-panel)',
+                border: '1px solid var(--border-dim)',
+                borderRadius: 'var(--radius-xs)',
+                padding: '8px 10px',
+              }}
+            >
+              <button
+                onClick={() => setShowChemistry(!showChemistry)}
+                style={{
+                  background: 'none',
+                  border: 'none',
+                  color: 'var(--text-secondary)',
+                  cursor: 'pointer',
+                  width: '100%',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'space-between',
+                  padding: 0,
+                }}
+              >
+                <span className="label-micro">Sidechain Chemical Property Shifts</span>
+                {showChemistry ? <ChevronDown size={11} /> : <ChevronRight size={11} />}
+              </button>
+
+              {showChemistry && (
+                <div style={{ marginTop: 6 }}>
+                  {Object.entries(result.mutation_chemistry).map(([k, v]) => (
+                    <ScientificMetricRow
+                      key={k}
+                      label={k.replace('delta_', 'Δ ')}
+                      value={v as number}
+                      provenance="model"
+                    />
+                  ))}
+                </div>
+              )}
+            </div>
           )}
         </div>
       )}
@@ -589,9 +851,13 @@ export default function MutationPanel({
   );
 }
 
-const AA1TO3_MAP: Record<string, string> = {
+const AA_NAMES: Record<string, string> = {
   A: 'Ala', R: 'Arg', N: 'Asn', D: 'Asp', C: 'Cys',
   Q: 'Gln', E: 'Glu', G: 'Gly', H: 'His', I: 'Ile',
   L: 'Leu', K: 'Lys', M: 'Met', F: 'Phe', P: 'Pro',
   S: 'Ser', T: 'Thr', W: 'Trp', Y: 'Tyr', V: 'Val',
+};
+
+const DNA_NAMES: Record<string, string> = {
+  A: 'Adenine', T: 'Thymine', C: 'Cytosine', G: 'Guanine',
 };

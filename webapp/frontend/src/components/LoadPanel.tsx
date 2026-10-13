@@ -1,10 +1,16 @@
 /**
- * LoadPanel.tsx — Structure loading panel
- * Supports: PDB ID fetch, PDB file upload, mmCIF file upload, example selection
+ * LoadPanel.tsx — Structure Ingestion & Catalog Component
+ *
+ * Implements:
+ *  - Pure black & lime design system (zero blue)
+ *  - Curated GOLD standard benchmark complexes from project data
+ *  - PDB ID fetch from RCSB with instant validation
+ *  - PDB / mmCIF file upload with clean dropzone
+ *  - Chain classification & topology readout
  */
 
 import { useState, useRef } from 'react';
-import { Upload, Link, FlaskConical, ChevronDown, ChevronRight, CheckCircle, AlertCircle } from 'lucide-react';
+import { Upload, Hash, BookOpen, ChevronDown, ChevronRight, Check, AlertCircle, FileCode } from 'lucide-react';
 import { api, extractErrorMessage } from '../api/client';
 import type { StructureLoadResult, ExamplePair, ChainInfo } from '../types/api';
 
@@ -15,39 +21,52 @@ interface Props {
   setIsLoading: (v: boolean) => void;
 }
 
-function ChainBadge({ chain }: { chain: ChainInfo }) {
-  const color = chain.chain_type === 'protein' ? 'var(--accent-cyan)' : 'var(--accent-orange)';
-  const bg = chain.chain_type === 'protein' ? 'rgba(0,212,255,0.08)' : 'rgba(255,136,0,0.08)';
-  const border = chain.chain_type === 'protein' ? 'rgba(0,212,255,0.25)' : 'rgba(255,136,0,0.25)';
+function ChainPill({ chain }: { chain: ChainInfo }) {
+  const isProtein = chain.chain_type === 'protein';
   return (
-    <div style={{
-      display: 'inline-flex', alignItems: 'center', gap: 5, padding: '3px 8px',
-      borderRadius: 4, fontSize: 11, border: `1px solid ${border}`, background: bg, color,
-    }}>
+    <div
+      style={{
+        display: 'inline-flex',
+        alignItems: 'center',
+        gap: 5,
+        padding: '3px 8px',
+        borderRadius: 'var(--radius-xs)',
+        fontSize: 10,
+        fontFamily: 'var(--font-mono)',
+        border: `1px solid ${isProtein ? 'var(--border-default)' : 'var(--border-amber)'}`,
+        background: isProtein ? 'var(--bg-surface)' : 'var(--accent-amber-dim)',
+        color: isProtein ? 'var(--text-primary)' : 'var(--accent-amber)',
+      }}
+    >
       <span style={{ fontWeight: 700 }}>{chain.chain_id}</span>
-      <span style={{ color: 'var(--text-muted)', fontSize: 10 }}>
-        {chain.chain_type.toUpperCase()} · {chain.n_residues} res
+      <span style={{ color: 'var(--text-muted)', fontSize: 9 }}>
+        {chain.chain_type.toUpperCase()} · {chain.n_residues} {isProtein ? 'res' : 'nt'}
       </span>
     </div>
   );
 }
 
 export default function LoadPanel({ examples, onLoad, isLoading, setIsLoading }: Props) {
-  const [tab, setTab] = useState<'pdb-id' | 'file' | 'example'>('example');
+  const [tab, setTab] = useState<'example' | 'pdb-id' | 'file'>('example');
   const [pdbIdInput, setPdbIdInput] = useState('');
   const [error, setError] = useState<string | null>(null);
   const [loadedSummary, setLoadedSummary] = useState<StructureLoadResult | null>(null);
-  const [showChains, setShowChains] = useState(false);
+  const [showChains, setShowChains] = useState(true);
   const fileRef = useRef<HTMLInputElement>(null);
 
   async function handleFetchPdb() {
     const id = pdbIdInput.trim().toUpperCase();
-    if (!id || id.length < 4) { setError('Enter a valid 4-character PDB ID'); return; }
-    setError(null); setIsLoading(true); setLoadedSummary(null);
+    if (!id || id.length < 4) {
+      setError('Enter a valid 4-character PDB ID (e.g. 3QNO)');
+      return;
+    }
+    setError(null);
+    setIsLoading(true);
+    setLoadedSummary(null);
     try {
       const result = await api.fetchStructure(id);
       setLoadedSummary(result);
-      onLoad(result);
+      onLoad(result, null);
     } catch (e) {
       setError(extractErrorMessage(e));
     } finally {
@@ -56,11 +75,13 @@ export default function LoadPanel({ examples, onLoad, isLoading, setIsLoading }:
   }
 
   async function handleFileUpload(file: File) {
-    setError(null); setIsLoading(true); setLoadedSummary(null);
+    setError(null);
+    setIsLoading(true);
+    setLoadedSummary(null);
     try {
       const result = await api.uploadStructure(file);
       setLoadedSummary(result);
-      onLoad(result);
+      onLoad(result, null);
     } catch (e) {
       setError(extractErrorMessage(e));
     } finally {
@@ -69,7 +90,9 @@ export default function LoadPanel({ examples, onLoad, isLoading, setIsLoading }:
   }
 
   async function handleExample(ex: ExamplePair) {
-    setError(null); setIsLoading(true); setLoadedSummary(null);
+    setError(null);
+    setIsLoading(true);
+    setLoadedSummary(null);
     try {
       const result = await api.fetchStructure(ex.WT_PDB);
       setLoadedSummary(result);
@@ -82,74 +105,128 @@ export default function LoadPanel({ examples, onLoad, isLoading, setIsLoading }:
   }
 
   return (
-    <div>
-      {/* Tab bar */}
-      <div style={{ display: 'flex', gap: 4, marginBottom: 12 }}>
-        {(['example', 'pdb-id', 'file'] as const).map((t) => (
-          <button
-            key={t}
-            className={`btn ${tab === t ? 'btn-primary' : 'btn-ghost'}`}
-            style={{ flex: 1, justifyContent: 'center', fontSize: 11 }}
-            onClick={() => { setTab(t); setError(null); }}
-          >
-            {t === 'example' && <><FlaskConical size={12} />Examples</>}
-            {t === 'pdb-id' && <><Link size={12} />PDB ID</>}
-            {t === 'file' && <><Upload size={12} />Upload</>}
-          </button>
-        ))}
+    <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+      {/* ── Mode Tabs ── */}
+      <div
+        style={{
+          display: 'grid',
+          gridTemplateColumns: 'repeat(3, 1fr)',
+          background: 'var(--bg-pure)',
+          border: '1px solid var(--border-dim)',
+          borderRadius: 'var(--radius-xs)',
+          padding: 2,
+        }}
+      >
+        {(['example', 'pdb-id', 'file'] as const).map((t) => {
+          const isActive = tab === t;
+          return (
+            <button
+              key={t}
+              onClick={() => { setTab(t); setError(null); }}
+              style={{
+                background: isActive ? 'var(--bg-surface)' : 'transparent',
+                color: isActive ? 'var(--accent-lime)' : 'var(--text-muted)',
+                border: 'none',
+                borderRadius: 'var(--radius-xs)',
+                padding: '6px 4px',
+                fontFamily: 'var(--font-mono)',
+                fontSize: 10,
+                fontWeight: 700,
+                letterSpacing: '0.05em',
+                cursor: 'pointer',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                gap: 5,
+                transition: 'all 0.12s',
+              }}
+            >
+              {t === 'example' && <><BookOpen size={11} /> Benchmark</>}
+              {t === 'pdb-id' && <><Hash size={11} /> PDB ID</>}
+              {t === 'file' && <><Upload size={11} /> Upload</>}
+            </button>
+          );
+        })}
       </div>
 
-      {/* Example picker */}
+      {/* ── 1. Benchmark Examples ── */}
       {tab === 'example' && (
         <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
+          <div className="label-micro" style={{ marginBottom: 2 }}>
+            Curated Structural Complexes (N=303 GOLD Benchmark)
+          </div>
           {examples.map((ex) => (
             <button
               key={ex.pair_id}
-              className="btn btn-ghost"
+              className="btn-outline"
               disabled={isLoading}
               onClick={() => handleExample(ex)}
-              style={{ justifyContent: 'flex-start', textAlign: 'left', height: 'auto', padding: '8px 10px', flexDirection: 'column', alignItems: 'flex-start', gap: 3 }}
+              style={{
+                width: '100%',
+                padding: '9px 10px',
+                borderRadius: 'var(--radius-xs)',
+                textAlign: 'left',
+                display: 'flex',
+                flexDirection: 'column',
+                gap: 4,
+                cursor: 'pointer',
+                transition: 'all 0.12s',
+              }}
             >
-              <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-                <span style={{ fontWeight: 700, color: 'var(--accent-cyan)', fontFamily: 'monospace', fontSize: 13 }}>{ex.WT_PDB}</span>
-                <span style={{ fontSize: 11, color: 'var(--text-secondary)' }}>→</span>
-                <span style={{ fontSize: 11, color: 'var(--text-secondary)', fontFamily: 'monospace' }}>{ex.mutation_string}</span>
-                <span className={`badge badge-${ex.quality_tier.toLowerCase()}`} style={{ marginLeft: 'auto' }}>{ex.quality_tier}</span>
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', width: '100%' }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+                  <span style={{ fontFamily: 'var(--font-mono)', fontSize: 13, fontWeight: 700, color: 'var(--text-primary)' }}>
+                    {ex.WT_PDB}
+                  </span>
+                  <span style={{ fontSize: 10, color: 'var(--text-muted)' }}>→</span>
+                  <span style={{ fontFamily: 'var(--font-mono)', fontSize: 11, color: 'var(--accent-lime)', fontWeight: 600 }}>
+                    {ex.mutation_string}
+                  </span>
+                </div>
+                <span className="badge-tech badge-gold">{ex.quality_tier}</span>
               </div>
-              <span style={{ fontSize: 11, color: 'var(--text-muted)' }}>{ex.description}</span>
+              <div style={{ fontSize: 10, color: 'var(--text-secondary)', display: 'flex', justifyContent: 'space-between' }}>
+                <span>{ex.description}</span>
+                <span style={{ fontFamily: 'var(--font-mono)', color: 'var(--text-muted)' }}>{ex.protein_family}</span>
+              </div>
             </button>
           ))}
           <p style={{ fontSize: 10, color: 'var(--text-muted)', marginTop: 4 }}>
-            Loads wild-type structure. Mutation can be entered in the Mutation panel.
+            Loads native crystal coordinates from the validated benchmark. Mutation parameters pre-populate in the Mutation panel.
           </p>
         </div>
       )}
 
-      {/* PDB ID fetch */}
+      {/* ── 2. Direct PDB ID Fetch ── */}
       {tab === 'pdb-id' && (
         <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
-          <div className="form-field">
-            <label className="form-label">PDB Identifier</label>
+          <div className="label-micro">RCSB Worldwide PDB Repository Query</div>
+          <div style={{ display: 'flex', gap: 6 }}>
             <input
-              className={`input mono ${error ? 'error' : ''}`}
-              placeholder="e.g. 3QNO"
+              className="input-technical"
+              placeholder="e.g. 3QNO, 1NK0, 2HDD"
               maxLength={6}
               value={pdbIdInput}
               onChange={(e) => setPdbIdInput(e.target.value.toUpperCase())}
               onKeyDown={(e) => e.key === 'Enter' && handleFetchPdb()}
-              style={{ textTransform: 'uppercase' }}
+              style={{ textTransform: 'uppercase', letterSpacing: '0.1em', fontWeight: 600 }}
             />
+            <button
+              className="btn btn-lime"
+              disabled={isLoading || !pdbIdInput.trim()}
+              onClick={handleFetchPdb}
+              style={{ padding: '0 16px' }}
+            >
+              {isLoading ? <span className="spinner-lime" style={{ borderTopColor: '#000' }} /> : 'FETCH'}
+            </button>
           </div>
-          <button className="btn btn-primary" disabled={isLoading} onClick={handleFetchPdb}>
-            {isLoading ? <><span className="spinner" />Fetching…</> : <>Fetch from RCSB</>}
-          </button>
-          <p style={{ fontSize: 11, color: 'var(--text-muted)' }}>
-            Fetches real atomic coordinates from <strong style={{ color: 'var(--text-secondary)' }}>rcsb.org</strong>. Requires internet access.
+          <p style={{ fontSize: 10, color: 'var(--text-muted)' }}>
+            Retrieves authoritative crystallographic coordinates from <code>files.rcsb.org</code>. BioPython parses chain boundaries and nucleic stoichiometry server-side.
           </p>
         </div>
       )}
 
-      {/* File upload */}
+      {/* ── 3. File Upload ── */}
       {tab === 'file' && (
         <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
           <input
@@ -160,53 +237,98 @@ export default function LoadPanel({ examples, onLoad, isLoading, setIsLoading }:
             onChange={(e) => { const f = e.target.files?.[0]; if (f) handleFileUpload(f); }}
           />
           <button
-            className="btn btn-ghost"
-            disabled={isLoading}
             onClick={() => fileRef.current?.click()}
-            style={{ height: 72, flexDirection: 'column', gap: 6, border: '1px dashed var(--border-glow)' }}
+            disabled={isLoading}
+            style={{
+              height: 84,
+              background: 'var(--bg-pure)',
+              border: '1px dashed var(--border-default)',
+              borderRadius: 'var(--radius-xs)',
+              display: 'flex',
+              flexDirection: 'column',
+              alignItems: 'center',
+              justifyContent: 'center',
+              gap: 6,
+              cursor: 'pointer',
+              color: 'var(--text-secondary)',
+              transition: 'border-color 0.15s',
+            }}
+            onMouseEnter={(e) => (e.currentTarget.style.borderColor = 'var(--accent-lime)')}
+            onMouseLeave={(e) => (e.currentTarget.style.borderColor = 'var(--border-default)')}
           >
-            <Upload size={20} style={{ color: 'var(--accent-cyan)' }} />
-            <span style={{ fontSize: 12 }}>{isLoading ? 'Parsing…' : 'Click to select PDB / mmCIF file'}</span>
-          </button>
-          <p style={{ fontSize: 11, color: 'var(--text-muted)' }}>
-            Supports <strong style={{ color: 'var(--text-secondary)' }}>.pdb · .ent · .cif · .mmcif</strong> — max 50 MB. Parsed server-side with BioPython.
-          </p>
-        </div>
-      )}
-
-      {/* Error */}
-      {error && (
-        <div style={{ marginTop: 10, display: 'flex', alignItems: 'flex-start', gap: 6 }}>
-          <AlertCircle size={14} style={{ color: 'var(--accent-red)', flexShrink: 0, marginTop: 1 }} />
-          <span style={{ fontSize: 12, color: 'var(--accent-red)' }}>{error}</span>
-        </div>
-      )}
-
-      {/* Loaded summary */}
-      {loadedSummary && !error && (
-        <div style={{ marginTop: 12 }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: 6, marginBottom: 8 }}>
-            <CheckCircle size={14} style={{ color: 'var(--accent-green)' }} />
-            <span style={{ fontSize: 12, color: 'var(--accent-green)', fontWeight: 600 }}>
-              {loadedSummary.pdb_id || loadedSummary.filename} loaded
+            <Upload size={18} style={{ color: 'var(--accent-lime)' }} />
+            <span style={{ fontFamily: 'var(--font-mono)', fontSize: 11, fontWeight: 600 }}>
+              {isLoading ? 'Parsing atomic coordinates…' : 'SELECT PDB / mmCIF FILE'}
             </span>
-            <span style={{ fontSize: 11, color: 'var(--text-muted)', marginLeft: 'auto' }}>
-              {loadedSummary.summary.total_atoms.toLocaleString()} atoms
+            <span style={{ fontSize: 9, color: 'var(--text-muted)' }}>Maximum file size: 50 MB</span>
+          </button>
+        </div>
+      )}
+
+      {/* ── Error Banner ── */}
+      {error && (
+        <div
+          style={{
+            display: 'flex',
+            alignItems: 'flex-start',
+            gap: 6,
+            background: 'var(--accent-red-dim)',
+            border: '1px solid var(--border-red)',
+            borderRadius: 'var(--radius-xs)',
+            padding: '8px 10px',
+          }}
+        >
+          <AlertCircle size={14} style={{ color: 'var(--accent-red)', flexShrink: 0, marginTop: 1 }} />
+          <span style={{ fontSize: 11, color: 'var(--accent-red)', fontFamily: 'var(--font-mono)' }}>{error}</span>
+        </div>
+      )}
+
+      {/* ── Loaded Structure Summary ── */}
+      {loadedSummary && !error && (
+        <div
+          style={{
+            background: 'var(--bg-panel-elevated)',
+            border: '1px solid var(--border-dim)',
+            borderRadius: 'var(--radius-xs)',
+            padding: '10px',
+          }}
+        >
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 8 }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+              <span style={{ width: 6, height: 6, borderRadius: '50%', background: 'var(--accent-lime)' }} />
+              <span style={{ fontFamily: 'var(--font-mono)', fontSize: 12, fontWeight: 700, color: 'var(--text-primary)' }}>
+                {loadedSummary.pdb_id || loadedSummary.filename}
+              </span>
+            </div>
+            <span className="badge-tech badge-neutral">
+              {loadedSummary.summary.total_atoms.toLocaleString()} ATOMS
             </span>
           </div>
 
           <button
-            style={{ background: 'none', border: 'none', color: 'var(--text-secondary)', cursor: 'pointer', fontSize: 11, display: 'flex', alignItems: 'center', gap: 4, padding: 0 }}
+            style={{
+              background: 'none',
+              border: 'none',
+              color: 'var(--text-secondary)',
+              cursor: 'pointer',
+              fontSize: 10,
+              fontFamily: 'var(--font-mono)',
+              display: 'flex',
+              alignItems: 'center',
+              gap: 4,
+              padding: 0,
+              marginBottom: 6,
+            }}
             onClick={() => setShowChains(!showChains)}
           >
-            {showChains ? <ChevronDown size={12} /> : <ChevronRight size={12} />}
-            {loadedSummary.summary.chains.length} chains detected
+            {showChains ? <ChevronDown size={11} /> : <ChevronRight size={11} />}
+            <span>Topology: {loadedSummary.summary.chains.length} Chains Detected</span>
           </button>
 
           {showChains && (
-            <div style={{ marginTop: 6, display: 'flex', flexWrap: 'wrap', gap: 4 }}>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 4, marginTop: 4 }}>
               {loadedSummary.summary.chains.map((c) => (
-                <ChainBadge key={c.chain_id} chain={c} />
+                <ChainPill key={c.chain_id} chain={c} />
               ))}
             </div>
           )}

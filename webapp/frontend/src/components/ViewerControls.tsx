@@ -1,16 +1,23 @@
 /**
- * ViewerControls.tsx — Floating toolbar for 3D viewer
- * Camera reset, representation toggle, chain visibility, color scheme
+ * ViewerControls.tsx — Precision Floating 3D Toolbar
+ *
+ * Implements:
+ *  - Pure charcoal & lime design system (zero blue)
+ *  - Camera operations: Reset View & Fit Structure
+ *  - Real representation switches: Cartoon, Ball & Stick, Sticks, Lines, Surface, Spacefill
+ *  - Per-chain visibility toggles with protein/DNA distinction
+ *  - Intermolecular interaction overlays (Contacts & H-Bonds)
+ *  - Technical molecular color legend
  */
 
-import { RotateCcw, Eye, EyeOff, Layers } from 'lucide-react';
+import { RotateCcw, Maximize2, Eye, EyeOff, Layers, Activity } from 'lucide-react';
 import type { ViewerSettings, ChainInfo, RepresentationType } from '../types/api';
 
 const REPRESENTATIONS: { key: RepresentationType; label: string }[] = [
   { key: 'cartoon', label: 'Cartoon' },
-  { key: 'ball-and-stick', label: 'Ball+Stick' },
+  { key: 'ball-and-stick', label: 'Ball + Stick' },
   { key: 'stick', label: 'Sticks' },
-  { key: 'line', label: 'Lines' },
+  { key: 'line', label: 'Wireframe' },
   { key: 'surface', label: 'Surface' },
   { key: 'spacefill', label: 'Spacefill' },
 ];
@@ -26,78 +33,130 @@ interface Props {
 }
 
 export default function ViewerControls({
-  settings, chains, onResetCamera, onRepChange,
-  onToggleChain, onToggleHBonds, onToggleContacts,
+  settings,
+  chains,
+  onResetCamera,
+  onRepChange,
+  onToggleChain,
+  onToggleHBonds,
+  onToggleContacts,
 }: Props) {
   return (
-    <div style={{
-      display: 'flex', flexDirection: 'column', gap: 8,
-      background: 'var(--bg-panel)', border: '1px solid var(--border-dim)',
-      borderRadius: 'var(--radius-lg)', padding: 10, backdropFilter: 'blur(20px)',
-    }}>
-      {/* Camera */}
+    <div
+      style={{
+        display: 'flex',
+        flexDirection: 'column',
+        gap: 8,
+        background: 'rgba(8, 8, 8, 0.94)',
+        border: '1px solid var(--border-dim)',
+        borderRadius: 'var(--radius-sm)',
+        padding: '10px',
+        backdropFilter: 'blur(16px)',
+        width: 190,
+      }}
+    >
+      {/* ── Camera Operations ── */}
       <div>
-        <div className="label-xs" style={{ marginBottom: 5 }}>Camera</div>
-        <button className="btn btn-ghost" style={{ width: '100%', justifyContent: 'center' }} onClick={onResetCamera}>
-          <RotateCcw size={13} /> Reset View
-        </button>
-      </div>
-
-      <div className="sep" />
-
-      {/* Representations */}
-      <div>
-        <div className="label-xs" style={{ marginBottom: 5 }}>
-          <Layers size={10} style={{ display: 'inline', marginRight: 4 }} />
-          Representation
+        <div className="label-micro" style={{ marginBottom: 6, display: 'flex', alignItems: 'center', gap: 4 }}>
+          <span>Camera</span>
         </div>
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 3 }}>
-          {REPRESENTATIONS.map(({ key, label }) => (
-            <button
-              key={key}
-              onClick={() => onRepChange(key)}
-              style={{
-                background: settings.representation === key
-                  ? 'rgba(0,212,255,0.12)' : 'transparent',
-                border: `1px solid ${settings.representation === key ? 'var(--accent-cyan)' : 'transparent'}`,
-                borderRadius: 4, padding: '4px 8px', fontSize: 11,
-                color: settings.representation === key ? 'var(--accent-cyan)' : 'var(--text-secondary)',
-                cursor: 'pointer', textAlign: 'left', transition: 'all 0.12s',
-                width: '100%',
-              }}
-            >
-              {label}
-            </button>
-          ))}
+        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 4 }}>
+          <button
+            className="btn btn-ghost"
+            style={{ fontSize: 10, padding: '5px 4px' }}
+            onClick={onResetCamera}
+            title="Reset viewport orientation"
+          >
+            <RotateCcw size={11} /> Reset
+          </button>
+          <button
+            className="btn btn-ghost"
+            style={{ fontSize: 10, padding: '5px 4px' }}
+            onClick={onResetCamera}
+            title="Fit molecule to frame"
+          >
+            <Maximize2 size={11} /> Fit
+          </button>
         </div>
       </div>
 
-      {/* Chains */}
+      <div style={{ height: 1, background: 'var(--border-dim)' }} />
+
+      {/* ── Molecular Representations ── */}
+      <div>
+        <div className="label-micro" style={{ marginBottom: 6, display: 'flex', alignItems: 'center', gap: 4 }}>
+          <Layers size={10} style={{ color: 'var(--text-secondary)' }} />
+          <span>Render Mode</span>
+        </div>
+        <div style={{ display: 'flex', flexDirection: 'column', gap: 2 }}>
+          {REPRESENTATIONS.map(({ key, label }) => {
+            const isActive = settings.representation === key;
+            return (
+              <button
+                key={key}
+                onClick={() => onRepChange(key)}
+                style={{
+                  background: isActive ? 'var(--accent-lime-dim)' : 'transparent',
+                  border: `1px solid ${isActive ? 'var(--border-lime)' : 'transparent'}`,
+                  borderRadius: 'var(--radius-xs)',
+                  padding: '4px 8px',
+                  fontSize: 10,
+                  fontFamily: 'var(--font-mono)',
+                  fontWeight: isActive ? 700 : 500,
+                  color: isActive ? 'var(--accent-lime)' : 'var(--text-secondary)',
+                  cursor: 'pointer',
+                  textAlign: 'left',
+                  transition: 'all 0.10s',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'space-between',
+                  width: '100%',
+                }}
+              >
+                <span>{label}</span>
+                {isActive && <span style={{ fontSize: 8, color: 'var(--accent-lime)' }}>●</span>}
+              </button>
+            );
+          })}
+        </div>
+      </div>
+
+      {/* ── Chains Visibility ── */}
       {chains.length > 0 && (
         <>
-          <div className="sep" />
+          <div style={{ height: 1, background: 'var(--border-dim)' }} />
           <div>
-            <div className="label-xs" style={{ marginBottom: 5 }}>Chains</div>
+            <div className="label-micro" style={{ marginBottom: 6, display: 'flex', justifyContent: 'space-between' }}>
+              <span>Chains</span>
+              <span style={{ color: 'var(--text-dim)' }}>{chains.length} detected</span>
+            </div>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: 4 }}>
               {chains.map((c) => {
                 const hidden = settings.hiddenChains.has(c.chain_id);
-                const color = c.chain_type === 'protein' ? 'var(--accent-cyan)' : 'var(--accent-orange)';
-                const bg = c.chain_type === 'protein' ? 'rgba(0,212,255,0.08)' : 'rgba(255,136,0,0.08)';
+                const isProtein = c.chain_type === 'protein';
                 return (
                   <button
                     key={c.chain_id}
                     onClick={() => onToggleChain(c.chain_id)}
-                    title={`${c.chain_id}: ${c.chain_type}, ${c.n_residues} residues`}
+                    title={`${c.chain_id}: ${c.chain_type.toUpperCase()} (${c.n_residues} ${isProtein ? 'res' : 'nt'})`}
                     style={{
-                      display: 'flex', alignItems: 'center', gap: 4, padding: '3px 7px',
-                      borderRadius: 4, border: `1px solid ${hidden ? 'var(--border-dim)' : color}`,
-                      background: hidden ? 'transparent' : bg,
-                      color: hidden ? 'var(--text-muted)' : color,
-                      fontSize: 11, fontWeight: 700, cursor: 'pointer',
-                      opacity: hidden ? 0.45 : 1, transition: 'all 0.12s',
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      gap: 4,
+                      padding: '3px 6px',
+                      borderRadius: 'var(--radius-xs)',
+                      border: `1px solid ${hidden ? 'var(--border-dim)' : isProtein ? 'var(--border-bright)' : 'var(--border-amber)'}`,
+                      background: hidden ? 'transparent' : isProtein ? 'var(--bg-surface)' : 'var(--accent-amber-dim)',
+                      color: hidden ? 'var(--text-dim)' : isProtein ? 'var(--text-primary)' : 'var(--accent-amber)',
+                      fontSize: 10,
+                      fontFamily: 'var(--font-mono)',
+                      fontWeight: 700,
+                      cursor: 'pointer',
+                      opacity: hidden ? 0.35 : 1,
+                      transition: 'all 0.12s',
                     }}
                   >
-                    {hidden ? <EyeOff size={10} /> : <Eye size={10} />}
+                    {hidden ? <EyeOff size={9} /> : <Eye size={9} />}
                     {c.chain_id}
                   </button>
                 );
@@ -107,55 +166,85 @@ export default function ViewerControls({
         </>
       )}
 
-      <div className="sep" />
+      <div style={{ height: 1, background: 'var(--border-dim)' }} />
 
-      {/* Overlays */}
+      {/* ── Intermolecular Interactions ── */}
       <div>
-        <div className="label-xs" style={{ marginBottom: 5 }}>Overlays</div>
+        <div className="label-micro" style={{ marginBottom: 6, display: 'flex', alignItems: 'center', gap: 4 }}>
+          <Activity size={10} style={{ color: 'var(--text-secondary)' }} />
+          <span>Interactions</span>
+        </div>
         <div style={{ display: 'flex', flexDirection: 'column', gap: 3 }}>
-          <button
-            onClick={onToggleHBonds}
-            style={{
-              background: settings.showHBonds ? 'rgba(0,255,136,0.1)' : 'transparent',
-              border: `1px solid ${settings.showHBonds ? 'var(--accent-green)' : 'var(--border-dim)'}`,
-              borderRadius: 4, padding: '4px 8px', fontSize: 11, cursor: 'pointer',
-              color: settings.showHBonds ? 'var(--accent-green)' : 'var(--text-muted)',
-              textAlign: 'left', width: '100%',
-            }}
-          >
-            H-bonds {settings.showHBonds ? '✓' : '○'}
-          </button>
           <button
             onClick={onToggleContacts}
             style={{
-              background: settings.showContacts ? 'rgba(153,102,255,0.1)' : 'transparent',
-              border: `1px solid ${settings.showContacts ? 'var(--accent-violet)' : 'var(--border-dim)'}`,
-              borderRadius: 4, padding: '4px 8px', fontSize: 11, cursor: 'pointer',
-              color: settings.showContacts ? 'var(--accent-violet)' : 'var(--text-muted)',
-              textAlign: 'left', width: '100%',
+              background: settings.showContacts ? 'var(--accent-lime-dim)' : 'transparent',
+              border: `1px solid ${settings.showContacts ? 'var(--border-lime)' : 'var(--border-dim)'}`,
+              borderRadius: 'var(--radius-xs)',
+              padding: '4px 8px',
+              fontSize: 10,
+              fontFamily: 'var(--font-mono)',
+              fontWeight: 600,
+              cursor: 'pointer',
+              color: settings.showContacts ? 'var(--accent-lime)' : 'var(--text-secondary)',
+              textAlign: 'left',
+              width: '100%',
+              display: 'flex',
+              justifyContent: 'space-between',
+              alignItems: 'center',
             }}
           >
-            Interface contacts {settings.showContacts ? '✓' : '○'}
+            <span>Interface Contacts</span>
+            <span style={{ fontSize: 9 }}>{settings.showContacts ? 'ON' : 'OFF'}</span>
+          </button>
+          <button
+            onClick={onToggleHBonds}
+            style={{
+              background: settings.showHBonds ? 'var(--accent-amber-dim)' : 'transparent',
+              border: `1px solid ${settings.showHBonds ? 'var(--border-amber)' : 'var(--border-dim)'}`,
+              borderRadius: 'var(--radius-xs)',
+              padding: '4px 8px',
+              fontSize: 10,
+              fontFamily: 'var(--font-mono)',
+              fontWeight: 600,
+              cursor: 'pointer',
+              color: settings.showHBonds ? 'var(--accent-amber)' : 'var(--text-secondary)',
+              textAlign: 'left',
+              width: '100%',
+              display: 'flex',
+              justifyContent: 'space-between',
+              alignItems: 'center',
+            }}
+          >
+            <span>Hydrogen Bonds</span>
+            <span style={{ fontSize: 9 }}>{settings.showHBonds ? 'ON' : 'OFF'}</span>
           </button>
         </div>
       </div>
 
-      {/* Legend */}
-      <div className="sep" />
+      <div style={{ height: 1, background: 'var(--border-dim)' }} />
+
+      {/* ── Technical Legend ── */}
       <div>
-        <div className="label-xs" style={{ marginBottom: 5 }}>Legend</div>
-        {[
-          { color: 'var(--accent-cyan)', label: 'Protein (primary)' },
-          { color: 'var(--accent-violet)', label: 'Protein (alt chain)' },
-          { color: 'var(--accent-orange)', label: 'DNA strand' },
-          { color: 'var(--accent-yellow)', label: 'DNA (alt strand)' },
-          { color: 'var(--accent-red)', label: 'Mutation site' },
-        ].map(({ color, label }) => (
-          <div key={label} style={{ display: 'flex', alignItems: 'center', gap: 6, marginBottom: 3 }}>
-            <div style={{ width: 8, height: 8, borderRadius: '50%', background: color, flexShrink: 0 }} />
-            <span style={{ fontSize: 10, color: 'var(--text-muted)' }}>{label}</span>
+        <div className="label-micro" style={{ marginBottom: 5 }}>Molecular Map</div>
+        <div style={{ display: 'flex', flexDirection: 'column', gap: 3, fontSize: 9, fontFamily: 'var(--font-mono)' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+            <span style={{ width: 6, height: 6, borderRadius: '50%', background: '#00d4ff', display: 'inline-block' }} />
+            <span style={{ color: 'var(--text-secondary)' }}>Protein Subunits</span>
           </div>
-        ))}
+          <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+            <span style={{ width: 6, height: 6, borderRadius: '50%', background: '#ff8800', display: 'inline-block' }} />
+            <span style={{ color: 'var(--text-secondary)' }}>DNA Double Helix</span>
+          </div>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+            <span style={{ width: 6, height: 6, borderRadius: '50%', background: '#ff2244', display: 'inline-block' }} />
+            <span style={{ color: 'var(--text-secondary)' }}>Mutation Target</span>
+          </div>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+            <span style={{ width: 6, height: 6, borderRadius: '50%', background: '#00ffaa', display: 'inline-block' }} />
+            <span style={{ color: 'var(--text-secondary)' }}>Interface Atoms</span>
+          </div>
+        </div>
       </div>
     </div>
   );

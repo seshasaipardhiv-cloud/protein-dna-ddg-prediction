@@ -42,7 +42,7 @@ def test_health():
 def test_root_serves_frontend():
     res = client.get("/")
     assert res.status_code == 200
-    assert "Protein–DNA Structural Perturbation Explorer" in res.text
+    assert "STRUCTURE LAB" in res.text
     assert "<div id=\"root\"></div>" in res.text
 
 def test_examples():
