@@ -28,9 +28,16 @@ from fastapi.testclient import TestClient
 # Add project root and backend dir to sys.path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-sys.path.insert(0, str(ROOT / "webapp" / "backend"))
+sys.path.insert(0, str(ROOT / "back-end"))
 
-from webapp.backend.main import app
+import importlib.util
+backend_main_path = ROOT / "back-end" / "main.py"
+spec = importlib.util.spec_from_file_location("backend_main", backend_main_path)
+backend_mod = importlib.util.module_from_spec(spec)
+sys.modules["backend_main"] = backend_mod
+sys.modules["webapp.backend.main"] = backend_mod
+spec.loader.exec_module(backend_mod)
+app = backend_mod.app
 
 client = TestClient(app)
 

@@ -130,35 +130,36 @@ Full metrics and interpretations: [`reports/final/final_metrics.csv`](file:///a:
 ## 7. Directory Structure
 
 ```text
+├── back-end/                # FastAPI Python 3.11 backend service
+│   ├── main.py              # Real atomic PDB parsing, BioPython inspection & inference
+│   └── ...
+├── front-end/               # Cinematic Vite + React + TypeScript + Mol* 3D Web App
+│   ├── src/                 # Pure black (#000000) UI, zero blue, Mol* WebGL2 canvas
+│   └── dist/                # Production build
+├── final/                   # Canonical research deliverables
+│   ├── reports/             # CANONICAL_STRUCTURAL_PERTURBATION_REPORT.md
+│   ├── tables/              # Canonical model comparison & per-target metric tables
+│   └── figures/             # 20+ publication figures across dataset, methods, results
+├── results/
+│   ├── best_models/         # Retained best models & model_registry.json
+│   │   ├── model_registry.json
+│   │   ├── stage19_trained_h5_models.pkl
+│   │   ├── stage19_h5_model_spec.json
+│   │   ├── stage22_regime_descriptors.parquet
+│   │   └── stage22_specialist_oof_predictions.parquet
+│   └── structural/          # Canonical comparison tables and benchmarks
+├── versions/
+│   └── MASTER_STAGE_HISTORY.md  # Single authoritative master report (Stages 1–24)
 ├── data/
 │   ├── raw/                 # Wild-type crystallographic PDB coordinates
+│   ├── pdb_cache/           # Offline pre-cached showcase PDB structures (3QNO, etc.)
 │   └── structural/          # Canonical feature matrices, edge graphs, manifests
-│       └── frozen_benchmark_manifest_stage10.csv  # Frozen benchmark (SHA-256: 51db0fa2dd31)
-├── figures/
-│   └── final/               # Curated publication figures
-│       ├── dataset/         # Sequence identity & benchmark distributions
-│       ├── methods/         # Workflow diagrams & physical schematics
-│       ├── results/         # Canonical ROC, calibration & scatter plots
-│       ├── error_analysis/  # Case-study structural error analyses
-│       └── supplementary/   # Additional diagnostic figures
-├── reports/
-│   └── final/               # Definitive scientific documentation
-│       ├── abstract.md              # Publication-style research abstract
-│       ├── project_definition.md    # Problem boundaries and non-goals
-│       ├── final_research_report.md # 15-section comprehensive master report
-│       ├── methods.md               # Detailed methods and mathematical specs
-│       ├── error_analysis.md        # Deep structural investigation of failures
-│       ├── environment.md           # Runtime and dependency documentation
-│       ├── data_manifest.csv        # Cryptographic file manifest with SHA-256
-│       ├── final_metrics.csv        # 11-column canonical results table
-│       ├── claims_and_evidence.csv  # Claims verification audit
-│       ├── project_status.md        # Research status and future steps
-│       └── tables/                  # Tables 1 to 7 (CSV and Markdown formats)
 ├── scripts/
 │   ├── structural/          # Numbered experimental & analysis pipeline scripts
 │   └── reproduce_final_results.py # Master reproduction entrypoint
 ├── tests/
-│   └── structural/          # Benchmark integrity and non-leakage test suite
+│   ├── structural/          # 224-test scientific integrity & non-leakage test suite
+│   └── test_webapp_backend.py # 12-test backend acceptance test suite
 ├── requirements-lock.txt    # Exact locked dependency versions
 ├── CITATION.cff             # Citation metadata format
 └── README.md                # This document
@@ -166,24 +167,41 @@ Full metrics and interpretations: [`reports/final/final_metrics.csv`](file:///a:
 
 ---
 
-## 8. Installation & Environment
+## 8. Installation & Execution
 
-The project requires Python 3.11+. The reproduction script verifies all dependencies automatically.
+The project requires Python 3.11+ and Node.js 18+.
 
+### Python Environment
 ```bash
-# Clone the repository
-git clone https://github.com/seshasaipardhiv-cloud/protein-dna-ddg-prediction.git
-cd protein-dna-ddg-prediction
-
-# Create and activate a virtual environment
-python -m venv .venv
-source .venv/bin/activate  # On Linux / macOS
-# or
+# Activate virtual environment
 .venv\Scripts\Activate.ps1 # On Windows PowerShell
+# or
+source .venv/bin/activate  # On Linux / macOS
 
 # Install locked dependencies
 pip install -r requirements-lock.txt
 ```
+
+### Running the Web Application
+```powershell
+# 1. Start the FastAPI backend (Port 8000)
+.venv\Scripts\python.exe -m uvicorn main:app --app-dir back-end --host 127.0.0.1 --port 8000
+
+# 2. In a separate terminal, start the Vite frontend (Port 5173)
+cd front-end
+npm run dev
+```
+Open **http://localhost:5173** in your browser. The atomistic protein–DNA complex floating against a pure black background will load automatically.
+
+### Running Test Suites
+```powershell
+# Run the 12-test web backend acceptance suite
+.venv\Scripts\python.exe -m pytest tests/test_webapp_backend.py -v
+
+# Run the 224-test scientific structural test suite
+.venv\Scripts\python.exe -m pytest tests/structural/ -q
+```
+
 
 ---
 
