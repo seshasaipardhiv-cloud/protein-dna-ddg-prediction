@@ -141,3 +141,6 @@ catboost_info/
 # Assistant tool caches
 .aider*
 .envcore/
+
+# Node.js
+node_modules/
