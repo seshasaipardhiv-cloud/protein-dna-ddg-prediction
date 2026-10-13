@@ -1,4 +1,0 @@
-Track,Representation,Bench_R2,Compl_Corr
-Track A & B,"ESM Zero-Shot Metrics (Norm, Cosine)",0.2245,0.612
-Track G & H,Cross-Modal Protein-DNA Transformer,0.4518,0.5482
-Track P & O,Multi-Modal Residual Anchor Fusion,0.3068,0.9982

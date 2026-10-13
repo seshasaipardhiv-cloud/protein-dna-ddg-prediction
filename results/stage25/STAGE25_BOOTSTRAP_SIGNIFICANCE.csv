@@ -1,3 +1,0 @@
-comparison_domain,challenger_model,incumbent_model,mean_delta_R2,ci95_delta_R2,p_value_R2,mean_delta_MAE,ci95_delta_MAE,p_value_MAE,mean_delta_Pearson,ci95_delta_Pearson,p_value_Pearson,is_statistically_significant
-Structural_Unseen_Family,Stage25_Tail_Specialist_Blend,Model_V0_Canonical,-0.0511,"[-0.1218, +0.0227]",0.174,0.0074,"[-0.0325, +0.0490]",0.731,-0.0776,"[-0.1541, -0.0054]",0.037,False
-Affinity_DDG_Outer_Holdout,Model_B_Direct_Structural_Concat,Model_A_Chemistry_Only,0.053,"[-0.0666, +0.1512]",0.321,-0.0112,"[-0.0654, +0.0427]",0.69,0.1314,"[-0.0017, +0.2604]",0.053,False

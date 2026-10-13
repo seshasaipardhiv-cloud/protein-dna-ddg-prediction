@@ -1,8 +1,0 @@
-modality,protocol,model_name,n_seeds,mean_R2,std_R2,median_R2,ci95_R2_low,ci95_R2_high,mean_MAE,std_MAE,median_MAE,ci95_MAE_low,ci95_MAE_high,mean_Pearson
-Affinity_DDG,Nested_WT_Complex_CV,Model_A_Chemistry_Only,5,0.0283,0.0,0.0283,0.0283,0.0283,0.793,0.0,0.793,0.793,0.793,0.1704
-Affinity_DDG,Nested_WT_Complex_CV,Model_B_Direct_Structural_Concat,5,0.0824,0.0,0.0824,0.0824,0.0824,0.7817,0.0,0.7817,0.7817,0.7817,0.301
-Affinity_DDG,Nested_WT_Complex_CV,Stage25_L1_MAE_Neural_Model,5,0.1129,0.0774,0.1161,-0.0133,0.1896,0.7977,0.0352,0.7986,0.7594,0.8544,0.4066
-Affinity_DDG,Nested_WT_Complex_CV,Stage25_Soft_Gated_Residual,5,0.0589,0.0,0.0589,0.0589,0.0589,0.7775,0.0,0.7775,0.7775,0.7775,0.2506
-Structural,Unseen_Family_CV,Model_R3_Fixed_Ensemble,5,0.2454,0.0,0.2454,0.2454,0.2454,0.8697,0.0,0.8697,0.8697,0.8697,0.5167
-Structural,Unseen_Family_CV,Model_V0_Canonical,5,0.2409,0.0,0.2409,0.2409,0.2409,0.8561,0.0,0.8561,0.8561,0.8561,0.5293
-Structural,Unseen_Family_CV,Stage25_Tail_Specialist_Blend,5,0.2722,0.0,0.2722,0.2722,0.2722,0.9225,0.0,0.9225,0.9225,0.9225,0.5267

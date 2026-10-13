@@ -1,6 +1,0 @@
-duplicate_tier,total_observations,unique_entities,redundant_observations,redundancy_percentage,mechanism,leakage_threat_level,remedy
-Exact_Row_Duplicates,175,175,0,0.0,Identical row repeated verbatim in dataframe,NONE,None required (no exact row duplicates found)
-Biological_Mutation_Duplicates,175,112,63,36.0,Identical biological mutation measured on multiple chains/complexes,FATAL_IF_SPLIT_RANDOMLY,Strict outer grouping by biological_mutation_key
-Structural_Homodimer_Twin_Chain_Duplicates,175,112,90,51.43,Symmetric homodimer complexes (e.g. 1A73 Chain A and Chain B) bearing identical mutation,CRITICAL_INFLATION_SOURCE,Deduplicate homodimer chains or enforce strict group-splitting
-Complex_Multi_Mutation_Clustering,175,54,121,69.14,Multiple mutations localized on the same protein-DNA complex structure,HIGH_IF_UNSEEN_COMPLEX_CLAIMED,Group-KFold by WT_PDB for generalization benchmarks
-Source_Dataset_Clustering,175,9,166,94.86,Multiple measurements ingested from the same underlying literature dataset,MODERATE_BATCH_EFFECT,Assay-stratified evaluation and quality weighting

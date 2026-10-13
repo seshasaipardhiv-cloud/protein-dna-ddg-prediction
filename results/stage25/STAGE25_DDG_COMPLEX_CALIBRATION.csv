@@ -1,6 +1,0 @@
-calibration_method,N,MAE,RMSE,R2,Pearson_r,Spearman_rho,Delta_R2_vs_Base,Delta_MAE_vs_Base
-Base_Uncalibrated_Concat,175,0.7817,1.2246,0.0824,0.301,0.3731,0.0,0.0
-Method_A_Global_Linear_Cal,175,0.84,1.2854,-0.011,0.2568,0.3482,-0.0934,0.0583
-Method_B_Hierarchical_Shrinkage,175,0.7845,1.2447,0.052,0.2587,0.3548,-0.0304,0.0028
-Method_C_James_Stein_Pooling,175,0.7814,1.2246,0.0824,0.3008,0.3729,0.0,-0.0003
-Method_D_Robust_Huber_Cal,175,0.7994,1.2332,0.0695,0.301,0.3831,-0.0129,0.0177

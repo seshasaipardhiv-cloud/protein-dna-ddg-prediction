@@ -1,6 +1,0 @@
-exp_id,desc,dev_r2,bench_r2,bench_sse
-EXP_01_BASE,Stage 76 Frozen Anchor,0.139644,0.300099,1010.6647
-EXP_02_ESM,ESM-2 Multi-Component Potential,0.141512,0.327433,971.1948
-EXP_03_IED,Interaction Energy Decomposition Potential,0.149101,0.302828,1006.7245
-EXP_04_IED_ESM,IED + ESM State Potential,0.149101,0.326255,972.8954
-EXP_05_CHAMPION,Full ECF-IED-TPN Inductive Model,0.151672,0.33658,957.9868

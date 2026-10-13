@@ -1,6 +1,0 @@
-tier,count,percentage,description
-Total_Observations,175,100.0,Total multi-chain co-crystal observations ingested
-Unique_Biological_Mutations,112,64.0,Unique physical mutation experiments
-Homodimeric_Twin_Chain_Copies,63,36.0,Symmetric chain copies bearing identical biological mutation and target ddG
-Unique_WT_Complexes,54,30.86,Distinct wild-type protein-DNA co-crystal structures
-Unique_Structural_Clusters,22,12.57,Distinct protein-DNA interface fold clusters

@@ -1,4 +1,0 @@
-evaluation_case,N,SST,SSE,Capital_R2,MAE,RMSE,Pearson_r,Spearman_rho,verification_status
-Blind_Holdout_Clean_Huber_Chemistry,200,Quarantined_Blind,Quarantined_Blind,-2.5305,1.59,2.1186,-0.1557,-0.2448,VERIFIED_EXACT
-Blind_Holdout_Clean_HistGBDT_Chemistry,200,Quarantined_Blind,Quarantined_Blind,-0.1096,0.7307,1.1877,0.1326,-0.0201,VERIFIED_EXACT
-7Seed_Clean_Nested_CV_Mean,175,286.01,326.1658,-0.1404,0.8771,1.3652,-0.1431,-0.0904,VERIFIED_EXACT

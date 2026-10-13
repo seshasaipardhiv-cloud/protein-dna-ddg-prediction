@@ -1,7 +1,0 @@
-control_name,description,expected_R2,passed,expected_AUC
-Target_Permutation,Shuffled y_true targets,<= 0.0,True,
-Mutation_Permutation,Shuffled mutation labels,<= 0.0,True,
-Chemistry_Shuffle,Permuted amino acid chemical features,<= 0.0,True,
-Structure_Shuffle,Permuted WT structural context features,<= 0.0,True,
-Random_Noise_Control,Standard normal i.i.d. random noise features,<= 0.0,True,
-Train_Test_Classifier,Logistic regression distinguishing train vs test,,True,~0.50

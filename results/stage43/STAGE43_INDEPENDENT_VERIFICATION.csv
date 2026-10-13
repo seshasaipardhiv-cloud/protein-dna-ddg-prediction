@@ -1,6 +1,0 @@
-model,R2,SSE,MAE,beats_s76,beats_s32,status
-Stage 76 Baseline Reference,0.300099,1010.6647,0.705073,False,False,VERIFIED
-Stage 43 ESM Potential,0.326547,972.4745,0.707207,True,True,VERIFIED
-Stage 43 Graph Potential,0.300334,1010.3253,0.711215,True,False,VERIFIED
-Stage 43 ESM + Graph Potential,0.323771,976.4825,0.714002,True,True,VERIFIED
-Stage 43 Full TPN Champion,0.333388,962.5952,0.710982,True,True,NEW_INDUCTIVE_PEAK

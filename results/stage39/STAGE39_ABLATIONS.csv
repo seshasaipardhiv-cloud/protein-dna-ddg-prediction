@@ -1,7 +1,0 @@
-Ablation,R2,SSE,dSSE_vs_S76
-Full TCP-Net Champion,0.464329,773.516,-237.1488
-Without TAMP (No Antisymmetry),0.274606,1047.4773,36.8126
-Without CHSU (Hydration Spine),0.442957,804.3772,-206.2875
-Without Cavity Penalty (HCP),0.454197,788.1457,-222.519
-Previous Stage 38 NCC-Net,0.356509,929.209,-81.4557
-Anchor Only (Stage 76 Frozen),0.300099,1010.6647,0.0

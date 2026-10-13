@@ -1,5 +1,0 @@
-condition,R2,MAE,RMSE,Pearson,is_deployable,description,spurious_R2_gain_over_clean
-Clean_Baseline_Deployable,-0.3459,0.9304,1.4831,0.0228,True,"Legitimate clean-room evaluation (GroupKFold by biological mutation, WT-only features)",0.0
-Oracle_A_Post_Mutation_Structures,-0.2882,0.8838,1.451,0.0665,False,"Clean grouping, but with forbidden experimental post-mutation mutant structures",0.0577
-Oracle_B_Twin_Chain_Leakage,0.5982,0.483,0.8103,0.7766,False,"WT-only features, but with forbidden homodimeric twin-chain cross-fold leakage",0.9441
-Oracle_C_Fully_Leaked_Stage26,0.59,0.4922,0.8185,0.7716,False,Both post-mutation mutant structures and twin-chain leakage simultaneously (The invalid Stage 26 candidate),0.9359

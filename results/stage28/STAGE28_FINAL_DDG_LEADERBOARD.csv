@@ -1,7 +1,0 @@
-Model,Protocol,N,R2,MAE,RMSE,Pearson,Spearman,Coverage,Leakage_Status
-Stage 76 Canonical Historical Reference,Frozen Benchmark (Literature Compilation),976,0.3001,0.7051,1.0176,0.5499,0.5312,1.0,PERMANENTLY_FROZEN_HISTORICAL_REFERENCE
-Stage 25 L1-MAE Neural Representation,5-Fold GroupKFold (WT-Complex Holdout),175,0.1791,0.7718,1.1583,0.4434,0.3812,1.0,CLEAN_VALIDATED_UNSEEN_COMPLEX_MAXIMUM
-Stage 26 ExtraTrees Familiar (Reported Claim),Random KFold (Row-Level Multi-Chain),175,0.641,0.4692,0.7651,0.8056,0.821,1.0,INVALIDATED_TWIN_CHAIN_POST_MUT_LEAKAGE
-Stage 27 Audited Clean ExtraTrees,5-Fold GroupKFold (Biological Mutation Key),175,-0.2684,0.9121,1.4398,0.0328,0.015,1.0,CLEAN_AUDITED_DEMONSTRATION
-Stage 28 Best Clean Candidate (CF Interaction GBDT),5-Fold GroupKFold (Biological Mutation Key),175,-0.0208,0.8383,1.2842,0.0698,0.0712,1.0,CLEAN_ZERO_LEAKAGE
-Stage 28 Fresh Blind Candidate (HistGBDT Chemistry),Cryptographically Frozen Blind Holdout,200,-0.1096,0.7307,1.1877,0.1326,0.119,1.0,CLEAN_ZERO_LEAKAGE_UNSEEN_MUTATIONS

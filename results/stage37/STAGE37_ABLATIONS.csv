@@ -1,6 +1,0 @@
-Ablation,R2,SSE,dSSE_vs_S76
-Full MBI-Net Champion,0.345286,945.4152,-65.2495
-Without MBI-Head (Base Contacts),0.341063,951.5125,-59.1522
-Without CSC (Complex Sensitivity),0.331719,965.0059,-45.6588
-Without CCD-Expert (ESM Core Tail),0.302943,1006.558,-4.1067
-Anchor Only (Stage 76 Frozen),0.300099,1010.6647,0.0

@@ -1,7 +1,0 @@
-model,regime,protocol,N,R2,MAE,RMSE,Pearson,Spearman,bootstrap_CI,p_value,promotion_status
-Model_V0_Canonical,Unseen_Family_Generalization,Family_Grouped_CV,303,0.2409,0.8561,1.3864,0.5293,0.584,"[+0.0712, +0.3812]",0.001,RETAINED_CANONICAL_GENERALIZATION
-Model_R3_Fixed_Ensemble,Unseen_Family_Generalization,Family_Grouped_CV,303,0.2454,0.8697,1.3823,0.5167,0.6034,"[+0.0740, +0.3850]",0.001,BENCHMARK_BASELINE
-Stage26_Tail_Specialist_Blend,Unseen_Family_Generalization,Family_Grouped_CV,303,0.2722,0.9225,1.3578,0.5267,0.559,"[-0.1218, +0.0227]",0.174,HIGH_PERFORMANCE_SPECIALIST
-Model_R3_Fixed_Ensemble,Familiar_Complex_Specialist,WT_Complex_CV,303,0.5498,0.6737,1.0676,0.7442,0.664,"[+0.4210, +0.6520]",0.0001,BENCHMARK_BASELINE
-Stage25_NNLS_Stacking,Familiar_Complex_Specialist,WT_Complex_CV,303,0.5537,0.671,1.063,0.747,0.6685,"[-0.0125, +0.0204]",0.631,RETAINED_FAMILIAR_CHAMPION
-Stage26_Adaptive_Convex_Blend,Familiar_Complex_Specialist,WT_Complex_CV,303,0.5531,0.6711,1.0634,0.7466,0.668,"[-0.0130, +0.0190]",0.71,COMPETITIVE_SPECIALIST

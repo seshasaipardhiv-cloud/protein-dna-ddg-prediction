@@ -1,5 +1,0 @@
-model_name,N,MAE,RMSE,R2,Pearson_r,Spearman_rho,Delta_R2_vs_Base,Delta_MAE_vs_Base
-Model_1_Chemistry_Only_Base,175,0.793,1.2602,0.0283,0.1704,0.2791,0.0,0.0
-Model_2_Unconditional_Residual,175,0.793,1.2473,0.0481,0.2566,0.2743,0.0198,0.0
-Model_3_Soft_Gated_Residual,175,0.7821,1.2443,0.0526,0.2433,0.2948,0.0243,-0.0109
-Model_4_Hard_Gated_Residual,175,0.796,1.2476,0.0476,0.2581,0.2888,0.0193,0.003

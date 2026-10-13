@@ -1,7 +1,0 @@
-representation_name,source_type,dimension,pre_experimental_only,target_leakage_status,scientific_rationale
-Stage 76 Frozen Anchor Prior,Historical Literature Ensemble Anchor,1,True,VERIFIED_CLEAN,Frozen baseline predictor capturing broad thermodynamic baseline stability.
-Hydrophobic Core Cavity Penalty (HCP),Interface Core Structural Packing,1,True,VERIFIED_CLEAN,"Penalizes creation of large unsatisfied vacuum cavities when buried bulky hydrophobic residues (V, L, I, F) mutate to Alanine."
-Electrostatic Clash Insertion Penalty (ECP),Direct Coulombic Interface Geometry,1,True,VERIFIED_CLEAN,Penalizes introduction of negative charge (Asp/Glu) into tight interfaces adjacent to the negatively charged DNA backbone.
-Allosteric Slope Sensitivity Scaling,Unsupervised Complex Sensitivity Calibration,1,True,VERIFIED_CLEAN,"Multiplicatively scales destabilization in crowded, fragile complexes with tight DNA contact floors."
-Multiscale Base-Specific Interface Contacts (MBI),Atomic 3D Interface Relational Parser,5,True,VERIFIED_CLEAN,Models direct chemical readout hydrogen bonding to major groove purines and pyrimidines within 5A of DNA bases.
-Complex Sensitivity Calibrator (CSC),Unsupervised WT Complex Interface Geometry,6,True,VERIFIED_CLEAN,"Models inter-complex systemic sensitivity using interface crowding, DNA base distance, and allosteric path disruption."

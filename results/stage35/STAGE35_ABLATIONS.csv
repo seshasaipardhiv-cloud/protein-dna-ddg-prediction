@@ -1,6 +1,0 @@
-Ablation,R2,SSE,dSSE_vs_S76
-Full ATH-Net Champion,0.33239,964.0367,-46.6281
-Without HAR-Head (Interfacial Hydration),0.33266,963.6466,-47.0181
-Without CCD-Expert (ESM Core Tail),0.299479,1011.56,0.8953
-Without ERR-Head (Electrostatic Relief),0.328961,968.9888,-41.6759
-Anchor Only (Stage 76 Frozen),0.300099,1010.6647,0.0

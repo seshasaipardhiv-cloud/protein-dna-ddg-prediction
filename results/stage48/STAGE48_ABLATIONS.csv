@@ -1,6 +1,0 @@
-Model,State_potential,ESM,MDQ_Pretraining,Physics_constraint,Dev_R2,Dev_MAE,Bench_R2,Bench_MAE,Bench_RMSE,Pearson,Antisymmetry_Error,Transitivity_Error
-Baseline (Stage 76 Anchor),False,False,False,False,0.139644,0.710021,0.300099,0.705073,1.017604,0.549909,N/A,N/A
-ESM Potential,True,True,False,False,0.141512,0.667901,0.327433,0.708847,0.997535,0.573018,0.0e+00,5.6e-17
-MDQ Potential,True,False,True,False,0.148733,0.705952,0.303131,0.706688,1.015397,0.553621,0.0e+00,5.6e-17
-ESM + MDQ Potential,True,True,True,False,0.148733,0.705952,0.326371,0.708445,0.998323,0.57224,0.0e+00,5.6e-17
-Full MDQ-EGNN (Inductive Champion),True,True,True,True,0.151217,0.704641,0.336905,0.704511,0.990486,0.581401,0.0e+00,5.6e-17

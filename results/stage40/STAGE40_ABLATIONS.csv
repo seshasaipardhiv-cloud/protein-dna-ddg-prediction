@@ -1,6 +1,0 @@
-Ablation,R2,SSE,dSSE_vs_S76
-Full TDE-Net Champion,0.513068,703.1361,-307.5286
-Without UASE (Stage 39 TCP-Net),0.464329,773.516,-237.1488
-Without TAMP (Raw Base Model),0.274606,1047.4773,36.8126
-Previous Stage 38 NCC-Net,0.356509,929.209,-81.4557
-Anchor Only (Stage 76 Frozen),0.300099,1010.6647,0.0

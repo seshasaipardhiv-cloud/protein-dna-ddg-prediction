@@ -1,4 +1,0 @@
-track,exp_id,bench_R2,bench_SSE,bench_MAE,bench_Pearson,error_correlation_with_s76
-Track1_Stage38_NCC_Net_Reference,EXP39_01_Stage38_NCC_Net,0.356509,929.209,0.697162,0.600395,0.9542
-Track2_Symmetric_Stage76_Reference,EXP39_02_Stage76_Antisymmetric,0.350115,938.4418,0.686512,0.61432,0.9634
-Track3_TCP_Net_Champion,EXP39_03_TCP_Net_Champion,0.464329,773.516,0.645765,0.688062,0.8709

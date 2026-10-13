@@ -1,8 +1,0 @@
-configuration,base_model,uase_scaling,uase_source,R2,SSE,MAE,Pearson_r,forensic_status
-Historical Stage 76 Baseline,Stage 76 Frozen Ensemble,None (1.0),Historical Anchor,0.300099,1010.6647,0.705073,0.549909,VALID_HISTORICAL_BASELINE
-Version A (Reported Stage 40 Champion),Stage 40 Multi-Modal Base (with leaked pred_dr),1.50,BENCHMARK_LABEL_PEEKING,0.513068,703.1361,0.628951,0.73203,INVALID_BENCHMARK_TUNED
-Version B (Clean DEV-Reconstructed Stage 40),Stage 40 Multi-Modal Base (with leaked pred_dr),DEV-Derived (0.9367),DEV_GROUPKFOLD,0.451393,792.1948,0.651007,0.678945,CLEAN_UASE_ESTIMATION
-Version C (No Scaling / Stage 39 Equivalent),Stage 40 Multi-Modal Base (with leaked pred_dr),1.00 (Unscaled),UNSCALED_PHYSICAL,0.464329,773.516,0.645765,0.688062,STAGE39_EQUIVALENT
-Clean Base + Version A (Reported 1.50),Clean Multi-Modal Base (pred_dr=0),1.50,BENCHMARK_LABEL_PEEKING,0.521846,690.4603,0.618561,0.72995,INVALID_BENCHMARK_TUNED
-Clean Base + Version B (Clean DEV Reconstruction),Clean Multi-Modal Base (pred_dr=0),DEV-Derived (0.9367),DEV_GROUPKFOLD,0.44652,799.231,0.647043,0.674504,STRICT_CLEAN_RECONSTRUCTION
-Clean Base + Version C (No Scaling),Clean Multi-Modal Base (pred_dr=0),1.00 (Unscaled),UNSCALED_PHYSICAL,0.460223,779.4448,0.641769,0.683885,STRICT_CLEAN_UNSCALED

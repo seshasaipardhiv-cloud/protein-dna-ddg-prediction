@@ -1,5 +1,0 @@
-track,exp_id,dev_R2,dev_MAE,bench_R2,bench_MAE,bench_Pearson
-Track8_MixtureOfExperts,EXP33_01_Physical_MoE,0.013448,0.777065,-0.017735,0.896724,0.229745
-Track6_MultiScaleHierarchical,EXP33_02_Spatial_Hierarchical,-0.134989,0.855461,-0.087903,0.974103,0.250237
-Track10_HeteroscedasticPairwise,EXP33_03_Heteroscedastic_Pairwise,0.043904,0.761324,0.002695,0.914257,0.260034
-Track13_UnifiedMultiTrackEnsemble,EXP33_04_Unified_MultiTrack_Champion,-0.025879,0.79795,0.299681,0.704168,0.549476

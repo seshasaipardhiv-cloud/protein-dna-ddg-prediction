@@ -1,9 +1,0 @@
-protocol,scale_configuration,feature_count,N,MAE,RMSE,R2,Pearson_r,Spearman_rho,Delta_R2_vs_8A_Baseline
-Unseen_Family_Grouped_CV,Config_1_Radius_8A_Only,5,303,1.223,1.6892,-0.1269,0.1871,0.3357,0.0
-Unseen_Family_Grouped_CV,Config_2_Radius_4A_plus_8A,6,303,1.223,1.6892,-0.1269,0.1871,0.3357,0.0
-Unseen_Family_Grouped_CV,Config_3_Radius_6A_8A_12A,8,303,1.2387,1.7329,-0.186,0.1385,0.3089,-0.0591
-Unseen_Family_Grouped_CV,Config_4_Full_Multiscale_4_6_8_12_16A,10,303,1.2299,1.7205,-0.1691,0.157,0.3169,-0.0422
-WT_Complex_Grouped_CV,Config_1_Radius_8A_Only,5,303,0.8228,1.2775,0.3555,0.6096,0.5584,0.0
-WT_Complex_Grouped_CV,Config_2_Radius_4A_plus_8A,6,303,0.8228,1.2775,0.3555,0.6096,0.5584,0.0
-WT_Complex_Grouped_CV,Config_3_Radius_6A_8A_12A,8,303,0.8655,1.3801,0.2478,0.5355,0.536,-0.1077
-WT_Complex_Grouped_CV,Config_4_Full_Multiscale_4_6_8_12_16A,10,303,0.868,1.3732,0.2553,0.5375,0.5464,-0.1002

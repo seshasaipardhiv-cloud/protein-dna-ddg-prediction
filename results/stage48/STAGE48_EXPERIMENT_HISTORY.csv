@@ -1,3 +1,0 @@
-exp_id,model,bench_R2,bench_SSE,bench_MAE,bench_Pearson,notes
-EXP48_01_MDQ_PRETRAINING,MDQ_Single_Residue_Transfer_Prior,0.303131,1006.2868,0.706688,0.553621,"Ingested 1,636 external clean mutations from 232 non-overlapping complexes"
-EXP48_02_FULL_MDQ_EGNN_CHAMPION,Full_MDQ_EGNN_TPN_Champion,0.336905,957.5168,0.704511,0.581401,Full multi-dataset pretraining + geometric graph + ESM-2 disruption

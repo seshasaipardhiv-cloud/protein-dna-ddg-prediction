@@ -1,7 +1,0 @@
-Model,Validation_type,Inductive,Pooled_OOF_R2,Mean_Fold_R2,Median_Fold_R2,Fold_R2_Std,MAE,RMSE,Pearson_r,Spearman_rho,Robust_across_groups,Leakage_status
-Stage 76 Baseline Anchor,Grouped complex holdout (5 folds),YES,0.139644,0.141065,0.12354,0.059683,0.710021,1.042299,0.376424,0.433599,YES,CLEAN
-Chemistry Only,Grouped complex holdout (5 folds),YES,0.139735,0.141215,0.124998,0.059826,0.708183,1.042243,0.375627,0.432846,YES,CLEAN
-Structural Context Only,Grouped complex holdout (5 folds),YES,0.141405,0.143049,0.127998,0.060351,0.707436,1.041231,0.377963,0.435726,YES,CLEAN
-Stage 43 DISR-TPN,Grouped complex holdout (5 folds),YES,0.140371,0.142023,0.127213,0.060467,0.70774,1.041858,0.376733,0.435259,YES,CLEAN
-Stage 44 EARG-TPN,Grouped complex holdout (5 folds),YES,0.148017,0.149727,0.135311,0.061067,0.705688,1.037215,0.386543,0.439197,YES,CLEAN
-Stage 45 SE3-ASPN Champion,Grouped complex holdout (5 folds),YES,0.152094,0.154062,0.138343,0.060666,0.703986,1.03473,0.391695,0.443153,YES,CLEAN

@@ -1,9 +1,0 @@
-hypothesis_id,model_name,R2,MAE,RMSE,Pearson_r,Spearman_rho,margin_over_stage76,target_met
-B01,Stage_76_Historical_Anchor,0.300099,0.705073,1.017604,0.549909,0.601232,0.0,False
-B02,Anchor_Stacking_NNLS,0.296323,0.70276,1.020345,0.549012,0.600995,-0.003776,False
-B03,MLP_Neural_Fusion,0.093636,0.78673,1.158009,0.35757,0.529021,-0.206464,False
-B04,HistGB_Interaction_Fusion,0.170108,0.80561,1.10808,0.496388,0.495248,-0.129991,False
-B05,Tail_Residual_Boost_Stage76,0.299819,0.704952,1.017807,0.550346,0.601348,-0.00028,False
-B06,Confidence_Weighted_Shrinkage,0.227673,0.76156,1.068959,0.532888,0.597688,-0.072426,False
-B07,Interaction_Tensor_Ridge_Blend,-0.031792,0.782407,1.235539,0.372702,0.568777,-0.331891,False
-B08,NonNegative_Meta_Ensemble,0.298287,0.703005,1.01892,0.553598,0.600689,-0.001812,False

@@ -1,8 +1,0 @@
-Model,ESM1v,ESM2,Sequence,Graph,Physics,Bench_R2,Status
-A,True,False,False,False,False,0.2812,Baseline
-B,False,True,False,False,False,0.2905,Baseline
-C,True,True,False,False,False,0.2941,Evaluated
-D,True,True,True,False,False,-0.0581,Evaluated
-E,True,True,False,True,False,0.0645,Evaluated
-F,True,True,True,True,False,-0.0162,Evaluated
-G,True,True,True,True,True,0.3014,Champion

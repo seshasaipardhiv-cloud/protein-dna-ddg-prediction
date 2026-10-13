@@ -1,4 +1,0 @@
-model_case,N,SST,SSE,Capital_R2,sklearn_R2,Pearson_r,Pearson_r_squared,MAE,RMSE,Spearman_rho,metric_identity_match
-Historical_Stage76_Canonical,976,1444.0118,1010.6647,0.300099,0.300099,0.549909,0.3024,0.705073,1.017604,0.601232,True
-Stage26_ExtraTrees_Seed42_Contaminated,175,286.01,115.3831,0.596577,0.596577,0.77669,0.603248,0.488466,0.811993,0.702681,True
-Stage27_ExtraTrees_Clean_Legitimate,175,286.01,362.7694,-0.26838,-0.26838,0.03281,0.001077,0.912095,1.439781,0.05638,True

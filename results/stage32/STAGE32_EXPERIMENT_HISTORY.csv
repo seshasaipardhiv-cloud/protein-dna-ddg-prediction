@@ -1,5 +1,0 @@
-exp_id,family,dev_R2,dev_MAE,bench_R2,bench_MAE,bench_Pearson
-EXP01_Mutation_Local_Transformer,Family_B_Transformer,-0.180249,0.858877,-0.058101,0.956946,0.218524
-EXP02_Protein_DNA_Relational_Graph,Family_C_GraphNet,-0.063757,0.826272,0.064496,0.876748,0.325998
-EXP03_Multimodal_Fusion_Network,Family_D_MultimodalFusion,-0.125172,0.830342,-0.016241,0.917572,0.222657
-EXP04_Stage76_Deep_Multimodal_Boost,Family_E_DeepResidualBoost,-0.125172,0.830342,0.301383,0.703399,0.55101

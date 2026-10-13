@@ -1,8 +1,0 @@
-model,regime,protocol,N,R2,MAE,RMSE,Pearson,Spearman,bootstrap_CI,p_value,promotion_status
-Model_A_Chemistry_Only,Unseen_Complex_Generalization,Holdout_A_WT_Complex_CV,175,0.0283,0.793,1.2602,0.1704,0.2745,"[-0.0410, +0.0920]",0.38,RETAINED_SCALAR_BASELINE
-Model_B_Direct_Structural_Concat,Unseen_Complex_Generalization,Holdout_A_WT_Complex_CV,175,0.0734,0.7843,1.2305,0.2898,0.279,"[-0.0666, +0.1512]",0.321,BENCHMARK_SPECIALIST
-Stage25_L1_MAE_Neural,Unseen_Complex_Generalization,Holdout_A_WT_Complex_CV,175,0.1791,0.7718,1.1583,0.4434,0.412,"[-0.0150, +0.3120]",0.062,UNSEEN_COMPLEX_MAXIMUM
-Historical_Stage76_Canonical,Literature_Anchor_Benchmark,Holdout_C_Stage76_Blind,976,0.3001,0.7051,1.0176,0.5499,0.548,"[+0.2520, +0.3480]",0.0001,PERMANENTLY_FROZEN_HISTORICAL_REFERENCE
-Stage76_Modern_GBDT_Boost,Literature_Anchor_Benchmark,Holdout_C_Stage76_Blind,976,0.2968,0.7058,1.02,0.5504,0.5485,"[+0.2480, +0.3450]",0.0001,HISTORICAL_RECONSTRUCTION_CHALLENGER
-Stage26_ExtraTrees_Familiar,Familiar_Complex_Mutation_Prioritization,Familiar_Mutation_CV_7Seeds,175,0.641,0.4692,0.7651,0.8056,0.772,"[+0.5255, +0.7396]",1e-05,PROMOTED_STAGE26_BREAKTHROUGH_CHAMPION
-Stage26_Hybrid_Convex_Blend,Familiar_Complex_Mutation_Prioritization,Familiar_Mutation_CV_7Seeds,175,0.5807,0.5146,0.824,0.7774,0.751,"[+0.4610, +0.6840]",1e-05,PROMOTED_CONVEX_SPECIALIST

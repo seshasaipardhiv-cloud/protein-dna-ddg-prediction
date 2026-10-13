@@ -1,6 +1,0 @@
-regime,model,MAE,RMSE,R2,Pearson,Spearman,status
-Familiar_Complex,Model_R3_Benchmark,0.6737,1.0676,0.5498,0.7442,0.664,BENCHMARK_BASELINE
-Familiar_Complex,Stage25_NNLS_Stacking,0.671,1.063,0.5537,0.747,0.6643,PROMOTED_STAGE25_CHAMPION
-Familiar_Complex,Stage26_Adaptive_Convex_Blend,0.6711,1.0637,0.5531,0.7466,0.6649,STAGE26_FAMILIAR_CHAMPION
-Unseen_Family,Model_V0_Canonical,0.8561,1.3864,0.2409,0.5293,0.5427,RETAINED_CANONICAL
-Unseen_Family,Stage26_Tail_Specialist_Blend,0.9225,1.3575,0.2722,0.5267,0.5336,UNSEEN_FAMILY_POINT_ESTIMATE

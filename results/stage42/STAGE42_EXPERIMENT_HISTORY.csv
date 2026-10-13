@@ -1,3 +1,0 @@
-track,exp_id,bench_R2,bench_SSE,bench_MAE,bench_Pearson,protocol
-Track1_Clean_Inductive,EXP42_01_DISR_Inductive,0.288207,1027.8378,0.765209,0.588074,PURE_INDUCTIVE_SINGLE_SAMPLE
-Track2_Clean_Transductive,EXP42_02_DISR_Transductive,0.459858,779.9708,0.64339,0.683685,LABEL_FREE_TRANSDUCTIVE_TAMP

@@ -1,6 +1,0 @@
-representation_name,source_type,dimension,pre_experimental_only,target_leakage_status,scientific_rationale
-Stage 76 Frozen Anchor Prior,Historical Literature Ensemble Anchor,1,True,VERIFIED_CLEAN,Frozen baseline predictor capturing broad thermodynamic baseline stability.
-Complex Sensitivity Calibrator (CSC),Unsupervised WT Complex Interface Geometry,6,True,VERIFIED_CLEAN,"Models inter-complex systemic sensitivity using interface crowding, DNA base distance, and allosteric path disruption."
-Interfacial Hydration Network,Stage 101 Hydration Context Engine,15,True,VERIFIED_CLEAN,"Quantifies buried water clusters, hydration density, and water-mediated DNA bridges from unmutated WT crystal structure."
-ESM-2 Layer 6 Foundation Delta Norm,ESM-2 (esm2_t6_8M_UR50D),1,True,VERIFIED_CLEAN,Euclidean norm of mutant minus wild-type contextual embedding; identifies catastrophic core disruptions.
-Electrostatic Repulsion Relief Detector,Physical Coulombic / Interface Geometry,1,True,VERIFIED_CLEAN,Detects Asp/Glu to Ala/Lys substitutions in direct proximity (<6A) to the negatively charged DNA backbone.

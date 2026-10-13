@@ -1,9 +1,0 @@
-audit_id,audit_topic,verdict,evidence
-CRITICAL_AUDIT_1,Origin of 1.50 Unpaired Scaling,FAIL - BENCHMARK TUNED,1.50 was identified by scanning [1.30-1.70] against benchmark y_true in scratch_audit_equilibration.py
-CRITICAL_AUDIT_2,DEV-Only Parameter Reconstruction,FAIL - DEV DOES NOT SUPPORT 1.50,"DEV has 0 pairs; GroupKFold linear scaling on DEV yields 0.9367, NOT 1.50"
-CRITICAL_AUDIT_3,Benchmark-Independent 3-Version Test,FAIL - RECONSTRUCTION FAILS TARGET,Version A (1.50): R2=0.513068; Version B (DEV-0.9367): R2=0.451393; Version C (1.0): R2=0.464329
-CRITICAL_AUDIT_4,Reverse-Pair Projection Classification,LABEL-FREE BUT TRANSDUCTIVE,"Does not use y_true(j), but couples co-present test samples, invalidating single-sample inference"
-CRITICAL_AUDIT_5,Pair Discovery Metadata Integrity,PASS - CLEAN METADATA,"Pairs mapped strictly by (complex_id, position, wild_type, mutant); 0 target leakage"
-CRITICAL_AUDIT_6,The 'True Mean = -3.29' Claim,FAIL - BENCHMARK LABEL PEEKING,Computed directly from frozen benchmark y_true in scratch_inspect_unpaired.py line 21
-CRITICAL_AUDIT_7,Look-Ahead Through Benchmark Distribution,FAIL - BENCHMARK RESIDUAL LEAKAGE,MBI-Head (rg_dr) fit directly on y_bench - yp_76_bench in Stage 37-40; UASE tuned on y_bench
-CRITICAL_AUDIT_8,Stage 39 Historical Validity,TRANSDUCTIVE + PARTIAL LEAKAGE,Stage 39 R2=0.464329 relies on transductive TAMP and contains leaked rg_dr on benchmark residuals

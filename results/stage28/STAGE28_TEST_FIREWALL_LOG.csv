@@ -1,3 +1,0 @@
-event_id,timestamp,action,file_accessed,access_type,allowed,notes
-1,2026-10-07T15:23:54.521138Z,FREEZE_BLIND_HOLDOUT_MANIFEST,STAGE28_BLIND_HOLDOUT_SET.csv,METADATA_CREATION_ONLY,True,Blind holdout sampled and hashed. Labels quarantined.
-2,2026-10-07T15:27:00.755345Z,EVALUATE_FROZEN_BLIND_HOLDOUT,STAGE28_BLIND_HOLDOUT_SET.csv,FINAL_ONE_SHOT_EVALUATION,True,One-shot evaluation completed on N=200 with hash e8da11ae12aa064c...
