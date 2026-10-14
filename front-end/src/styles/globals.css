@@ -344,11 +344,16 @@ html, body, #root {
    MOL* VIEWPORT PURE BLACK OVERRIDES — ABSOLUTELY ZERO CHECKERBOARD
    ============================================================================== */
 .msp-plugin,
+.msp-plugin-content,
 .msp-layout-standard,
 .msp-layout-expanded,
+.msp-layout-region,
+.msp-layout-main,
+.msp-layout-static,
 .msp-viewport,
 .msp-viewport-host3d,
-.msp-viewport-host3d > canvas {
+.msp-viewport-host3d > canvas,
+canvas {
   background-color: #000000 !important;
   background-image: none !important;
   background: #000000 !important;

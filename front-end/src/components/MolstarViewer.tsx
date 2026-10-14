@@ -26,6 +26,7 @@ import { Color } from 'molstar/lib/mol-util/color';
 import { StateObjectRef } from 'molstar/lib/mol-state';
 import type { PluginStateObject as PSO } from 'molstar/lib/mol-plugin-state/objects';
 
+import 'molstar/build/viewer/molstar.css';
 import 'molstar/lib/mol-plugin-ui/skin/dark.scss';
 
 // ── Scientific colour palette ─────────────────────────────────────────────
@@ -49,27 +50,11 @@ const INTERFACE_COLOR = Color(0x00ffaa); // Bright Seafoam
 const BG_COLOR = Color(0x000000);
 
 function applyCanvasStyling(plugin: PluginUIContext) {
-  plugin.canvas3d?.setProps({
-    transparentBackground: false,
-    renderer: {
-      backgroundColor: BG_COLOR,
-      ambientIntensity: 0.95,
-      light: [
-        { inclination: 180, azimuth: 0, color: Color(0xffffff), intensity: 0.75 },
-        { inclination: 60, azimuth: 45, color: Color(0x66ccff), intensity: 0.50 },
-        { inclination: 300, azimuth: 120, color: Color(0xffaa44), intensity: 0.35 },
-      ],
-    },
-    postprocessing: {
-      occlusion: {
-        name: 'on' as const,
-        params: { samples: 32, radius: 6.0, bias: 0.8, blurKernelSize: 15, resolutionScale: 1 },
-      },
-      outline: {
-        name: 'on' as const,
-        params: { scale: 0.85, threshold: 0.33, color: Color(0x000000), includeTransparent: true },
-      },
-    },
+  if (!plugin.canvas3d) return;
+  plugin.canvas3d.setProps((props) => {
+    props.transparentBackground = false;
+    props.renderer.backgroundColor = BG_COLOR;
+    props.renderer.ambientIntensity = 1.0;
   });
 }
 
@@ -123,11 +108,16 @@ const MolstarViewer = forwardRef<MolstarViewerHandle, Props>(({ onSelectionChang
       target: containerRef.current,
       render: renderReact18,
       spec,
-    }).then((plugin) => {
+    }).then(async (plugin) => {
       pluginRef.current = plugin;
 
-      // Pure black canvas styling with enhanced 3D lighting & ambient occlusion
-      applyCanvasStyling(plugin);
+      // Pure black canvas styling with enhanced 3D lighting
+      try {
+        await plugin.canvas3dInitialized;
+        applyCanvasStyling(plugin);
+      } catch (err) {
+        console.warn('Canvas3D init:', err);
+      }
 
       if (onSelectionChange) {
         plugin.behaviors.interaction.click.subscribe((e) => {
@@ -186,8 +176,7 @@ const MolstarViewer = forwardRef<MolstarViewerHandle, Props>(({ onSelectionChang
     chainComponentRefs.current.clear();
     chainColorMap.current.clear();
     mutationHighlightRef.current = null;
-    interfaceHighlightRef.current = null;
-
+    await plugin.canvas3dInitialized;
     applyCanvasStyling(plugin);
 
     const data = await plugin.builders.data.rawData({ data: pdbText, label: id });
