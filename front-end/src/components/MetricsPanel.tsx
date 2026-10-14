@@ -167,7 +167,23 @@ export default function MetricsPanel() {
           <div className="label-micro" style={{ color: 'var(--accent-lime)' }}>
             Canonical Held-Out CV (N=303)
           </div>
-          <span className="badge-tech badge-neutral">5-FOLD GROUPED</span>
+          <div style={{ display: 'flex', gap: 6, alignItems: 'center' }}>
+            <button
+              className="btn btn-ghost"
+              style={{ fontSize: 9, padding: '2px 6px' }}
+              onClick={() => {
+                const all = new Set(Object.keys(byCategory));
+                if (expandedCats.size === all.size) {
+                  setExpandedCats(new Set());
+                } else {
+                  setExpandedCats(all);
+                }
+              }}
+            >
+              {expandedCats.size === Object.keys(byCategory).length ? 'COLLAPSE ALL' : 'EXPAND ALL'}
+            </button>
+            <span className="badge-tech badge-neutral">5-FOLD GROUPED</span>
+          </div>
         </div>
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>

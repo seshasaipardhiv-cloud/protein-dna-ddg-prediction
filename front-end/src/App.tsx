@@ -521,6 +521,8 @@ export default function App() {
                 chains={chains}
                 isSpinning={isSpinning}
                 onResetCamera={() => viewerRef.current?.resetCamera()}
+                onOrientAxes={() => viewerRef.current?.orientAxes()}
+                onTakeScreenshot={() => viewerRef.current?.takeScreenshot(`structure_${structure?.pdb_id || 'complex'}.png`)}
                 onRepChange={handleRepChange}
                 onToggleChain={handleToggleChain}
                 onToggleHBonds={handleToggleHBonds}

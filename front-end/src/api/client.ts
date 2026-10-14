@@ -65,8 +65,13 @@ export const DEFAULT_EXAMPLES: ExamplePair[] = [
   },
 ];
 
-// Support VITE_API_URL environment variable or fallback to /api for local dev proxy
-const envApiUrl = import.meta.env.VITE_API_URL;
+// Support VITE_API_URL environment variable or automatic detection on Render static site
+const defaultRemoteApi =
+  typeof window !== 'undefined' && window.location.hostname.includes('onrender.com')
+    ? 'https://pdna-backend2.onrender.com'
+    : '';
+
+const envApiUrl = import.meta.env.VITE_API_URL || defaultRemoteApi;
 const BASE = envApiUrl
   ? `${envApiUrl.replace(/\/+$/, '')}/api`
   : '/api';

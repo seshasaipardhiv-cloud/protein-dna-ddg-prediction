@@ -29,24 +29,24 @@ import type { PluginStateObject as PSO } from 'molstar/lib/mol-plugin-state/obje
 import 'molstar/build/viewer/molstar.css';
 import 'molstar/lib/mol-plugin-ui/skin/dark.scss';
 
-// ── Scientific colour palette ─────────────────────────────────────────────
+// ── Scientific colour palette (Strict Zero Blue) ──────────────────────────
 const PROTEIN_PALETTE = [
-  Color(0x00d4ff), // Cyan
-  Color(0x4488ff), // Electric Blue
-  Color(0x9966ff), // Violet
-  Color(0xff44cc), // Magenta
-  Color(0x00ff88), // Subtle Green
+  Color(0xd7ff3f), // Electric Lime
+  Color(0xe2e8f0), // Platinum Silver
+  Color(0x4ade80), // Spring Green
+  Color(0x94a3b8), // Metallic Slate
+  Color(0x84cc16), // Chartreuse
 ];
 
 const DNA_PALETTE = [
-  Color(0xff8800), // Orange
-  Color(0xffcc00), // Yellow/Gold
-  Color(0xff6600), // Deep Amber
-  Color(0xffaa00), // Bright Gold
+  Color(0xffb800), // Amber Gold
+  Color(0xff9900), // Warm Orange
+  Color(0xffcc00), // Bright Yellow
+  Color(0xe67300), // Deep Amber
 ];
 
-const MUTATION_COLOR = Color(0xff2244); // Red/Pink
-const INTERFACE_COLOR = Color(0x00ffaa); // Bright Seafoam
+const MUTATION_COLOR = Color(0xff3b30); // High-visibility Crimson
+const INTERFACE_COLOR = Color(0xd7ff3f); // Electric Lime
 const BG_COLOR = Color(0x000000);
 
 function applyCanvasStyling(plugin: PluginUIContext) {
@@ -61,6 +61,8 @@ function applyCanvasStyling(plugin: PluginUIContext) {
 export interface MolstarViewerHandle {
   loadPdb(pdbText: string, id: string, chains?: ChainInfo[]): Promise<void>;
   resetCamera(): void;
+  orientAxes(): void;
+  takeScreenshot(filename?: string): Promise<void>;
   focusResidue(chain: string, resseq: number): void;
   setRepresentation(rep: ViewerSettings['representation']): void;
   setChainVisibility(chainId: string, visible: boolean): void;
@@ -495,7 +497,7 @@ const MolstarViewer = forwardRef<MolstarViewerHandle, Props>(({ onSelectionChang
       }
 
       // Determine the chain color for this component
-      let chainColor = Color(0x00d4ff);
+      let chainColor = Color(0xd7ff3f);
       for (const [chId, refStr] of chainComponentRefs.current.entries()) {
         if (refStr === comp.cell.transform.ref) {
           chainColor = chainColorMap.current.get(chId) || chainColor;
@@ -557,15 +559,35 @@ const MolstarViewer = forwardRef<MolstarViewerHandle, Props>(({ onSelectionChang
     }
   }, []);
 
+  // ── Orient Axes ──────────────────────────────────────────────────────────
+  const orientAxes = useCallback(() => {
+    const plugin = pluginRef.current;
+    if (!plugin) return;
+    try {
+      void PluginCommands.Camera.OrientAxes(plugin, { durationMs: 500 });
+    } catch {
+      void PluginCommands.Camera.Reset(plugin, { durationMs: 500 });
+    }
+  }, []);
+
+  // ── High-Resolution Viewport Capture ─────────────────────────────────────
+  const takeScreenshot = useCallback(async (filename?: string) => {
+    const plugin = pluginRef.current;
+    if (!plugin) return;
+    try {
+      await plugin.helpers.viewportScreenshot?.download(filename || 'pdna_complex.png');
+    } catch (e) {
+      console.warn('Screenshot capture failed:', e);
+    }
+  }, []);
+
   // ── Toggle 3D Camera Spin ────────────────────────────────────────────────
   const toggleSpin = useCallback((spin: boolean) => {
     const plugin = pluginRef.current;
     if (!plugin?.canvas3d) return;
     try {
-      plugin.canvas3d.setProps({
-        trackball: {
-          animate: spin ? { name: 'spin', params: { speed: 0.65 } } : { name: 'off', params: {} },
-        },
+      plugin.canvas3d.setProps((props) => {
+        props.trackball.animate = spin ? { name: 'spin', params: { speed: 0.65 } } : { name: 'off', params: {} };
       });
     } catch (e) {
       console.warn('toggleSpin failed:', e);
@@ -575,6 +597,8 @@ const MolstarViewer = forwardRef<MolstarViewerHandle, Props>(({ onSelectionChang
   useImperativeHandle(ref, () => ({
     loadPdb,
     resetCamera,
+    orientAxes,
+    takeScreenshot,
     focusResidue,
     setRepresentation,
     setChainVisibility,

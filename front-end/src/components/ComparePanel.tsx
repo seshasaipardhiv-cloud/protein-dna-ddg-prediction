@@ -31,6 +31,7 @@ export default function ComparePanel({ wtStructure, onLoadMutant, onSwitchStruct
   const [mutPdbId, setMutPdbId] = useState('');
   const [mutResult, setMutResult] = useState<StructureLoadResult | null>(null);
   const [activeView, setActiveView] = useState<'wt' | 'mutant'>('wt');
+  const [autoCycle, setAutoCycle] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -41,6 +42,7 @@ export default function ComparePanel({ wtStructure, onLoadMutant, onSwitchStruct
   useEffect(() => {
     setMutResult(null);
     setActiveView('wt');
+    setAutoCycle(false);
     setError(null);
     if (exampleMatch) {
       setMutPdbId(exampleMatch.mut_pdb);
@@ -48,6 +50,19 @@ export default function ComparePanel({ wtStructure, onLoadMutant, onSwitchStruct
       setMutPdbId('');
     }
   }, [wtId]);
+
+  // Auto-flip between WT and Mutant
+  useEffect(() => {
+    if (!autoCycle || !mutResult || !wtStructure) return;
+    const interval = setInterval(() => {
+      setActiveView((prev) => {
+        const next = prev === 'wt' ? 'mutant' : 'wt';
+        onSwitchStructure(next === 'wt' ? wtStructure : mutResult);
+        return next;
+      });
+    }, 1800);
+    return () => clearInterval(interval);
+  }, [autoCycle, mutResult, wtStructure, onSwitchStructure]);
 
   async function loadMutantWithId(targetId: string) {
     const id = targetId.trim().toUpperCase();
@@ -214,11 +229,12 @@ export default function ComparePanel({ wtStructure, onLoadMutant, onSwitchStruct
           </div>
 
           {/* Interactive 3D Viewport Switcher */}
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 6, marginBottom: 10 }}>
+          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 6, marginBottom: 6 }}>
             <button
               className={`btn ${activeView === 'wt' ? 'btn-lime' : 'btn-outline'}`}
               style={{ fontSize: 10, padding: '6px' }}
               onClick={() => {
+                setAutoCycle(false);
                 setActiveView('wt');
                 if (wtStructure) onSwitchStructure(wtStructure);
               }}
@@ -229,6 +245,7 @@ export default function ComparePanel({ wtStructure, onLoadMutant, onSwitchStruct
               className={`btn ${activeView === 'mutant' ? 'btn-lime' : 'btn-outline'}`}
               style={{ fontSize: 10, padding: '6px' }}
               onClick={() => {
+                setAutoCycle(false);
                 setActiveView('mutant');
                 if (mutResult) onSwitchStructure(mutResult);
               }}
@@ -236,6 +253,13 @@ export default function ComparePanel({ wtStructure, onLoadMutant, onSwitchStruct
               SHOW MUTANT ({mutResult.pdb_id})
             </button>
           </div>
+          <button
+            className={`btn ${autoCycle ? 'btn-lime' : 'btn-ghost'}`}
+            style={{ fontSize: 9, padding: '4px', width: '100%', marginBottom: 10 }}
+            onClick={() => setAutoCycle(!autoCycle)}
+          >
+            <RotateCcw size={10} /> {autoCycle ? 'PAUSE AUTO-CYCLE' : 'AUTO-CYCLE WT ↔ MUTANT (1.8s)'}
+          </button>
 
           {/* Comparative Metrics Table */}
           <div style={{ display: 'flex', flexDirection: 'column', gap: 4, fontSize: 11, fontFamily: 'var(--font-mono)' }}>

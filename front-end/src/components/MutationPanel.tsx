@@ -165,19 +165,60 @@ export default function MutationPanel({
     }
   }, [activeExample, structure, targetedSelection]);
 
+  function handleChainChange(newChainId: string) {
+    setChain(newChainId);
+    setError(null);
+    setResult(null);
+    const targetChain = chains.find((c) => c.chain_id === newChainId);
+    if (targetChain && targetChain.residues && targetChain.residues.length > 0) {
+      const currentRn = parseInt(resseq, 10);
+      const existingRes = targetChain.residues.find((r) => r.resseq === currentRn);
+      if (existingRes) {
+        setOrigCode(existingRes.one_letter);
+        if (newCode === existingRes.one_letter || !newCode) {
+          setNewCode(existingRes.one_letter === 'A' ? (targetChain.chain_type === 'dna' ? 'T' : 'G') : 'A');
+        }
+      } else {
+        const firstRes = targetChain.residues[0];
+        setResseq(String(firstRes.resseq));
+        setOrigCode(firstRes.one_letter);
+        setNewCode(firstRes.one_letter === 'A' ? (targetChain.chain_type === 'dna' ? 'T' : 'G') : 'A');
+      }
+    }
+  }
+
+  function handleResseqChange(newResseqStr: string) {
+    setResseq(newResseqStr);
+    setError(null);
+    const targetChain = chains.find((c) => c.chain_id === chain);
+    if (targetChain && targetChain.residues) {
+      const rn = parseInt(newResseqStr, 10);
+      const res = targetChain.residues.find((r) => r.resseq === rn);
+      if (res) {
+        setOrigCode(res.one_letter);
+        if (newCode === res.one_letter || !newCode) {
+          setNewCode(res.one_letter === 'A' ? (targetChain.chain_type === 'dna' ? 'T' : 'G') : 'A');
+        }
+      }
+    }
+  }
+
   function handleTypeSwitch(type: 'protein' | 'dna') {
     setMutationType(type);
     setError(null);
     setResult(null);
-    if (type === 'protein') {
-      if (proteinChains.length > 0) setChain(proteinChains[0].chain_id);
-      setOrigCode('');
-      setNewCode('');
-    } else {
-      if (dnaChains.length > 0) setChain(dnaChains[0].chain_id);
-      else if (chains.length > 0) setChain(chains[0].chain_id);
-      setOrigCode('A');
-      setNewCode('T');
+    const list = type === 'protein'
+      ? (proteinChains.length ? proteinChains : chains)
+      : (dnaChains.length ? dnaChains : chains);
+    if (list.length > 0) {
+      const targetChain = list[0];
+      setChain(targetChain.chain_id);
+      if (targetChain.residues && targetChain.residues.length > 0) {
+        const firstRes = targetChain.residues[0];
+        setResseq(String(firstRes.resseq));
+        setOrigCode(firstRes.one_letter);
+        setNewCode(firstRes.one_letter === 'A' ? (type === 'dna' ? 'T' : 'G') : 'A');
+      }
     }
   }
 
@@ -331,7 +372,7 @@ export default function MutationPanel({
           <select
             className="select-technical"
             value={chain}
-            onChange={(e) => setChain(e.target.value)}
+            onChange={(e) => handleChainChange(e.target.value)}
           >
             {(mutationType === 'protein'
               ? (proteinChains.length ? proteinChains : chains)
@@ -352,7 +393,7 @@ export default function MutationPanel({
             className="input-technical"
             placeholder={mutationType === 'protein' ? 'e.g. 567' : 'e.g. 2'}
             value={resseq}
-            onChange={(e) => setResseq(e.target.value)}
+            onChange={(e) => handleResseqChange(e.target.value)}
             type="number"
             min={1}
           />
@@ -528,35 +569,65 @@ export default function MutationPanel({
 
           {/* Quick Hero Stat Trio */}
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: 6 }}>
-            <div style={{ background: 'var(--bg-panel-elevated)', border: '1px solid var(--border-default)', borderRadius: 'var(--radius-xs)', padding: '8px', textAlign: 'center' }}>
-              <div className="label-micro" style={{ marginBottom: 2 }}>ΔContacts</div>
-              <div style={{ fontFamily: 'var(--font-mono)', fontSize: 16, fontWeight: 700, color: (result.empirical_data?.targets.delta_contacts ?? 0) < 0 ? 'var(--accent-red)' : 'var(--accent-lime)' }}>
-                {result.empirical_data?.targets.delta_contacts != null
-                  ? `${result.empirical_data.targets.delta_contacts > 0 ? '+' : ''}${result.empirical_data.targets.delta_contacts}`
-                  : (result.model_predictions.H5_tabular?.delta_contacts != null ? `${result.model_predictions.H5_tabular.delta_contacts > 0 ? '+' : ''}${result.model_predictions.H5_tabular.delta_contacts}` : 'N/A')}
-              </div>
-              <div style={{ fontSize: 8, color: 'var(--text-muted)', fontFamily: 'var(--font-mono)' }}>Net Interfacial</div>
-            </div>
+            {result.mutation.mutation_type === 'dna' ? (
+              <>
+                <div style={{ background: 'var(--bg-panel-elevated)', border: '1px solid var(--border-amber)', borderRadius: 'var(--radius-xs)', padding: '8px', textAlign: 'center' }}>
+                  <div className="label-micro" style={{ marginBottom: 2 }}>Base Shift</div>
+                  <div style={{ fontFamily: 'var(--font-mono)', fontSize: 16, fontWeight: 700, color: 'var(--accent-amber)' }}>
+                    {result.mutation.original_code} → {result.mutation.new_code}
+                  </div>
+                  <div style={{ fontSize: 8, color: 'var(--text-muted)', fontFamily: 'var(--font-mono)' }}>DNA Base Sub</div>
+                </div>
 
-            <div style={{ background: 'var(--bg-panel-elevated)', border: '1px solid var(--border-default)', borderRadius: 'var(--radius-xs)', padding: '8px', textAlign: 'center' }}>
-              <div className="label-micro" style={{ marginBottom: 2 }}>ΔHBonds</div>
-              <div style={{ fontFamily: 'var(--font-mono)', fontSize: 16, fontWeight: 700, color: (result.empirical_data?.targets.delta_hbonds ?? 0) < 0 ? 'var(--accent-red)' : 'var(--accent-amber)' }}>
-                {result.empirical_data?.targets.delta_hbonds != null
-                  ? `${result.empirical_data.targets.delta_hbonds > 0 ? '+' : ''}${result.empirical_data.targets.delta_hbonds}`
-                  : 'N/A'}
-              </div>
-              <div style={{ fontSize: 8, color: 'var(--text-muted)', fontFamily: 'var(--font-mono)' }}>Geometric Pairs</div>
-            </div>
+                <div style={{ background: 'var(--bg-panel-elevated)', border: '1px solid var(--border-default)', borderRadius: 'var(--radius-xs)', padding: '8px', textAlign: 'center' }}>
+                  <div className="label-micro" style={{ marginBottom: 2 }}>Dist to Protein</div>
+                  <div style={{ fontFamily: 'var(--font-mono)', fontSize: 16, fontWeight: 700, color: 'var(--accent-lime)' }}>
+                    {result.interface_context?.min_dna_dist != null ? `${result.interface_context.min_dna_dist.toFixed(1)}Å` : 'N/A'}
+                  </div>
+                  <div style={{ fontSize: 8, color: 'var(--text-muted)', fontFamily: 'var(--font-mono)' }}>Interface Gap</div>
+                </div>
 
-            <div style={{ background: 'var(--bg-panel-elevated)', border: '1px solid var(--border-default)', borderRadius: 'var(--radius-xs)', padding: '8px', textAlign: 'center' }}>
-              <div className="label-micro" style={{ marginBottom: 2 }}>8Å Strain</div>
-              <div style={{ fontFamily: 'var(--font-mono)', fontSize: 16, fontWeight: 700, color: 'var(--accent-lime)' }}>
-                {result.empirical_data?.targets.internal_deformation_8A != null
-                  ? `${result.empirical_data.targets.internal_deformation_8A.toFixed(2)}Å`
-                  : (result.model_predictions.H5_tabular?.internal_deformation_8A != null ? `${result.model_predictions.H5_tabular.internal_deformation_8A.toFixed(2)}Å` : 'N/A')}
-              </div>
-              <div style={{ fontSize: 8, color: 'var(--text-muted)', fontFamily: 'var(--font-mono)' }}>Internal Deform</div>
-            </div>
+                <div style={{ background: 'var(--bg-panel-elevated)', border: '1px solid var(--border-default)', borderRadius: 'var(--radius-xs)', padding: '8px', textAlign: 'center' }}>
+                  <div className="label-micro" style={{ marginBottom: 2 }}>8Å Pocket</div>
+                  <div style={{ fontFamily: 'var(--font-mono)', fontSize: 16, fontWeight: 700, color: 'var(--accent-lime)' }}>
+                    {result.interface_context?.n_nearby_atoms ?? 0}
+                  </div>
+                  <div style={{ fontSize: 8, color: 'var(--text-muted)', fontFamily: 'var(--font-mono)' }}>Heavy Atoms</div>
+                </div>
+              </>
+            ) : (
+              <>
+                <div style={{ background: 'var(--bg-panel-elevated)', border: '1px solid var(--border-default)', borderRadius: 'var(--radius-xs)', padding: '8px', textAlign: 'center' }}>
+                  <div className="label-micro" style={{ marginBottom: 2 }}>ΔContacts</div>
+                  <div style={{ fontFamily: 'var(--font-mono)', fontSize: 16, fontWeight: 700, color: (result.empirical_data?.targets.delta_contacts ?? 0) < 0 ? 'var(--accent-red)' : 'var(--accent-lime)' }}>
+                    {result.empirical_data?.targets.delta_contacts != null
+                      ? `${result.empirical_data.targets.delta_contacts > 0 ? '+' : ''}${result.empirical_data.targets.delta_contacts}`
+                      : (result.model_predictions.H5_tabular?.delta_contacts != null ? `${result.model_predictions.H5_tabular.delta_contacts > 0 ? '+' : ''}${result.model_predictions.H5_tabular.delta_contacts}` : 'N/A')}
+                  </div>
+                  <div style={{ fontSize: 8, color: 'var(--text-muted)', fontFamily: 'var(--font-mono)' }}>Net Interfacial</div>
+                </div>
+
+                <div style={{ background: 'var(--bg-panel-elevated)', border: '1px solid var(--border-default)', borderRadius: 'var(--radius-xs)', padding: '8px', textAlign: 'center' }}>
+                  <div className="label-micro" style={{ marginBottom: 2 }}>ΔHBonds</div>
+                  <div style={{ fontFamily: 'var(--font-mono)', fontSize: 16, fontWeight: 700, color: (result.empirical_data?.targets.delta_hbonds ?? 0) < 0 ? 'var(--accent-red)' : 'var(--accent-amber)' }}>
+                    {result.empirical_data?.targets.delta_hbonds != null
+                      ? `${result.empirical_data.targets.delta_hbonds > 0 ? '+' : ''}${result.empirical_data.targets.delta_hbonds}`
+                      : 'N/A'}
+                  </div>
+                  <div style={{ fontSize: 8, color: 'var(--text-muted)', fontFamily: 'var(--font-mono)' }}>Geometric Pairs</div>
+                </div>
+
+                <div style={{ background: 'var(--bg-panel-elevated)', border: '1px solid var(--border-default)', borderRadius: 'var(--radius-xs)', padding: '8px', textAlign: 'center' }}>
+                  <div className="label-micro" style={{ marginBottom: 2 }}>8Å Strain</div>
+                  <div style={{ fontFamily: 'var(--font-mono)', fontSize: 16, fontWeight: 700, color: 'var(--accent-lime)' }}>
+                    {result.empirical_data?.targets.internal_deformation_8A != null
+                      ? `${result.empirical_data.targets.internal_deformation_8A.toFixed(2)}Å`
+                      : (result.model_predictions.H5_tabular?.internal_deformation_8A != null ? `${result.model_predictions.H5_tabular.internal_deformation_8A.toFixed(2)}Å` : 'N/A')}
+                  </div>
+                  <div style={{ fontSize: 8, color: 'var(--text-muted)', fontFamily: 'var(--font-mono)' }}>Internal Deform</div>
+                </div>
+              </>
+            )}
           </div>
 
           {/* Quick Reticle Focus CTA */}
@@ -922,6 +993,47 @@ export default function MutationPanel({
                       provenance="model"
                     />
                   ))}
+                </div>
+              )}
+            </div>
+          )}
+
+          {/* 6. DNA Base Substitution Properties */}
+          {result.dna_properties && (
+            <div
+              style={{
+                background: 'var(--bg-panel)',
+                border: '1px solid var(--border-amber)',
+                borderRadius: 'var(--radius-xs)',
+                padding: '8px 10px',
+              }}
+            >
+              <div className="label-micro" style={{ color: 'var(--accent-amber)', marginBottom: 6 }}>
+                Nucleotide Base Substitution Properties
+              </div>
+              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 6, marginBottom: 6 }}>
+                <div style={{ background: 'var(--bg-pure)', padding: '6px 8px', borderRadius: 'var(--radius-xs)', border: '1px solid var(--border-dim)' }}>
+                  <div className="label-micro">Wild-Type Base ({result.mutation.original_code})</div>
+                  <div style={{ fontFamily: 'var(--font-mono)', fontSize: 11, fontWeight: 700, color: 'var(--text-primary)', marginTop: 2 }}>
+                    {result.dna_properties.wt_base.type} · {result.dna_properties.wt_base.mw} Da
+                  </div>
+                  <div style={{ fontSize: 9, color: 'var(--text-muted)', fontFamily: 'var(--font-mono)', marginTop: 2 }}>
+                    Pairs with {result.dna_properties.wt_base.base_pair} · {result.dna_properties.wt_base.h_donors}D / {result.dna_properties.wt_base.h_acceptors}A
+                  </div>
+                </div>
+                <div style={{ background: 'var(--bg-pure)', padding: '6px 8px', borderRadius: 'var(--radius-xs)', border: '1px solid var(--border-amber)' }}>
+                  <div className="label-micro" style={{ color: 'var(--accent-amber)' }}>Mutant Base ({result.mutation.new_code})</div>
+                  <div style={{ fontFamily: 'var(--font-mono)', fontSize: 11, fontWeight: 700, color: 'var(--accent-amber)', marginTop: 2 }}>
+                    {result.dna_properties.mut_base.type} · {result.dna_properties.mut_base.mw} Da
+                  </div>
+                  <div style={{ fontSize: 9, color: 'var(--text-muted)', fontFamily: 'var(--font-mono)', marginTop: 2 }}>
+                    Pairs with {result.dna_properties.mut_base.base_pair} · {result.dna_properties.mut_base.h_donors}D / {result.dna_properties.mut_base.h_acceptors}A
+                  </div>
+                </div>
+              </div>
+              {result.dna_properties.note && (
+                <div style={{ fontSize: 9, color: 'var(--text-muted)', fontFamily: 'var(--font-mono)', lineHeight: 1.4 }}>
+                  {result.dna_properties.note}
                 </div>
               )}
             </div>

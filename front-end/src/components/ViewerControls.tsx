@@ -10,7 +10,7 @@
  *  - Technical molecular color legend
  */
 
-import { RotateCcw, Maximize2, Eye, EyeOff, Layers, Activity, Play, Pause } from 'lucide-react';
+import { RotateCcw, Maximize2, Eye, EyeOff, Layers, Activity, Play, Pause, Camera } from 'lucide-react';
 import type { ViewerSettings, ChainInfo, RepresentationType } from '../types/api';
 
 const REPRESENTATIONS: { key: RepresentationType; label: string }[] = [
@@ -27,6 +27,8 @@ interface Props {
   chains: ChainInfo[];
   isSpinning?: boolean;
   onResetCamera: () => void;
+  onOrientAxes?: () => void;
+  onTakeScreenshot?: () => void;
   onRepChange: (r: RepresentationType) => void;
   onToggleChain: (chainId: string) => void;
   onToggleHBonds: () => void;
@@ -39,6 +41,8 @@ export default function ViewerControls({
   chains,
   isSpinning,
   onResetCamera,
+  onOrientAxes,
+  onTakeScreenshot,
   onRepChange,
   onToggleChain,
   onToggleHBonds,
@@ -64,10 +68,10 @@ export default function ViewerControls({
         <div className="label-micro" style={{ marginBottom: 6, display: 'flex', alignItems: 'center', gap: 4 }}>
           <span>Camera</span>
         </div>
-        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: 4 }}>
+        <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 4 }}>
           <button
             className="btn btn-ghost"
-            style={{ fontSize: 9, padding: '5px 2px' }}
+            style={{ fontSize: 9, padding: '5px 4px' }}
             onClick={onResetCamera}
             title="Reset viewport orientation"
           >
@@ -75,20 +79,28 @@ export default function ViewerControls({
           </button>
           <button
             className="btn btn-ghost"
-            style={{ fontSize: 9, padding: '5px 2px' }}
-            onClick={onResetCamera}
-            title="Fit molecule to frame"
+            style={{ fontSize: 9, padding: '5px 4px' }}
+            onClick={onOrientAxes || onResetCamera}
+            title="Fit and orient molecule to frame"
           >
             <Maximize2 size={10} /> Fit
           </button>
           <button
             className={`btn ${isSpinning ? 'btn-lime' : 'btn-ghost'}`}
-            style={{ fontSize: 9, padding: '5px 2px' }}
+            style={{ fontSize: 9, padding: '5px 4px' }}
             onClick={onToggleSpin}
             title="Toggle 360° cinematic auto-spin"
           >
             {isSpinning ? <Pause size={10} /> : <Play size={10} />}
             {isSpinning ? 'Pause' : 'Spin'}
+          </button>
+          <button
+            className="btn btn-ghost"
+            style={{ fontSize: 9, padding: '5px 4px' }}
+            onClick={onTakeScreenshot}
+            title="Export high-resolution PNG snapshot"
+          >
+            <Camera size={10} /> Snapshot
           </button>
         </div>
       </div>
@@ -242,19 +254,19 @@ export default function ViewerControls({
         <div className="label-micro" style={{ marginBottom: 5 }}>Molecular Map</div>
         <div style={{ display: 'flex', flexDirection: 'column', gap: 3, fontSize: 9, fontFamily: 'var(--font-mono)' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-            <span style={{ width: 6, height: 6, borderRadius: '50%', background: '#00d4ff', display: 'inline-block' }} />
+            <span style={{ width: 6, height: 6, borderRadius: '50%', background: '#D7FF3F', display: 'inline-block' }} />
             <span style={{ color: 'var(--text-secondary)' }}>Protein Subunits</span>
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-            <span style={{ width: 6, height: 6, borderRadius: '50%', background: '#ff8800', display: 'inline-block' }} />
+            <span style={{ width: 6, height: 6, borderRadius: '50%', background: '#FFB800', display: 'inline-block' }} />
             <span style={{ color: 'var(--text-secondary)' }}>DNA Double Helix</span>
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-            <span style={{ width: 6, height: 6, borderRadius: '50%', background: '#ff2244', display: 'inline-block' }} />
+            <span style={{ width: 6, height: 6, borderRadius: '50%', background: '#FF3B30', display: 'inline-block' }} />
             <span style={{ color: 'var(--text-secondary)' }}>Mutation Target</span>
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-            <span style={{ width: 6, height: 6, borderRadius: '50%', background: '#00ffaa', display: 'inline-block' }} />
+            <span style={{ width: 6, height: 6, borderRadius: '50%', background: '#FFFFFF', display: 'inline-block' }} />
             <span style={{ color: 'var(--text-secondary)' }}>Interface Atoms</span>
           </div>
         </div>
