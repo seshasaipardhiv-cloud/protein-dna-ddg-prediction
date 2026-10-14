@@ -42,7 +42,7 @@ import type {
   RepresentationType,
   ExamplePair,
 } from './types/api';
-import { api } from './api/client';
+import { api, DEFAULT_EXAMPLES } from './api/client';
 
 import './styles/globals.css';
 
@@ -129,16 +129,26 @@ export default function App() {
   useEffect(() => {
     api.health().then(() => setBackendOnline(true)).catch(() => setBackendOnline(false));
     api.getExamples().then((exs) => {
-      setExamples(exs);
-      if (exs && exs.length > 0) {
-        const first = exs[0];
+      const list = exs && exs.length > 0 ? exs : DEFAULT_EXAMPLES;
+      setExamples(list);
+      if (list && list.length > 0) {
+        const first = list[0];
         setIsLoadingStructure(true);
         api.fetchStructure(first.WT_PDB)
           .then((res) => handleStructureLoad(res, first))
           .catch((err) => console.warn('Auto-load initial complex:', err))
           .finally(() => setIsLoadingStructure(false));
       }
-    }).catch(console.warn);
+    }).catch((err) => {
+      console.warn('Initial load:', err);
+      const first = DEFAULT_EXAMPLES[0];
+      setExamples(DEFAULT_EXAMPLES);
+      setIsLoadingStructure(true);
+      api.fetchStructure(first.WT_PDB)
+        .then((res) => handleStructureLoad(res, first))
+        .catch(console.warn)
+        .finally(() => setIsLoadingStructure(false));
+    });
   }, [handleStructureLoad]);
 
   // ── Viewer Controls Handlers ──
@@ -490,7 +500,7 @@ export default function App() {
                 <button
                   className="btn btn-lime"
                   onClick={() => {
-                    const firstEx = examples[0];
+                    const firstEx = (examples && examples.length > 0 ? examples : DEFAULT_EXAMPLES)[0];
                     if (firstEx) {
                       setIsLoadingStructure(true);
                       api.fetchStructure(firstEx.WT_PDB).then((r) => handleStructureLoad(r, firstEx)).finally(() => setIsLoadingStructure(false));

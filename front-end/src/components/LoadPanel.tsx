@@ -11,7 +11,7 @@
 
 import { useState, useRef } from 'react';
 import { Upload, Hash, BookOpen, ChevronDown, ChevronRight, Check, AlertCircle, FileCode } from 'lucide-react';
-import { api, extractErrorMessage } from '../api/client';
+import { api, extractErrorMessage, DEFAULT_EXAMPLES } from '../api/client';
 import type { StructureLoadResult, ExamplePair, ChainInfo } from '../types/api';
 
 interface Props {
@@ -155,7 +155,7 @@ export default function LoadPanel({ examples, onLoad, isLoading, setIsLoading }:
           <div className="label-micro" style={{ marginBottom: 2 }}>
             Curated Structural Complexes (N=303 GOLD Benchmark)
           </div>
-          {examples.map((ex) => (
+          {(examples && examples.length > 0 ? examples : DEFAULT_EXAMPLES).map((ex) => (
             <button
               key={ex.pair_id}
               className="btn-outline"
