@@ -29,24 +29,24 @@ import type { PluginStateObject as PSO } from 'molstar/lib/mol-plugin-state/obje
 import 'molstar/build/viewer/molstar.css';
 import 'molstar/lib/mol-plugin-ui/skin/dark.scss';
 
-// ── Scientific colour palette (Strict Zero Blue) ──────────────────────────
+// ── Scientific colour palette ─────────────────────────────────────────────
 const PROTEIN_PALETTE = [
-  Color(0xd7ff3f), // Electric Lime
-  Color(0xe2e8f0), // Platinum Silver
-  Color(0x4ade80), // Spring Green
-  Color(0x94a3b8), // Metallic Slate
-  Color(0x84cc16), // Chartreuse
+  Color(0x00d4ff), // Cyan
+  Color(0x4488ff), // Electric Blue
+  Color(0x9966ff), // Violet
+  Color(0xff44cc), // Magenta
+  Color(0x00ff88), // Subtle Green
 ];
 
 const DNA_PALETTE = [
-  Color(0xffb800), // Amber Gold
-  Color(0xff9900), // Warm Orange
-  Color(0xffcc00), // Bright Yellow
-  Color(0xe67300), // Deep Amber
+  Color(0xff8800), // Orange
+  Color(0xffcc00), // Yellow/Gold
+  Color(0xff6600), // Deep Amber
+  Color(0xffaa00), // Bright Gold
 ];
 
-const MUTATION_COLOR = Color(0xff3b30); // High-visibility Crimson
-const INTERFACE_COLOR = Color(0xd7ff3f); // Electric Lime
+const MUTATION_COLOR = Color(0xff2244); // Red/Pink
+const INTERFACE_COLOR = Color(0x00ffaa); // Bright Seafoam
 const BG_COLOR = Color(0x000000);
 
 function applyCanvasStyling(plugin: PluginUIContext) {
@@ -497,7 +497,7 @@ const MolstarViewer = forwardRef<MolstarViewerHandle, Props>(({ onSelectionChang
       }
 
       // Determine the chain color for this component
-      let chainColor = Color(0xd7ff3f);
+      let chainColor = Color(0x00d4ff);
       for (const [chId, refStr] of chainComponentRefs.current.entries()) {
         if (refStr === comp.cell.transform.ref) {
           chainColor = chainColorMap.current.get(chId) || chainColor;

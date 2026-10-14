@@ -254,19 +254,19 @@ export default function ViewerControls({
         <div className="label-micro" style={{ marginBottom: 5 }}>Molecular Map</div>
         <div style={{ display: 'flex', flexDirection: 'column', gap: 3, fontSize: 9, fontFamily: 'var(--font-mono)' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-            <span style={{ width: 6, height: 6, borderRadius: '50%', background: '#D7FF3F', display: 'inline-block' }} />
+            <span style={{ width: 6, height: 6, borderRadius: '50%', background: '#00d4ff', display: 'inline-block' }} />
             <span style={{ color: 'var(--text-secondary)' }}>Protein Subunits</span>
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-            <span style={{ width: 6, height: 6, borderRadius: '50%', background: '#FFB800', display: 'inline-block' }} />
+            <span style={{ width: 6, height: 6, borderRadius: '50%', background: '#ff8800', display: 'inline-block' }} />
             <span style={{ color: 'var(--text-secondary)' }}>DNA Double Helix</span>
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-            <span style={{ width: 6, height: 6, borderRadius: '50%', background: '#FF3B30', display: 'inline-block' }} />
+            <span style={{ width: 6, height: 6, borderRadius: '50%', background: '#ff2244', display: 'inline-block' }} />
             <span style={{ color: 'var(--text-secondary)' }}>Mutation Target</span>
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-            <span style={{ width: 6, height: 6, borderRadius: '50%', background: '#FFFFFF', display: 'inline-block' }} />
+            <span style={{ width: 6, height: 6, borderRadius: '50%', background: '#00ffaa', display: 'inline-block' }} />
             <span style={{ color: 'var(--text-secondary)' }}>Interface Atoms</span>
           </div>
         </div>
