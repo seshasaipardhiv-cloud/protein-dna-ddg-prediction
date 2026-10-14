@@ -1,8 +1,16 @@
-fastapi>=0.100.0
-uvicorn[standard]>=0.22.0
-python-multipart>=0.0.6
-biopython>=1.79
-numpy>=1.21.0
-pandas>=1.5.0
-pyarrow>=10.0.0
-scikit-learn>=1.0.0
+# Web Backend & Production Service Dependencies
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.0.0
+python-multipart>=0.0.9
+
+# Scientific & Structural Dependencies
+biopython>=1.80
+numpy>=1.24.0
+scipy>=1.10.0
+scikit-learn>=1.2.0
+pandas>=2.0.0
+pyarrow>=14.0.0
+networkx>=3.0
+pyyaml>=6.0
+tqdm>=4.65.0
