@@ -65,13 +65,13 @@ export const DEFAULT_EXAMPLES: ExamplePair[] = [
   },
 ];
 
-// Support VITE_API_URL environment variable or automatic detection on Render static site
+// Support VITE_API_BASE_URL (standard) or VITE_API_URL or automatic detection on Render static site
 const defaultRemoteApi =
   typeof window !== 'undefined' && window.location.hostname.includes('onrender.com')
     ? 'https://pdna-backend2.onrender.com'
     : '';
 
-const envApiUrl = import.meta.env.VITE_API_URL || defaultRemoteApi;
+const envApiUrl = (import.meta.env.VITE_API_BASE_URL || import.meta.env.VITE_API_URL || defaultRemoteApi || '').trim();
 const BASE = envApiUrl
   ? `${envApiUrl.replace(/\/+$/, '')}/api`
   : '/api';

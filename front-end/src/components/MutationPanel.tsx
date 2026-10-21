@@ -23,6 +23,7 @@ import {
   Sparkles,
   Info,
   CornerDownRight,
+  Database,
 } from 'lucide-react';
 import { api, extractErrorMessage } from '../api/client';
 import type { StructureLoadResult, PredictionResult, ExamplePair } from '../types/api';
@@ -51,13 +52,15 @@ function ScientificMetricRow({
   provenance,
   uncertainty,
   deltaDir,
+  modelName,
 }: {
   label: string;
   value: number | null | undefined;
   unit?: string;
-  provenance: 'experimental' | 'specialist' | 'model';
+  provenance: 'experimental' | 'specialist' | 'model' | 'phase3';
   uncertainty?: number | null;
   deltaDir?: 'positive' | 'negative' | 'neutral';
+  modelName?: string;
 }) {
   if (value == null) return null;
 
@@ -71,13 +74,31 @@ function ScientificMetricRow({
   const badgeClass =
     provenance === 'experimental'
       ? 'badge-gold'
+      : provenance === 'phase3'
+      ? 'badge-lime'
       : provenance === 'specialist'
       ? 'badge-lime'
       : 'badge-neutral';
 
+  const badgeLabel =
+    provenance === 'experimental'
+      ? 'EXP'
+      : provenance === 'phase3'
+      ? 'P3-ML'
+      : provenance === 'specialist'
+      ? 'SPEC'
+      : 'MDL';
+
   return (
-    <div className="data-row">
-      <span className="data-label">{label}</span>
+    <div className="data-row" title={modelName ? `Model: ${modelName}` : undefined}>
+      <div style={{ display: 'flex', flexDirection: 'column' }}>
+        <span className="data-label">{label}</span>
+        {modelName && (
+          <span style={{ fontSize: 8, color: 'var(--text-muted)', fontFamily: 'var(--font-mono)' }}>
+            {modelName.split('(')[0].trim()}
+          </span>
+        )}
+      </div>
       <div style={{ display: 'flex', alignItems: 'baseline', gap: 6 }}>
         <span className="data-value" style={{ color: valueColor, fontSize: 12 }}>
           {value > 0 ? '+' : ''}
@@ -93,7 +114,7 @@ function ScientificMetricRow({
           </span>
         )}
         <span className={`badge-tech ${badgeClass}`} style={{ fontSize: 8 }}>
-          {provenance === 'experimental' ? 'EXP' : provenance === 'specialist' ? 'SPEC' : 'MDL'}
+          {badgeLabel}
         </span>
       </div>
     </div>
@@ -599,32 +620,38 @@ export default function MutationPanel({
               <>
                 <div style={{ background: 'var(--bg-panel-elevated)', border: '1px solid var(--border-default)', borderRadius: 'var(--radius-xs)', padding: '8px', textAlign: 'center' }}>
                   <div className="label-micro" style={{ marginBottom: 2 }}>ΔContacts</div>
-                  <div style={{ fontFamily: 'var(--font-mono)', fontSize: 16, fontWeight: 700, color: (result.empirical_data?.targets.delta_contacts ?? 0) < 0 ? 'var(--accent-red)' : 'var(--accent-lime)' }}>
-                    {result.empirical_data?.targets.delta_contacts != null
-                      ? `${result.empirical_data.targets.delta_contacts > 0 ? '+' : ''}${result.empirical_data.targets.delta_contacts}`
-                      : (result.model_predictions.H5_tabular?.delta_contacts != null ? `${result.model_predictions.H5_tabular.delta_contacts > 0 ? '+' : ''}${result.model_predictions.H5_tabular.delta_contacts}` : 'N/A')}
+                  <div style={{ fontFamily: 'var(--font-mono)', fontSize: 16, fontWeight: 700, color: ((result.phase3_predictions?.delta_contacts?.value ?? result.empirical_data?.targets.delta_contacts ?? 0) < 0) ? 'var(--accent-red)' : 'var(--accent-lime)' }}>
+                    {result.phase3_predictions?.delta_contacts?.value != null
+                      ? `${result.phase3_predictions.delta_contacts.value > 0 ? '+' : ''}${result.phase3_predictions.delta_contacts.value.toFixed(2)}`
+                      : (result.empirical_data?.targets.delta_contacts != null
+                          ? `${result.empirical_data.targets.delta_contacts > 0 ? '+' : ''}${result.empirical_data.targets.delta_contacts}`
+                          : (result.model_predictions.H5_tabular?.delta_contacts != null ? `${result.model_predictions.H5_tabular.delta_contacts > 0 ? '+' : ''}${result.model_predictions.H5_tabular.delta_contacts}` : 'N/A'))}
                   </div>
-                  <div style={{ fontSize: 8, color: 'var(--text-muted)', fontFamily: 'var(--font-mono)' }}>Net Interfacial</div>
+                  <div style={{ fontSize: 8, color: 'var(--text-muted)', fontFamily: 'var(--font-mono)' }}>Phase 3 Net Derived</div>
                 </div>
 
                 <div style={{ background: 'var(--bg-panel-elevated)', border: '1px solid var(--border-default)', borderRadius: 'var(--radius-xs)', padding: '8px', textAlign: 'center' }}>
                   <div className="label-micro" style={{ marginBottom: 2 }}>ΔHBonds</div>
-                  <div style={{ fontFamily: 'var(--font-mono)', fontSize: 16, fontWeight: 700, color: (result.empirical_data?.targets.delta_hbonds ?? 0) < 0 ? 'var(--accent-red)' : 'var(--accent-amber)' }}>
-                    {result.empirical_data?.targets.delta_hbonds != null
-                      ? `${result.empirical_data.targets.delta_hbonds > 0 ? '+' : ''}${result.empirical_data.targets.delta_hbonds}`
-                      : 'N/A'}
+                  <div style={{ fontFamily: 'var(--font-mono)', fontSize: 16, fontWeight: 700, color: ((result.phase3_predictions?.delta_hbonds?.value ?? result.empirical_data?.targets.delta_hbonds ?? 0) < 0) ? 'var(--accent-red)' : 'var(--accent-amber)' }}>
+                    {result.phase3_predictions?.delta_hbonds?.value != null
+                      ? `${result.phase3_predictions.delta_hbonds.value > 0 ? '+' : ''}${result.phase3_predictions.delta_hbonds.value.toFixed(2)}`
+                      : (result.empirical_data?.targets.delta_hbonds != null
+                          ? `${result.empirical_data.targets.delta_hbonds > 0 ? '+' : ''}${result.empirical_data.targets.delta_hbonds}`
+                          : 'N/A')}
                   </div>
-                  <div style={{ fontSize: 8, color: 'var(--text-muted)', fontFamily: 'var(--font-mono)' }}>Geometric Pairs</div>
+                  <div style={{ fontSize: 8, color: 'var(--text-muted)', fontFamily: 'var(--font-mono)' }}>Phase 3 Blended</div>
                 </div>
 
                 <div style={{ background: 'var(--bg-panel-elevated)', border: '1px solid var(--border-default)', borderRadius: 'var(--radius-xs)', padding: '8px', textAlign: 'center' }}>
                   <div className="label-micro" style={{ marginBottom: 2 }}>8Å Strain</div>
                   <div style={{ fontFamily: 'var(--font-mono)', fontSize: 16, fontWeight: 700, color: 'var(--accent-lime)' }}>
-                    {result.empirical_data?.targets.internal_deformation_8A != null
-                      ? `${result.empirical_data.targets.internal_deformation_8A.toFixed(2)}Å`
-                      : (result.model_predictions.H5_tabular?.internal_deformation_8A != null ? `${result.model_predictions.H5_tabular.internal_deformation_8A.toFixed(2)}Å` : 'N/A')}
+                    {result.phase3_predictions?.internal_deformation_8A?.value != null
+                      ? `${result.phase3_predictions.internal_deformation_8A.value.toFixed(2)}Å`
+                      : (result.empirical_data?.targets.internal_deformation_8A != null
+                          ? `${result.empirical_data.targets.internal_deformation_8A.toFixed(2)}Å`
+                          : (result.model_predictions.H5_tabular?.internal_deformation_8A != null ? `${result.model_predictions.H5_tabular.internal_deformation_8A.toFixed(2)}Å` : 'N/A'))}
                   </div>
-                  <div style={{ fontSize: 8, color: 'var(--text-muted)', fontFamily: 'var(--font-mono)' }}>Internal Deform</div>
+                  <div style={{ fontSize: 8, color: 'var(--text-muted)', fontFamily: 'var(--font-mono)' }}>Model R3 Router</div>
                 </div>
               </>
             )}
@@ -662,7 +689,176 @@ export default function MutationPanel({
             </div>
           ))}
 
-          {/* 1. Empirical Targets (Ground Truth from Gold Benchmark) */}
+          {/* ── 1. Phase 3 Machine Learning Predictions ── */}
+          {result.phase3_predictions && Object.keys(result.phase3_predictions).length > 0 && (
+            <div
+              style={{
+                background: 'var(--bg-panel)',
+                border: '1px solid var(--border-default)',
+                borderRadius: 'var(--radius-xs)',
+                padding: '10px 12px',
+              }}
+            >
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 8 }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+                  <Zap size={12} style={{ color: 'var(--accent-lime)' }} />
+                  <span className="label-micro" style={{ color: 'var(--accent-lime)' }}>
+                    Phase 3 Machine Learning Predictions
+                  </span>
+                </div>
+                <span className="badge-tech badge-lime">5-FOLD GROUPED CV</span>
+              </div>
+
+              {/* Interfacial Contacts & Hydrogen Bonds */}
+              <div style={{ fontSize: 9, color: 'var(--text-muted)', fontFamily: 'var(--font-mono)', marginBottom: 4, textTransform: 'uppercase', letterSpacing: '0.05em' }}>
+                Interface Contacts & H-Bonds
+              </div>
+              <ScientificMetricRow
+                label="Net ΔContacts"
+                value={result.phase3_predictions.delta_contacts?.value}
+                uncertainty={result.phase3_predictions.delta_contacts?.uncertainty}
+                unit={result.phase3_predictions.delta_contacts?.unit}
+                modelName={result.phase3_predictions.delta_contacts?.model}
+                provenance="phase3"
+              />
+              <ScientificMetricRow
+                label="Contacts Lost"
+                value={result.phase3_predictions.contacts_lost?.value}
+                uncertainty={result.phase3_predictions.contacts_lost?.uncertainty}
+                unit={result.phase3_predictions.contacts_lost?.unit}
+                modelName={result.phase3_predictions.contacts_lost?.model}
+                provenance="phase3"
+                deltaDir="negative"
+              />
+              <ScientificMetricRow
+                label="Contacts Gained"
+                value={result.phase3_predictions.contacts_gained?.value}
+                uncertainty={result.phase3_predictions.contacts_gained?.uncertainty}
+                unit={result.phase3_predictions.contacts_gained?.unit}
+                modelName={result.phase3_predictions.contacts_gained?.model}
+                provenance="phase3"
+                deltaDir="positive"
+              />
+              <ScientificMetricRow
+                label="Net ΔHBonds"
+                value={result.phase3_predictions.delta_hbonds?.value}
+                uncertainty={result.phase3_predictions.delta_hbonds?.uncertainty}
+                unit={result.phase3_predictions.delta_hbonds?.unit}
+                modelName={result.phase3_predictions.delta_hbonds?.model}
+                provenance="phase3"
+              />
+              <ScientificMetricRow
+                label="HBonds Lost"
+                value={result.phase3_predictions.hbonds_lost?.value}
+                uncertainty={result.phase3_predictions.hbonds_lost?.uncertainty}
+                unit={result.phase3_predictions.hbonds_lost?.unit}
+                modelName={result.phase3_predictions.hbonds_lost?.model}
+                provenance="phase3"
+                deltaDir="negative"
+              />
+              <ScientificMetricRow
+                label="HBonds Gained"
+                value={result.phase3_predictions.hbonds_gained?.value}
+                uncertainty={result.phase3_predictions.hbonds_gained?.uncertainty}
+                unit={result.phase3_predictions.hbonds_gained?.unit}
+                modelName={result.phase3_predictions.hbonds_gained?.model}
+                provenance="phase3"
+                deltaDir="positive"
+              />
+
+              {/* Conformational & Surface Perturbations */}
+              <div style={{ fontSize: 9, color: 'var(--text-muted)', fontFamily: 'var(--font-mono)', marginTop: 8, marginBottom: 4, textTransform: 'uppercase', letterSpacing: '0.05em' }}>
+                Conformational & Surface Perturbations
+              </div>
+              <ScientificMetricRow
+                label="ΔBSA (Buried Area)"
+                value={result.phase3_predictions.delta_bsa?.value}
+                uncertainty={result.phase3_predictions.delta_bsa?.uncertainty}
+                unit={result.phase3_predictions.delta_bsa?.unit}
+                modelName={result.phase3_predictions.delta_bsa?.model}
+                provenance="phase3"
+              />
+              <ScientificMetricRow
+                label="Interface RMSD"
+                value={result.phase3_predictions.interface_rmsd?.value}
+                uncertainty={result.phase3_predictions.interface_rmsd?.uncertainty}
+                unit={result.phase3_predictions.interface_rmsd?.unit}
+                modelName={result.phase3_predictions.interface_rmsd?.model}
+                provenance="phase3"
+              />
+              <ScientificMetricRow
+                label="Global Backbone RMSD"
+                value={result.phase3_predictions.global_bb_rmsd?.value}
+                uncertainty={result.phase3_predictions.global_bb_rmsd?.uncertainty}
+                unit={result.phase3_predictions.global_bb_rmsd?.unit}
+                modelName={result.phase3_predictions.global_bb_rmsd?.model}
+                provenance="phase3"
+              />
+              <ScientificMetricRow
+                label="8Å Internal Deformation"
+                value={result.phase3_predictions.internal_deformation_8A?.value}
+                uncertainty={result.phase3_predictions.internal_deformation_8A?.uncertainty}
+                unit={result.phase3_predictions.internal_deformation_8A?.unit}
+                modelName={result.phase3_predictions.internal_deformation_8A?.model}
+                provenance="phase3"
+              />
+              <ScientificMetricRow
+                label="Aligned Cα Displacement"
+                value={result.phase3_predictions.ca_displacement?.value}
+                uncertainty={result.phase3_predictions.ca_displacement?.uncertainty}
+                unit={result.phase3_predictions.ca_displacement?.unit}
+                modelName={result.phase3_predictions.ca_displacement?.model}
+                provenance="phase3"
+              />
+              <ScientificMetricRow
+                label="Mutation-Site ΔSASA"
+                value={result.phase3_predictions.delta_mut_res_sasa?.value}
+                uncertainty={result.phase3_predictions.delta_mut_res_sasa?.uncertainty}
+                unit={result.phase3_predictions.delta_mut_res_sasa?.unit}
+                modelName={result.phase3_predictions.delta_mut_res_sasa?.model}
+                provenance="phase3"
+              />
+
+              {/* Remodeling Probabilities & Grooves */}
+              <div style={{ fontSize: 9, color: 'var(--text-muted)', fontFamily: 'var(--font-mono)', marginTop: 8, marginBottom: 4, textTransform: 'uppercase', letterSpacing: '0.05em' }}>
+                Remodeling Probabilities & Grooves
+              </div>
+              {result.phase3_predictions.prob_contact_loss?.value != null && (
+                <ScientificMetricRow
+                  label="P(Contact Loss)"
+                  value={result.phase3_predictions.prob_contact_loss.value}
+                  modelName={result.phase3_predictions.prob_contact_loss.model}
+                  provenance="phase3"
+                  deltaDir="negative"
+                />
+              )}
+              {result.phase3_predictions.prob_contact_gain?.value != null && (
+                <ScientificMetricRow
+                  label="P(Contact Gain)"
+                  value={result.phase3_predictions.prob_contact_gain.value}
+                  modelName={result.phase3_predictions.prob_contact_gain.model}
+                  provenance="phase3"
+                  deltaDir="positive"
+                />
+              )}
+              <ScientificMetricRow
+                label="ΔMajor Groove Width"
+                value={result.phase3_predictions.delta_major_groove_width?.value}
+                unit={result.phase3_predictions.delta_major_groove_width?.unit}
+                modelName={result.phase3_predictions.delta_major_groove_width?.model}
+                provenance="phase3"
+              />
+              <ScientificMetricRow
+                label="ΔMinor Groove Width"
+                value={result.phase3_predictions.delta_minor_groove_width?.value}
+                unit={result.phase3_predictions.delta_minor_groove_width?.unit}
+                modelName={result.phase3_predictions.delta_minor_groove_width?.model}
+                provenance="phase3"
+              />
+            </div>
+          )}
+
+          {/* ── 2. Canonical Empirical Ground Truth (v3 Repaired) ── */}
           {result.empirical_data && (
             <div
               style={{
@@ -673,9 +869,12 @@ export default function MutationPanel({
               }}
             >
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 8 }}>
-                <span className="label-micro" style={{ color: 'var(--accent-amber)' }}>
-                  Canonical Empirical Targets
-                </span>
+                <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+                  <Database size={12} style={{ color: 'var(--accent-amber)' }} />
+                  <span className="label-micro" style={{ color: 'var(--accent-amber)' }}>
+                    Canonical Experimental Ground Truth (v3 Repaired)
+                  </span>
+                </div>
                 <span className="badge-tech badge-gold">{result.empirical_data.quality_tier} TIER</span>
               </div>
 

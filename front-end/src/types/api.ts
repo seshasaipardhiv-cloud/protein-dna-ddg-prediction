@@ -65,11 +65,39 @@ export interface EmpiricalTargets {
   internal_deformation_8A?: number | null;
   ca_displacement?: number | null;
   local_rmsd?: number | null;
+  interface_rmsd?: number | null;
   global_bb_rmsd?: number | null;
   delta_min_dna_dist?: number | null;
   delta_ca_phosphate_dist?: number | null;
   delta_major_groove_width?: number | null;
   delta_minor_groove_width?: number | null;
+}
+
+export interface TargetPrediction {
+  value: number | null;
+  uncertainty?: number | null;
+  model: string;
+  unit: string;
+}
+
+export interface Phase3Predictions {
+  delta_contacts?: TargetPrediction;
+  contacts_lost?: TargetPrediction;
+  contacts_gained?: TargetPrediction;
+  delta_hbonds?: TargetPrediction;
+  hbonds_lost?: TargetPrediction;
+  hbonds_gained?: TargetPrediction;
+  delta_bsa?: TargetPrediction;
+  delta_mut_res_sasa?: TargetPrediction;
+  interface_rmsd?: TargetPrediction;
+  global_bb_rmsd?: TargetPrediction;
+  ca_displacement?: TargetPrediction;
+  internal_deformation_8A?: TargetPrediction;
+  delta_ca_phosphate_dist?: TargetPrediction;
+  delta_major_groove_width?: TargetPrediction;
+  delta_minor_groove_width?: TargetPrediction;
+  prob_contact_loss?: TargetPrediction;
+  prob_contact_gain?: TargetPrediction;
 }
 
 export interface SpecialistPrediction {
@@ -83,6 +111,7 @@ export interface EmpiricalData {
   quality_tier: string;
   protein_family: string;
   targets: EmpiricalTargets;
+  phase3_predictions?: Phase3Predictions;
   specialist_predictions: Record<string, SpecialistPrediction>;
 }
 
@@ -115,9 +144,11 @@ export interface PredictionResult {
   };
   interface_context: InterfaceContext;
   empirical_data: EmpiricalData | null;
+  phase3_predictions?: Phase3Predictions | null;
   model_predictions: {
     H5_tabular?: H5LivePrediction;
   };
+  specialist_predictions?: Record<string, SpecialistPrediction>;
   mutation_chemistry: MutationChemistry | null;
   dna_properties: DnaProperties | null;
   center_position: [number, number, number] | null;
