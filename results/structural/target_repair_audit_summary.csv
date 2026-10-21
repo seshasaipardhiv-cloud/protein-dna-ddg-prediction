@@ -1,0 +1,9 @@
+target,unit,n_valid_repaired,repaired_mean,repaired_std,repaired_median,repaired_iqr,repaired_min,repaired_max,n_valid_historical,hist_mean,hist_std,hist_median,hist_min,hist_max
+delta_contacts,contacts,303,-4.234,8.703,-1.0,8.0,-62.0,10.0,303,2.429,15.347,0.0,-46.0,55.0
+contacts_lost,contacts,303,6.587,8.383,3.0,9.0,0.0,62.0,303,2.957,9.357,0.0,0.0,89.0
+contacts_gained,contacts,303,2.353,2.476,1.0,2.0,0.0,11.0,303,2.677,8.133,0.0,0.0,63.0
+delta_hbonds,H-bonds,303,-2.29,4.263,-1.0,4.0,-31.0,7.0,303,0.03,6.296,0.0,-31.0,20.0
+hbonds_lost,H-bonds,303,4.983,4.509,4.0,5.0,0.0,31.0,234,17.162,16.103,12.0,0.0,83.0
+hbonds_gained,H-bonds,303,2.693,2.235,2.0,3.0,0.0,12.0,234,20.222,22.064,13.0,0.0,152.0
+delta_bsa,A^2,303,-148.201,304.62,-35.0,280.0,-2170.0,350.0,234,4476.713,17687.688,20.126,-10494.0,80190.0
+interface_rmsd,A,303,1.015,1.874,0.456,0.939,0.108,17.768,151,18.994,29.363,1.18,0.152,96.486
