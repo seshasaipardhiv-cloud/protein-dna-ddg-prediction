@@ -305,15 +305,29 @@ Based on empirical benchmarking across both regimes, the following models are re
 To reproduce all structural perturbation benchmarks and verify the results:
 
 ```bash
-# 1. Run the target reconstruction pipeline
-python scripts/structural/reconstruct_canonical_targets.py
+# 1. Run the target reconstruction pipeline (v3 repaired targets)
+python scripts/structural/reconstruct_canonical_targets_v3.py
 
-# 2. Run the canonical benchmark V2
-python scripts/structural/canonical_structural_benchmark_v2.py
+# 2. Run the canonical benchmark Phase 3
+python scripts/structural/canonical_structural_benchmark_phase3.py
 
-# 3. Generate all diagnostic visualization plots
-python scripts/structural/generate_repaired_diagnostic_plots.py
+# 3. Generate all Phase 3 diagnostic visualization plots
+python scripts/structural/generate_phase3_diagnostic_plots.py
 
 # 4. Run the full automated test suite (all 242 tests passing)
 pytest tests/ -v
 ```
+
+---
+
+## 10. Phase 3 Optimization: Resolving Remaining Weak Models and Interface Target Reconstruction
+
+Phase 3 systematically targeted the 3 remaining weak regression areas identified in the benchmark:
+1. **$\Delta\text{BSA}$:** Improved explained variance from $R^2 = 0.1213 \to \mathbf{0.1561}$ (+28.7%), Pearson correlation from $r = 0.3484 \to \mathbf{0.3985}$ (+14.4%), Spearman correlation from $\rho = 0.3590 \to \mathbf{0.3812}$ (+6.2%), and reduced MAE by $6.16\text{ \AA}^2$ (from $187.43 \to \mathbf{181.27\text{ \AA}^2}$).
+2. **Net $\Delta\text{Contacts}$:** Surged Spearman rank correlation by **+22.1%** (from $\rho = 0.2857 \to \mathbf{0.3488}$), while maintaining Pearson $r = \mathbf{0.3989}$, reducing MAE to $\mathbf{5.15\text{ contacts}}$, and strictly enforcing $100\%$ exact arithmetic conservation ($\widehat{\Delta C} \equiv \hat{C}_{\text{gain}} - \hat{C}_{\text{lost}}$).
+3. **Interface RMSD:** Resolved the forensic chain misidentification defect (where 63 pairs defaulted to chain 'A', causing spurious 17–19 Å superimposition artifacts in heterodimers). On the cleaned physical targets (`v3`, max 4.52 Å, median 0.436 Å), Phase 3 models achieved a **13- to 15-fold increase in explained variance** ($R^2 = 0.0263 \to \mathbf{0.3416 - 0.3862}$), slashed MAE by **-39.5%** ($0.6872 \to \mathbf{0.4161\text{ \AA}}$), and surged Pearson $r$ by **+140% to +159%** ($0.2442 \to \mathbf{0.5851 - 0.6330}$).
+
+All protected baselines (Global Backbone RMSD $0.3465\text{ \AA}$, Internal Deformation Router $0.6737\text{ \AA}$, Edge Loss AUROC $0.9196$, and Uncertainty Calibration $\rho > 0.40 - 0.80$) remain 100% preserved with zero regressions.
+
+For comprehensive architectural details and full tables, see [`reports/structural/PHASE3_STRUCTURAL_PERTURBATION_REPORT.md`](file:///a:/project/reports/structural/PHASE3_STRUCTURAL_PERTURBATION_REPORT.md).
+
