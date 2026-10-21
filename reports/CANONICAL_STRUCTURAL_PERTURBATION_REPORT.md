@@ -208,7 +208,30 @@ The generated publication-quality diagnostic plots in [`results/diagnostics/`](f
 
 ---
 
-## 5. Interface Edge Remodeling & Hurdle Performance
+### 4.5 Phase 2 Benchmark: Resolving Variance Shrinkage and Restoring Explained Variance
+
+While the V2 repaired benchmark successfully eliminated physical anomalies and drastically lowered MAE, several weak regression targets suffered from **variance shrinkage bias** due to over-regularized shallow decision trees, capping $R^2$ near zero ($0.0185$ on net $\Delta\text{Contacts}$ and $0.0190$ on $\Delta\text{BSA}$).
+
+In Phase 2 ([`reports/structural/PHASE2_STRUCTURAL_PERTURBATION_REPORT.md`](file:///a:/project/reports/structural/PHASE2_STRUCTURAL_PERTURBATION_REPORT.md)), we introduced **Hybrid Regularized Architectures** that couple uncompressed **Geometry Ridge priors** with non-linear **Tuned GBDTs / Hurdle models**, alongside **exact physical arithmetic conservation** ($\widehat{\Delta C} \equiv \hat{C}_{\text{gain}} - \hat{C}_{\text{lost}}$):
+
+#### Table 3B: Phase 2 Before (V2) vs After (Phase 2) Target Comparison (WT-Complex Held-Out, $N = 303$)
+
+| Target Name | Unit | V2 Model | V2 MAE | V2 $R^2$ | V2 Pearson $r$ | Phase 2 Model Architecture | Phase 2 MAE | Phase 2 $R^2$ | Phase 2 Pearson $r$ | Phase 2 Spearman $\rho$ | Performance Shift |
+| :--- | :--- | :--- | ---: | ---: | ---: | :--- | ---: | ---: | ---: | ---: | :--- |
+| **`delta_contacts`** | cont | M2 GBDT | 5.42 | +0.0185 | +0.2600 | **M6 Derived Net Change ($\hat{C}_g - \hat{C}_l$)** | **5.31** | **+0.1582** | **+0.3985** | **+0.2857** | **IMPROVED (+755% $R^2$, +53% $r$)** |
+| **`contacts_lost`** | cont | M4 Hurdle | 4.81 | +0.1688 | +0.4194 | **M6 Hurdle (0.7) + Geom Ridge (0.3)** | **4.72** | **+0.2343** | **+0.4855** | **+0.4776** | **IMPROVED (+39% $R^2$, +16% $r$)** |
+| **`contacts_gained`**| cont | M4 Hurdle | 1.46 | +0.3401 | +0.5887 | **M6 Hurdle (0.8) + Geom Ridge (0.2)** | **1.44** | **+0.3737** | **+0.6117** | **+0.5718** | **IMPROVED (+10% $R^2$, +4% $r$)** |
+| **`delta_hbonds`** | Hb | M1 GBDT | 2.75 | +0.1411 | +0.3786 | **M6 Blended Direct + Derived ($\Delta H$)**| **2.59** | **+0.2176** | **+0.4674** | **+0.4315** | **IMPROVED (+54% $R^2$, +23% $r$)** |
+| **`hbonds_lost`** | Hb | M2 GBDT | 2.63 | +0.2698 | +0.5239 | **M6 GBDT (0.5) + Geom Ridge (0.5)** | **2.44** | **+0.3773** | **+0.6159** | **+0.6474** | **IMPROVED (+40% $R^2$, +18% $r$)** |
+| **`hbonds_gained`** | Hb | M4 Hurdle | 1.49 | +0.1450 | +0.4228 | **M6 Hurdle (0.5) + Top15 Ridge (0.5)**| **1.42** | **+0.2110** | **+0.4642** | **+0.4789** | **IMPROVED (+46% $R^2$, +10% $r$)** |
+| **`delta_bsa`** | Å² | M2 GBDT | 189.54 | +0.0190 | +0.2607 | **M6 Hybrid LinearBlend (0.6) + GBDT (0.4)**| **187.43** | **+0.1213** | **+0.3484** | **+0.3590** | **IMPROVED (+538% $R^2$, +34% $r$)** |
+| **`internal_deformation_8A`** | Å | Model R3 | 0.6737 | +0.5498 | +0.7442 | **Model R3 (Regime Router)** | **0.6737** | **+0.5498** | **+0.7442** | **+0.6640** | **PROTECTED (100% Preserved)** |
+| **`interface_rmsd`** | Å | M3 Huber | 0.6872 | +0.0263 | +0.2442 | **M3 Huber Regressor** | **0.6872** | **+0.0263** | **+0.2442** | **+0.3292** | **PROTECTED (100% Preserved)** |
+| **`global_bb_rmsd`** | Å | M1 GBDT | 0.3465 | +0.6379 | +0.7996 | **M1 Optimized GBDT** | **0.3465** | **+0.6379** | **+0.7996** | **+0.7009** | **PROTECTED (100% Preserved)** |
+
+Visual diagnostics illustrating the expansion of prediction variance and resolution of the linear correlation divergence are cataloged in [`results/diagnostics/phase2/`](file:///a:/project/results/diagnostics/phase2/) and [`reports/figures/phase2/`](file:///a:/project/reports/figures/phase2/).
+
+---
 
 Residue-pair interface remodeling was benchmarked on the complete set of $N = 35,561$ candidate interface edges ($d \le 12$ Å) using [`stage17_edge_dataset.parquet`](file:///a:/project/data/structural/stage17_edge_dataset.parquet):
 
