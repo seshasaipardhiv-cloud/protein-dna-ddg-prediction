@@ -1,0 +1,26 @@
+{
+  "data/structural/stage19_expanded_safe_pairs.parquet": {
+    "sha256": "5789b00d2a09bee2183b8ea2f6930f6517a247e61463a19313961ebe50ba6bad",
+    "size_bytes": 100830
+  },
+  "data/structural/stage14_structural_targets.parquet": {
+    "sha256": "16d62cc71b840b03f1eab405d0fd12114a3aaeb6756a4fd4dfb558323bd265b8",
+    "size_bytes": 62688
+  },
+  "data/structural/stage17_edge_dataset.parquet": {
+    "sha256": "35448b31e4b663e453f8680b57adeb5b452d265f63bd56a2eeef67857994ff28",
+    "size_bytes": 1341503
+  },
+  "data/structural/structural_target_dataset.parquet": {
+    "sha256": "97e9443f7e90bfce4ed20b4456d9636e02c74d4cb239fde166319e082095756c",
+    "size_bytes": 138302
+  },
+  "data/structural/structural_ml_master.parquet": {
+    "sha256": "da4effbabbe8613750be7bd2b46e48156530a2c5eace29901e2b1811c5bf44fd",
+    "size_bytes": 138402
+  },
+  "data/structural/stage22_specialist_oof_predictions.parquet": {
+    "sha256": "43c9d8a1bf5f142de380419fa993edc47e3f65d4e4caa08df7b8adea67c6d22d",
+    "size_bytes": 41800
+  }
+}
