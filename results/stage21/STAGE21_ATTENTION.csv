@@ -1,9 +1,0 @@
-diagnostic_metric,Stage20_Baseline_ViT,Stage21_G4_Geometry_ViT,interpretation
-Distance_Decay_Spearman_rho,-0.3968,0.2356,Rank correlation between Euclidean distance and attention weight (negative indicates physical decay)
-CLS_to_MUT_Attention_Share,0.215,0.0761,Readout aggregator attention focused on mutation site token
-CLS_to_Interface_Share,0.0667,0.119,Readout pooler attention allocated to contacting interface residues
-MUT_Self_Attention_Share,0.1306,0.0741,Mutation token attention retention on its own physicochemical identity
-MUT_to_Interface_Share,0.0943,0.1067,Mutation token attention directed onto contacting interface residues
-MUT_to_DNA_Share,0.0267,0.0319,Mutation token attention directed directly to DNA nucleotides
-Mask_DNA_Delta_MAE,0.0122,0.011,Mean absolute prediction shift when masking DNA nucleotide tokens
-Mask_Core_Delta_MAE,0.0468,0.0461,Mean absolute prediction shift when masking non-interface core tokens

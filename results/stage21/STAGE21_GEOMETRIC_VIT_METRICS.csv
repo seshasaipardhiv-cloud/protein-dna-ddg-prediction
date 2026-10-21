@@ -1,8 +1,0 @@
-evaluation_scheme,model_name,geom_config,model_config,MAE,RMSE,R2,Pearson_r,Spearman_rho
-WT_Complex_CV,G0_Baseline_ViT,G0,V3,0.7193,1.2114,0.4204,0.6777,0.6305
-WT_Complex_CV,G1_Distance_Bias,G1,V3,0.696,1.1646,0.4643,0.7011,0.6321
-WT_Complex_CV,G2_Dist_Seq_Bias,G2,V3,0.7365,1.2542,0.3788,0.6314,0.6023
-WT_Complex_CV,G3_Dist_Role_Bias,G3,V3,0.7166,1.235,0.3976,0.6467,0.5956
-WT_Complex_CV,G4_Full_Geometry_ViT,G4,V3,0.6779,1.1126,0.5112,0.7211,0.64
-WT_Complex_CV,G0_V0_SingleHead,G0,V0,0.7104,1.2096,0.4222,0.6651,0.6036
-WT_Complex_CV,G4_V0_SingleHead,G4,V0,0.7109,1.1469,0.4805,0.6996,0.6314

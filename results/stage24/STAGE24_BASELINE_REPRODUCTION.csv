@@ -1,8 +1,0 @@
-modality,benchmark_regime,model_name,reproduced_R2,expected_R2,reproduced_MAE,expected_MAE,reproduced_Pearson,reproduced_RMSE,status
-Structural_8A_Deformation,Unseen_Family_Holdout,Model_V0_Canonical,0.2409,0.2409,0.8561,0.8561,0.5293,1.3864,EXACT_MATCH
-Structural_8A_Deformation,Familiar_Complex_Holdout,Model_R3_Ensemble,0.5498,0.5498,0.6737,0.6737,0.7442,1.0676,EXACT_MATCH
-Structural_8A_Deformation,Familiar_Complex_Holdout,Model_G4_Geometry,0.5053,0.5053,0.6882,0.6882,0.7242,1.1192,EXACT_MATCH
-Affinity_DDG_kcal_per_mol,Nested_WT_Complex_Holdout,Model_A_Chemistry_Only,0.0283,0.0283,0.793,0.793,0.1704,1.2602,EXACT_MATCH
-Affinity_DDG_kcal_per_mol,Nested_WT_Complex_Holdout,Model_B_Chem_Plus_V0,0.0586,0.0586,0.8152,0.8152,0.2504,1.2404,EXACT_MATCH
-Affinity_DDG_kcal_per_mol,Nested_WT_Complex_Holdout,Model_C_Chem_Plus_G4,0.059,0.059,0.8061,0.8061,0.2787,1.2401,EXACT_MATCH
-Affinity_DDG_kcal_per_mol,Nested_WT_Complex_Holdout,Model_D_Chem_Plus_Ensemble,0.0273,0.0273,0.8121,0.8121,0.2382,1.2608,EXACT_MATCH

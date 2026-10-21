@@ -1,9 +1,0 @@
-evaluation_scheme,uncertainty_system,MAE,RMSE,R2,Pearson_r,Spearman_rho,mean_w_V0,mean_w_G4,mean_w_H5
-Family_Grouped_CV,U0_Ignore_Uncertainty_Equal,0.8906,1.3761,0.2521,0.5267,0.5846,0.3333,0.3333,0.3333
-Family_Grouped_CV,U1_Inverse_Variance_Weighting,0.8758,1.4819,0.1328,0.4027,0.5159,0.4214,0.5227,0.0559
-Family_Grouped_CV,U1_Inverse_Std_Weighting,0.871,1.4359,0.1857,0.455,0.5671,0.4015,0.459,0.1396
-Family_Grouped_CV,U2_Learned_Uncertainty_Router,0.9252,1.386,0.2414,0.5069,0.5459,0.3192,0.2563,0.4244
-WT_Complex_CV,U0_Ignore_Uncertainty_Equal,0.6852,1.0821,0.5376,0.7463,0.6633,0.3333,0.3333,0.3333
-WT_Complex_CV,U1_Inverse_Variance_Weighting,0.695,1.115,0.509,0.7211,0.634,0.4229,0.5141,0.063
-WT_Complex_CV,U1_Inverse_Std_Weighting,0.6881,1.0941,0.5272,0.7363,0.6491,0.4029,0.4549,0.1422
-WT_Complex_CV,U2_Learned_Uncertainty_Router,0.6725,1.0844,0.5356,0.7333,0.6454,0.2592,0.3856,0.3553

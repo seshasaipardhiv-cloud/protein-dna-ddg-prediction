@@ -1,2 +1,0 @@
-model_name,N,MAE,RMSE,R2,Pearson_r,Spearman_rho,spearman_sigma_error,spearman_pvalue,MAE_cov_80%,MAE_cov_50%,monotonic_risk_reduction
-Heteroscedastic_Gaussian_NLL,175,0.8636,1.2932,-0.0233,0.1738,0.2127,0.1633,0.030835642794033658,0.732,0.611,True

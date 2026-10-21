@@ -1,9 +1,0 @@
-ablation_name,evaluation_scheme,MAE,RMSE,R2,Pearson_r,Spearman_rho,Delta_R2_vs_Full
-Full_Canonical_G4,Family_Grouped_CV,0.7854,1.4119,0.2128,0.5084,0.6499,0.0584
-No_Mutation_Chemistry,Family_Grouped_CV,0.7949,1.4489,0.171,0.4792,0.648,0.0166
-No_Radial_Distance,Family_Grouped_CV,0.7731,1.2968,0.3359,0.5979,0.6791,0.1815
-No_Pairwise_Distance_Bias,Family_Grouped_CV,0.7903,1.4065,0.2187,0.5188,0.6517,0.0643
-No_Interface_Roles,Family_Grouped_CV,0.8009,1.4525,0.1668,0.4715,0.6567,0.0124
-No_Packing_Features,Family_Grouped_CV,0.8554,1.499,0.1126,0.413,0.5754,-0.0418
-No_DNA_Tokens,Family_Grouped_CV,0.8086,1.3125,0.3196,0.5815,0.6272,0.1652
-No_Mutation_Token,Family_Grouped_CV,0.8264,1.4299,0.1926,0.4851,0.6125,0.0382

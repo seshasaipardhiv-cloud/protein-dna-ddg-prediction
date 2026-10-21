@@ -1,5 +1,0 @@
-model_id,description,MAE,RMSE,R2,Pearson_r,Spearman_rho,Delta_MAE,Delta_MAE_CI,p_val_MAE,Delta_r,p_val_r
-Model A,Chemistry Only,1.762,2.098,-0.5984,0.2525,0.0018,0.0,-,1.0,0.0,1.0
-Model B,Chemistry + Expanded Local Deformation,2.5823,3.1863,-2.6869,0.0457,-0.1434,0.8187,"[0.549, 1.138]",0.0,-0.2171,0.066
-Model C,Chemistry + Expanded Edge Remodeling,2.0678,2.7251,-1.6966,0.1752,-0.0081,0.3068,"[0.117, 0.515]",0.002,-0.075,0.031
-Model D,Chemistry + Combined Expanded Structure,2.3789,2.9028,-2.0599,0.0466,-0.1092,0.6158,"[0.367, 0.887]",0.0,-0.216,0.066

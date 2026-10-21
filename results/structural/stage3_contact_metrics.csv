@@ -1,5 +1,0 @@
-task,type,model,dev_n,dev_precision,dev_recall,dev_f1,dev_auroc,dev_auprc,test_n,test_precision,test_recall,test_f1,test_auroc,test_auprc
-mut_site_contact_loss,binary,RandomForest,152,1.0,1.0,1.0,1.0,1.0,26,1.0,1.0,1.0,1.0,1.0
-mut_site_contact_gain,binary,RandomForest,152,0.9827586206896551,0.7307692307692307,0.8382352941176471,0.9652633402633403,0.9598192476140308,26,1.0,0.8095238095238095,0.8947368421052632,1.0,1.0
-high_global_contact_loss,binary,RandomForest,152,,,,,,26,,,,,
-net_contact_remodeling_multiclass,multiclass_3way,GradientBoosting,152,0.5165231059986551,0.5040860215053763,0.4559764293636652,0.63215794830477,,26,0.1794871794871795,0.14583333333333334,0.16091954022988506,,

@@ -1,4 +1,0 @@
-model_name,MAE,RMSE,R2,Pearson_r,Spearman_rho,Delta_MAE_vs_Chem,Delta_MAE_95_CI,p_val_MAE,Delta_Pearson,p_val_Pearson
-Model_A_Chemistry_Only,2.8415,4.9174,-7.8578,-0.1312,-0.1904,0.0,"[0.000, 0.000]",1.0,0.0,1.0
-Model_B_Chem_Plus_ViT20,2.4383,3.334,-3.0717,0.08,-0.0204,-0.4011,"[-1.180, 0.328]",0.291,0.2141,0.035
-Model_C_Chem_Plus_GeometryViT21,1.7741,2.3953,-1.1018,0.2531,0.411,-1.067,"[-1.979, -0.286]",0.007,0.3907,0.001

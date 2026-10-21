@@ -1,5 +1,0 @@
-Dataset,Pairs,Biological_events,Complexes,Families,GOLD,SILVER,BRONZE
-Stage 18 Development,234,67,67,5,83,114,37
-New Candidate Pool,89,28,27,4,69,15,5
-Expanded Development,303,90,67,8,132,129,42
-Benchmark D4 (Frozen),20,20,20,3,20,0,0

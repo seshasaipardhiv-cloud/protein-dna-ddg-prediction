@@ -1,7 +1,0 @@
-objective_name,loss_type,gamma_correlation,N,MAE,RMSE,R2,Pearson_r,Spearman_rho,Calibration_Slope,Calibration_Intercept,Delta_R2_vs_Stage23_Champion
-1_Squared_Error_MSE,mse,0.0,175,0.9246,1.4266,-0.2452,0.2348,0.3449,0.1824,-0.0254,-0.3042
-2_Huber_Loss,huber,0.0,175,0.9639,1.4429,-0.2739,0.2195,0.2833,0.1711,-0.0132,-0.3329
-3_Combined_Huber_Corr_Gamma0.2,combined,0.2,175,0.9605,1.4647,-0.3127,0.2081,0.2743,0.1655,0.0079,-0.3717
-4_Combined_Huber_Corr_Gamma0.5,combined,0.5,175,0.9404,1.4501,-0.2866,0.1735,0.2624,0.1268,-0.0342,-0.3456
-5_Combined_Huber_Corr_Gamma1.0,combined,1.0,175,0.9237,1.43,-0.2512,0.1686,0.2531,0.1167,-0.0427,-0.3102
-6_Rank_Margin_Aware,rank_margin,0.2,175,0.9473,1.4433,-0.2747,0.1707,0.2307,0.1228,-0.0726,-0.3337

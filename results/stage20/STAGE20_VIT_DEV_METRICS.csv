@@ -1,8 +1,0 @@
-evaluation_scheme,model_name,target,MAE,RMSE,R2,Pearson_r,Spearman_rho
-WT_Complex_CV,H0_Zero,Internal_Deformation_8A,1.3025,2.0564,-0.67,0.0,0.0
-WT_Complex_CV,H1_B4_Local,Internal_Deformation_8A,0.7404,1.1736,0.456,0.7011,0.603
-WT_Complex_CV,H2_H5_Consolidated,Internal_Deformation_8A,0.7451,1.1897,0.441,0.6983,0.5921
-WT_Complex_CV,ViT_V0,Internal_Deformation_8A,0.7148,1.1651,0.4639,0.6959,0.6521
-WT_Complex_CV,ViT_V1,Internal_Deformation_8A,0.6905,1.1607,0.468,0.6944,0.6328
-WT_Complex_CV,ViT_V2,Internal_Deformation_8A,0.6797,1.1491,0.4786,0.7054,0.6674
-WT_Complex_CV,ViT_V3,Internal_Deformation_8A,0.6942,1.1389,0.4878,0.7041,0.6294

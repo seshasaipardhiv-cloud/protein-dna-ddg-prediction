@@ -1,9 +1,0 @@
-protocol,architecture,N,MAE,RMSE,R2,Pearson_r,Spearman_rho,Delta_R2_vs_V0
-Family_Grouped_CV,Fusion_1_Concat_Linear,303,1.0421,1.6597,-0.0879,0.1294,0.215,-0.3288
-Family_Grouped_CV,Fusion_2_Gated_Mixture,303,1.1172,1.62,-0.0364,0.1462,0.1222,-0.2773
-Family_Grouped_CV,Fusion_3_FiLM_Conditioned,303,1.0562,1.7016,-0.1434,0.0605,0.1455,-0.3843
-Family_Grouped_CV,Fusion_4_Cross_Attention,303,1.1384,1.6932,-0.1322,0.1428,0.2482,-0.3731
-WT_Complex_CV,Fusion_1_Concat_Linear,303,0.946,1.4912,0.1218,0.4742,0.3825,-0.3021
-WT_Complex_CV,Fusion_2_Gated_Mixture,303,0.8907,1.3993,0.2267,0.5904,0.5043,-0.1972
-WT_Complex_CV,Fusion_3_FiLM_Conditioned,303,0.8989,1.4284,0.1942,0.5733,0.5385,-0.2297
-WT_Complex_CV,Fusion_4_Cross_Attention,303,0.8368,1.2555,0.3774,0.6458,0.5401,-0.0465

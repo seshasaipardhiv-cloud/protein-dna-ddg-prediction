@@ -1,9 +1,0 @@
-radius_A,is_canonical,mean_tokens,evaluation_scheme,MAE,RMSE,R2,Pearson_r,Spearman_rho
-4.0,False,4.0,WT_Complex_CV,0.6392,1.0653,0.5518,0.7564,0.6721
-4.0,False,4.0,Family_Grouped_CV,0.7972,1.2995,0.333,0.603,0.5777
-8.0,True,12.4,WT_Complex_CV,0.6587,1.1291,0.4965,0.72,0.6755
-8.0,True,12.4,Family_Grouped_CV,0.7978,1.4091,0.2158,0.5083,0.6438
-12.0,False,36.0,WT_Complex_CV,0.7324,1.1874,0.4432,0.6833,0.5671
-12.0,False,36.0,Family_Grouped_CV,0.8148,1.4657,0.1516,0.4537,0.5509
-16.0,False,73.7,WT_Complex_CV,0.7111,1.2416,0.3912,0.6476,0.5964
-16.0,False,73.7,Family_Grouped_CV,0.8668,1.5384,0.0653,0.3884,0.4704

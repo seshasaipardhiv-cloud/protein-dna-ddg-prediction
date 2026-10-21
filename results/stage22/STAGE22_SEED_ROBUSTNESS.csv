@@ -1,7 +1,0 @@
-model_name,metric,mean,std,median,min,max
-Specialist_V0_Baseline,R2,0.2409,0.0,0.2409,0.2409,0.2409
-Specialist_V0_Baseline,MAE,0.8561,0.0,0.8561,0.8561,0.8561
-S4_Regime_Router_Ensemble,R2,0.253,0.0,0.253,0.253,0.253
-S4_Regime_Router_Ensemble,MAE,0.9025,0.0,0.9025,0.9025,0.9025
-S4_Regime_Router_Ensemble,Pearson_r,0.5238,0.0,0.5238,0.5238,0.5238
-S4_Regime_Router_Ensemble,Spearman_rho,0.5465,0.0,0.5465,0.5465,0.5465

@@ -1,9 +1,0 @@
-ablation_id,description,n_features,grouped_rmse,grouped_mae,grouped_spearman
-A0_Full_Model,Complete system with all channels,50,15.587732142730083,6.858030045466476,-0.05271344148915319
-A1_No_Mutation_Chemistry,Remove mutation chemistry features,22,13.706669906924514,5.1390243500061885,0.04874597552955099
-A2_No_WT_Contacts,Remove WT interface contact descriptors,45,15.274798194244378,6.254465746901793,-0.06764506552126316
-A3_No_Local_Geometry,Remove packing and anisotropy features,47,15.370720520245001,6.393872656838475,-0.0596659119615233
-A4_No_DNA_Geometry,Remove DNA groove and distance features,46,14.740730983531492,6.432582027858077,-0.07421894369982898
-A5_No_Mechanism_Features,Remove mechanism-derived descriptors,39,13.590968050440935,6.088267020155346,-0.06915138406492116
-A6_No_Retrieval,Remove structural retrieval analog targets,47,15.065079388336455,6.560918714220147,-0.06650213469853465
-A8_No_Complex_Normalization,Standard unnormalized model (removes scale harmonization),50,15.587732142730083,6.858030045466476,-0.05271344148915319
