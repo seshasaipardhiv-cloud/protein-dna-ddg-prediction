@@ -1,27 +1,3 @@
-"""
-Protein-DNA 3D Structural Perturbation Explorer — FastAPI Backend
-
-Authoritative scientific backend for interactive 3D molecular exploration.
-Serves:
-  - Real atomic structure fetching from RCSB & file parsing (.pdb, .cif, .mmcif) via BioPython
-  - Full protein & DNA chain/nucleotide/residue inspection
-  - Dual-mode mutation validation:
-      * Protein mutations (chain, resseq, WT AA, mutant AA, insertion code)
-      * DNA substitutions (DNA chain, position, WT base, mutant base)
-  - Intermolecular contact & hydrogen-bond 3D coordinate extraction
-  - Comprehensive structural target retrieval across all 9 canonical categories:
-      1. Delta Contacts (net, lost, gained)
-      2. Delta HBonds (net, lost, gained)
-      3. Delta SASA & BSA (complex, mut residue, interface BSA)
-      4. Local Displacement & Internal Deformation (8Å)
-      5. Cα Displacement & Local RMSD
-      6. Distance Perturbations (min DNA dist, Cα-phosphate)
-      7. DNA Groove Geometry (major & minor groove width)
-      8. Contact Remodeling Classification
-      9. Uncertainty & Calibrated Reliability (V0, G4, H5, R3, Bagged Ensemble)
-  - Live H5 HistGradientBoosting inference for novel/unseen complexes
-"""
-
 import io
 import os
 import sys
@@ -30,6 +6,7 @@ import math
 import logging
 import tempfile
 import urllib.request
+import urllib.error
 from pathlib import Path
 from typing import Optional, Dict, Any, List, Literal
 
@@ -61,8 +38,10 @@ ALLOWED_ORIGINS = [
     "https://pdna-explorer.onrender.com",
     "http://localhost:5173",
     "http://localhost:3000",
+    "http://localhost:8000",
     "http://127.0.0.1:5173",
     "http://127.0.0.1:3000",
+    "http://127.0.0.1:8000",
 ]
 
 app.add_middleware(
@@ -123,40 +102,71 @@ class PredictionRequest(BaseModel):
     pdb_content: Optional[str] = None
     mutation: MutationRequest
 
-def _fetch_pdb_rcsb(pdb_id: str) -> str:
+import time
+
+def _fetch_pdb_rcsb(pdb_id: str) -> tuple[str, str]:
+    """Fetch structure coordinates (.pdb with automatic .cif fallback for huge assemblies)."""
     pdb_id = pdb_id.strip().upper()
-    # 1. Check local data/raw/pdb or data/pdb_cache
-    candidates = [
+    # 1. Check local caches (PDB first, then mmCIF)
+    pdb_candidates = [
         ROOT / "data" / "raw" / "pdb" / f"{pdb_id.lower()}.pdb",
         ROOT / "data" / "raw" / "pdb" / f"{pdb_id.upper()}.pdb",
         ROOT / "data" / "pdb_cache" / f"{pdb_id}.pdb",
         ROOT / "data" / "pdb_cache" / f"{pdb_id.lower()}.pdb",
     ]
-    for p in candidates:
+    for p in pdb_candidates:
         if p.exists():
             try:
                 with open(p, "r", encoding="utf-8", errors="replace") as f:
-                    return f.read()
+                    return f.read(), "pdb"
             except Exception:
                 pass
 
-    # 2. Fetch from RCSB and cache locally
-    url = f"https://files.rcsb.org/download/{pdb_id}.pdb"
-    try:
-        with urllib.request.urlopen(url, timeout=20) as resp:
-            text = resp.read().decode("utf-8", errors="replace")
-            cache_p = ROOT / "data" / "pdb_cache" / f"{pdb_id}.pdb"
-            cache_p.parent.mkdir(parents=True, exist_ok=True)
+    cif_candidates = [
+        ROOT / "data" / "pdb_cache" / f"{pdb_id}.cif",
+        ROOT / "data" / "pdb_cache" / f"{pdb_id.lower()}.cif",
+    ]
+    for p in cif_candidates:
+        if p.exists():
             try:
-                with open(cache_p, "w", encoding="utf-8") as f:
-                    f.write(text)
+                with open(p, "r", encoding="utf-8", errors="replace") as f:
+                    return f.read(), "cif"
             except Exception:
                 pass
-            return text
-    except Exception as e:
-        raise HTTPException(status_code=404, detail=f"Could not fetch {pdb_id} from RCSB: {e}")
+
+    # 2. Fetch from RCSB (.pdb first, fallback to .cif for modern/large structures)
+    last_err = None
+    for ext in ("pdb", "cif"):
+        url = f"https://files.rcsb.org/download/{pdb_id}.{ext}"
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "StructureLab/2.0"})
+            with urllib.request.urlopen(req, timeout=25) as resp:
+                text = resp.read().decode("utf-8", errors="replace")
+                cache_p = ROOT / "data" / "pdb_cache" / f"{pdb_id}.{ext}"
+                cache_p.parent.mkdir(parents=True, exist_ok=True)
+                try:
+                    with open(cache_p, "w", encoding="utf-8") as f:
+                        f.write(text)
+                except Exception:
+                    pass
+                return text, ext
+        except Exception as e:
+            last_err = e
+    raise HTTPException(status_code=404, detail=f"Could not fetch {pdb_id} from RCSB (.pdb/.cif): {last_err}")
+
+def _is_mmcif(text: str) -> bool:
+    head = text[:8000].lstrip()
+    return head.startswith("data_") or ("_atom_site." in head and "loop_" in head)
 
 def _parse_structure(pdb_text: str, structure_id: str = "struct"):
+    if _is_mmcif(pdb_text):
+        from Bio.PDB import MMCIFParser
+        parser = MMCIFParser(QUIET=True)
+        handle = io.StringIO(pdb_text)
+        try:
+            return parser.get_structure(structure_id, handle)
+        except Exception as e:
+            raise HTTPException(status_code=422, detail=f"mmCIF parse error: {e}")
     from Bio.PDB import PDBParser
     parser = PDBParser(QUIET=True)
     handle = io.StringIO(pdb_text)
@@ -622,7 +632,7 @@ def _lookup_complete_profile(wt_pdb: str, mut_string: str) -> Optional[Dict[str,
             "delta_bsa": {
                 "value": _val(row_p3.get("WT_Complex_HeldOut_delta_bsa_p3_hybrid_pred")),
                 "uncertainty": _val(row_p3.get("WT_Complex_HeldOut_delta_bsa_m1_unc")),
-                "model": "M7_Phase3_HybridEnsemble (Physical Contact Coupling + Regularized Tree)",
+                "model": "M7_Phase3_HybridEnsemble (Contact-scaled proxy: 35 Å² × ΔContacts)",
                 "unit": "Å²",
             },
             "delta_mut_res_sasa": {
@@ -675,12 +685,12 @@ def _lookup_complete_profile(wt_pdb: str, mut_string: str) -> Optional[Dict[str,
             },
             "prob_contact_loss": {
                 "value": _val(row_p3.get("WT_Complex_HeldOut_has_contact_loss_m1_pred")),
-                "model": "M1_OptimizedGBDT (Edge Loss Classifier, AUROC 0.9196)",
+                "model": "M1_OptimizedGBDT (Complex Contact-Loss Classifier, 5-fold WT AUROC 0.5850)",
                 "unit": "prob",
             },
             "prob_contact_gain": {
                 "value": _val(row_p3.get("WT_Complex_HeldOut_has_contact_gain_m1_pred")),
-                "model": "M1_OptimizedGBDT (Edge Gain Classifier, AUROC 0.8907)",
+                "model": "M1_OptimizedGBDT (Complex Contact-Gain Classifier, 5-fold WT AUROC 0.7209)",
                 "unit": "prob",
             },
         }
@@ -797,6 +807,7 @@ def benchmark_summary():
         RESULTS / "structural" / "canonical_phase3_model_comparison_table.csv",
         ROOT / "final" / "tables" / "canonical_model_comparison_table.csv",
         RESULTS / "structural" / "canonical_model_comparison_table.csv",
+        RESULTS / "baseline_snapshot" / "canonical_model_comparison_table.csv",
     ]
     csv_path = None
     for c in candidates:
@@ -814,15 +825,317 @@ def benchmark_summary():
         records.append(cleaned)
     return {"rows": records, "n_rows": len(records)}
 
+# ─── Live Full-PDB Search & Catalog Helpers (265k+ RCSB Structures) ─────────
+_rcsb_cache: Dict[str, Any] = {}
+_RCSB_TTL = 600  # 10 min cache for search/stats
+
+def _rcsb_post_json(url: str, payload: Dict[str, Any], timeout: int = 18) -> Dict[str, Any]:
+    req = urllib.request.Request(
+        url,
+        data=json.dumps(payload).encode("utf-8"),
+        headers={"Content-Type": "application/json", "User-Agent": "StructureLab/2.0"},
+        method="POST",
+    )
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+def _local_cached_pdb_ids() -> set:
+    ids = set()
+    for d in (ROOT / "data" / "pdb_cache", ROOT / "data" / "raw" / "pdb"):
+        if d.exists():
+            for p in d.iterdir():
+                if p.suffix.lower() in {".pdb", ".cif", ".ent"} and 3 <= len(p.stem) <= 8:
+                    ids.add(p.stem.upper())
+    return ids
+
+def _benchmark_pdb_map() -> Dict[str, Dict[str, Any]]:
+    if "bench_map" in _cache:
+        return _cache["bench_map"]
+    df_v3 = _get_v3_repaired_dataset()
+    bmap: Dict[str, Dict[str, Any]] = {}
+    if df_v3 is not None:
+        for _, r in df_v3.iterrows():
+            wt = str(r.get("WT_PDB", "")).strip().upper()
+            if wt and wt not in bmap:
+                bmap[wt] = {
+                    "pair_id": str(r.get("pair_id", "")),
+                    "MUT_PDB": str(r.get("MUT_PDB", "")).strip().upper(),
+                    "mutation_string": str(r.get("mutation_string", "")),
+                    "protein_family": str(r.get("protein_family", "Unknown")),
+                    "quality_tier": str(r.get("quality_tier", "")),
+                    "chain": str(r.get("protein_chain_WT", "A")),
+                    "resseq": int(r.get("mutation_position")) if pd.notnull(r.get("mutation_position")) else None,
+                }
+    _cache["bench_map"] = bmap
+    return bmap
+
+def _rcsb_count(nodes: List[Dict[str, Any]]) -> int:
+    query = nodes[0] if len(nodes) == 1 else {"type": "group", "logical_operator": "and", "nodes": nodes}
+    data = _rcsb_post_json(
+        "https://search.rcsb.org/rcsbsearch/v2/query",
+        {"query": query, "return_type": "entry", "request_options": {"return_counts": True}},
+        timeout=15,
+    )
+    return int(data.get("total_count", 0))
+
+@app.get("/api/pdb/stats")
+def pdb_stats():
+    now = time.time()
+    cached = _rcsb_cache.get("stats")
+    cached_ids = _local_cached_pdb_ids()
+    bench_map = _benchmark_pdb_map()
+    df_v3 = _get_v3_repaired_dataset()
+    n_pairs = int(len(df_v3)) if df_v3 is not None else 0
+
+    if cached and (now - cached["ts"] < _RCSB_TTL):
+        out = dict(cached["data"])
+        out["local_cached_count"] = len(cached_ids)
+        out["benchmark_pairs_count"] = n_pairs
+        out["benchmark_wt_count"] = len(bench_map)
+        return out
+
+    try:
+        total_all = _rcsb_count([{
+            "type": "terminal", "service": "text",
+            "parameters": {"attribute": "rcsb_entry_info.structure_determination_methodology", "operator": "exists"}
+        }])
+        total_pdna = _rcsb_count([
+            {"type": "terminal", "service": "text", "parameters": {"attribute": "rcsb_entry_info.polymer_entity_count_protein", "operator": "greater", "value": 0}},
+            {"type": "terminal", "service": "text", "parameters": {"attribute": "rcsb_entry_info.polymer_entity_count_DNA", "operator": "greater", "value": 0}},
+        ])
+        total_prna = _rcsb_count([
+            {"type": "terminal", "service": "text", "parameters": {"attribute": "rcsb_entry_info.polymer_entity_count_protein", "operator": "greater", "value": 0}},
+            {"type": "terminal", "service": "text", "parameters": {"attribute": "rcsb_entry_info.polymer_entity_count_RNA", "operator": "greater", "value": 0}},
+        ])
+        data = {
+            "total_pdb_entries": total_all,
+            "protein_dna_entries": total_pdna,
+            "protein_rna_entries": total_prna,
+            "live": True,
+        }
+        _rcsb_cache["stats"] = {"ts": now, "data": data}
+    except Exception as e:
+        log.warning(f"RCSB stats failed: {e}")
+        data = {
+            "total_pdb_entries": 265176,
+            "protein_dna_entries": 11013,
+            "protein_rna_entries": 8327,
+            "live": False,
+        }
+
+    data["local_cached_count"] = len(cached_ids)
+    data["benchmark_pairs_count"] = n_pairs
+    data["benchmark_wt_count"] = len(bench_map)
+    return data
+
+@app.get("/api/pdb/search")
+def pdb_search(
+    q: str = Query(""),
+    category: str = Query("protein-dna"),
+    method: str = Query("all"),
+    sort: str = Query("recent"),
+    page: int = Query(1, ge=1, le=200),
+    page_size: int = Query(24, ge=1, le=60),
+):
+    """Search the entire live RCSB PDB (265k+ structures) or the local 303-pair Phase 3 cohort."""
+    q_clean = q.strip()
+    cat = category.lower().strip()
+    cached_ids = _local_cached_pdb_ids()
+    bench_map = _benchmark_pdb_map()
+
+    # Local full Phase 3 benchmark cohort (all 303 pairs)
+    if cat == "benchmark":
+        df_v3 = _get_v3_repaired_dataset()
+        if df_v3 is None:
+            return {"total_count": 0, "page": page, "page_size": page_size, "category": cat, "items": []}
+        rows = []
+        ql = q_clean.lower()
+        for _, r in df_v3.iterrows():
+            wt = str(r.get("WT_PDB", "")).strip().upper()
+            mut = str(r.get("MUT_PDB", "")).strip().upper()
+            ms = str(r.get("mutation_string", "")).strip()
+            fam = str(r.get("protein_family", "Unknown")).strip()
+            tier = str(r.get("quality_tier", "")).strip()
+            pid = str(r.get("pair_id", "")).strip()
+            if ql and ql not in f"{wt} {mut} {ms} {fam} {tier} {pid}".lower():
+                continue
+            rows.append({
+                "pdb_id": wt,
+                "mut_pdb_id": mut,
+                "pair_id": pid,
+                "mutation_string": ms,
+                "title": f"{wt} → {mut} ({ms}) · {fam}",
+                "method": "BENCHMARK",
+                "resolution": None,
+                "atom_count": None,
+                "protein_count": 1,
+                "dna_count": 1,
+                "rna_count": 0,
+                "entity_type": "Protein/NA",
+                "release_date": tier,
+                "protein_family": fam,
+                "quality_tier": tier,
+                "chain": str(r.get("protein_chain_WT", "A")),
+                "resseq": int(r.get("mutation_position")) if pd.notnull(r.get("mutation_position")) else None,
+                "is_cached": wt in cached_ids,
+                "is_benchmark": True,
+                "benchmark_info": bench_map.get(wt),
+            })
+        tier_rank = {"GOLD": 0, "SILVER": 1, "BRONZE": 2}
+        if sort == "resolution":
+            rows.sort(key=lambda x: (tier_rank.get(x["quality_tier"].upper(), 3), x["pdb_id"]))
+        else:
+            rows.sort(key=lambda x: (tier_rank.get(x["quality_tier"].upper(), 3), x["pair_id"]))
+        total = len(rows)
+        start = (page - 1) * page_size
+        return {"total_count": total, "page": page, "page_size": page_size, "category": cat, "items": rows[start:start + page_size]}
+
+    # Live RCSB Search API v2 across the entire PDB
+    cache_key = f"{q_clean}|{cat}|{method}|{sort}|{page}|{page_size}"
+    now = time.time()
+    hit = _rcsb_cache.get(cache_key)
+    if hit and (now - hit["ts"] < _RCSB_TTL):
+        res = json.loads(json.dumps(hit["data"]))
+        for it in res["items"]:
+            it["is_cached"] = it["pdb_id"] in cached_ids
+        return res
+
+    nodes: List[Dict[str, Any]] = []
+    if cat == "protein-dna":
+        nodes.append({"type": "terminal", "service": "text", "parameters": {"attribute": "rcsb_entry_info.polymer_entity_count_protein", "operator": "greater", "value": 0}})
+        nodes.append({"type": "terminal", "service": "text", "parameters": {"attribute": "rcsb_entry_info.polymer_entity_count_DNA", "operator": "greater", "value": 0}})
+    elif cat == "protein-rna":
+        nodes.append({"type": "terminal", "service": "text", "parameters": {"attribute": "rcsb_entry_info.polymer_entity_count_protein", "operator": "greater", "value": 0}})
+        nodes.append({"type": "terminal", "service": "text", "parameters": {"attribute": "rcsb_entry_info.polymer_entity_count_RNA", "operator": "greater", "value": 0}})
+    elif cat == "dna":
+        nodes.append({"type": "terminal", "service": "text", "parameters": {"attribute": "rcsb_entry_info.polymer_entity_count_DNA", "operator": "greater", "value": 0}})
+    elif cat == "protein":
+        nodes.append({"type": "terminal", "service": "text", "parameters": {"attribute": "rcsb_entry_info.polymer_entity_count_protein", "operator": "greater", "value": 0}})
+
+    m = method.upper().strip()
+    if m in {"X-RAY", "XRAY"}:
+        nodes.append({"type": "terminal", "service": "text", "parameters": {"attribute": "exptl.method", "operator": "exact_match", "value": "X-RAY DIFFRACTION"}})
+    elif m in {"CRYO-EM", "EM", "ELECTRON MICROSCOPY"}:
+        nodes.append({"type": "terminal", "service": "text", "parameters": {"attribute": "exptl.method", "operator": "exact_match", "value": "ELECTRON MICROSCOPY"}})
+    elif m == "NMR":
+        nodes.append({"type": "terminal", "service": "text", "parameters": {"attribute": "exptl.method", "operator": "exact_match", "value": "SOLUTION NMR"}})
+
+    if q_clean:
+        if len(q_clean) == 4 and q_clean.isalnum():
+            # Allow exact PDB ID match or full-text matches
+            nodes.append({
+                "type": "group", "logical_operator": "or",
+                "nodes": [
+                    {"type": "terminal", "service": "text", "parameters": {"attribute": "rcsb_id", "operator": "exact_match", "value": q_clean.upper()}},
+                    {"type": "terminal", "service": "full_text", "parameters": {"value": q_clean}},
+                ]
+            })
+        else:
+            nodes.append({"type": "terminal", "service": "full_text", "parameters": {"value": q_clean}})
+
+    if not nodes:
+        nodes.append({"type": "terminal", "service": "text", "parameters": {"attribute": "rcsb_entry_info.structure_determination_methodology", "operator": "exists"}})
+
+    req_opts: Dict[str, Any] = {"paginate": {"start": (page - 1) * page_size, "rows": page_size}}
+    if sort == "recent":
+        req_opts["sort"] = [{"sort_by": "rcsb_accession_info.initial_release_date", "direction": "desc"}]
+    elif sort == "resolution":
+        req_opts["sort"] = [{"sort_by": "rcsb_entry_info.resolution_combined", "direction": "asc"}]
+    elif sort == "score" or q_clean:
+        req_opts["sort"] = [{"sort_by": "score", "direction": "desc"}]
+
+    search_payload = {
+        "query": nodes[0] if len(nodes) == 1 else {"type": "group", "logical_operator": "and", "nodes": nodes},
+        "return_type": "entry",
+        "request_options": req_opts,
+    }
+
+    try:
+        search_res = _rcsb_post_json("https://search.rcsb.org/rcsbsearch/v2/query", search_payload, timeout=18)
+    except urllib.error.HTTPError as he:
+        if he.code == 204:
+            return {"total_count": 0, "page": page, "page_size": page_size, "category": cat, "items": []}
+        raise HTTPException(status_code=502, detail=f"RCSB search error: {he}")
+    except Exception as e:
+        raise HTTPException(status_code=502, detail=f"RCSB search unreachable: {e}")
+
+    total_count = int(search_res.get("total_count", 0))
+    ids = [r["identifier"].upper() for r in search_res.get("result_set", [])]
+    if not ids:
+        return {"total_count": total_count, "page": page, "page_size": page_size, "category": cat, "items": []}
+
+    # Fetch rich metadata in one batched GraphQL call
+    gql_payload = {
+        "query": """query($ids: [String!]!) {
+          entries(entry_ids: $ids) {
+            rcsb_id
+            struct { title }
+            exptl { method }
+            rcsb_entry_info {
+              resolution_combined
+              deposited_atom_count
+              polymer_entity_count_protein
+              polymer_entity_count_DNA
+              polymer_entity_count_RNA
+              selected_polymer_entity_types
+            }
+            rcsb_accession_info { initial_release_date }
+          }
+        }""",
+        "variables": {"ids": ids},
+    }
+    meta_by_id: Dict[str, Any] = {}
+    try:
+        gql_res = _rcsb_post_json("https://data.rcsb.org/graphql", gql_payload, timeout=18)
+        for ent in gql_res.get("data", {}).get("entries", []) or []:
+            if ent and ent.get("rcsb_id"):
+                meta_by_id[ent["rcsb_id"].upper()] = ent
+    except Exception as e:
+        log.warning(f"RCSB GraphQL metadata failed: {e}")
+
+    items = []
+    for pid in ids:
+        ent = meta_by_id.get(pid, {})
+        info = ent.get("rcsb_entry_info") or {}
+        exptl = ent.get("exptl") or []
+        res_list = info.get("resolution_combined") or []
+        rdate = (ent.get("rcsb_accession_info") or {}).get("initial_release_date") or ""
+        raw_method = (exptl[0].get("method") if exptl else None) or "EXPERIMENTAL"
+        short_method = (
+            "CRYO-EM" if "MICROSCOPY" in raw_method.upper()
+            else "X-RAY" if "X-RAY" in raw_method.upper()
+            else "NMR" if "NMR" in raw_method.upper()
+            else raw_method[:12]
+        )
+        items.append({
+            "pdb_id": pid,
+            "title": ((ent.get("struct") or {}).get("title") or f"RCSB Entry {pid}").strip(),
+            "method": short_method,
+            "resolution": round(float(res_list[0]), 2) if res_list and res_list[0] is not None else None,
+            "atom_count": info.get("deposited_atom_count"),
+            "protein_count": info.get("polymer_entity_count_protein") or 0,
+            "dna_count": info.get("polymer_entity_count_DNA") or 0,
+            "rna_count": info.get("polymer_entity_count_RNA") or 0,
+            "entity_type": info.get("selected_polymer_entity_types") or "Macromolecule",
+            "release_date": rdate[:10] if rdate else "",
+            "is_cached": pid in cached_ids,
+            "is_benchmark": pid in bench_map,
+            "benchmark_info": bench_map.get(pid),
+        })
+
+    result = {"total_count": total_count, "page": page, "page_size": page_size, "category": cat, "items": items}
+    _rcsb_cache[cache_key] = {"ts": now, "data": result}
+    return result
+
 @app.get("/api/structure/fetch/{pdb_id}")
 def fetch_structure(pdb_id: str):
     pdb_id = pdb_id.strip().upper()
     if not (3 <= len(pdb_id) <= 6 and pdb_id.isalnum()):
         raise HTTPException(status_code=400, detail="Invalid PDB ID format")
-    pdb_text = _fetch_pdb_rcsb(pdb_id)
+    pdb_text, fmt = _fetch_pdb_rcsb(pdb_id)
     structure = _parse_structure(pdb_text, pdb_id)
     summary = _structure_summary(structure)
-    return {"pdb_id": pdb_id, "pdb_text": pdb_text, "summary": summary}
+    return {"pdb_id": pdb_id, "pdb_text": pdb_text, "format": fmt, "summary": summary}
 
 @app.post("/api/structure/upload")
 async def upload_structure(file: UploadFile = File(...)):
@@ -865,7 +1178,7 @@ def compute_interactions(
     if pdb_text:
         structure = _parse_structure(pdb_text, "temp")
     elif pdb_id:
-        raw = _fetch_pdb_rcsb(pdb_id)
+        raw, _fmt = _fetch_pdb_rcsb(pdb_id)
         structure = _parse_structure(raw, pdb_id)
     else:
         raise HTTPException(status_code=400, detail="Provide pdb_id or pdb_text")
@@ -887,7 +1200,7 @@ def validate_mutation(
     if pdb_text:
         structure = _parse_structure(pdb_text, "temp")
     elif pdb_id:
-        raw = _fetch_pdb_rcsb(pdb_id)
+        raw, _fmt = _fetch_pdb_rcsb(pdb_id)
         structure = _parse_structure(raw, pdb_id)
     else:
         raise HTTPException(status_code=400, detail="Provide pdb_id or pdb_text")
@@ -911,7 +1224,7 @@ def predict_perturbation(req: PredictionRequest):
         pdb_id = req.pdb_id or "custom"
     elif req.pdb_id:
         pdb_id = req.pdb_id.strip().upper()
-        pdb_text = _fetch_pdb_rcsb(pdb_id)
+        pdb_text, _fmt = _fetch_pdb_rcsb(pdb_id)
     else:
         raise HTTPException(status_code=400, detail="Provide pdb_id or pdb_content")
 
@@ -1044,11 +1357,25 @@ def model_status():
 
 # ─── Static files mounting (serves production build of frontend) ─────────────
 from fastapi.staticfiles import StaticFiles
+from starlette.requests import Request
 
+@app.middleware("http")
+async def _no_cache_html(request: Request, call_next):
+    response = await call_next(request)
+    ct = response.headers.get("content-type", "")
+    if request.url.path == "/" or "text/html" in ct:
+        response.headers["Cache-Control"] = "no-cache, no-store, must-revalidate"
+        response.headers["Pragma"] = "no-cache"
+        response.headers["Expires"] = "0"
+    return response
+
+STRUCTURELAB_DIR = ROOT / "front-end-structurelab"
 FRONTEND_DIST = ROOT / "front-end" / "dist"
-if FRONTEND_DIST.exists():
+if STRUCTURELAB_DIR.exists():
+    app.mount("/", StaticFiles(directory=str(STRUCTURELAB_DIR), html=True), name="static")
+elif FRONTEND_DIST.exists():
     app.mount("/", StaticFiles(directory=str(FRONTEND_DIST), html=True), name="static")
 
 if __name__ == "__main__":
     import uvicorn
-    uvicorn.run("main:app", host="127.0.0.1", port=8000, reload=True)
+    uvicorn.run("main:app", host="127.0.0.1", port=8000, reload=False)
