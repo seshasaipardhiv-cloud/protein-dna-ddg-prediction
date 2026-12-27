@@ -837,7 +837,10 @@ def _rcsb_post_json(url: str, payload: Dict[str, Any], timeout: int = 18) -> Dic
         method="POST",
     )
     with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+        raw = resp.read().decode("utf-8", errors="replace").strip()
+        if resp.status == 204 or not raw:
+            return {"total_count": 0, "result_set": []}
+        return json.loads(raw)
 
 def _local_cached_pdb_ids() -> set:
     ids = set()
